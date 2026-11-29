@@ -284,7 +284,13 @@ job and AI flows are unchanged: classes and markup only.
   link keeps its `aria-label` (the menu and the theme toggle do). Pass a third argument to `icon()` only for a stand-alone icon that
   needs its own name. Tap targets stay at least 40px: put the icon inside a `btn`, never make the icon itself the target.
 - **Use sparingly:** an icon earns its place when it speeds recognition (menu, theme, external link, status). Not on every button.
-- **Where used so far:** the menu button and theme toggle in the header. The rest of the public pages and the admin follow.
+- **Where used so far:**
+  - Header: the menu button and the theme toggle (moon or sun).
+  - Subject page: `triangle-alert` in the preview banner; `external-link` after each source link (with "(opens in a new tab)" in `sr-only`
+    text); `arrow-right` after "More on ..." links; the "What's changed" markers (`trending-up` or `trending-down` by direction,
+    `circle-dot` when the change has no numeric direction), in a `timeline-middle px-2` cell.
+  - Explanation text: `renderExplanation()` adds the same `external-link` mark (and `sr-only` words) to links that leave the site.
+  - Small inline icons beside text use `size-3.5 inline ml-1 align-[-0.1em]` so they sit on the text baseline. Admin follows in Step 3.
 
 ### Other daisyUI components
 *Rewritten in Step 4.* Every component is a daisyUI component (card, badge, table, timeline, alert, navbar, menu, dropdown,

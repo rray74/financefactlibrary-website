@@ -98,6 +98,7 @@ include __DIR__ . '/../includes/header.php';
 <?php if ($previewMode): ?>
 <?php // Preview banner (restyle Step 4): a daisyUI warning alert, since this view is not public. ?>
 <div role="alert" class="alert alert-warning mb-6 text-sm">
+    <?= icon('triangle-alert', 'size-5') ?>
     <span>
         <strong>Preview, not public.</strong>
         Status: <?= e($subject['status']) ?>. Country live: <?= $subject['country_active'] ? 'yes' : 'no' ?>.
@@ -153,7 +154,7 @@ include __DIR__ . '/../includes/header.php';
                 <?php if ($fact['source_url']): ?>
                 <?php // Linking the source lets readers check the figure themselves, which builds trust. ?>
                 <a href="<?= e($fact['source_url']) ?>" target="_blank" rel="noopener" class="link">
-                    <?= e($fact['source_name'] ?? 'Source') ?>
+                    <?= e($fact['source_name'] ?? 'Source') ?><?= icon('external-link', 'size-3.5 inline ml-1 align-[-0.1em]') ?><span class="sr-only"> (opens in a new tab)</span>
                 </a>
                 <?php elseif ($fact['source_name']): ?>
                 <?= e($fact['source_name']) ?>
@@ -168,7 +169,7 @@ include __DIR__ . '/../includes/header.php';
             <?php // Shared fact: link to the page that owns it, for readers and for internal linking. ?>
             <p class="text-xs mt-1">
                 <a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link">
-                    More on <?= e($fact['owner_name']) ?> &rarr;
+                    More on <?= e($fact['owner_name']) ?><?= icon('arrow-right', 'size-3.5 inline ml-1 align-[-0.1em]') ?>
                 </a>
             </p>
             <?php endif; ?>
@@ -231,10 +232,9 @@ include __DIR__ . '/../includes/header.php';
         ?>
         <li>
             <?php if ($i > 0): ?><hr /><?php endif; ?>
-            <div class="timeline-middle">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="h-4 w-4" aria-hidden="true">
-                    <circle cx="10" cy="10" r="5" fill="currentColor" />
-                </svg>
+            <div class="timeline-middle px-2">
+                <?php // Marker by direction of change: up, down or just changed (the words beside it carry the meaning). ?>
+                <?= icon($direction === 'rose' ? 'trending-up' : ($direction === 'fell' ? 'trending-down' : 'circle-dot'), 'size-5') ?>
             </div>
             <div class="timeline-end mb-6">
                 <time class="text-xs opacity-70 block"><?= date('j F Y', strtotime($change['changed_on'])) ?></time>

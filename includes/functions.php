@@ -819,8 +819,11 @@ function renderExplanationInline(string $text): string
             if ($internal || $external) {
                 // Other sites open in a new tab, like the source links on the page.
                 $attrs = $external ? ' target="_blank" rel="noopener"' : '';
+                // External links also get a small "opens in a new tab" icon, with the same words for screen readers.
+                $mark = $external ? icon('external-link', 'size-3.5 inline ml-1 align-[-0.1em]')
+                    . '<span class="sr-only"> (opens in a new tab)</span>' : '';
                 $out .= '<a href="' . e($url) . '"' . $attrs . ' class="link">'
-                    . renderExplanationBold(e($m[1])) . '</a>';
+                    . renderExplanationBold(e($m[1])) . $mark . '</a>';
                 continue;
             }
         }

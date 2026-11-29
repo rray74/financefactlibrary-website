@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ICONS = [
-  'menu', 'sun', 'moon', 'external-link', 'house',
+  'menu', 'sun', 'moon', 'external-link', 'house', 'triangle-alert', 'arrow-right', 'trending-up', 'trending-down', 'circle-dot',
 ];
 
 const dir = path.join(__dirname, '..', 'node_modules', 'lucide-static', 'icons');
