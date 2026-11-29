@@ -44,6 +44,13 @@ $navCountry = $country ?? getDefaultCountry();
 $navCategories = $navCountry ? getCategoriesForCountry((int) $navCountry['id']) : [];
 $homeUrl = $navCountry ? countryUrl($navCountry['url_prefix']) : '/';
 
+// aria-current marks the category the visitor is in (the category page and everything under it), so screen readers
+// announce "current page". Subcategory and subject addresses start with their category's address, so a prefix match works.
+$navCurrent = function (array $cat) use ($navCountry, $canonicalPath): string {
+    $url = categoryUrl($navCountry['url_prefix'], $cat['slug']);
+    return (!empty($canonicalPath) && str_starts_with($canonicalPath, $url)) ? ' aria-current="true"' : '';
+};
+
 // e.g. en-GB for the UK, so browsers and search engines know the regional
 // variant of English the page is written in.
 $htmlLang = $navCountry['locale'] ?? 'en';
@@ -175,6 +182,13 @@ if (!empty($metaDescription)) {
 <body class="bg-base-100 text-base-content font-sans min-h-screen flex flex-col">
 
     <?php
+    // Skip link (accessibility step 2): the first Tab stop on every page. Hidden until it has keyboard focus, then it
+    // shows as a button at the top left. It jumps past the header and menu to <main id="main">, so keyboard and
+    // screen-reader users do not tab through the navigation on every page.
+    ?>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-5 focus:py-3 focus:shadow-lg btn btn-primary">Skip to main content</a>
+
+    <?php
     // Restyle Step 3: daisyUI navbar. Below the md breakpoint the category links collapse into a dropdown
     // menu; from md up they sit on a second row (no JavaScript needed: daisyUI's dropdown opens on focus), because five or more links don't fit
     // on a phone. The wordmark and links come from SITE_NAME and the country's categories, not typed here.
@@ -190,7 +204,7 @@ if (!empty($metaDescription)) {
                     </div>
                     <ul tabindex="0" class="menu dropdown-content bg-base-100 rounded-box z-10 mt-2 w-56 p-2 shadow-lg border border-base-300">
                         <?php foreach ($navCategories as $cat): ?>
-                        <li><a href="<?= e(categoryUrl($navCountry['url_prefix'], $cat['slug'])) ?>"><?= e($cat['name']) ?></a></li>
+                        <li><a href="<?= e(categoryUrl($navCountry['url_prefix'], $cat['slug'])) ?>"<?= $navCurrent($cat) ?>><?= e($cat['name']) ?></a></li>
                         <?php endforeach; ?>
                     </ul>
                 </div>
@@ -218,11 +232,12 @@ if (!empty($metaDescription)) {
         <nav class="hidden md:block max-w-4xl mx-auto px-4 sm:px-6 pb-2" aria-label="Main">
             <ul class="menu menu-horizontal -ml-5 flex-wrap">
                 <?php foreach ($navCategories as $cat): ?>
-                <li><a href="<?= e(categoryUrl($navCountry['url_prefix'], $cat['slug'])) ?>"><?= e($cat['name']) ?></a></li>
+                <li><a href="<?= e(categoryUrl($navCountry['url_prefix'], $cat['slug'])) ?>"<?= $navCurrent($cat) ?>><?= e($cat['name']) ?></a></li>
                 <?php endforeach; ?>
             </ul>
         </nav>
         <?php endif; ?>
     </header>
 
-    <main class="flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-10 w-full">
+    <?php // tabindex="-1" lets the skip link move focus here, so the next Tab continues from the page content. ?>
+    <main id="main" tabindex="-1" class="focus:outline-none flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-10 w-full">

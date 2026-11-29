@@ -333,6 +333,10 @@ and again after any palette override.*
 - Page outline (29 Nov 2026): headings never skip a level (h1, then h2, then h3). Category and subcategory cards are h2; on a subject
   page the figures sit in a section with a visually hidden h2 "Key figures", each figure is an `<li>` holding an `<article>`
   with its label as an h3. Page-title blocks are `<header>`. Dates use `<time datetime>`. The footer note is a `<div>`, not an `<aside>`.
+- Skip link (29 Nov 2026): the first element in `<body>` is "Skip to main content", classes `sr-only focus:not-sr-only focus:fixed
+  focus:top-2 focus:left-2 focus:z-50 focus:px-5 focus:py-3 focus:shadow-lg btn btn-primary`. It is hidden until keyboard focus
+  and jumps to `<main id="main" tabindex="-1">`. The nav link for the current category carries `aria-current="true"`
+  (set in `includes/header.php`). Worked-example tables have a visually hidden `<caption>`.
 - The site has no photos or illustrations (only the brand mark and share image, see Brand assets). Add alt text if any are ever added. The share image's alt text is set in `includes/header.php`.
 
 ## Brand assets

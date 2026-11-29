@@ -203,6 +203,8 @@ include __DIR__ . '/../includes/header.php';
     <?php // daisyUI table (restyle Step 4). It scrolls sideways inside its own box on a phone, so wide tables never widen the page. ?>
     <div class="overflow-x-auto rounded-box border border-base-300 bg-base-100">
         <table class="table">
+            <?php // Caption names the table for screen readers; the heading above already shows it, so it is visually hidden. ?>
+            <caption class="sr-only"><?= e($example['title']) ?></caption>
             <thead>
                 <tr>
                     <?php foreach ($example['columns'] as $column): ?>
