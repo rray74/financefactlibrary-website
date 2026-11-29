@@ -193,8 +193,9 @@ scrolls sideways on a phone, so a wide table never widens the page. Header cells
 `font-semibold`, number columns `tabular-nums`. A `text-xs opacity-70` note sits under the table. No zebra striping.
 
 ### Change list ("What's changed")
-*Restyled in Step 4.* daisyUI `timeline timeline-vertical timeline-compact max-w-2xl`. Each `<li>` has a small dot in
-`timeline-middle` and a `timeline-end mb-6` block: the date (`<time class="text-xs opacity-70 block">`) then one sentence with
+*Restyled in Step 4.* daisyUI `timeline timeline-vertical timeline-compact max-w-2xl`. The list carries `[&_hr]:bg-base-content/40`, because the stock connecting line (`base-300`) is
+nearly invisible in dark mode. Each `<li>` has an icon in
+`timeline-middle px-2` (see Icons) and a `timeline-end mb-6` block: the date (`<time class="text-xs opacity-70 block">`) then one sentence with
 old and new values in `font-semibold tabular-nums`. Don't add `timeline-snap-icon`: it breaks the compact layout.
 
 ### Explanation text

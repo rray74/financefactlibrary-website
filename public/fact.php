@@ -221,7 +221,7 @@ include __DIR__ . '/../includes/header.php';
 <section class="mt-14">
     <h2 class="font-display text-2xl font-semibold mb-4">What's changed</h2>
     <?php // daisyUI timeline (restyle Step 4), one compact column with the date above each change. ?>
-    <ul class="timeline timeline-vertical timeline-compact max-w-2xl">
+    <ul class="timeline timeline-vertical timeline-compact max-w-2xl [&_hr]:bg-base-content/40">
         <?php foreach ($changes as $i => $change): ?>
         <?php
         // Describe the direction of numeric changes in words as well as figures.
