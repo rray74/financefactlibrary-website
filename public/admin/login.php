@@ -38,6 +38,7 @@ include __DIR__ . '/../../includes/header.php';
     <?php if (!adminLoginConfigured()): ?>
     <?php // Fail closed: without login details in the config, nobody can log in. ?>
     <div class="alert alert-error mb-6">
+        <?= icon('circle-x', 'size-5') ?>
         <span>Admin login isn't set up on this server yet. Add ADMIN_USERNAME and
             ADMIN_PASSWORD_HASH to config/database.local.php
             (run php scripts/make-admin-password.php to create them).</span>
@@ -45,7 +46,7 @@ include __DIR__ . '/../../includes/header.php';
     <?php endif; ?>
 
     <?php if ($error): ?>
-    <div class="alert alert-error mb-6"><span><?= e($error) ?></span></div>
+    <div class="alert alert-error mb-6"><?= icon('circle-x', 'size-5') ?><span><?= e($error) ?></span></div>
     <?php endif; ?>
 
     <form method="post" class="space-y-4">
@@ -61,7 +62,7 @@ include __DIR__ . '/../../includes/header.php';
             <input type="password" name="password" autocomplete="current-password" required
                 class="input w-full mt-1">
         </label>
-        <button type="submit" class="btn btn-primary w-full">Log in</button>
+        <button type="submit" class="btn btn-primary w-full"><?= icon('log-in', 'size-5') ?>Log in</button>
     </form>
 </section>
 

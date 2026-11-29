@@ -139,7 +139,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <textarea id="new-intro" name="intro" rows="3" class="textarea w-full"><?= e($addFailed ? (string) ($old['intro'] ?? '') : '') ?></textarea>
         </div>
 
-        <button type="submit" class="btn btn-sm btn-primary">Add as draft</button>
+        <button type="submit" class="btn btn-sm btn-primary"><?= icon('plus', 'size-4') ?>Add as draft</button>
     </form>
 </details>
 
@@ -193,7 +193,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     <td>
                         <?php // Draft pages 404 publicly and retired ones 410, so make those stand out. ?>
                         <span class="font-mono badge badge-sm whitespace-nowrap <?= $subject['status'] === 'published' ? 'badge-outline' : 'badge-error' ?>">
-                            <?= e($subject['status']) ?>
+                            <?= icon($subject['status'] === 'published' ? 'circle-check' : 'circle-dashed', 'size-3') ?><?= e($subject['status']) ?>
                         </span>
                     </td>
                     <td>

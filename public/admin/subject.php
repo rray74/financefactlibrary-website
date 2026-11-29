@@ -578,7 +578,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
 
     <?php if ($reviewFlags): ?>
     <?php // The same reasons the dashboard's "Needs reviewing" list shows. ?>
-    <div class="alert alert-warning mb-6 text-sm max-w-2xl">
+    <div class="alert alert-warning items-start mb-6 text-sm max-w-2xl">
+        <?= icon('triangle-alert', 'size-5') ?>
         <span>
             <strong>This page needs reviewing:</strong>
             <?php foreach ($reviewFlags as $flag): ?>
@@ -593,7 +594,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <?php $savedNotes = array_merge($savedPlaceholderCheck['warnings'], $savedQuickNotes); ?>
     <?php if ($savedPlaceholderCheck['errors'] || $savedNotes): ?>
     <?php // About the SAVED text, so it shows even if nothing has been edited. ?>
-    <div class="alert <?= $savedPlaceholderCheck['errors'] ? 'alert-error' : 'alert-info' ?> mb-6 text-sm max-w-2xl">
+    <div class="alert <?= $savedPlaceholderCheck['errors'] ? 'alert-error' : 'alert-info' ?> items-start mb-6 text-sm max-w-2xl">
+        <?= icon($savedPlaceholderCheck['errors'] ? 'circle-x' : 'info', 'size-5') ?>
         <span>
             <strong>Checks on the saved text:</strong>
             <?php // Placeholder errors first (the public page shows those as nothing), then house-style checks. ?>
@@ -645,10 +647,10 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <div class="flex flex-wrap gap-2">
                     <?php // Submits this form with queue_polish set: nothing is drafted here, a job is queued. ?>
                     <button type="submit" name="queue_polish" value="1" formnovalidate
-                        class="btn btn-xs btn-outline" id="polish-button">Draft and polish in the background</button>
+                        class="btn btn-xs btn-outline" id="polish-button"><?= icon('sparkles', 'size-3.5') ?>Draft and polish in the background</button>
                     <?php // Submits this form with draft_page set: what's typed comes back unchanged. ?>
                     <button type="submit" name="draft_page" value="1" formnovalidate
-                        class="btn btn-xs btn-outline" id="draft-button"><?= $draft ? 'Redraft this page' : 'Draft this page' ?></button>
+                        class="btn btn-xs btn-outline" id="draft-button"><?= icon('sparkles', 'size-3.5') ?><?= $draft ? 'Redraft this page' : 'Draft this page' ?></button>
                 </div>
                 <?php endif; ?>
             </div>
@@ -681,7 +683,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <?php endif; ?>
             <?php if ($draft && $draft['problems']): ?>
             <?php // What is still wrong with the draft: near-copies, length, numbers, placeholders. ?>
-            <div class="alert alert-error mt-3 text-sm">
+            <div class="alert alert-error items-start mt-3 text-sm">
+                <?= icon('circle-x', 'size-5') ?>
                 <span>
                     <strong>Check before using:</strong>
                     <?php foreach (explode("\n", $draft['problems']) as $problem): ?>
@@ -714,14 +717,14 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     <?php if ($textCheck && $textCheck['findings']): ?>
                     <?php // Proposals for every finding without one (see the file header). Nothing is changed. ?>
                     <button type="submit" name="propose_all" value="1" formnovalidate
-                        class="btn btn-xs btn-outline" data-propose-all>Propose fixes for all findings</button>
+                        class="btn btn-xs btn-outline" data-propose-all><?= icon('lightbulb', 'size-3.5') ?>Propose fixes for all findings</button>
                     <?php if ($fixProposals): ?>
-                    <button type="button" class="btn btn-xs btn-primary" data-fix-apply-all>Apply all proposals</button>
+                    <button type="button" class="btn btn-xs btn-primary" data-fix-apply-all><?= icon('check', 'size-3.5') ?>Apply all proposals</button>
                     <?php endif; ?>
                     <?php endif; ?>
                     <?php // Submits this form with check_page set: nothing is saved, what's typed comes back. ?>
                     <button type="submit" name="check_page" value="1" formnovalidate
-                        class="btn btn-xs btn-outline" id="check-button">Check with AI</button>
+                        class="btn btn-xs btn-outline" id="check-button"><?= icon('sparkles', 'size-3.5') ?>Check with AI</button>
                 </span>
                 <?php endif; ?>
             </div>
@@ -761,7 +764,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     <?php if (aiProposalsAvailable()): ?>
                     <span class="block mt-2">
                         <button type="submit" name="propose_fix" value="<?= (int) $findingNumber ?>" formnovalidate
-                            class="btn btn-xs btn-outline" data-propose-fix>Propose fix</button>
+                            class="btn btn-xs btn-outline" data-propose-fix><?= icon('lightbulb', 'size-3.5') ?>Propose fix</button>
                         <span class="text-xs opacity-70 ml-1">asks the AI for the smallest change that fixes this one; nothing changes until you apply it</span>
                     </span>
                     <?php endif; ?>
@@ -803,7 +806,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                         <p>
                             <?php // The page's JavaScript makes the changes in the boxes, all or none; each passage must still be in its box exactly once. ?>
                             <button type="button" class="btn btn-xs btn-primary" data-fix-apply
-                                data-fix-changes="<?= e(json_encode($changes, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)) ?>">Apply to the box<?= count($changes) === 1 ? '' : 'es' ?></button>
+                                data-fix-changes="<?= e(json_encode($changes, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)) ?>"><?= icon('check', 'size-3.5') ?>Apply to the box<?= count($changes) === 1 ? '' : 'es' ?></button>
                             <span class="opacity-70 ml-1" data-fix-status>Nothing is saved until you save the page.</span>
                         </p>
                         <?php else: ?>
@@ -948,7 +951,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <?php endforeach; ?>
         </fieldset>
 
-        <button type="submit" class="btn btn-primary">Save page details</button>
+        <button type="submit" class="btn btn-primary"><?= icon('save', 'size-5') ?>Save page details</button>
         <?php // Saving is how a review is recorded (subjects.text_reviewed_at). ?>
         <p class="text-xs opacity-70 mt-2">Saving also marks this page's text as reviewed today.</p>
     </form>
@@ -982,7 +985,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <p class="font-mono text-xs">
                     <?php // Only published facts show on the public page. ?>
                     <?php if ($fact['status'] !== 'published'): ?>
-                    <span class="badge badge-sm badge-error whitespace-nowrap"><?= e($fact['status']) ?>, not shown</span>
+                    <span class="badge badge-sm badge-error whitespace-nowrap"><?= icon('eye-off', 'size-3') ?><?= e($fact['status']) ?>, not shown</span>
                     <?php endif; ?>
                     <?php if (isRegionalFact($fact)): ?>
                     <span class="badge badge-sm badge-outline whitespace-nowrap"><?= e($fact['jurisdiction_name']) ?></span>
@@ -1065,7 +1068,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     </div>
                 </details>
 
-                <button type="submit" class="btn btn-sm btn-primary">Save fact</button>
+                <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save fact</button>
             </form>
             <?php else: ?>
             <?php // Shared fact: read-only here, with a link to the page that owns it. ?>
@@ -1228,7 +1231,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <?php endif; ?>
         </fieldset>
 
-        <button type="submit" class="btn btn-sm btn-primary">Add fact</button>
+        <button type="submit" class="btn btn-sm btn-primary"><?= icon('plus', 'size-4') ?>Add fact</button>
     </form>
 </details>
 </section>

@@ -187,8 +187,8 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                         <form method="post" class="flex gap-1">
                             <input type="hidden" name="csrf_token" value="<?= e($_SESSION['csrf_token']) ?>">
                             <input type="hidden" name="change_id" value="<?= (int) $change['id'] ?>">
-                            <button type="submit" name="action" value="approve_change" class="btn btn-xs btn-primary">Approve</button>
-                            <button type="submit" name="action" value="reject_change" class="btn btn-xs btn-outline">Reject</button>
+                            <button type="submit" name="action" value="approve_change" class="btn btn-xs btn-primary"><?= icon('check', 'size-3.5') ?>Approve</button>
+                            <button type="submit" name="action" value="reject_change" class="btn btn-xs btn-outline"><?= icon('x', 'size-3.5') ?>Reject</button>
                         </form>
                     </td>
                 </tr>
@@ -247,7 +247,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                             <input type="hidden" name="csrf_token" value="<?= e($_SESSION['csrf_token']) ?>">
                             <input type="hidden" name="fact_id" value="<?= (int) $fact['id'] ?>">
                             <input type="hidden" name="action" value="verify">
-                            <button type="submit" class="btn btn-xs btn-outline">Still correct</button>
+                            <button type="submit" class="btn btn-xs btn-outline"><?= icon('circle-check', 'size-3.5') ?>Still correct</button>
                         </form>
                         <form method="post" class="flex flex-wrap gap-1 items-center">
                             <input type="hidden" name="csrf_token" value="<?= e($_SESSION['csrf_token']) ?>">
@@ -257,7 +257,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                                 class="input input-xs w-24">
                             <input type="date" name="effective_from" title="Effective from (optional)"
                                 class="input input-xs">
-                            <button type="submit" class="btn btn-xs btn-primary">Update</button>
+                            <button type="submit" class="btn btn-xs btn-primary"><?= icon('refresh-cw', 'size-3.5') ?>Update</button>
                         </form>
                     </td>
                 </tr>
@@ -306,7 +306,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                 </td>
                 <td>
                     <span class="font-mono badge badge-sm badge-error whitespace-nowrap">
-                        <?= (int) $fact['days_overdue'] ?> days
+                        <?= icon('clock', 'size-3') ?><?= (int) $fact['days_overdue'] ?> days
                     </span>
                 </td>
                 <td>
@@ -329,7 +329,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                         <input type="hidden" name="csrf_token" value="<?= e($_SESSION['csrf_token']) ?>">
                         <input type="hidden" name="fact_id" value="<?= (int) $fact['id'] ?>">
                         <input type="hidden" name="action" value="verify">
-                        <button type="submit" class="btn btn-xs btn-outline">Still correct</button>
+                        <button type="submit" class="btn btn-xs btn-outline"><?= icon('circle-check', 'size-3.5') ?>Still correct</button>
                     </form>
                     <?php // Figure has changed: record the new value (and when it took effect, if known). ?>
                     <form method="post" class="flex flex-wrap gap-1 items-center">
@@ -340,7 +340,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                             class="input input-xs w-24">
                         <input type="date" name="effective_from" title="Effective from (optional)"
                             class="input input-xs">
-                        <button type="submit" class="btn btn-xs btn-primary">Update</button>
+                        <button type="submit" class="btn btn-xs btn-primary"><?= icon('refresh-cw', 'size-3.5') ?>Update</button>
                     </form>
                 </td>
             </tr>

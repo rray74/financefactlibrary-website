@@ -14,11 +14,11 @@ $adminFlash = takeAdminFlash();
 
 // Links in the order they appear.
 $adminLinks = [
-    'dashboard' => ['/admin/', 'Dashboard'],
-    'subjects'  => ['/admin/subjects.php', 'Subjects'],
-    'review'    => ['/admin/review.php', 'Review'],
+    'dashboard' => ['/admin/', 'Dashboard', 'layout-dashboard'],
+    'subjects'  => ['/admin/subjects.php', 'Subjects', 'files'],
+    'review'    => ['/admin/review.php', 'Review', 'clipboard-check'],
     // Rules for the AI learned from your edits (includes/lessons.php).
-    'lessons'   => ['/admin/lessons.php', 'Lessons'],
+    'lessons'   => ['/admin/lessons.php', 'Lessons', 'lightbulb'],
 ];
 ?>
 <?php
@@ -26,17 +26,18 @@ $adminLinks = [
 // forced light text on alerts and buttons is gone: the daisyUI theme sets those colours, in light and dark.
 ?>
 <nav class="tabs tabs-border mb-8 items-center" aria-label="Admin">
-    <span class="tab font-mono text-xs uppercase tracking-wide text-base-content pointer-events-none">Admin</span>
-    <?php foreach ($adminLinks as $key => [$href, $text]): ?>
-    <a href="<?= e($href) ?>" class="tab text-base-content <?= $adminSection === $key ? 'tab-active font-semibold' : '' ?>"
-        <?= $adminSection === $key ? 'aria-current="page"' : '' ?>><?= e($text) ?></a>
+    <span class="tab hidden sm:inline-flex font-mono text-xs uppercase tracking-wide text-base-content pointer-events-none">Admin</span>
+    <?php foreach ($adminLinks as $key => [$href, $text, $iconName]): ?>
+    <a href="<?= e($href) ?>" class="tab gap-1.5 px-2 sm:gap-2 sm:px-3 text-sm sm:text-base text-base-content <?= $adminSection === $key ? 'tab-active font-semibold' : '' ?>"
+        <?= $adminSection === $key ? 'aria-current="page"' : '' ?>><?= icon($iconName, 'size-4') ?><?= e($text) ?></a>
     <?php endforeach; ?>
-    <a href="/admin/logout.php" class="tab text-base-content ml-auto">Log out</a>
+    <a href="/admin/logout.php" class="tab gap-1.5 px-2 sm:gap-2 sm:px-3 text-sm sm:text-base text-base-content ml-auto"><?= icon('log-out', 'size-4') ?>Log out</a>
 </nav>
 
 <?php if ($adminFlash): ?>
 <?php // DaisyUI alert colour matches the outcome of the last action. ?>
 <div class="alert <?= $adminFlash['type'] === 'error' ? 'alert-error' : ($adminFlash['type'] === 'info' ? 'alert-info' : 'alert-success') ?> mb-6">
+    <?= icon($adminFlash['type'] === 'error' ? 'circle-x' : ($adminFlash['type'] === 'info' ? 'info' : 'circle-check'), 'size-5') ?>
     <span><?= e($adminFlash['text']) ?></span>
 </div>
 <?php endif; ?>

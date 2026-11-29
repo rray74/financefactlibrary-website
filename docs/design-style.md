@@ -250,7 +250,9 @@ and the same rules as the public site: daisyUI components, tokens only, light an
 job and AI flows are unchanged: classes and markup only.
 
 - **Section nav:** daisyUI `tabs tabs-border` (Dashboard, Subjects, Review, Lessons), the current one `tab-active` with
-  `aria-current="page"`, and Log out pushed right with `ml-auto`. The tabs wrap onto two rows on a phone.
+  `aria-current="page"`, and Log out pushed right with `ml-auto`. Each tab has a Lucide icon (`layout-dashboard`, `files`,
+  `clipboard-check`, `lightbulb`, `log-out`). The tabs wrap onto two rows on a phone, where they use `text-sm` and tighter padding and the "Admin"
+  label is hidden.
 - **Flash message:** a daisyUI `alert` (`alert-success`, `alert-info` or `alert-error`), set in `admin-nav.php`.
 - **Panels:** the same card as the public site, `card card-border border-base-content/20 bg-base-100`, with `p-5` directly on
   it (admin panels don't use `card-body`). Whole-card links add `hover:bg-base-200 transition-colors`.
@@ -285,6 +287,14 @@ job and AI flows are unchanged: classes and markup only.
   needs its own name. Tap targets stay at least 40px: put the icon inside a `btn`, never make the icon itself the target.
 - **Use sparingly:** an icon earns its place when it speeds recognition (menu, theme, external link, status). Not on every button.
 - **Where used so far:**
+  - Admin (icon rollout Step 3): tabs (above); flash and page alerts (`circle-check`, `circle-x`, `info`, `triangle-alert`), with `items-start`
+    on alerts that can run to several lines so the icon stays level with the first line; primary buttons (`save`, `plus`, `check` for approve and
+    apply, `x` for reject, `archive` for retire, `circle-check` for "Still correct", `refresh-cw` for Update, `log-in`); AI actions share `sparkles`
+    (draft, polish, check, look for lessons) and `lightbulb` (propose fixes); status badges (`circle-check` / `circle-dashed` on published or draft,
+    `clock` on waiting or overdue, `triangle-alert` / `circle-check` on a scheduled job, `eye-off` on a fact that is not shown). Button icons are
+    `size-3.5` in `btn-xs`, `size-4` in `btn-sm`, `size-5` in default buttons; badge icons are `size-3`. No icons on the "Use draft" and
+    placeholder-insert buttons or in the JavaScript-built dialog (it can't call `icon()`). The page's JavaScript replaces a button's text while a
+    job runs ("Working…"), which also drops its icon; that is intended.
   - Header: the menu button and the theme toggle (moon or sun).
   - Subject page: `triangle-alert` in the preview banner; `external-link` after each source link (with "(opens in a new tab)" in `sr-only`
     text); `arrow-right` after "More on ..." links; the "What's changed" markers (`trending-up` or `trending-down` by direction,

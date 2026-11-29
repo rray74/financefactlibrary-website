@@ -137,7 +137,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <form method="post" id="learn-form">
         <?= adminCsrfField() ?>
         <input type="hidden" name="action" value="learn_now">
-        <button type="submit" class="btn btn-sm btn-primary" id="learn-button">Look for lessons</button>
+        <button type="submit" class="btn btn-sm btn-primary" id="learn-button"><?= icon('sparkles', 'size-4') ?>Look for lessons</button>
     </form>
     <?php endif; ?>
 </section>
@@ -182,8 +182,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
             </details>
             <?php endif; ?>
             <div class="flex gap-2 mt-4">
-                <button type="submit" name="action" value="approve_lesson" class="btn btn-xs btn-primary">Approve</button>
-                <button type="submit" name="action" value="reject_lesson" class="btn btn-xs btn-outline">Reject</button>
+                <button type="submit" name="action" value="approve_lesson" class="btn btn-xs btn-primary"><?= icon('check', 'size-3.5') ?>Approve</button>
+                <button type="submit" name="action" value="reject_lesson" class="btn btn-xs btn-outline"><?= icon('x', 'size-3.5') ?>Reject</button>
             </div>
         </form>
         <?php endforeach; ?>
@@ -215,7 +215,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <?php endforeach; ?>
             </select>
         </div>
-        <button type="submit" class="btn btn-sm btn-primary">Add lesson</button>
+        <button type="submit" class="btn btn-sm btn-primary"><?= icon('plus', 'size-4') ?>Add lesson</button>
     </form>
 </details>
 
@@ -254,7 +254,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                             <input type="hidden" name="lesson_id" value="<?= (int) $lesson['id'] ?>">
                             <textarea name="lesson" rows="3" maxlength="1000" required
                                 class="textarea w-full text-sm"><?= e($lesson['lesson']) ?></textarea>
-                            <button type="submit" class="btn btn-xs btn-primary">Save wording</button>
+                            <button type="submit" class="btn btn-xs btn-primary"><?= icon('save', 'size-3.5') ?>Save wording</button>
                         </form>
                     </details>
                 </div>
@@ -262,7 +262,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     <?= adminCsrfField() ?>
                     <input type="hidden" name="lesson_id" value="<?= (int) $lesson['id'] ?>">
                     <input type="hidden" name="action" value="retire_lesson">
-                    <button type="submit" class="btn btn-xs btn-outline">Retire</button>
+                    <button type="submit" class="btn btn-xs btn-outline"><?= icon('archive', 'size-3.5') ?>Retire</button>
                 </form>
             </div>
         </li>

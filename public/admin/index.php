@@ -173,7 +173,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <p class="text-sm">
                 <span class="opacity-70"><?= e($title) ?></span>
                 <?php // A solid error badge when something is waiting, so it stands out (plain red text on the page surface is too faint). ?>
-                <?php if ($count > 0): ?><span class="badge badge-sm badge-error ml-1">Waiting</span><?php endif; ?>
+                <?php if ($count > 0): ?><span class="badge badge-sm badge-error ml-1"><?= icon('clock', 'size-3') ?>Waiting</span><?php endif; ?>
             </p>
             <p class="font-display text-3xl font-semibold my-1"><?= (int) $count ?></p>
             <p class="text-xs opacity-70"><?= e($help) ?></p>
@@ -214,7 +214,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     </td>
                     <td>
                         <span class="font-mono badge badge-sm whitespace-nowrap <?= $state['bad'] ? 'badge-error' : 'badge-outline' ?>">
-                            <?= e($state['label']) ?>
+                            <?= icon($state['bad'] ? 'triangle-alert' : 'circle-check', 'size-3') ?><?= e($state['label']) ?>
                         </span>
                     </td>
                     <td class="text-xs opacity-80">
