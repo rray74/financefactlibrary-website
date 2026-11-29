@@ -6,11 +6,7 @@
 # Checked on 26 Nov 2026 (text fixed afterwards): self-employed-national-insurance, dividend-tax-rates, inheritance-tax-thresholds, scottish-stamp-duty-lbtt, welsh-stamp-duty-ltt.
 # Checked on 27 Nov 2026 (text fixed afterwards except statutory-sick-pay): personal-savings-allowance, state-pension-age, pension-annual-allowance, auto-enrolment-pension, statutory-sick-pay.
 # Checked on 28 Nov 2026 (text fixed afterwards): statutory-maternity-paternity-pay, student-loan-repayment-thresholds, marriage-allowance, trading-and-property-allowances, making-tax-digital-income-tax.
-inheritance-tax-gifts
-help-to-save
-nsandi-savings-rates
-standard-variable-rate
-pension-credit
+# Checked on 29 Nov 2026 (text fixed afterwards): inheritance-tax-gifts, help-to-save, nsandi-savings-rates, standard-variable-rate, pension-credit.
 tax-free-pension-lump-sum
 pip-and-attendance-allowance
 statutory-redundancy-pay

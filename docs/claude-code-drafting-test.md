@@ -68,7 +68,7 @@ A mix on purpose: three hard pages would make the test look worse than the basel
 | Reference sources added | 2 | 4 | 2 |
 | Card or card-note problems found | 0 | 1 (card note on abolished waiting days not confirmed by the GOV.UK pages read) | 3 (trigger "more than" against GOV.UK "at least"; age-22 card cites a page that doesn't say 22; UK against Great Britain) |
 | Needed Claude in the browser | No | No | No |
-| Nightly AI check, first run | See "Nightly check on the Claude Code pages" below (20 pages checked 25 to 28 Nov) | Same | Same |
+| Nightly AI check, first run | See "Nightly check on the Claude Code pages" below (25 pages checked 25 to 29 Nov) | Same | Same |
 
 ### What this shows so far
 
@@ -82,9 +82,9 @@ A mix on purpose: three hard pages would make the test look worse than the basel
 - Plan usage: Richard reports the three sessions used a tiny fraction of the monthly allowance, so it is recorded as "within the monthly allowance" and is not a constraint for now. It was not measured, and should be looked at again if a country launch (15 to 20 pages) is drafted in one month.
 - Still not known: what the nightly AI check says about these pages (due from about 23 to 30 November). Every other part of the decision rule is met: review time is lower, no substantive errors survived to review, and usage is sustainable.
 
-## Nightly check on the Claude Code pages (25 to 28 Nov 2026)
+## Nightly check on the Claude Code pages (25 to 29 Nov 2026)
 
-The 05:30 run was capped to a fixed sample of the 30 UK pages written in Claude Code on 22 to 24 Nov, five a night. Twenty are done; 10 remain (2 more nights, to about 30 Nov).
+The 05:30 run was capped to a fixed sample of the 30 UK pages written in Claude Code on 22 to 24 Nov, five a night. Twenty-five are done; 5 remain (one more night, 30 Nov).
 
 | Batch | Pages | Findings | Needed a real text change | Figure errors |
 |---|---|---|---|---|
@@ -92,6 +92,7 @@ The 05:30 run was capped to a fixed sample of the 30 UK pages written in Claude 
 | 26 Nov | Self-Employed NI, Dividend Tax Rates, Inheritance Tax Thresholds, Scottish LBTT, Welsh LTT | 26 (5, 3, 7, 4, 7) | about half (fixed on all five pages), mostly wording | 0 |
 | 27 Nov | Personal Savings Allowance, State Pension Age, Pension Annual Allowance, Auto-Enrolment Thresholds, Statutory Sick Pay | 24 (7, 3, 4, 9, 1) | 16, about two thirds (fixed on four pages; Statutory Sick Pay left as it was) | 0 |
 | 28 Nov | Statutory Maternity and Paternity Pay, Student Loan Repayment Thresholds, Marriage Allowance, Trading and Property Allowances, Making Tax Digital for Income Tax | 28 (5, 5, 4, 9, 5) | 24, about six in seven (fixed on all five pages) | 0 |
+| 29 Nov | Inheritance Tax on Gifts, Help to Save, NS&I Savings Rates, Standard Variable Rate, Pension Credit | 26 (4, 4, 6, 7, 5) | 23, about nine in ten (fixed on all five pages) | 0 |
 
 What the 26 Nov findings were (each read against the source with `scripts/read-source.php` before fixing):
 
@@ -115,6 +116,14 @@ What the 28 Nov findings were (each read against the source with `scripts/read-s
 - Real omissions worth a clause: the late-update penalties and the no-points first year (Making Tax Digital), the property reporting band of £1,000 to £2,500 and the effect on tax credits and student loan repayments (Trading and Property Allowances), the 6 April 2022 backdating limit and the route after a partner's death (Marriage Allowance), when student loan repayments start and the self-employed route.
 - Not acted on: the police custody and paternity pay conditions and one unneeded-section finding (Maternity Pay), a long list of niche partnership and qualifying-income inclusions and a dispute route (Making Tax Digital), a refund route (Trading and Property Allowances).
 - Three near-copies were introduced by the first fix wording and caught by the free triage, then reworded. A fixed meta description is hard to fit: it needs 140 or more characters filled and 199 or fewer typed, which two placeholders make tight.
+- No finding was a wrong figure.
+
+What the 29 Nov findings were (each read against the source with `scripts/read-source.php` before fixing):
+
+- Real accuracy problems: the NS&I Green Savings Bonds sentence said the money was "matched" by HM Treasury, when the source says HM Treasury plans to allocate an equivalent amount within two years, and omitted the two frameworks (some money may fund nuclear energy projects for newer Bonds); the Help to Save text turned "such as tax or National Insurance" into a full definition of take-home pay; Standard Variable Rate wording was stronger than the FCA source ("follows" Bank Rate, "most borrowers", "whenever its terms allow") and its early repayment charge sentence sat under the wrong heading; Pension Credit gave Housing Benefit and Support for Mortgage Interest unconditionally and described Savings Credit loosely.
+- Real omissions worth a clause: the child-under-18 limit on the savings account example and the combination rule for regular payments (Inheritance Tax on Gifts), the £6,000 savings limit with the partner condition (Help to Save), the 30-day Bond cancellation and Junior ISA withdrawal exceptions (NS&I), the exceptions to the no-affordability-check rule (SVR), the couple and residence conditions (Pension Credit).
+- Not acted on: NS&I minimum balances (a rate-page rule bars deposit limits), a repeat sentence that the heading needs, and the Pension Credit mandatory reconsideration route.
+- Rate pages (NS&I, SVR): nothing was added that states a rate or a rising or falling claim, and the triage found no rate finding. The free triage caught near-copies and a dating word ("new") in the first wording of the SVR fix, which were reworded.
 - No finding was a wrong figure.
 
 Notes: fixing a page changes its text hash, so each fixed page was taken out of `data/nightly-check-sample.txt` (see `docs/page-checklist.md`). A fix pass now takes about 5 to 10 minutes a page including reading the source. The check costs about $0.07 a page. Meta descriptions are the awkward fix: the 200-character limit counts placeholders as typed while the 140 to 155 target counts them filled, so a description with several figures has little room.
