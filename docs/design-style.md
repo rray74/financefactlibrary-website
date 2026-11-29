@@ -330,6 +330,9 @@ and again after any palette override.*
 - `<html lang>` comes from the country's locale (for example `en-GB`). Don't hard-code it.
 - Navigation, breadcrumbs, tables and headings use real elements (`<nav aria-label>`, `<table>`, `<h1>` to `<h3>`), and
   pages carry breadcrumb JSON-LD.
+- Page outline (29 Nov 2026): headings never skip a level (h1, then h2, then h3). Category and subcategory cards are h2; on a subject
+  page the figures sit in a section with a visually hidden h2 "Key figures", each figure is an `<li>` holding an `<article>`
+  with its label as an h3. Page-title blocks are `<header>`. Dates use `<time datetime>`. The footer note is a `<div>`, not an `<aside>`.
 - The site has no photos or illustrations (only the brand mark and share image, see Brand assets). Add alt text if any are ever added. The share image's alt text is set in `includes/header.php`.
 
 ## Brand assets

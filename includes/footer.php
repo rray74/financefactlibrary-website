@@ -13,7 +13,8 @@
                 <a href="/disclaimer/" class="link link-hover py-3">Disclaimer</a>
                 <a href="/privacy/" class="link link-hover py-3">Privacy</a>
             </nav>
-            <aside class="max-w-md">
+            <?php // A <div>, not an <aside>: the copyright and disclaimer note is core footer content, not tangential. ?>
+            <div class="max-w-md">
                 <?php // SITE_NAME comes from includes/site-info.php, loaded by header.php, so the name is set in one place. ?>
                 <p>&copy; <?= date('Y') ?> <?= e(SITE_NAME) ?>. Every figure is sourced and dated individually.</p>
                 <?php
@@ -25,7 +26,7 @@
                     Independent information site. General information, not regulated financial advice.
                     <a href="/disclaimer/" class="link">Read the disclaimer</a>.
                 </p>
-            </aside>
+            </div>
         </div>
     </footer>
 

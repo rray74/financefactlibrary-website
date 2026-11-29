@@ -31,12 +31,13 @@ include __DIR__ . '/../includes/header.php';
     </ul>
 </nav>
 
-<section class="mb-10">
+<?php // Page-title block is a <header>; cards are h2 so the outline never skips a level (h1 then h3). ?>
+<header class="mb-10">
     <h1 class="font-display text-4xl font-semibold mb-3"><?= e($subcategory['name']) ?></h1>
     <?php if ($subcategory['description']): ?>
     <p class="opacity-80 max-w-xl"><?= e($subcategory['description']) ?></p>
     <?php endif; ?>
-</section>
+</header>
 
 <?php if (empty($subjects)): ?>
 <p class="opacity-70">No subjects here yet.</p>
@@ -47,7 +48,7 @@ include __DIR__ . '/../includes/header.php';
     <a href="<?= e(subjectUrl($country['url_prefix'], $subcategory['category_slug'], $subcategory['slug'], $subject['slug'])) ?>"
         class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
         <div class="card-body p-5 gap-1">
-            <h3 class="card-title font-display text-xl"><?= e($subject['name']) ?></h3>
+            <h2 class="card-title font-display text-xl"><?= e($subject['name']) ?></h2>
             <?php // Intros can contain placeholders, filled in the same way as on the subject page. ?>
             <?php $cardIntro = fillSubjectPlaceholders($subject['intro'], (int) $subject['id'], $country['code']); ?>
             <?php if ($cardIntro): ?>

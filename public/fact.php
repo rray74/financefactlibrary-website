@@ -118,13 +118,14 @@ include __DIR__ . '/../includes/header.php';
     </ul>
 </nav>
 
-<section class="mb-10">
+<?php // Page-title block is a <header> (semantic, no visual change). ?>
+<header class="mb-10">
     <h1 class="font-display text-4xl font-semibold mb-3"><?= e($subject['name']) ?></h1>
     <?php if ($intro): ?>
     <?php // $intro has its placeholders filled in (see the top of this file). ?>
     <p class="text-lg opacity-80 max-w-xl"><?= e($intro) ?></p>
     <?php endif; ?>
-</section>
+</header>
 
 <?php if (empty($facts)): ?>
 <p class="opacity-70">No facts added for this subject yet.</p>
@@ -133,17 +134,24 @@ include __DIR__ . '/../includes/header.php';
 // Figure cards (restyle Step 4): a daisyUI card on the page surface. The value is the biggest thing on the card,
 // in the display font with tabular figures so numbers line up. Source and dates sit small underneath.
 ?>
-<div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
+<?php
+// Semantics: the figures are a labelled section with a visually hidden h2 ("Key figures"), so the outline has a heading
+// above them (before, the first h2 was the explanation further down). Each figure is a list item holding an <article>
+// whose label is an h3, so screen-reader users can jump between figures. Classes are unchanged, so it looks the same.
+?>
+<section aria-labelledby="key-figures">
+<h2 id="key-figures" class="sr-only">Key figures</h2>
+<ul class="grid sm:grid-cols-2 gap-4 sm:gap-5">
     <?php foreach ($facts as $fact): ?>
-    <div class="card card-border border-base-content/20 bg-base-100">
-        <div class="card-body p-5 gap-1">
-            <p class="text-sm opacity-80">
+    <li class="card card-border border-base-content/20 bg-base-100">
+        <article class="card-body p-5 gap-1">
+            <h3 class="text-sm opacity-80">
                 <?= e($fact['label']) ?>
                 <?php if (isRegionalFact($fact)): ?>
                 <?php // Nation-specific figure, e.g. Scottish income tax, so say where it applies. ?>
                 <span class="badge badge-outline badge-sm ml-1"><?= e($fact['jurisdiction_name']) ?></span>
                 <?php endif; ?>
-            </p>
+            </h3>
             <p class="font-display text-3xl font-semibold tabular-nums break-words">
                 <?= e(formatFactValue($fact)) ?>
             </p>
@@ -160,10 +168,10 @@ include __DIR__ . '/../includes/header.php';
                 <?= e($fact['source_name']) ?>
                 <?php endif; ?>
                 <?php if ($fact['effective_from']): ?>
-                &middot; since <?= date('j M Y', strtotime($fact['effective_from'])) ?>
+                &middot; since <time datetime="<?= e(date('Y-m-d', strtotime($fact['effective_from']))) ?>"><?= date('j M Y', strtotime($fact['effective_from'])) ?></time>
                 <?php endif; ?>
                 <?php // "Checked" is the last verification, which can be newer than the last change. ?>
-                &middot; checked <?= date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated'])) ?>
+                &middot; checked <time datetime="<?= e(date('Y-m-d', strtotime($fact['last_verified_at'] ?? $fact['last_updated']))) ?>"><?= date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated'])) ?></time>
             </p>
             <?php if (!$fact['is_primary'] && $fact['owner_status'] === 'published'): ?>
             <?php // Shared fact: link to the page that owns it, for readers and for internal linking. ?>
@@ -173,10 +181,11 @@ include __DIR__ . '/../includes/header.php';
                 </a>
             </p>
             <?php endif; ?>
-        </div>
-    </div>
+        </article>
+    </li>
     <?php endforeach; ?>
-</div>
+</ul>
+</section>
 <?php endif; ?>
 
 <?php // Explanation: the written guide below the figures. Already escaped HTML from renderExplanation(). ?>
@@ -237,7 +246,7 @@ include __DIR__ . '/../includes/header.php';
                 <?= icon($direction === 'rose' ? 'trending-up' : ($direction === 'fell' ? 'trending-down' : 'circle-dot'), 'size-5') ?>
             </div>
             <div class="timeline-end mb-6">
-                <time class="text-xs opacity-70 block"><?= date('j F Y', strtotime($change['changed_on'])) ?></time>
+                <time class="text-xs opacity-70 block" datetime="<?= e(date('Y-m-d', strtotime($change['changed_on']))) ?>"><?= date('j F Y', strtotime($change['changed_on'])) ?></time>
                 <?= e($change['label']) ?> <?= $direction ?> from
                 <span class="font-semibold tabular-nums"><?= e(formatHistoryValue($change, 'old')) ?></span>
                 to
