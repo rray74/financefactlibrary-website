@@ -157,6 +157,11 @@ try {
         ? 'AI step on (' . ANTHROPIC_MODEL . ', ' . (AI_AUTO_APPLY ? 'publishes proposals that pass every check' : 'trial mode: holds every proposal') . ").\n\n"
         : "AI step off.\n\n";
 
+    // Pages that failed, with the reason. Added to the summary saved in cron_runs so the
+    // dashboard can name them (the printed output isn't kept, which made a failed page
+    // impossible to trace after the run).
+    $failures = [];
+
     foreach ($sources as $i => $source) {
         if (in_array($source['url'], SKIP_SOURCE_URLS, true)) {
             continue;
@@ -177,6 +182,7 @@ try {
             $text = fetchPageText($source['url']);
         } catch (Throwable $e) {
             echo '  SOURCE ERROR: ' . $e->getMessage() . "\n\n";
+            $failures[] = 'source unavailable: ' . $source['url'] . ' (' . $e->getMessage() . ')';
             $counts['source_errors']++;
             if (!$dryRun) {
                 $pdo->prepare('UPDATE sources SET last_fetched_at = NOW(), last_fetch_status = :s WHERE id = :id')
@@ -325,6 +331,7 @@ try {
                 // stay under "Needs a look", as they would without AI.
                 echo '     AI  ERROR: ' . $e->getMessage() . "\n";
                 $counts['ai_errors']++;
+                $failures[] = 'AI failed: ' . $source['url'] . ' (' . $e->getMessage() . ')';
             }
         }
         echo "\n";
@@ -336,6 +343,10 @@ try {
     if ($useAi) {
         $summary .= ". AI: {$counts['ai_applied']} published, {$counts['ai_held']} held, "
             . "{$counts['ai_verified']} confirmed unchanged, {$counts['ai_errors']} pages failed";
+    }
+
+    if ($failures) {
+        $summary .= '. Failed: ' . implode('; ', $failures);
     }
 
     // Figures the AI published or confirmed no longer need a look.
