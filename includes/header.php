@@ -139,6 +139,10 @@ if (!empty($metaDescription)) {
                 b.setAttribute('aria-label', 'Switch to ' + text.toLowerCase());
                 var span = b.querySelector('[data-theme-label]');
                 if (span) { span.textContent = text; }
+                // Show the moon while in light mode (it switches to dark) and the sun while in dark mode.
+                b.querySelectorAll('[data-theme-icon]').forEach(function (i) {
+                    i.classList.toggle('hidden', i.getAttribute('data-theme-icon') === (current() === 'dark' ? 'dark' : 'light'));
+                });
             });
         }
         document.addEventListener('DOMContentLoaded', function () {
@@ -182,10 +186,7 @@ if (!empty($metaDescription)) {
                 <?php if (!empty($navCategories)): ?>
                 <div class="dropdown md:hidden">
                     <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Open menu">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
-                            stroke="currentColor" aria-hidden="true">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-                        </svg>
+                        <?= icon('menu', 'size-6') ?>
                     </div>
                     <ul tabindex="0" class="menu dropdown-content bg-base-100 rounded-box z-10 mt-2 w-56 p-2 shadow-lg border border-base-300">
                         <?php foreach ($navCategories as $cat): ?>
@@ -202,11 +203,9 @@ if (!empty($metaDescription)) {
             <?php // Light and dark toggle, wired by the script in <head>. Icon only on a phone, icon and words from sm up. ?>
             <div class="navbar-end w-auto flex-none">
                 <button type="button" class="btn btn-ghost px-3" data-theme-toggle aria-label="Switch to dark mode">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <circle cx="12" cy="12" r="9" />
-                        <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" />
-                    </svg>
+                    <?php // Both icons are drawn; the script in <head> shows the one for the action (moon to go dark, sun to go light). ?>
+                    <span data-theme-icon="dark"><?= icon('moon', 'size-6') ?></span>
+                    <span data-theme-icon="light" class="hidden"><?= icon('sun', 'size-6') ?></span>
                     <span data-theme-label class="hidden sm:inline">Dark mode</span>
                 </button>
             </div>

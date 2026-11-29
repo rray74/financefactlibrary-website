@@ -6,6 +6,7 @@
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./public/assets/css/tailwind.css --minify",
     "watch:css": "tailwindcss -i ./src/input.css -o ./public/assets/css/tailwind.css --watch",
+    "build:icons": "node src/build-icons.js",
     "build:js": "esbuild src/main.js --bundle --minify --outfile=public/assets/js/main.js",
     "watch:js": "esbuild src/main.js --bundle --outfile=public/assets/js/main.js --watch",
     "build": "npm run build:css && npm run build:js",
@@ -13,8 +14,9 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.0",
-    "tailwindcss": "^4.1.0",
     "daisyui": "^5.0.0",
-    "esbuild": "^0.24.0"
+    "esbuild": "^0.24.0",
+    "lucide-static": "^1.84.0",
+    "tailwindcss": "^4.1.0"
   }
 }

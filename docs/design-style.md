@@ -144,7 +144,7 @@ Rules:
 ### Header
 *Restyled in Step 3.* `includes/header.php`, a daisyUI `navbar` in a `bg-base-100` bar with a `border-b border-base-300`.
 - Top row: the wordmark (`font-display`, from `SITE_NAME`) and the light and dark toggle. The toggle is a `btn btn-ghost`
-  with a half-filled circle icon; the words "Dark mode" or "Light mode" show from `sm` up, and the accessible name
+  with a Lucide moon (shown in light mode) or sun (shown in dark mode) icon, swapped by the script in `<head>`; the words "Dark mode" or "Light mode" show from `sm` up, and the accessible name
   ("Switch to dark mode") is always set. It is wired by the script in `<head>` through the `data-theme-toggle` attribute.
 - Below `md`: a hamburger `btn btn-square` opens a daisyUI `dropdown` with a `menu` of the country's categories. It needs no
   JavaScript. From `md` up the same links sit on a second row (`menu menu-horizontal`), so any number of categories fits at
@@ -270,6 +270,21 @@ job and AI flows are unchanged: classes and markup only.
   `modal-action`, a solid `alert alert-warning` for the warning line), so it follows the theme. No inline colours.
 - **Links and toggles:** `link` or `link link-hover`; `<summary>` toggles are `cursor-pointer link`.
 - No hard-coded colours remain in the admin. Don't add `<style>` blocks or `style=` colours.
+
+### Icons
+*Added 29 Nov 2026 (icon rollout, Step 1: shared shell).* Icons are [Lucide](https://lucide.dev) (ISC licence), drawn as inline SVG by
+`icon('name', 'size-5')` (`includes/icons-helper.php`, loaded by `functions.php`). No Lucide JavaScript, CDN or font.
+- **Adding an icon:** add its name to the `ICONS` list in `src/build-icons.js`, run `npm run build:icons` (Node under nvm, as for
+  CSS), then `npm run build:css`, and commit `includes/icons.php` (generated, don't hand-edit) and the CSS. Only the icons
+  used are included, so the file stays small. Browse names at lucide.dev/icons.
+- **Look:** 24px grid, 2px stroke, round caps, `currentColor`, so an icon takes its parent's text colour and follows both themes. Size
+  with Tailwind: `size-4` beside small text, `size-5` default beside body text, `size-6` for a standalone button icon. Never set an
+  icon's colour with a hex value.
+- **Accessibility:** decorative by default (`aria-hidden="true"`), because words beside it carry the meaning. An icon-only button or
+  link keeps its `aria-label` (the menu and the theme toggle do). Pass a third argument to `icon()` only for a stand-alone icon that
+  needs its own name. Tap targets stay at least 40px: put the icon inside a `btn`, never make the icon itself the target.
+- **Use sparingly:** an icon earns its place when it speeds recognition (menu, theme, external link, status). Not on every button.
+- **Where used so far:** the menu button and theme toggle in the header. The rest of the public pages and the admin follow.
 
 ### Other daisyUI components
 *Rewritten in Step 4.* Every component is a daisyUI component (card, badge, table, timeline, alert, navbar, menu, dropdown,
