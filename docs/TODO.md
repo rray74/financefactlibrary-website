@@ -166,6 +166,7 @@ The to-do list lives in this file. Items are added as they come up and removed f
 ## 4. Open to-do list (as of 27 Nov 2026)
 
 ### Needs Richard
+- [ ] **Fill in `SITE_OWNER_NAME` and `SITE_OWNER_URL` (and `SITE_OWNER_BIO`) in `includes/site-info.php`.** The name shows the About page's "Who runs this site" section and the Privacy page's "run by" line, and (added 29 Nov 2026) puts you in the Organization's `founder` in the JSON-LD on every page. `SITE_OWNER_URL` is a LinkedIn or personal-site address starting `https://`, used as `sameAs` to tie the name to a real identity (it is ignored while the name is blank). Google looks for a named person behind finance content. Then run the Rich Results Test on one subject page.
 - [ ] **Look at the Console's daily `ffl-sources` total after the sample finishes (about 30 Nov).** The nightly check ran 5 pages a night at about $0.07 a page ($0.25 to $0.47 a night, cost explained in `docs/api-costs.md`), so the daily bar should fall back to about $0.12 once it stops.
 
 ### Bank Rate (17 Dec 2026)

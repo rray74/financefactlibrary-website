@@ -21,6 +21,24 @@ $metaDescription = $subcategory['description'] ?? '';
 $subjects = getSubjectsBySubcategoryId($subcategory['id']);
 
 include __DIR__ . '/../includes/header.php';
+
+// Structured data: the page is a collection of its subjects, with its breadcrumb trail (see jsonLdTag() in includes/functions.php).
+$listing = array_map(
+    fn($s) => [$s['name'], subjectUrl($country['url_prefix'], $subcategory['category_slug'], $subcategory['slug'], $s['slug'])],
+    $subjects
+);
+echo jsonLdTag([
+    [
+        '@type' => 'CollectionPage', 'url' => absoluteUrl($canonicalPath), 'name' => $subcategory['name'],
+        'inLanguage' => $country['locale'] ?? 'en', 'isPartOf' => ['@id' => absoluteUrl('/#website')],
+        'mainEntity' => schemaItemList($listing),
+    ],
+    schemaBreadcrumbs([
+        [$subcategory['category_name'], categoryUrl($country['url_prefix'], $subcategory['category_slug'])],
+        [$subcategory['name'], $canonicalPath],
+    ]),
+    schemaWebSite(), schemaOrganization(),
+]);
 ?>
 
 <?php // daisyUI breadcrumbs (restyle Step 3). The last item is the current page, so it is not a link. ?>

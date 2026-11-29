@@ -14,6 +14,13 @@ $metaDescription = 'How Finance Fact Library handles your data: no accounts, no 
 $lastUpdated = '15 October 2026';
 
 include __DIR__ . '/../includes/header.php';
+
+// Structured data: this page as a WebPage within the site (see jsonLdTag() in includes/functions.php).
+echo jsonLdTag([
+    ['@type' => 'WebPage', 'url' => absoluteUrl($canonicalPath), 'name' => $pageTitle,
+     'inLanguage' => $navCountry['locale'] ?? 'en', 'isPartOf' => ['@id' => absoluteUrl('/#website')]],
+    schemaWebSite(), schemaOrganization(),
+]);
 ?>
 
 <article class="max-w-2xl">

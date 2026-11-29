@@ -18,6 +18,20 @@ $metaDescription = $category['description'] ?? '';
 $subcategories = getSubcategoriesByCategoryId($category['id']);
 
 include __DIR__ . '/../includes/header.php';
+
+// Structured data: the page is a collection of its subcategories (see jsonLdTag() in includes/functions.php).
+$listing = array_map(
+    fn($sc) => [$sc['name'], subcategoryUrl($country['url_prefix'], $category['slug'], $sc['slug'])],
+    $subcategories
+);
+echo jsonLdTag([
+    [
+        '@type' => 'CollectionPage', 'url' => absoluteUrl($canonicalPath), 'name' => $category['name'],
+        'inLanguage' => $country['locale'] ?? 'en', 'isPartOf' => ['@id' => absoluteUrl('/#website')],
+        'mainEntity' => schemaItemList($listing),
+    ],
+    schemaWebSite(), schemaOrganization(),
+]);
 ?>
 
 <?php // Page-title block is a <header> (semantic, no visual change); cards are h2 so the outline never skips a level (h1 then h3). ?>

@@ -32,6 +32,13 @@ foreach ($liveCountries as $liveCountry) {
 $moreToCome = count($liveCountries) < count(COUNTRY_WORDING);
 
 include __DIR__ . '/../includes/header.php';
+
+// Structured data: this page as a AboutPage within the site (see jsonLdTag() in includes/functions.php).
+echo jsonLdTag([
+    ['@type' => 'AboutPage', 'url' => absoluteUrl($canonicalPath), 'name' => $pageTitle,
+     'inLanguage' => $navCountry['locale'] ?? 'en', 'isPartOf' => ['@id' => absoluteUrl('/#website')]],
+    schemaWebSite(), schemaOrganization(),
+]);
 ?>
 
 <article class="max-w-2xl">

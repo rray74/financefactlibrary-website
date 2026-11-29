@@ -22,6 +22,8 @@ if (($_GET['country'] ?? '') === '') {
         . 'checked against primary sources and dated.';
 
     include __DIR__ . '/../includes/header.php';
+    // Structured data: the site and its publisher (see jsonLdTag() in includes/functions.php).
+    echo jsonLdTag([schemaWebSite(), schemaOrganization()]);
     ?>
 
     <section class="mb-14">
@@ -81,6 +83,16 @@ $metaDescription = 'Rates, thresholds and figures that matter for ' . $countryAd
 $categories = getCategoriesForCountry((int) $country['id']);
 
 include __DIR__ . '/../includes/header.php';
+
+// Structured data: the site, its publisher, and this country home as a collection of the categories.
+echo jsonLdTag([
+    [
+        '@type' => 'CollectionPage', 'url' => absoluteUrl($canonicalPath), 'name' => $pageTitle,
+        'inLanguage' => $country['locale'] ?? 'en', 'isPartOf' => ['@id' => absoluteUrl('/#website')],
+        'mainEntity' => schemaItemList(array_map(fn($c) => [$c['name'], categoryUrl($country['url_prefix'], $c['slug'])], $categories)),
+    ],
+    schemaWebSite(), schemaOrganization(),
+]);
 ?>
 
 <section class="mb-14">

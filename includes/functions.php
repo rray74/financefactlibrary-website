@@ -958,6 +958,88 @@ function absoluteUrl(string $path): string
     return ($https ? 'https://' : 'http://') . ($_SERVER['HTTP_HOST'] ?? 'localhost') . $path;
 }
 
+/*
+ * Structured data (schema.org JSON-LD), step 3 of the site improvements (29 Nov 2026).
+ * Every page type builds its data from the same few helpers, so the site's name, logo and address are stated once
+ * and a rename or new logo is a one-place change. Only types that match what the page really is are used: no
+ * FAQPage, Review, Product or Dataset markup, which would claim more than the page shows.
+ */
+
+/** The publisher, as a schema.org Organization. Same details on every page, so Google links them to one entity. */
+function schemaOrganization(): array
+{
+    require_once __DIR__ . '/site-info.php';
+    $org = [
+        '@type' => 'Organization',
+        '@id'   => absoluteUrl('/#organization'),
+        'name'  => SITE_NAME,
+        'url'   => absoluteUrl('/'),
+        // The 180px square brand image (Google asks for a logo of at least 112px).
+        'logo'  => ['@type' => 'ImageObject', 'url' => absoluteUrl('/assets/img/apple-touch-icon.png'), 'width' => 180, 'height' => 180],
+        'email' => SITE_CONTACT_EMAIL,
+    ];
+    // The named person behind the site, from includes/site-info.php. Every page builds its Organization here, so
+    // filling in SITE_OWNER_NAME (and optionally SITE_OWNER_URL, SITE_OWNER_BIO) updates the structured data on the
+    // whole site at once. Nothing is added while the name is blank. sameAs is only added for an https:// address.
+    if (SITE_OWNER_NAME !== '') {
+        $founder = ['@type' => 'Person', 'name' => SITE_OWNER_NAME];
+        if (str_starts_with(SITE_OWNER_URL, 'https://')) {
+            $founder['sameAs'] = [SITE_OWNER_URL];
+        }
+        if (SITE_OWNER_BIO !== '') {
+            $founder['description'] = SITE_OWNER_BIO;
+        }
+        $org['founder'] = $founder;
+    }
+    return $org;
+}
+
+/** The site as a whole, as a schema.org WebSite. Pages point back to it with isPartOf. */
+function schemaWebSite(): array
+{
+    require_once __DIR__ . '/site-info.php';
+    return [
+        '@type'     => 'WebSite',
+        '@id'       => absoluteUrl('/#website'),
+        'name'      => SITE_NAME,
+        'url'       => absoluteUrl('/'),
+        'publisher' => ['@id' => absoluteUrl('/#organization')],
+    ];
+}
+
+/** A BreadcrumbList from [name, path] pairs, in order. Shows the Category > Subcategory trail in search results. */
+function schemaBreadcrumbs(array $trail): array
+{
+    $items = [];
+    foreach ($trail as $i => [$name, $path]) {
+        $items[] = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $name, 'item' => absoluteUrl($path)];
+    }
+    return ['@type' => 'BreadcrumbList', 'itemListElement' => $items];
+}
+
+/** A list of pages [name, path], as a schema.org ItemList, for the category and subcategory listings. */
+function schemaItemList(array $entries): array
+{
+    $items = [];
+    foreach ($entries as $i => [$name, $path]) {
+        $items[] = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $name, 'url' => absoluteUrl($path)];
+    }
+    return ['@type' => 'ItemList', 'itemListElement' => $items];
+}
+
+/**
+ * Wrap nodes in one <script type="application/ld+json"> block (a @graph). JSON_HEX_TAG stops text containing
+ * "</script>" from ending the block early; the rest keeps URLs and £ symbols readable.
+ */
+function jsonLdTag(array $nodes): string
+{
+    $json = json_encode(
+        ['@context' => 'https://schema.org', '@graph' => array_values($nodes)],
+        JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG
+    );
+    return '<script type="application/ld+json">' . $json . '</script>';
+}
+
 /**
  * Send a permanent (301) redirect if the page was reached at anything
  * other than its canonical path. This covers a missing trailing slash,

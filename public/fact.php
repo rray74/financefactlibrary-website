@@ -77,20 +77,45 @@ $changes = getRecentChangesForSubject((int) $subject['id']);
 // none, in which case the section isn't shown.
 $explanationHtml = renderExplanation($fill($subject['explanation'] ?? null));
 
-// Breadcrumb structured data, so search results can show the
-// Category > Subcategory > Page trail instead of a bare URL.
-$breadcrumbJson = json_encode([
-    '@context'        => 'https://schema.org',
-    '@type'           => 'BreadcrumbList',
-    'itemListElement' => [
-        ['@type' => 'ListItem', 'position' => 1, 'name' => $subject['category_name'],
-         'item' => absoluteUrl(categoryUrl($subject['country_prefix'], $subject['category_slug']))],
-        ['@type' => 'ListItem', 'position' => 2, 'name' => $subject['subcategory_name'],
-         'item' => absoluteUrl(subcategoryUrl($subject['country_prefix'], $subject['category_slug'], $subject['subcategory_slug']))],
-        ['@type' => 'ListItem', 'position' => 3, 'name' => $subject['name'],
-         'item' => absoluteUrl($canonicalPath)],
-    ],
-], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG);
+// Structured data (see jsonLdTag() in includes/functions.php): the page as a WebPage with its dates, plus the
+// Category > Subcategory > Page trail, so search results can show the trail instead of a bare URL.
+// dateModified follows the same rule as the sitemap's lastmod: the latest real change to the page or to any figure on
+// it, not routine re-checks. lastReviewed is when a person last reviewed the page text, and only appears once that
+// has happened.
+$modified = date('Y-m-d', strtotime($subject['updated_at']));
+foreach ($facts as $f) {
+    if (!empty($f['last_updated']) && $f['last_updated'] > $modified) {
+        $modified = date('Y-m-d', strtotime($f['last_updated']));
+    }
+}
+$webPage = [
+    '@type'        => 'WebPage',
+    '@id'          => absoluteUrl($canonicalPath) . '#webpage',
+    'url'          => absoluteUrl($canonicalPath),
+    'name'         => $pageTitle,
+    'inLanguage'   => $country['locale'] ?? 'en',
+    'isPartOf'     => ['@id' => absoluteUrl('/#website')],
+    'publisher'    => ['@id' => absoluteUrl('/#organization')],
+    'breadcrumb'   => ['@id' => absoluteUrl($canonicalPath) . '#breadcrumb'],
+    'dateModified' => $modified,
+];
+if ($metaDescription !== '') {
+    $webPage['description'] = $metaDescription;
+}
+if (!empty($subject['published_at'])) {
+    $webPage['datePublished'] = date('Y-m-d', strtotime($subject['published_at']));
+}
+if (!empty($subject['text_reviewed_at'])) {
+    $webPage['lastReviewed'] = date('Y-m-d', strtotime($subject['text_reviewed_at']));
+}
+$breadcrumbs = schemaBreadcrumbs([
+    [$subject['category_name'], categoryUrl($subject['country_prefix'], $subject['category_slug'])],
+    [$subject['subcategory_name'], subcategoryUrl($subject['country_prefix'], $subject['category_slug'], $subject['subcategory_slug'])],
+    [$subject['name'], $canonicalPath],
+]);
+$breadcrumbs['@id'] = absoluteUrl($canonicalPath) . '#breadcrumb';
+// WebSite and Organization are described in full on the home pages; here they are included so the page stands alone.
+$structuredData = jsonLdTag([$webPage, $breadcrumbs, schemaWebSite(), schemaOrganization()]);
 
 include __DIR__ . '/../includes/header.php';
 ?>
@@ -108,7 +133,7 @@ include __DIR__ . '/../includes/header.php';
 </div>
 <?php endif; ?>
 
-<script type="application/ld+json"><?= $breadcrumbJson ?></script>
+<?= $structuredData ?>
 
 <?php // daisyUI breadcrumbs (restyle Step 3). The component scrolls sideways inside itself if the trail is too wide for a phone. ?>
 <nav class="breadcrumbs text-sm mb-2 [&_a]:inline-flex [&_a]:items-center [&_a]:min-h-11" aria-label="Breadcrumb">
