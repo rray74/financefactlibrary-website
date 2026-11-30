@@ -21,6 +21,8 @@ $adminLinks = [
     'lessons'   => ['/admin/lessons.php', 'Lessons', 'lightbulb'],
     // The nightly AI check queue and the nightly number (includes/check-queue.php).
     'checks'    => ['/admin/checks.php', 'Checks', 'clock'],
+    // The global drip: timeline, pages a day, pins (includes/drip-plan.php).
+    'drip'      => ['/admin/drip.php', 'Drip', 'calendar-days'],
 ];
 ?>
 <?php

@@ -55,6 +55,9 @@
  *             (removes the waiting job; start it again with the line above)
  */
 
+// dripDuration() now lives in includes/drip-plan.php, shared with the global drip and its admin page.
+require_once __DIR__ . '/../drip-plan.php';
+
 /** How often to look again when nothing is ready (or the country is not live). */
 const DRIP_IDLE_RECHECK_SECONDS = 21600; // 6 hours
 
@@ -180,20 +183,4 @@ function dripWait(bool $dryRun, int $seconds, string $reason): string
         return 'WOULD wait: ' . $reason;
     }
     throw new JobDeferred($seconds, $reason);
-}
-
-/** 200000 seconds -> "2d 7h"; 5400 -> "1h 30m". For notes people read. */
-function dripDuration(int $seconds): string
-{
-    $days = intdiv($seconds, 86400);
-    $hours = intdiv($seconds % 86400, 3600);
-    $minutes = intdiv($seconds % 3600, 60);
-
-    if ($days > 0) {
-        return $days . 'd ' . $hours . 'h';
-    }
-    if ($hours > 0) {
-        return $hours . 'h ' . $minutes . 'm';
-    }
-    return max(1, $minutes) . 'm';
 }

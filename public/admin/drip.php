@@ -1,0 +1,281 @@
+<?php
+require_once __DIR__ . '/../../includes/functions.php';
+require_once __DIR__ . '/../../includes/admin-auth.php';
+require_once __DIR__ . '/../../includes/admin-queries.php';
+require_once __DIR__ . '/../../includes/drip-plan.php';
+
+// Must be first: sends anyone not logged in to /admin/login.php.
+requireAdmin();
+
+/*
+ * The drip (/admin/drip.php), added 30 Nov 2026.
+ *
+ * Draws the plan from includes/drip-plan.php, the same code the drip_global job uses, so the timeline is what
+ * the job will publish: every ready draft in order, day by day, with the reason for its place. Also lists the
+ * drafts that cannot publish yet and why.
+ *
+ * What can be changed here: pages a day (0 pauses), and per draft a pin (jumps the queue), a "needed by" date
+ * and a reason. Nothing here publishes a page; only the job does.
+ */
+
+$pdo = getDbConnection();
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    try {
+        requireValidCsrf();
+        $action = $_POST['action'] ?? '';
+        if ($action === 'set_rate') {
+            $raw = trim((string) ($_POST['per_day'] ?? ''));
+            if ($raw === '' || !ctype_digit($raw) || (int) $raw > DRIP_MAX_PER_DAY) {
+                throw new RuntimeException('Enter a whole number from 0 to ' . DRIP_MAX_PER_DAY . '.');
+            }
+            setDripPerDay($pdo, (int) $raw);
+            setAdminFlash('success', (int) $raw === 0
+                ? 'Drip paused. Nothing publishes until the number is above 0.'
+                : 'The drip will publish ' . (int) $raw . ' page' . ((int) $raw === 1 ? '' : 's') . ' a day.');
+        } elseif ($action === 'save_priority') {
+            $id = (int) ($_POST['subject_id'] ?? 0);
+            if ($id < 1) {
+                throw new RuntimeException('Unknown page.');
+            }
+            saveDripPriority($pdo, $id, !empty($_POST['pinned']), trim((string) ($_POST['needed_by'] ?? '')), (string) ($_POST['reason'] ?? ''));
+            setAdminFlash('success', 'Saved.');
+        } else {
+            throw new RuntimeException('Unknown action.');
+        }
+    } catch (Throwable $e) {
+        setAdminFlash('error', $e->getMessage());
+    }
+    header('Location: /admin/drip.php');
+    exit;
+}
+
+$plan = buildDripPlan($pdo);
+$items = $plan['items'];
+$blocked = $plan['blocked'];
+$perDay = $plan['per_day'];
+
+// The drip job's last decision, so the page shows whether the worker is alive.
+$job = $pdo->query("SELECT status, run_after, result_note FROM jobs WHERE unique_key = 'drip_global' LIMIT 1")->fetch();
+$oldJobs = (int) $pdo->query("SELECT COUNT(*) FROM jobs WHERE unique_key LIKE 'drip\\_country:%'")->fetchColumn();
+
+// Recent releases (last 14 days), newest first.
+$recent = $pdo->query(
+    "SELECT s.id, s.name, s.published_at, j.code AS country_code
+     FROM subjects s
+     JOIN subcategories sc ON sc.id = s.subcategory_id
+     JOIN categories c ON c.id = sc.category_id
+     JOIN jurisdictions j ON j.id = c.jurisdiction_id
+     WHERE s.status = 'published' AND s.published_at >= DATE_SUB(NOW(), INTERVAL 14 DAY)
+     ORDER BY s.published_at DESC LIMIT 40"
+)->fetchAll();
+
+// daisyUI colour per country, tokens only. Anything new falls back to neutral.
+$countryClass = ['GB' => 'badge-primary', 'AU' => 'badge-secondary', 'NZ' => 'badge-accent', 'CA' => 'badge-info', 'US' => 'badge-success'];
+$badge = fn(string $code): string => '<span class="badge badge-sm font-mono ' . ($countryClass[$code] ?? 'badge-neutral') . '">' . e($code) . '</span>';
+// The small pin / needed-by / reason form shown under each timeline row.
+$priorityForm = function (array $it): string {
+    return '<form method="post" class="flex flex-wrap items-end gap-3 mt-2">' . adminCsrfField()
+        . '<input type="hidden" name="action" value="save_priority">'
+        . '<input type="hidden" name="subject_id" value="' . (int) $it['id'] . '">'
+        . '<label class="flex items-center gap-2 text-sm"><input type="checkbox" name="pinned" value="1" class="checkbox checkbox-sm"'
+        . ($it['tier'] === 'pinned' ? ' checked' : '') . '> Pin (jump the queue)</label>'
+        . '<label class="block text-sm"><span class="block mb-1">Needed by</span><input type="date" name="needed_by" class="input input-sm" value="' . e((string) $it['needed_by']) . '"></label>'
+        . '<label class="block text-sm grow"><span class="block mb-1">Reason</span><input type="text" name="reason" maxlength="255" class="input input-sm w-full" value="' . e((string) $it['priority_reason']) . '"></label>'
+        . '<button type="submit" class="btn btn-sm btn-primary">Save</button></form>';
+};
+$tierLabel = ['pinned' => ['Pinned', 'badge-error'], 'urgent' => ['Urgent', 'badge-warning'], 'scored' => ['Scored', 'badge-ghost']];
+
+// Group the timeline by calendar day.
+$days = [];
+foreach ($items as $item) {
+    $days[date('Y-m-d', $item['at'])][] = $item;
+}
+$totalReady = count($items);
+$lastAt = $items ? end($items)['at'] : null;
+$daysToClear = ($perDay > 0 && $totalReady > 0) ? (int) ceil($totalReady / $perDay) : null;
+$nextRelease = $items ? max($plan['now'], $plan['next_due']) : null;
+
+$pageTitle = 'Drip';
+$noindex = true; // admin page, keep it out of search results
+$adminSection = 'drip';
+
+include __DIR__ . '/../../includes/header.php';
+include __DIR__ . '/../../includes/admin-nav.php';
+?>
+
+<section class="mb-8">
+    <h1 class="font-display text-3xl font-semibold mb-2">The drip</h1>
+    <p class="opacity-80 max-w-2xl">
+        One queue for every country. Each slot publishes the first draft of this list: pinned pages first, then pages
+        with a needed-by date within <?= DRIP_URGENT_DAYS ?> days, then the rest by score (search demand, country balance, content map order,
+        fresh figures). The rules are in <code class="font-mono text-sm">docs/drip-rules.md</code>.
+    </p>
+</section>
+
+<?php if ($perDay === 0): ?>
+<div class="alert alert-warning mb-6">
+    <?= icon('triangle-alert', 'size-5') ?>
+    <span>The drip is paused (0 pages a day). Set a number below to start it again.</span>
+</div>
+<?php endif; ?>
+
+<?php if (!$job): ?>
+<div class="alert alert-info mb-6">
+    <?= icon('info', 'size-5') ?>
+    <span>The global drip job is not queued on this machine yet, so this page is a preview. See the cutover steps in <code class="font-mono text-sm">docs/drip-rules.md</code>.</span>
+</div>
+<?php elseif ($oldJobs > 0): ?>
+<div class="alert alert-warning mb-6">
+    <?= icon('triangle-alert', 'size-5') ?>
+    <span><?= $oldJobs ?> old per-country drip job<?= $oldJobs === 1 ? ' is' : 's are' ?> still queued alongside the global one. Cancel them or pages will publish twice as fast.</span>
+</div>
+<?php endif; ?>
+
+<?php // ---------- Summary ---------- ?>
+<section class="mb-10">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="card card-border border-base-content/20 bg-base-100 p-5">
+            <p class="text-sm opacity-70">Ready to publish</p>
+            <p class="font-display text-3xl font-semibold"><?= $totalReady ?></p>
+            <p class="text-sm opacity-80"><?= count($blocked) ?> more blocked</p>
+        </div>
+        <div class="card card-border border-base-content/20 bg-base-100 p-5">
+            <p class="text-sm opacity-70">Pages a day</p>
+            <p class="font-display text-3xl font-semibold"><?= $perDay ?></p>
+            <p class="text-sm opacity-80"><?= $perDay > 0 ? 'one about every ' . e(dripDuration($plan['slot'])) : 'paused' ?></p>
+        </div>
+        <div class="card card-border border-base-content/20 bg-base-100 p-5">
+            <p class="text-sm opacity-70">Next release</p>
+            <p class="font-display text-3xl font-semibold"><?= $nextRelease && $perDay > 0 ? e(date('j M, H:i', $nextRelease)) : '-' ?></p>
+            <p class="text-sm opacity-80"><?= $job && $job['result_note'] ? e($job['result_note']) : 'times are server time' ?></p>
+        </div>
+        <div class="card card-border border-base-content/20 bg-base-100 p-5">
+            <p class="text-sm opacity-70">Queue empty on</p>
+            <p class="font-display text-3xl font-semibold"><?= $lastAt && $perDay > 0 ? e(date('j M Y', $lastAt)) : '-' ?></p>
+            <p class="text-sm opacity-80"><?= $daysToClear !== null ? $daysToClear . ' day' . ($daysToClear === 1 ? '' : 's') : '' ?></p>
+        </div>
+    </div>
+</section>
+
+<?php // ---------- Pace ---------- ?>
+<section class="mb-10">
+    <h2 class="font-display text-2xl font-semibold mb-2">Pages a day</h2>
+    <form method="post" class="flex flex-wrap items-end gap-3">
+        <?= adminCsrfField() ?>
+        <input type="hidden" name="action" value="set_rate">
+        <label class="block">
+            <span class="block text-sm mb-1">Number of pages (0 to <?= DRIP_MAX_PER_DAY ?>; 0 pauses the drip)</span>
+            <input type="number" name="per_day" min="0" max="<?= DRIP_MAX_PER_DAY ?>" step="1" value="<?= $perDay ?>" class="input w-32" required>
+        </label>
+        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+    </form>
+    <p class="text-sm opacity-80 mt-2 max-w-2xl">Every day, weekends included, spread evenly (a page every 24 hours divided by this number). It takes effect at the next slot.</p>
+</section>
+
+<?php // ---------- Countries ---------- ?>
+<section class="mb-10">
+    <h2 class="font-display text-2xl font-semibold mb-3">By country</h2>
+    <div class="space-y-3 max-w-3xl">
+        <?php foreach ($plan['countries'] as $co):
+            $all = $co['published'] + $co['drafts'];
+            if ($all === 0) { continue; } ?>
+        <div>
+            <div class="flex justify-between text-sm mb-1">
+                <span><?= $badge($co['code']) ?> <?= e($co['name']) ?><?= $co['live'] ? '' : ' (not live)' ?></span>
+                <span class="opacity-80"><?= $co['published'] ?> published, <?= $co['ready'] ?> ready, <?= $co['drafts'] - $co['ready'] ?> blocked</span>
+            </div>
+            <progress class="progress progress-primary w-full" value="<?= $co['published'] ?>" max="<?= $all ?>" aria-label="<?= e($co['name']) ?> published"></progress>
+        </div>
+        <?php endforeach; ?>
+    </div>
+</section>
+
+<?php // ---------- Timeline ---------- ?>
+<section class="mb-12">
+    <h2 class="font-display text-2xl font-semibold mb-2">Timeline (all <?= $totalReady ?> ready drafts)</h2>
+    <?php if (!$items): ?>
+    <p class="opacity-80 text-sm">No draft page is ready to publish.</p>
+    <?php else: ?>
+    <p class="opacity-80 text-sm max-w-2xl mb-4">
+        Planned times, from the current pace. They move if you change the number, pin a page or a page becomes ready.
+        Open "Priority" on a row to pin it or give it a needed-by date.
+    </p>
+    <div class="space-y-4">
+        <?php foreach ($days as $date => $dayItems): $ts = strtotime($date); ?>
+        <div class="rounded-box border border-base-300 bg-base-100">
+            <div class="px-4 py-2 border-b border-base-300 flex justify-between items-center">
+                <h3 class="font-semibold"><?= e(date('D j M Y', $ts)) ?></h3>
+                <span class="text-sm opacity-70"><?= count($dayItems) ?> page<?= count($dayItems) === 1 ? '' : 's' ?></span>
+            </div>
+            <ul class="divide-y divide-base-300">
+                <?php foreach ($dayItems as $it): [$tLabel, $tClass] = $tierLabel[$it['tier']]; ?>
+                <li class="px-4 py-3">
+                    <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span class="font-mono text-sm w-12"><?= e(date('H:i', $it['at'])) ?></span>
+                        <?= $badge($it['country_code']) ?>
+                        <a href="/admin/subject.php?id=<?= (int) $it['id'] ?>" class="font-semibold link link-hover"><?= e($it['name']) ?></a>
+                        <span class="badge badge-sm <?= $tClass ?>"><?= e($tLabel) ?></span>
+                        <?php if ($it['tier'] === 'scored'): ?>
+                        <span class="font-mono text-xs opacity-70" title="Score out of 1.00">score <?= number_format($it['score'], 2) ?></span>
+                        <?php endif; ?>
+                    </div>
+                    <p class="text-sm opacity-80 mt-1 sm:ml-15"><?= e($it['why']) ?></p>
+                    <?php if ($it['tier'] === 'scored'): $p = $it['parts']; ?>
+                    <p class="font-mono text-xs opacity-60 mt-1 sm:ml-15">
+                        demand <?= number_format($p['demand'], 2) ?> &middot; country <?= number_format($p['country'], 2) ?>
+                        &middot; order <?= number_format($p['order'], 2) ?> &middot; fresh <?= number_format($p['fresh'], 2) ?>
+                    </p>
+                    <?php endif; ?>
+                    <details class="mt-1 sm:ml-15">
+                        <summary class="cursor-pointer text-sm link">Priority</summary>
+                        <?= $priorityForm($it) ?>
+                    </details>
+                </li>
+                <?php endforeach; ?>
+            </ul>
+        </div>
+        <?php endforeach; ?>
+    </div>
+    <?php endif; ?>
+</section>
+
+<?php // ---------- Blocked ---------- ?>
+<section class="mb-12">
+    <h2 class="font-display text-2xl font-semibold mb-2">Blocked drafts (<?= count($blocked) ?>)</h2>
+    <?php if (!$blocked): ?>
+    <p class="opacity-80 text-sm">None. Every draft is ready.</p>
+    <?php else: ?>
+    <div class="overflow-x-auto rounded-box border border-base-300 bg-base-100">
+        <table class="table table-sm">
+            <thead><tr class="text-left font-mono text-xs uppercase tracking-wide"><th>Page</th><th>Country</th><th>Why it cannot publish</th></tr></thead>
+            <tbody>
+                <?php foreach ($blocked as $b): ?>
+                <tr class="align-top">
+                    <td><a href="/admin/subject.php?id=<?= (int) $b['id'] ?>" class="link link-hover font-semibold"><?= e($b['name']) ?></a></td>
+                    <td><?= $badge($b['country_code']) ?></td>
+                    <td class="text-sm"><?= e(implode('; ', $b['reasons'])) ?></td>
+                </tr>
+                <?php endforeach; ?>
+            </tbody>
+        </table>
+    </div>
+    <?php endif; ?>
+</section>
+
+<?php // ---------- Recent ---------- ?>
+<section class="mb-12">
+    <h2 class="font-display text-2xl font-semibold mb-2">Published in the last 14 days</h2>
+    <?php if (!$recent): ?>
+    <p class="opacity-80 text-sm">Nothing.</p>
+    <?php else: ?>
+    <ul class="text-sm space-y-1">
+        <?php foreach ($recent as $r): ?>
+        <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['published_at']))) ?></span> <?= $badge($r['country_code']) ?>
+            <a href="/admin/subject.php?id=<?= (int) $r['id'] ?>" class="link link-hover"><?= e($r['name']) ?></a></li>
+        <?php endforeach; ?>
+    </ul>
+    <?php endif; ?>
+</section>
+
+<?php include __DIR__ . '/../../includes/footer.php'; ?>

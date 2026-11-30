@@ -1,0 +1,46 @@
+# The global drip: rules, admin page and cutover
+
+Built 30 Nov 2026. Replaces the four per-country drip jobs (`drip_country:AU`, `:NZ`, `:CA`, `:US`) with one job,
+`drip_global`, that publishes hidden draft pages in a single logical order. Code: `includes/drip-plan.php` (the plan),
+`includes/job-handlers/drip-global.php` (the job), `public/admin/drip.php` (the page). Migration `042_drip_global.sql`.
+
+## Rules
+
+- **Pace:** one global number, pages per day (`app_settings` key `drip_per_day`, default 2, 0 pauses, maximum 24).
+  Every day including weekends. A slot is 24 hours divided by the number.
+- **Ready:** the country is live and the draft has intro, explanation, meta title, meta description and at least one
+  published figure. Anything else is blocked, with the reason on the admin page.
+- **Order at each slot:**
+  1. **Pinned** pages (set in admin), oldest pin first. A pin is cleared when the page publishes.
+  2. **Urgent**: a "needed by" date within 30 days of the slot (overdue counts), soonest first.
+  3. **Scored**, highest first: demand 0.40, country share 0.30, content map order 0.20, fresh figures 0.10.
+- **Demand** (proxy, drafts have no traffic): impressions in `search_console_pages` for the same topic (same slug)
+  live in another country (full weight), the same category and country (0.25), the same category elsewhere (0.10);
+  log-scaled against the best candidate.
+- **Country share:** the country's share of the drafts left, compared with its share of releases in the last 14 days.
+  Behind its fair share scores high, ahead scores low.
+- **Order:** lowest subject id first inside a country (the content map order), so US 2027-figure pages that were
+  planned last still tend to come late unless demand or a pin moves them.
+- **Fresh:** has a published figure with `effective_from` this year or later.
+- The weights are starting guesses. Change the constants at the top of `includes/drip-plan.php` and note it here.
+
+## Admin page (/admin/drip.php)
+
+Summary cards, pages a day, per-country progress, a day-by-day timeline of every ready draft (time, country, tier,
+score and reason), blocked drafts with reasons, and recent releases. Each timeline row has a Priority form: pin, a
+needed-by date and a reason. The page only plans; the job publishes. The timeline is the same plan the job follows.
+
+## Cutover (needs Richard's go-ahead; server over SSH)
+
+1. Deploy, then `php scripts/migrate.php` on the server (adds `drip_priority`, seeds `drip_per_day` = 2).
+2. `php scripts/run-jobs.php --cancel=drip_country:AU`, then `:NZ`, `:CA`, `:US`.
+3. `php scripts/run-jobs.php --enqueue=drip_global --payload='{}' --unique=drip_global`.
+4. `php scripts/run-jobs.php --dry-run` to preview, `--status` to confirm. Keep exactly one worker row in cron.
+Do steps 2 and 3 together, or pages stop (or double up). The pace is measured from the newest published page, so
+there is no burst at cutover. Australia is still hidden until its launch switches `is_active` on; its drafts show as
+blocked until then.
+
+## Key dates
+
+Set a needed-by date on the page in admin (for example Canada Capital Gains Tax, US 2027 figures on 1 Jan). The
+dates in `docs/TODO.md` are still the master list.
