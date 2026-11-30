@@ -266,6 +266,13 @@ job and AI flows are unchanged: classes and markup only.
   NZ, US) after a page name in the dashboard's Needs reviewing, Writing queue and Google search tables
   (`printCountryBadge()` in `public/admin/index.php`). Category and subcategory pages in the search table show their name in
   plain semibold text, with no editor link.
+- **Nightly check queue (`public/admin/checks.php`, 1 December 2026):** the same admin patterns, no new component. Four summary
+  cards (`card card-border border-base-content/20 bg-base-100 p-5`, `lg:grid-cols-4`), a `table table-sm` in `overflow-x-auto
+  rounded-box border border-base-300` for each list, `details` for a page's findings, and a `number input w-32` with a `btn-sm
+  btn-primary` to save the nightly number. The Status column uses the status badge above, except that a **draft** is a solid
+  `badge-warning` (a hidden page waiting to publish, not a problem, so not `badge-error`) with `circle-dashed`, and a published
+  page is `badge-outline` with `circle-check`. A paused check shows a `alert alert-warning`. The page has a `Checks` tab (`clock`
+  icon) in `includes/admin-nav.php`.
 - **Forms:** daisyUI `input`, `textarea`, `select`, `radio`, `checkbox` and `btn` with their default borders (daisyUI 5 has no
   `-bordered` modifiers). Sizes `input-sm`, `btn-sm` and `btn-xs` are allowed in the admin's dense tables and rows, because
   the editor is a desktop tool; use default sizes for anything that stands alone.

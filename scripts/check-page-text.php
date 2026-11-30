@@ -6,7 +6,7 @@
  * Usage, from the project root:
  *   php scripts/check-page-text.php --dry-run    list the pages it would check, call nothing
  *   php scripts/check-page-text.php              check up to PAGE_TEXT_CHECKS_PER_RUN pages
- *   php scripts/check-page-text.php --limit=2    check up to 2 pages this run
+ *   php scripts/check-page-text.php --limit=2    check up to 2 pages this run (overrides the nightly number)
  *   php scripts/check-page-text.php --include-hidden   also check pages in countries not switched on yet
  *   php scripts/check-page-text.php --pages=slug1,slug2   check only these pages, in this order
  *   php scripts/check-page-text.php --pages-file=data/nightly-check-sample.txt   the same, slugs one per line
@@ -68,31 +68,18 @@ require_once __DIR__ . '/../includes/functions.php';
 require_once __DIR__ . '/../includes/fact-writer.php';
 require_once __DIR__ . '/../includes/admin-queries.php';
 require_once __DIR__ . '/../includes/text-checks.php';
+require_once __DIR__ . '/../includes/check-queue.php'; // the queue rules, shared with /admin/checks.php
 
 /**
- * Pages checked per run. Each is up to two minutes (reading the sources
- * and the AI), so runs stay short. Override in config/database.local.php
- * with define('PAGE_TEXT_CHECKS_PER_RUN', 3);
+ * Pages checked per run: see getNightlyCheckLimitInfo() in includes/check-queue.php. It is the number saved
+ * on /admin/checks.php, else PAGE_TEXT_CHECKS_PER_RUN if config/database.local.php defines it, else 5. Each
+ * page is up to two minutes (reading the sources and the AI), so runs stay short. 0 pauses the check.
+ * The recheck age (PAGE_TEXT_CHECK_MAX_AGE_DAYS) and the reasons a page is queued are in the same file.
  */
-if (!defined('PAGE_TEXT_CHECKS_PER_RUN')) {
-    define('PAGE_TEXT_CHECKS_PER_RUN', 5);
-}
-
-/** Recheck a page anyway once its last check is this old. */
-const PAGE_TEXT_CHECK_MAX_AGE_DAYS = 90;
-
-/** Why a page needs checking, most urgent first (used for ordering). */
-const PAGE_TEXT_CHECK_REASONS = [
-    'text_changed'   => 'text changed since its last check',
-    'never_checked'  => 'never checked',
-    'source_changed' => 'a source page has changed',
-    'due'            => 'last check over ' . PAGE_TEXT_CHECK_MAX_AGE_DAYS . ' days ago',
-];
 
 $options = getopt('', ['dry-run', 'limit:', 'include-hidden', 'pages:', 'pages-file:']);
 $dryRun = isset($options['dry-run']);
 $includeHidden = isset($options['include-hidden']);
-$limit = isset($options['limit']) ? max(1, (int) $options['limit']) : PAGE_TEXT_CHECKS_PER_RUN;
 
 // The fixed sample, if one was given: slugs in the order they should be checked. Null means no
 // sample, so every written page is considered as before.
@@ -129,6 +116,19 @@ if (isset($options['pages']) || isset($options['pages-file'])) {
 
 $pdo = getDbConnection();
 
+// How many pages this run may check: --limit for one run, else the nightly number (admin page, config, or 5).
+// A limit of 0 is a pause: the run records itself and does nothing, so the dashboard still sees it ran.
+$limitInfo = getNightlyCheckLimitInfo($pdo);
+$limit = isset($options['limit']) ? max(1, (int) $options['limit']) : $limitInfo['limit'];
+if ($limit === 0) {
+    echo ($dryRun ? "DRY RUN: " : '') . "Paused: the nightly number is 0 (set on /admin/checks.php). Nothing checked.\n";
+    if (!$dryRun) {
+        $pdo->prepare("INSERT INTO cron_runs (script, status, jobs_processed, jobs_failed, error, finished_at)
+                       VALUES ('check-page-text.php', 'ok', 0, 0, 'Paused: the nightly number is 0.', NOW())")->execute();
+    }
+    exit(0);
+}
+
 // Each check waits on the AI with the connection idle, and Hostinger's
 // MySQL drops idle connections quickly (see keepDbConnectionOpenForAi()).
 keepDbConnectionOpenForAi($pdo);
@@ -148,99 +148,18 @@ try {
         throw new RuntimeException('No ANTHROPIC_API_KEY in config/database.local.php, so pages can\'t be checked.');
     }
 
-    // Current fingerprints of every source page, from the Monday source check.
-    $sourceHashes = $pdo->query('SELECT url, content_hash FROM sources WHERE content_hash IS NOT NULL')
-        ->fetchAll(PDO::FETCH_KEY_PAIR);
-
-    // A page's country is the country of its category: the category's jurisdiction, or that
-    // jurisdiction's parent when the category sits on a state or region. LEFT JOINs keep a page whose
-    // category has no country: it is treated as switched on, as every page was before this rule.
-    $pageCountryJoins = "FROM subjects s
-         LEFT JOIN subcategories sc ON sc.id = s.subcategory_id
-         LEFT JOIN categories c ON c.id = sc.category_id
-         LEFT JOIN jurisdictions j ON j.id = c.jurisdiction_id
-         LEFT JOIN jurisdictions country ON country.id = COALESCE(j.parent_id, j.id)";
-    $writtenPages = "s.status IN ('published', 'draft') AND COALESCE(s.explanation, '') <> ''";
-
-    $pages = $pdo->query(
-        "SELECT s.id, s.slug, s.name, s.intro, s.explanation, s.meta_title, s.meta_description
-         $pageCountryJoins
-         WHERE $writtenPages"
-        . ($includeHidden ? '' : ' AND (country.id IS NULL OR country.is_active = 1)')
-    )->fetchAll();
-
-    // Written pages left out because their country is not switched on yet, counted per country so
-    // the output says what was skipped (and the dashboard note carries the total).
-    $hidden = [];
-    if (!$includeHidden) {
-        $hidden = $pdo->query(
-            "SELECT country.name AS country_name, COUNT(*) AS pages
-             $pageCountryJoins
-             WHERE $writtenPages AND country.is_active = 0
-             GROUP BY country.id, country.name
-             ORDER BY country.name"
-        )->fetchAll();
-    }
+    // The queue: which pages need checking and in what order. The rules are in includes/check-queue.php so
+    // that /admin/checks.php shows exactly what this run will do.
+    $queue = getTextCheckQueue($pdo, ['include_hidden' => $includeHidden, 'sample' => $sample]);
+    $pages = $sample === null ? $queue['pages']
+        : array_values(array_filter($queue['pages'], fn($pg) => in_array($pg['slug'], $sample, true)));
+    $hidden = $queue['hidden'];
     $hiddenCount = (int) array_sum(array_column($hidden, 'pages'));
-
-    // A fixed sample narrows the candidates to the listed pages. Say which slugs matched nothing, so a
-    // typo doesn't quietly shrink the test.
+    $due = $queue['due'];
     $sampleNote = '';
     if ($sample !== null) {
-        $position = array_flip($sample);
-        $foundSlugs = array_column($pages, 'slug');
-        $missing = array_values(array_diff($sample, $foundSlugs));
-        $pages = array_values(array_filter($pages, fn($pg) => isset($position[$pg['slug']])));
         $sampleNote = 'Fixed sample: ' . count($sample) . ' page(s) listed, ' . count($pages) . ' found'
-            . ($missing ? ' (no written page for: ' . implode(', ', $missing) . ')' : '') . ".\n";
-    }
-
-    // --- Which pages need checking, and why. ---
-    $due = [];
-    foreach ($pages as $page) {
-        $fields = [
-            'intro'            => $page['intro'],
-            'explanation'      => $page['explanation'],
-            'meta_title'       => $page['meta_title'],
-            'meta_description' => $page['meta_description'],
-        ];
-        $check = getSubjectTextCheck((int) $page['id']);
-
-        $reason = null;
-        if (!$check) {
-            $reason = 'never_checked';
-        } elseif ($check['text_hash'] !== textCheckHash($fields)) {
-            $reason = 'text_changed';
-        } else {
-            // A source counts as changed only if this check recorded its
-            // fingerprint and the Monday check has since seen a different one.
-            foreach ($check['sources'] as $source) {
-                if (!empty($source['hash']) && isset($sourceHashes[$source['url']])
-                    && $sourceHashes[$source['url']] !== $source['hash']) {
-                    $reason = 'source_changed';
-                    break;
-                }
-            }
-            if ($reason === null && strtotime($check['checked_at']) < time() - PAGE_TEXT_CHECK_MAX_AGE_DAYS * 86400) {
-                $reason = 'due';
-            }
-        }
-
-        if ($reason !== null) {
-            $search = getSearchStatsForPath(subjectUrlById((int) $page['id']));
-            $due[] = $page + ['fields' => $fields, 'reason' => $reason,
-                'impressions' => (int) ($search['impressions'] ?? 0)];
-        }
-    }
-
-    // Most urgent reason first, then the most-searched page. A fixed sample is taken in its listed
-    // order instead, so the same pages are done first on every run.
-    $rank = array_flip(array_keys(PAGE_TEXT_CHECK_REASONS));
-    if ($sample !== null) {
-        usort($due, fn($a, $b) => $position[$a['slug']] <=> $position[$b['slug']]);
-    } else {
-        usort($due, fn($a, $b) => [$rank[$a['reason']], $b['impressions'], $a['name']]
-            <=> [$rank[$b['reason']], $a['impressions'], $b['name']]);
+            . ($queue['missing'] ? ' (no written page for: ' . implode(', ', $queue['missing']) . ')' : '') . ".\n";
     }
     $batch = array_slice($due, 0, $limit);
 
@@ -255,7 +174,9 @@ try {
         . "\n";
 
     foreach ($batch as $page) {
-        $label = sprintf('%-50s %s', $page['name'], PAGE_TEXT_CHECK_REASONS[$page['reason']]);
+        // Country, status and (for a draft) its place in the publishing order, so the output shows why a page is here.
+        $where = ($page['country_code'] ?: '--') . ' ' . $page['status'] . ($page['draft_rank'] ? ' #' . $page['draft_rank'] : '');
+        $label = sprintf('%-46s %-13s %s', $page['name'], $where, PAGE_TEXT_CHECK_REASONS[$page['reason']]);
 
         if ($dryRun) {
             echo "  would check: $label\n";

@@ -2,7 +2,7 @@
 
 How the nightly AI check of page text works, what it costs, and the routine for reading and acting on its results. Written 30 Nov 2026 from the first full run (the 30 Claude Code pages, 25 to 30 Nov). Read this before touching the check, its cron line or its results.
 
-Related: `docs/page-checklist.md` (the per-page routine and the two rules for acting on findings), `docs/claude-code-drafting-test.md` ("Nightly check on the Claude Code pages" and "Assessment of the capped test": the evidence), `docs/reference-sources-evaluation.md` (baseline and totals), `docs/api-costs.md` (spend and balance), `docs/content-creation-process.md` (end to end page process).
+Related: `/admin/checks.php` (the queue, the nightly number and the findings waiting, from 1 Dec 2026), `docs/page-checklist.md` (the per-page routine and the two rules for acting on findings), `docs/claude-code-drafting-test.md` ("Nightly check on the Claude Code pages" and "Assessment of the capped test": the evidence), `docs/reference-sources-evaluation.md` (baseline and totals), `docs/api-costs.md` (spend and balance), `docs/content-creation-process.md` (end to end page process).
 
 ## 1. What the check is and is not
 
@@ -16,7 +16,8 @@ Related: `docs/page-checklist.md` (the per-page routine and the two rules for ac
 | Item | Value |
 |---|---|
 | Cron (hPanel) | 05:30 daily: `/usr/bin/php /home/u888389356/domains/financefactlibrary.com/app/scripts/check-page-text.php --pages-file=data/nightly-check-sample.txt` (**the `--pages-file` part is the cap; see section 8**) |
-| Pages per run | `PAGE_TEXT_CHECKS_PER_RUN` = 5 (override with `--limit=N`) |
+| Pages per run | **The nightly number, set on `/admin/checks.php`** (0 to 20; 0 pauses the check). Falls back to `PAGE_TEXT_CHECKS_PER_RUN` in `config/database.local.php` if defined, else 5. `--limit=N` overrides it for one run. Stored in `app_settings` (migration 041) |
+| Queue page | `/admin/checks.php` (the **Checks** tab): the queue in the order the run will take it, drafts included, the findings waiting for Claude Code, recently handled pages, the last runs. Built from `includes/check-queue.php`, the same code the script uses |
 | AI key | `ffl-sources` (`define('AI_KEY_PURPOSE', 'SOURCES')`) |
 | Model | `claude-sonnet-5-5` |
 | Cost | about $0.07 a page on average ($0.05 to $0.09); $0.25 to $0.47 a night for 5 pages |
@@ -24,14 +25,16 @@ Related: `docs/page-checklist.md` (the per-page routine and the two rules for ac
 
 **A page is due** when it has never been checked, its saved text has changed since the last check (`textCheckHash`), one of its source pages has changed (`sources.content_hash`, recorded by the 07:30 `check-sources.php`), or its last check is 90 days old (`PAGE_TEXT_CHECK_MAX_AGE_DAYS`). Otherwise it is left alone, which keeps the cost down.
 
-**Fixing a page changes its text hash and puts it straight back in the queue.** That is the re-queue loop. It is why each checked page is read, fixed once, and (while a fixed sample is in use) removed from the sample file.
+**Fixing a page changes its text hash, which used to put it straight back in the queue** (the re-queue loop). Since 1 Dec 2026 (migration 041) Claude Code records a page as **handled** with `scripts/mark-check-handled.php` once it has applied a check's findings and the fixed text is imported on the server. That stores the fingerprint of the text at that moment, and the page is treated as current. It is rechecked only if someone else edits the text, a source page changes, or its last check is 90 days old.
+
+**The queue order** (each group before the next): (0) a source has changed; (1) text edited since its check; (2) a **draft among its country's next 3 to be published**, in publishing order (the cheapest time to fix a page is before it is public); (3) published pages never checked, most-searched first; (4) the other drafts, in each country's publishing order; (5) the 90 day rechecks. A draft's place is its position among that country's written drafts by subject id, which is the order `includes/job-handlers/drip.php` publishes them in. Drafts in a country that is **not switched on** are skipped, because their text is still being built.
 
 **Options** (run from the project root):
 
 ```
 php scripts/check-page-text.php --dry-run                          list what it would check, call nothing
 php scripts/check-page-text.php                                    check up to 5 due pages
-php scripts/check-page-text.php --limit=2                          cap this run
+php scripts/check-page-text.php --limit=2                          cap this run (overrides the nightly number)
 php scripts/check-page-text.php --pages=slug1,slug2                only these pages, in this order
 php scripts/check-page-text.php --pages-file=data/nightly-check-sample.txt   the same, slugs one per line
 php scripts/check-page-text.php --include-hidden                   also countries not switched on
@@ -62,12 +65,12 @@ The cron runs at 05:30 UTC. Do this after it has run, the same day. **Do not run
    Run the same script from the Mac with `ssh ... 'php -d display_errors=1' < file.php`. Findings are `{field, kind, quote, problem}`; kinds include `contradicts_source`, `likely_wrong`, `missing_exception`, `missing_region`, `heading_mismatch`, `duplicated`, `unneeded_section`, `house_style`.
 3. **Check the result is current.** A stored result only counts if it is for the live text (`textCheckHash`). Compare the repo CSV with a server export if there is any doubt (`export-page-text.php --country=GB --slug=...`).
 4. **Triage first impressions, then verify each finding against its source.** Use `php scripts/read-source.php --url=<official page> --find="words" --around=300`. Read the source page itself, never a search summary. Fix only what the source supports (section 5).
-5. **Fix each page in its own commit.**
+5. **Fix each page in its own commit.** (Look at `/admin/checks.php` first: "Findings waiting for Claude Code" lists the pages with open findings and the finding text.)
    - Take the latest `data/imports/page-text-GB-<slug>-<date>.csv`, apply the edits, and save as a new dated CSV (same columns, new `exported_at`). Never edit the old CSV.
    - Import on **MAMP first**: `/Applications/MAMP/bin/php/php8.2.0/bin/php scripts/import-page-text.php <csv> --dry-run`, then `--overwrite` (the importer skips a page whose text differs, by design).
    - Run `php scripts/triage-page-text.php --page=<slug> --details`. It must show no near-copy ("follows the wording of ... closely"), no hedge or dating word ("new", "mostly", "currently"), no rate in a rate page, and no meta-description length finding. Reword and re-import until clear. A "typed figure (unknown)" note for a figure fixed in law (for example 18, 16, 30 days) is fine.
    - Commit one page per commit with a plain message and **no `Co-Authored-By` line** (Richard's rule).
-6. **Remove the checked pages from `data/nightly-check-sample.txt`** (only while a fixed sample is in use) and add a dated comment line saying which were checked.
+6. **After the push, and after the CSV is imported on the server, record each page as handled** on the server: `php scripts/mark-check-handled.php --dry-run --page=slug[,slug]`, then without `--dry-run`, with `--outcome=fixed` (the default) or `--outcome=no_change` (findings read, nothing changed) and `--note="what was fixed, what was dismissed"`. Do this after the import so the fingerprint is of the final text. Without it the fixed page is rechecked. (Only while a fixed `--pages-file` sample is still in use, also remove the checked pages from `data/nightly-check-sample.txt`.)
 7. **Record the batch** in `docs/claude-code-drafting-test.md` (a table row, and a "what the findings were" list) and the running totals in `docs/reference-sources-evaluation.md`. Add any new key date to `docs/TODO.md` (for example wording that will need rewording from April 2027).
 8. **Show Richard** the findings table, what was fixed and what was dismissed, and a table of files (full path, new or replacement). **Ask before pushing.** Then push, wait until the server's `git rev-parse --short HEAD` matches, run each import on the server as `--dry-run` then `--overwrite`, run the triage there, and check each live page returns 200 and carries a marker phrase from the fix (take the URL from `https://financefactlibrary.com/sitemap.xml`, never guess it). Do not stamp a page reviewed unless Richard approves its text (`mark-pages-reviewed-after-approval`: dry run first, only for pages whose dry run says "was: never").
 
@@ -119,9 +122,9 @@ The older API-drafted baseline was 105 findings on 32 pages (3.3 a page, about 8
 
 ## 8. Current state and decisions
 
-- **State (30 Nov 2026):** the 30-page sample is finished (`data/nightly-check-sample.txt` lists no pages, only comments), so the 05:30 run does nothing. Every other written page (older UK, Australia, New Zealand, Canada, United States) has not had this check in its current form.
+- **State (1 Dec 2026):** the 30-page sample is finished (`data/nightly-check-sample.txt` lists no pages, only comments), so the 05:30 cron, which still has `--pages-file`, does nothing. The queue page, the adjustable nightly number and the handled step are built and tested on MAMP (migration 041, `includes/check-queue.php`, `public/admin/checks.php`, `scripts/mark-check-handled.php`). On the server they go live with the next push, and the nightly number defaults to 5. Every other written page (older UK, Australia, New Zealand, Canada, United States) has not had this check in its current form.
 - **Decided by Richard (26 Nov):** all pages are eligible for the nightly check.
-- **Recommended, waiting for Richard's go:** drop `--pages-file` from the hPanel cron line so every written page in a switched-on country gets one pass (about 100 pages at 5 a night, about $7 to $9 over about 20 nights), then it only rechecks a page when its text or a source changes, or after 90 days (about $2 to $3 a month at that rate). **Top up the API balance first** (Richard tops up when the Console emails a low-balance notice; the balance was $7.13 on 28 Nov). The cron change is made by Richard in hPanel (delete the old row and add the new one); confirm there is exactly one `check-page-text` row afterwards. The US pages (launched 27 Nov) join only after the UK sample has finished, which it now has.
+- **Waiting for Richard:** drop `--pages-file` from the hPanel cron line so every written page in a switched-on country gets one pass (about 136 pages including drafts at the nightly number, about $9.50 at $0.07 a page; 27 nights at 5 a night), then it only rechecks a page when its text or a source changes, or after 90 days (about $2 to $3 a month at that rate). **Top up the API balance first** (Richard tops up when the Console emails a low-balance notice; the balance was $7.13 on 28 Nov). The cron change is made by Richard in hPanel (delete the old row and add the new one); confirm there is exactly one `check-page-text` row afterwards. The US pages (launched 27 Nov) join only after the UK sample has finished, which it now has.
 - **Also recommended:** add the five patterns in section 6 to the drafting checklist for Claude Code pages.
 - **Optional code change (ask first):** stop a page being re-queued after a fix made in response to a check, in `check-page-text.php`.
 - **Per country:** `COUNTRY_TEXT_RULES` in `includes/text-checks.php` holds program-checked style rules for AU and NZ. Canada has none yet (a TODO item).
