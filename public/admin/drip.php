@@ -181,7 +181,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             $all = $co['published'] + $co['drafts'];
             if ($all === 0) { continue; } ?>
         <div>
-            <div class="flex justify-between text-sm mb-1">
+            <div class="flex flex-col sm:flex-row sm:justify-between gap-x-4 text-sm mb-1">
                 <span><?= $badge($co['code']) ?> <?= e($co['name']) ?><?= $co['live'] ? '' : ' (not live)' ?></span>
                 <span class="opacity-80"><?= $co['published'] ?> published, <?= $co['ready'] ?> ready, <?= $co['drafts'] - $co['ready'] ?> blocked</span>
             </div>
