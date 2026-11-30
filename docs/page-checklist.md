@@ -53,6 +53,8 @@ needed for.
    words, and say nothing the sources don't. "Apply all proposals" applies every
    one shown; use it only after reading them.
 
+4b. **Five patterns (added 30 Nov 2026).** Before saving, read the text for the five things the nightly check finds most (full list in `docs/content-creation-process.md`, Step 4): a heading or meta that says more than the text under it; a dropped "usually", "up to", "may" or "most"; a condition or exception the source states that the text omits; a count the source never gives; a sentence under the wrong heading or a repeat.
+
 5. **Substance findings** (contradicts a source, probably wrong, exception or
    condition missing, heading doesn't match, regional difference missing): fix
    them or decide the checker is wrong. **Style findings:** ignore them unless

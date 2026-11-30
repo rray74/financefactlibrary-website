@@ -60,6 +60,13 @@ For each page, Claude Code:
 5. Runs `php scripts/triage-page-text.php --page=<slug> --details` and rewrites until nothing is left except fixed legal figures, then re-reads every sentence against its source.
 6. Shows Richard the MAMP page address, the findings and a **claims table** (see Step 7). Richard reviews. Several pages can be drafted together and previewed in one list, then approved or flagged.
 
+**Five patterns to check in the writer's read (added 30 Nov 2026).** The nightly check's 154 findings on the first 30 Claude Code pages fell almost entirely into these five (detail and examples in `docs/nightly-checks.md`, section 6). A claim-by-claim read of the figures does not catch them, so look for them on purpose in every sentence, heading and the meta description before the preview:
+1. **A heading or meta description that says more than the text under it or the source.** A heading must be true of everything under it ("whatever their hours", "the deadline does not change", "tax-free up to a limit").
+2. **A dropped qualifier.** Keep "usually", "up to", "may" and "most" as the source writes them; never turn them into flat statements.
+3. **A condition or exception the source states and the text omits** (a carry-forward condition, a savings limit, the steps to claim, zero-rate bands).
+4. **A count or characterisation the source never gives** ("three conditions", "four bands", "most borrowers"). Describe the thing without counting it.
+5. **A sentence under the wrong heading, or a repeat.** One idea per section.
+
 After approval: one commit per page, push, wait for the deploy, then `import-reference-sources.php` and `import-page-text.php` on the server (dry run first), run the triage there, and check the live page's title, description, headings and that no `{fact:` is left unfilled.
 
 **Placeholder and meta traps** (each cost iterations on real pages):
@@ -93,7 +100,7 @@ For a page drafted in Claude Code, the claim-by-claim read in Step 4 replaces th
 ### Step 7: Review (claim by claim, then a verifiable preview)
 Two reviews happen, and the second only works because of the first.
 
-**The writer's read.** Before showing anyone the page, Claude Code reads every sentence against its source and fixes what it finds. This is where real errors have been found, and none of them was caught by a program check: an additional-rate statement that was wrong for Blind Person's Allowance holders, a birthday example that was wrong for part of a month, an unsupported claim that employers keep paying National Insurance after State Pension age, Class 1B described as replacing Class 1A, and a heading that said the opposite of the truth. The program checks catch near-copies, typed figures, dating words, hedges and lengths, but not whether the text is true.
+**The writer's read.** Before showing anyone the page, Claude Code reads every sentence against its source and fixes what it finds. This is where real errors have been found, and none of them was caught by a program check: an additional-rate statement that was wrong for Blind Person's Allowance holders, a birthday example that was wrong for part of a month, an unsupported claim that employers keep paying National Insurance after State Pension age, Class 1B described as replacing Class 1A, and a heading that said the opposite of the truth. The program checks catch near-copies, typed figures, dating words, hedges and lengths, but not whether the text is true. Read for the five patterns listed in Step 4 as well: they are what the nightly check finds most.
 
 **The preview and claims table.** With the MAMP address, Claude Code gives a short table of the page's factual claims: the claim, the source address and the quote that supports it. A reviewer can spot-check three claims in a few minutes. Without it, a 5-minute preview is a sanity check and cannot catch the errors above. A reviewer's approval is recorded by the review stamp (Step 8), which means "approved on preview", not "saved in the editor".
 
