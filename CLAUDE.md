@@ -4,8 +4,9 @@ A PHP + MySQL (MariaDB) site of country-by-country finance reference pages:
 Category → Subcategory → Subject (page) → figure cards (facts with sources),
 plus an AI-drafted, human-reviewed explanation per page. Tailwind CSS + DaisyUI.
 UK is live, with all 53 UK pages written (24 Nov 2026); Australia launched 19 Nov 2026 and is
-dripping out 3 pages a week (all 19 planned pages written by 24 Nov 2026; about 17 are hidden drafts
-waiting for the drip).
+dripping out through the global drip (all 19 planned pages written by 24 Nov 2026; the drafts wait for it).
+Since 30 Nov 2026 one job, `drip_global`, publishes drafts from every country, 2 a day, in the order set by
+`docs/drip-rules.md` (see `/admin/drip.php`).
 New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
 
 ## Stack, hosting, deploy
@@ -55,7 +56,7 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
   `DRAFTS_PAUSED`), `check-page-text` 05:30 (the cron line still has the finished 30-page sample, `--pages-file=data/nightly-check-sample.txt`, so it does nothing; the plan is plain `check-page-text.php` over every page, with the nightly number and the queue on `/admin/checks.php`, see `docs/nightly-checks.md`), `check-sources` 07:30,
   `send-alerts` 08:00, `fetch-boe-rates` 07:00,
   `check-bank-rate` 13:00, 15:00 and 17:00 (acts only on MPC decision days; emails a draft CSV), `run-jobs.php` every 5 minutes
-  (the Australia drip). Keep exactly one worker row.
+  (the global drip). Keep exactly one worker row.
 - Bank of England base rate: after each MPC decision, update the Bank Rate CSV
   (use `data/imports/mortgages-boe-2026-11.csv` as the template) and run
   `import-facts.php`. The weekly job doesn't update it. The importer refuses a
@@ -103,6 +104,7 @@ The old `ff-website` key is retired.
 - `docs/TODO.md`: running to-do list and key dates.
 - `docs/handover-2026-11-21-australia-launch.md`: Australia state, pipeline, gotchas.
 - `docs/content-maps/au-content-map.md`: Australia plan, to-do, build log.
+- `docs/drip-rules.md`: the global drip (order rules, pages a day, admin page, cutover).
 - `docs/drafting-loop-progress.md`: how the drafting loop works and what's next.
 - `docs/api-costs.md`: key setup, wiring checks, spend.
 - `docs/content-creation-process.md`: end-to-end process for creating content (start here).
