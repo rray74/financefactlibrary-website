@@ -68,7 +68,7 @@ A mix on purpose: three hard pages would make the test look worse than the basel
 | Reference sources added | 2 | 4 | 2 |
 | Card or card-note problems found | 0 | 1 (card note on abolished waiting days not confirmed by the GOV.UK pages read) | 3 (trigger "more than" against GOV.UK "at least"; age-22 card cites a page that doesn't say 22; UK against Great Britain) |
 | Needed Claude in the browser | No | No | No |
-| Nightly AI check, first run | See "Nightly check on the Claude Code pages" below (25 pages checked 25 to 29 Nov) | Same | Same |
+| Nightly AI check, first run | See "Nightly check on the Claude Code pages" below (all 30 pages checked 25 to 30 Nov; assessment below) | Same | Same |
 
 ### What this shows so far
 
@@ -82,9 +82,9 @@ A mix on purpose: three hard pages would make the test look worse than the basel
 - Plan usage: Richard reports the three sessions used a tiny fraction of the monthly allowance, so it is recorded as "within the monthly allowance" and is not a constraint for now. It was not measured, and should be looked at again if a country launch (15 to 20 pages) is drafted in one month.
 - Still not known: what the nightly AI check says about these pages (due from about 23 to 30 November). Every other part of the decision rule is met: review time is lower, no substantive errors survived to review, and usage is sustainable.
 
-## Nightly check on the Claude Code pages (25 to 29 Nov 2026)
+## Nightly check on the Claude Code pages (25 to 30 Nov 2026)
 
-The 05:30 run was capped to a fixed sample of the 30 UK pages written in Claude Code on 22 to 24 Nov, five a night. Twenty-five are done; 5 remain (one more night, 30 Nov).
+The 05:30 run was capped to a fixed sample of the 30 UK pages written in Claude Code on 22 to 24 Nov, five a night. All 30 are done (30 Nov).
 
 | Batch | Pages | Findings | Needed a real text change | Figure errors |
 |---|---|---|---|---|
@@ -93,6 +93,7 @@ The 05:30 run was capped to a fixed sample of the 30 UK pages written in Claude 
 | 27 Nov | Personal Savings Allowance, State Pension Age, Pension Annual Allowance, Auto-Enrolment Thresholds, Statutory Sick Pay | 24 (7, 3, 4, 9, 1) | 16, about two thirds (fixed on four pages; Statutory Sick Pay left as it was) | 0 |
 | 28 Nov | Statutory Maternity and Paternity Pay, Student Loan Repayment Thresholds, Marriage Allowance, Trading and Property Allowances, Making Tax Digital for Income Tax | 28 (5, 5, 4, 9, 5) | 24, about six in seven (fixed on all five pages) | 0 |
 | 29 Nov | Inheritance Tax on Gifts, Help to Save, NS&I Savings Rates, Standard Variable Rate, Pension Credit | 26 (4, 4, 6, 7, 5) | 23, about nine in ten (fixed on all five pages) | 0 |
+| 30 Nov | Tax-Free Pension Lump Sum, PIP and Attendance Allowance, Statutory Redundancy Pay, Statutory Holiday Entitlement, Employer Payroll Costs | 26 (3, 6, 5, 6, 6) | 24, about nine in ten (fixed on all five pages) | 0 |
 
 What the 26 Nov findings were (each read against the source with `scripts/read-source.php` before fixing):
 
@@ -126,5 +127,36 @@ What the 29 Nov findings were (each read against the source with `scripts/read-s
 - Rate pages (NS&I, SVR): nothing was added that states a rate or a rising or falling claim, and the triage found no rate finding. The free triage caught near-copies and a dating word ("new") in the first wording of the SVR fix, which were reworded.
 - No finding was a wrong figure.
 
+What the 30 Nov findings were (each read against the source with `scripts/read-source.php` before fixing):
+
+- Real accuracy problems: Employer Payroll Costs said employers pay 15% on all earnings above the threshold, when the source has 0% bands up to the upper earnings limit for under 21s, apprentices and veterans (and up to £25,000 at Freeports and Investment Zones); PIP said it can be paid alongside "most" other benefits, when the source says all except Armed Forces Independence Payment, with two reductions; the Tax-Free Pension Lump Sum intro said the lump sum allowances "replaced" the lifetime allowance (the source only says the lifetime allowance was abolished); Statutory Redundancy Pay called two groups "older" and the Holiday Entitlement heading said "whatever their hours" (the source says "up to" 5.6 weeks for irregular hours).
+- Real omissions worth a clause: the lay-off claim steps (write within 4 weeks, again after 7 days), carry-over of untaken holiday, bonuses not counting as normal pay, the shared Apprenticeship Levy allowance and the managed service company exception, and the Class 1 total counting both contributions.
+- Not acted on: reduced lump sum allowances for some jobs (niche), the coronavirus furlough pay basis (dated), and one dispute route.
+- Near-copies and a dating word ("new", "mostly" as a hedge) were caught by the free triage in the first fix wording and reworded.
+- No finding was a wrong figure.
+
 Notes: fixing a page changes its text hash, so each fixed page was taken out of `data/nightly-check-sample.txt` (see `docs/page-checklist.md`). A fix pass now takes about 5 to 10 minutes a page including reading the source. The check costs about $0.07 a page. Meta descriptions are the awkward fix: the 200-character limit counts placeholders as typed while the 140 to 155 target counts them filled, so a description with several figures has little room.
 
+## Assessment of the capped test (30 Nov 2026)
+
+The 30 UK pages written in Claude Code on 22 to 24 Nov have all had one nightly AI check (25 to 30 Nov), five a night, each result read against its sources and acted on once. This is the evidence for deciding what the nightly check should do next.
+
+**What the check found.** 154 findings on 30 pages, 5.1 a page (24, 26, 24, 28, 26, 26 across the six nights). About 112 of the 154 (73%) led to a text change. None was a wrong figure: the cards and placeholders were right on every page. The older API-drafted baseline was 105 findings on 32 pages, 3.3 a page, about 8 real (see `docs/reference-sources-evaluation.md`).
+
+**What kind of problem it was.** Nearly all of it falls into five patterns that a claim-by-claim read of the figures does not catch:
+1. A heading or meta description that says more than the text under it or the source (for example "whatever their hours", "the deadline does not change", "tax-free up to a limit", "9% above it" with no Postgraduate rate).
+2. A qualifier dropped, so "usually", "up to", "most" or "may" became a flat statement ("not taxed at all", "most other benefits", "a flat rate").
+3. A condition or exception the source states and the text leaves out (the carry-forward condition, the £6,000 savings limit, the lay-off claim steps, the 0% employer National Insurance bands).
+4. A count or characterisation the source never gives ("three conditions", "two older groups", "four bands", "most borrowers").
+5. A sentence under the wrong heading, or a repeat of a point already made.
+
+**Is it worth the money?** Yes, on this evidence. It cost about $0.07 a page ($2.10 for the 30), and a fix pass took 5 to 10 minutes a page. For that, 73% of the results improved the page, and the best finds were misleading sentences (age 68, employer National Insurance, PIP, "flat rate") that a reader could act on. The check did not find wrong numbers, so it is a wording and completeness check, not a figure check.
+
+**The re-queue loop did not run away.** Every fix changed the text hash and re-queued the page, but because each checked page was removed from the sample after one fix round, nothing was checked twice. Whether a second check of a fixed page would run clean has not been tested. Checklist rule 2 (one fix round, stop on style-only findings) is what keeps it finite.
+
+**Options for the nightly check.**
+1. **Leave it off.** Saves the cost, but the five patterns above come back on every new page.
+2. **All pages once, then only on a change** (the 26 Nov decision that every page is eligible). Drop `--pages-file` so every written page in a switched-on country gets one pass, about 100 pages at about $7 to $9 over about 20 nights, then it only rechecks a page when its text or a source changes, or after 90 days (about $2 to $3 a month at that rate). Needs the balance topped up first.
+3. **Rotate a fixed number a night.** Same cost spread out, no benefit over option 2.
+
+**Recommendation:** option 2, and cut the cost of the problem at source by adding the five patterns to the drafting checklist for Claude Code pages (a heading must be true of everything under it; keep "usually", "up to" and "may" as the source writes them; state the source's conditions; never give a count the source does not give; one idea per section), so that new pages arrive with fewer findings. Optional code change, to ask about: stop a page being re-queued after a fix made in response to a check.
