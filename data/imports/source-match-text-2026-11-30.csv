@@ -1,0 +1,8 @@
+category_slug,category_name,category_description,subcategory_slug,subcategory_name,subcategory_description,subject_slug,subject_name,subject_intro,subject_meta_title,subject_meta_description,subject_status,fact_key,label,value,unit,context,source_name,source_url,last_updated,review_frequency_days,jurisdiction_code,link_type,value_display,effective_from,previous_value,tax_year,status,source_match_text
+savings-and-investments,,,interest-rates,,,federal-funds-rate,,,,,,us_ffr_lower,,,,,,,,,US,,,,,,,3-3/4 to 4 percent
+social-security-and-retirement,,,retirement-benefits,,,social-security-retirement-age,,,,,,us_ss_reduction_1960,,,,,,,,,US,,,,,,,$700 30.00%
+tax,,,employer-tax,,,fringe-benefit-tax,,,,,,nz_fbt_mv_ib_y,,,,,,,,,NZ,,,,,,,41.40% including GST
+work-and-benefits,,,pay-and-leave,,,minimum-wage-canada,,,,,,ca_mw_meal,,,,,,,,,CA,,,,,,,"50 cents, for each meal"
+work-and-benefits,,,pay-and-leave,,,minimum-wage-canada,,,,,,ca_mw_quarters,,,,,,,,,CA,,,,,,,"60 cents, per day"
+mortgages-and-property,,,first-home-buyers,,,home-buyers-plan,,,,,,ca_hbp_defer,,,,,,,,,CA,,,,,,,fifth year following the year of the first withdrawal
+mortgages-and-property,,,renting,,,boarding-houses,,,,,,nz_bh_people,,,,,,,,,NZ,,,,,,,six or more people share the accommodation
