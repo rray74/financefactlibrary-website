@@ -108,5 +108,6 @@ The old `ff-website` key is retired.
 - `docs/content-creation-process.md`: end-to-end process for creating content (start here).
 - `docs/claude-code-drafting-test.md`: the test that made Claude Code drafting the default.
 - `docs/page-checklist.md`: per-page finishing routine.
+- `docs/nightly-checks.md`: how the nightly AI check works, the routine for reading, fixing and recording its results, rules, cost and current decisions (start here for any nightly check work).
 - `docs/house-style/core.md`, `uk.md`, `au.md`: writing rules (the drafting tool reads these).
 - `docs/design-style.md`: visual design guide (theme, type, components). `docs/restyle-plan.md`: step-by-step restyle plan.

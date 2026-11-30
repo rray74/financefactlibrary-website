@@ -1,0 +1,142 @@
+# Nightly page checks
+
+How the nightly AI check of page text works, what it costs, and the routine for reading and acting on its results. Written 30 Nov 2026 from the first full run (the 30 Claude Code pages, 25 to 30 Nov). Read this before touching the check, its cron line or its results.
+
+Related: `docs/page-checklist.md` (the per-page routine and the two rules for acting on findings), `docs/claude-code-drafting-test.md` ("Nightly check on the Claude Code pages" and "Assessment of the capped test": the evidence), `docs/reference-sources-evaluation.md` (baseline and totals), `docs/api-costs.md` (spend and balance), `docs/content-creation-process.md` (end to end page process).
+
+## 1. What the check is and is not
+
+- `scripts/check-page-text.php` re-reads the saved text of a written page against its sources and raises findings. It is `aiTextCheck()` from `includes/text-checks.php`, the same as the editor's "Check with AI" button. It changes nothing on any page.
+- It is a **wording and completeness check, not a figure check.** In the first 154 findings on 30 pages not one was a wrong figure: the cards and placeholders were right every time. It finds overstatements, dropped qualifiers, missing conditions and structure problems (see section 6).
+- The free checks come first and do not use the API: `scripts/triage-page-text.php` (program checks plus the near-copy check). The AI check is the paid one.
+- The result for a page lives in `subject_text_checks`, with `subject_id` as the primary key. **One row per page, so a recheck overwrites the earlier result.** Never count runs from that table. Count them from `cron_runs`.
+
+## 2. Setup
+
+| Item | Value |
+|---|---|
+| Cron (hPanel) | 05:30 daily: `/usr/bin/php /home/u888389356/domains/financefactlibrary.com/app/scripts/check-page-text.php --pages-file=data/nightly-check-sample.txt` (**the `--pages-file` part is the cap; see section 8**) |
+| Pages per run | `PAGE_TEXT_CHECKS_PER_RUN` = 5 (override with `--limit=N`) |
+| AI key | `ffl-sources` (`define('AI_KEY_PURPOSE', 'SOURCES')`) |
+| Model | `claude-sonnet-5-5` |
+| Cost | about $0.07 a page on average ($0.05 to $0.09); $0.25 to $0.47 a night for 5 pages |
+| Skips | pages in a country that is not switched on (`jurisdictions.is_active = 0`), unless `--include-hidden` |
+
+**A page is due** when it has never been checked, its saved text has changed since the last check (`textCheckHash`), one of its source pages has changed (`sources.content_hash`, recorded by the 07:30 `check-sources.php`), or its last check is 90 days old (`PAGE_TEXT_CHECK_MAX_AGE_DAYS`). Otherwise it is left alone, which keeps the cost down.
+
+**Fixing a page changes its text hash and puts it straight back in the queue.** That is the re-queue loop. It is why each checked page is read, fixed once, and (while a fixed sample is in use) removed from the sample file.
+
+**Options** (run from the project root):
+
+```
+php scripts/check-page-text.php --dry-run                          list what it would check, call nothing
+php scripts/check-page-text.php                                    check up to 5 due pages
+php scripts/check-page-text.php --limit=2                          cap this run
+php scripts/check-page-text.php --pages=slug1,slug2                only these pages, in this order
+php scripts/check-page-text.php --pages-file=data/nightly-check-sample.txt   the same, slugs one per line
+php scripts/check-page-text.php --include-hidden                   also countries not switched on
+```
+
+With `--pages` or `--pages-file` the script looks only at the listed pages, in the listed order, and once every listed page has a current result it does nothing and costs nothing. Slugs that match no written page are reported. Lines starting `#` and blank lines in a pages file are skipped.
+
+## 3. The nightly routine (one batch)
+
+The cron runs at 05:30 UTC. Do this after it has run, the same day. **Do not run the AI check by hand to speed it up: it costs money. Ask first.**
+
+1. **Pull first.** `git pull` and `git log`: other chats commit in parallel.
+2. **Read the results (read-only).** Query `subject_text_checks` for the new rows over SSH. The SSH command Claude Code is allowed is exactly `ssh -p 65002 -o BatchMode=yes -o ConnectTimeout=10 u888389356@31.170.164.28 '<command>'`. Pipe a small PHP script into `php -d display_errors=1` (without `display_errors` a bad query prints nothing):
+
+   ```php
+   <?php
+   chdir(getenv('HOME').'/domains/financefactlibrary.com/app');
+   require 'includes/functions.php';
+   $pdo = getDbConnection();
+   foreach ($pdo->query("SELECT s.slug,c.checked_at,c.findings FROM subject_text_checks c
+        JOIN subjects s ON s.id=c.subject_id WHERE c.checked_at >= 'YYYY-MM-DD' ORDER BY c.checked_at") as $r) {
+     $f = json_decode($r['findings'], true) ?: [];
+     echo "\n=== {$r['slug']} {$r['checked_at']} findings=".count($f)."\n";
+     foreach ($f as $i=>$x) echo ($i+1).". [{$x['field']}|{$x['kind']}] \"{$x['quote']}\"\n   ".$x['problem']."\n";
+   }
+   ```
+
+   Run the same script from the Mac with `ssh ... 'php -d display_errors=1' < file.php`. Findings are `{field, kind, quote, problem}`; kinds include `contradicts_source`, `likely_wrong`, `missing_exception`, `missing_region`, `heading_mismatch`, `duplicated`, `unneeded_section`, `house_style`.
+3. **Check the result is current.** A stored result only counts if it is for the live text (`textCheckHash`). Compare the repo CSV with a server export if there is any doubt (`export-page-text.php --country=GB --slug=...`).
+4. **Triage first impressions, then verify each finding against its source.** Use `php scripts/read-source.php --url=<official page> --find="words" --around=300`. Read the source page itself, never a search summary. Fix only what the source supports (section 5).
+5. **Fix each page in its own commit.**
+   - Take the latest `data/imports/page-text-GB-<slug>-<date>.csv`, apply the edits, and save as a new dated CSV (same columns, new `exported_at`). Never edit the old CSV.
+   - Import on **MAMP first**: `/Applications/MAMP/bin/php/php8.2.0/bin/php scripts/import-page-text.php <csv> --dry-run`, then `--overwrite` (the importer skips a page whose text differs, by design).
+   - Run `php scripts/triage-page-text.php --page=<slug> --details`. It must show no near-copy ("follows the wording of ... closely"), no hedge or dating word ("new", "mostly", "currently"), no rate in a rate page, and no meta-description length finding. Reword and re-import until clear. A "typed figure (unknown)" note for a figure fixed in law (for example 18, 16, 30 days) is fine.
+   - Commit one page per commit with a plain message and **no `Co-Authored-By` line** (Richard's rule).
+6. **Remove the checked pages from `data/nightly-check-sample.txt`** (only while a fixed sample is in use) and add a dated comment line saying which were checked.
+7. **Record the batch** in `docs/claude-code-drafting-test.md` (a table row, and a "what the findings were" list) and the running totals in `docs/reference-sources-evaluation.md`. Add any new key date to `docs/TODO.md` (for example wording that will need rewording from April 2027).
+8. **Show Richard** the findings table, what was fixed and what was dismissed, and a table of files (full path, new or replacement). **Ask before pushing.** Then push, wait until the server's `git rev-parse --short HEAD` matches, run each import on the server as `--dry-run` then `--overwrite`, run the triage there, and check each live page returns 200 and carries a marker phrase from the fix (take the URL from `https://financefactlibrary.com/sitemap.xml`, never guess it). Do not stamp a page reviewed unless Richard approves its text (`mark-pages-reviewed-after-approval`: dry run first, only for pages whose dry run says "was: never").
+
+Run commands one at a time and say which terminal (Mac or server). Do not combine commit, push and SSH in one command.
+
+## 4. Rules for acting on findings
+
+These are rules 1 and 2 from `docs/page-checklist.md` ("When the nightly check finds something"), which are also the last step of the editor's checklist.
+
+1. **Act only on findings that mean the page may be wrong**: `contradicts_source`, `likely_wrong`, `missing_exception`, and the structural ones that make a statement untrue (`heading_mismatch`). Verify against the source first. Ignore pure style findings unless they are a typed figure, a stated rate, a dating word or an unspelled first use of an abbreviation (HMRC, ISA).
+2. **One fix round per page.** After fixing a page, do not chase the next result for it unless it is again a real finding the source supports. A recheck that raises only style points, or points already judged wrong, is the stop signal. Note any finding judged wrong in the commit message or the evaluation doc so nobody redoes it.
+
+## 5. Fix or dismiss: how it has gone in practice
+
+**Fix** when the source supports it and it changes what a reader would do or believe: an overstated heading or meta description, a "usually" or "up to" turned into a flat statement, a condition or exception the source states (limits, deadlines, who is excluded), a count or label the source does not give, a sentence under the wrong heading.
+
+**Dismiss** when it asks for detail the page deliberately leaves out: niche exceptions (reduced allowances for certain jobs, a share fishermen's rate), a dated edge case (coronavirus furlough pay), a dispute or complaints route, a sentence that the heading needs, "unneeded section" findings that only restate the cards, and anything that needs a typed figure that changes or the history of a figure. About a quarter of findings were dismissed.
+
+**Cautions**
+- **Rate pages** (any card checked every 42 days or less: Base Rate, NS&I, Average Savings Rates, Buy-to-Let, Standard Variable Rate): no rate in any field, no rate placeholder, nothing about rising or falling, no minimum or maximum deposit stated as a rule, titles name the subject. A finding that would break these is skipped or worded around.
+- **Close copies.** The first wording of a fix often follows the source too closely (60% or more of words in order). Restructure the sentence in your own words and order; word swaps do not clear it.
+- **Meta descriptions.** The page holds 200 characters as typed (placeholders count as typed, for example `{fact:key}` is 31 characters), but the house target of 140 to 155 counts them filled. Two placeholders make this tight: you need 199 or fewer typed and 140 or more filled. Exactly 200 typed triggers a deliberate "may have been cut off" warning.
+- **Placeholders.** Use `{fact:key}` for any figure that is a card; a typed number equal to a card is flagged. Check the placeholder reads right in the sentence ("a 8%").
+- **Source domains.** A reference source must be on `FACT_SOURCE_ALLOWLIST`, and a site that refuses the fetcher cannot be a source.
+
+## 6. What the check finds (five patterns)
+
+From 154 findings on 30 pages, nearly everything falls into five patterns that a claim-by-claim read of the figures does not catch. Check for them when drafting a page, so it arrives with fewer findings:
+
+1. **A heading or meta description that says more than the text under it or the source.** A heading must be true of everything under it (examples: "whatever their hours", "the deadline does not change", "tax-free up to a limit", a meta that says "9%" with no Postgraduate rate).
+2. **A dropped qualifier.** Keep "usually", "up to", "may" and "most" as the source writes them. Do not turn them into flat statements ("not taxed at all", "most other benefits", "a flat rate").
+3. **A condition or exception the source states and the text omits** (the carry-forward condition, the £6,000 savings limit, the lay-off claim steps, the 0% employer National Insurance bands).
+4. **A count or characterisation the source never gives** ("three conditions", "two older groups", "four bands", "most borrowers"). Describe the thing without counting it.
+5. **A sentence under the wrong heading, or a repeat.** One idea per section.
+
+## 7. Evidence so far (25 to 30 Nov 2026)
+
+| Batch | Findings | Led to a text change | Wrong figures |
+|---|---|---|---|
+| 25 Nov (5 pages) | 24 | about 12 | 0 |
+| 26 Nov (5) | 26 | about 13 | 0 |
+| 27 Nov (5) | 24 | 16 | 0 |
+| 28 Nov (5) | 28 | 24 | 0 |
+| 29 Nov (5) | 26 | 23 | 0 |
+| 30 Nov (5) | 26 | 24 | 0 |
+| **Total (30 pages)** | **154 (5.1 a page)** | **about 112 (73%)** | **0** |
+
+The older API-drafted baseline was 105 findings on 32 pages (3.3 a page, about 8 real; 36 house style, 24 missing exception, 12 contradicts source). The Claude Code pages were checked with their reference sources read, which lets the check raise exact conditions it could not have seen from the card sources alone. Cost was about $0.07 a page ($2.10 for the 30) and a fix pass took 5 to 10 minutes a page. The re-queue loop did not run away because each page got one fix round; a second check of a fixed page has not been tested.
+
+## 8. Current state and decisions
+
+- **State (30 Nov 2026):** the 30-page sample is finished (`data/nightly-check-sample.txt` lists no pages, only comments), so the 05:30 run does nothing. Every other written page (older UK, Australia, New Zealand, Canada, United States) has not had this check in its current form.
+- **Decided by Richard (26 Nov):** all pages are eligible for the nightly check.
+- **Recommended, waiting for Richard's go:** drop `--pages-file` from the hPanel cron line so every written page in a switched-on country gets one pass (about 100 pages at 5 a night, about $7 to $9 over about 20 nights), then it only rechecks a page when its text or a source changes, or after 90 days (about $2 to $3 a month at that rate). **Top up the API balance first** (Richard tops up when the Console emails a low-balance notice; the balance was $7.13 on 28 Nov). The cron change is made by Richard in hPanel (delete the old row and add the new one); confirm there is exactly one `check-page-text` row afterwards. The US pages (launched 27 Nov) join only after the UK sample has finished, which it now has.
+- **Also recommended:** add the five patterns in section 6 to the drafting checklist for Claude Code pages.
+- **Optional code change (ask first):** stop a page being re-queued after a fix made in response to a check, in `check-page-text.php`.
+- **Per country:** `COUNTRY_TEXT_RULES` in `includes/text-checks.php` holds program-checked style rules for AU and NZ. Canada has none yet (a TODO item).
+
+## 9. Cost and balance
+
+- Per page about $0.07; a normal night of 5 pages is $0.25 to $0.47. The Console's `ffl-sources` daily bar should return to about $0.12 once only `check-sources.php` is running.
+- Update `docs/api-costs.md` from Richard's Console screenshots (the three keys: `ffl-sources`, `ffl-pages`, `ffl-multicountry`). The balance badge can lag the cost bars by a day: reconcile by subtracting the new `ffl-sources` spend.
+- No bulk AI jobs without asking. Every new AI script must set its key purpose in its first lines.
+
+## 10. Troubleshooting
+
+- **A query over SSH prints nothing:** add `-d display_errors=1`; the `facts` table has no `source_url` column (sources are joined by `source_id`) and uses `primary_subject_id`.
+- **Importer says SKIPPED:** the page already has different text on that machine. Look at the dry run, then use `--overwrite` if the file is the text to keep.
+- **Meta import error "over the 200":** the limit counts placeholders as typed. Shorten it.
+- **Triage shows "Reviewed: no" on MAMP:** harmless on MAMP; it is the server's stamp that matters.
+- **Deploy stalls:** the Hostinger auto-deploy once stalled and was pulled by hand on the server. Check `git rev-parse --short HEAD` on the server matches before importing.
+- **Scratch files:** the session scratchpad can be cleared between days. Keep the query script and the CSV edit helper in a place you can recreate them from this document.
