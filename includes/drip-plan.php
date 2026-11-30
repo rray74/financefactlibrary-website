@@ -37,6 +37,10 @@
  * country balance in the timeline moves as it would for real.
  */
 
+// subjectUrl() lives in functions.php. The web page already has it, but the CLI worker (scripts/run-jobs.php)
+// does not load it, so load it here (check-page-text.php does the same).
+require_once __DIR__ . '/functions.php';
+
 const DRIP_PER_DAY_SETTING = 'drip_per_day';
 const DRIP_LAST_RELEASE_SETTING = 'drip_last_release_at';
 const DRIP_DEFAULT_PER_DAY = 2;
