@@ -459,7 +459,7 @@ function factValueForms(array $fact): array
  * Only rules that cannot give false alarms belong here. A rule such as "no comma before the last
  * 'and'" can't be told apart from an ordinary clause by a program, so that one stays in the style
  * file. A country with no entry has no extra checks, and the UK has none: uk.md has no rule of
- * this kind. AU and NZ have entries.
+ * this kind. AU, NZ and CA have entries (CA added 30 Nov 2026).
  */
 const COUNTRY_TEXT_RULES = [
     'AU' => [
@@ -520,6 +520,54 @@ const COUNTRY_TEXT_RULES = [
             'pattern' => '/["\x{201C}\x{201D}]/u',
             'label'   => 'double quotation marks',
             'fix'     => 'New Zealand house style uses single quotation marks.',
+        ],
+    ],
+    // Canada (added 30 Nov 2026, approved by Richard). The rules in ca.md that a program can check
+    // exactly. Canada differs from AU and NZ: dates are written January 1, 2027 (month, day, comma,
+    // year, the federal style), and quotation marks are DOUBLE, so neither of those rules is copied
+    // from them (a double-quote rule would flag every correct quotation). Left out because they
+    // would give false alarms: the comma after a mid-sentence year, "programme" (allowed inside an
+    // official name), ranges written with a dash (an official name or code can contain one) and
+    // the -our spellings (Canadian English uses them, and a US source copied in is rare).
+    'CA' => [
+        // ca.md: "Don't use em dashes." An en dash (U+2013) is a different character and is not matched.
+        [
+            'pattern' => '/\x{2014}/u',
+            'label'   => 'an em dash',
+            'fix'     => 'Canadian house style does not use em dashes. Use a comma, a colon or a full stop instead.',
+        ],
+        // ca.md: "No ordinals ("1st")", in either date order.
+        [
+            'pattern' => '/\b\d{1,2}(?:st|nd|rd|th)\s+(?:of\s+)?(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/',
+            'label'   => 'a date with an ordinal',
+            'fix'     => 'Write dates as in January 1, 2027, with no "st", "nd", "rd" or "th".',
+        ],
+        [
+            'pattern' => '/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)\b/',
+            'label'   => 'a date with an ordinal',
+            'fix'     => 'Write dates as in January 1, 2027, with no "st", "nd", "rd" or "th".',
+        ],
+        // ca.md: dates are month, day, comma, year. The day-first form (1 January 2027) is the UK,
+        // Australian and New Zealand style. Month names are matched with a capital, so "may" the
+        // verb and "march" the verb are not caught.
+        [
+            'pattern' => '/\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/',
+            'label'   => 'a date written day first',
+            'fix'     => 'Canadian house style writes dates as in January 1, 2027 (month, day, comma, year), not 1 January 2027.',
+        ],
+        // ca.md: "no '.00' on whole dollars" ($7,000, not $7,000.00).
+        [
+            'pattern' => '/\$\d[\d,]*\.00(?!\d)/',
+            'label'   => 'a whole-dollar amount with ".00"',
+            'fix'     => 'Write whole dollars without cents, as in $7,000.',
+        ],
+        // ca.md: Canadian English uses -ize (organize, recognize). Only words that really take
+        // -ise in British English are listed, so "advise", "exercise" and "otherwise" are never
+        // caught. "Annualise" and the like are covered by the common stems below.
+        [
+            'pattern' => '/\b(?:organis|recognis|realis|minimis|maximis|summaris|authoris|categoris|capitalis|finalis|utilis|prioritis|specialis|criticis|penalis|annualis|standardis|apologis|emphasis(?=e[sd]?\b)|memoris|customis|legalis)(?:e|es|ed|ing|ation|ations)\b/i',
+            'label'   => 'a British "-ise" spelling',
+            'fix'     => 'Canadian English spells these with -ize (organize, recognize).',
         ],
     ],
 ];

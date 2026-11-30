@@ -16,7 +16,7 @@ Target: about 15 to 20 pages at launch, imported as hidden drafts, then `is_acti
 |---|---|
 | `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | `'CA' => month 1, day 1, style 'single'`. Calendar tax year, `{tax_year}` shows **2026**. Needs no change |
 | `includes/functions.php`, `COUNTRY_WORDING` | `CA`: short "Canada", adjective "Canadian", sources "the Canada Revenue Agency, Employment and Social Development Canada and the Bank of Canada" |
-| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | No `CA` entry (only AU has program-checked rules). Optional code change, ask first |
+| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | `CA` entry added 30 Nov 2026 (approved): em dash, ordinal dates, day-first dates, ".00" on whole dollars, British "-ise" spellings |
 | `jurisdictions` row, sources, allowlist | **Nothing yet.** No `CA` row, no Canadian domain in `FACT_SOURCE_ALLOWLIST`. Next free migration: **035** |
 | Homepage, About, legal pages | Already mention Canada |
 

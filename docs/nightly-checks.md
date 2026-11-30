@@ -127,7 +127,7 @@ The older API-drafted baseline was 105 findings on 32 pages (3.3 a page, about 8
 - **Done by Richard (30 Nov):** dropped `--pages-file` from the hPanel cron line so every written page in a switched-on country gets one pass (about 136 pages including drafts at the nightly number, about $9.50 at $0.07 a page; 27 nights at 5 a night), then it only rechecks a page when its text or a source changes, or after 90 days (about $2 to $3 a month at that rate). **Top up the API balance first** (Richard tops up when the Console emails a low-balance notice; the balance was $7.13 on 28 Nov). The cron change is made by Richard in hPanel (delete the old row and add the new one); confirm there is exactly one `check-page-text` row afterwards. The US pages (launched 27 Nov) join only after the UK sample has finished, which it now has.
 - **Done (30 Nov 2026):** the five patterns in section 6 are in the drafting checklist for Claude Code pages (`docs/content-creation-process.md`, Step 4, and the writer's read in Step 7) and in `docs/page-checklist.md` (step 4b). Whether new pages now arrive with fewer findings is for the next pages' nightly results to show.
 - **Optional code change (ask first):** stop a page being re-queued after a fix made in response to a check, in `check-page-text.php`.
-- **Per country:** `COUNTRY_TEXT_RULES` in `includes/text-checks.php` holds program-checked style rules for AU and NZ. Canada has none yet (a TODO item).
+- **Per country:** `COUNTRY_TEXT_RULES` in `includes/text-checks.php` holds program-checked style rules for AU, NZ and CA (CA added 30 Nov 2026). The US has none yet.
 
 ## 9. Cost and balance
 
