@@ -186,10 +186,13 @@ if (!empty($metaDescription)) {
     <?php // assetUrl() puts the file's last-changed time on the address, so a rebuilt file is never missed. ?>
     <link rel="stylesheet" href="<?= e(assetUrl('/assets/css/tailwind.css')) ?>">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap"
-        rel="stylesheet">
+    <?php
+    // Fonts are served from this site (@font-face rules in src/input.css), so there is no request to Google Fonts. The
+    // two used on every page above the fold (headings and body text, Latin) are preloaded so the browser asks for them
+    // while it reads the stylesheet, not after. crossorigin is required for font preloads even on the same site.
+    ?>
+    <link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
     <script src="<?= e(assetUrl('/assets/js/main.js')) ?>" defer></script>
 </head>

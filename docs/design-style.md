@@ -89,7 +89,11 @@ Rules:
 
 *Rewritten for the restyle (Step 1). Fonts are unchanged from the old design and may change later.*
 
-Three families, loaded from Google Fonts in `includes/header.php` and mapped in the `@theme` block of `src/input.css`:
+Three families, **self-hosted** (since 1 Dec 2026; no Google Fonts request). The files are in `public/assets/fonts/` (woff2, Latin and
+Latin-extended subsets, licences in `LICENSES.txt`), declared with `@font-face` in `src/input.css`, and mapped in the `@theme` block
+there. `includes/header.php` preloads the Latin files for Fraunces and IBM Plex Sans. Fraunces and IBM Plex Sans are variable fonts
+(one file for all weights). To change a font, replace the files and the `@font-face` rules; to add a weight to Plex Mono, add a rule
+with the new weight range and a file that contains it:
 
 | Family | Tailwind | Weights | Use |
 |---|---|---|---|

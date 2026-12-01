@@ -68,9 +68,8 @@ echo jsonLdTag([
 
     <h2 class="font-display text-2xl font-semibold mb-3">Fonts</h2>
     <p class="mb-8">
-        The site's fonts are loaded from Google Fonts, which means your browser connects to Google's
-        servers and shares your IP address with Google when a page loads. See Google's privacy policy
-        for how it handles this.
+        The site's fonts are hosted on this site's own servers. Your browser does not connect to Google
+        or any other font service to load them, so no information about your visit is shared for that purpose.
     </p>
 
     <?php

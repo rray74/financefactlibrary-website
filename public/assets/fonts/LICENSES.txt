@@ -1,0 +1,8 @@
+Fonts hosted on this site, all licensed under the SIL Open Font License 1.1 (https://openfontlicense.org), which permits
+self-hosting and redistribution.
+
+Fraunces            Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+IBM Plex Sans       Copyright 2017 IBM Corp. (https://github.com/IBM/plex)
+IBM Plex Mono       Copyright 2017 IBM Corp. (https://github.com/IBM/plex)
+
+The files are the Latin and Latin-extended subsets of these fonts as served by Google Fonts, copied on 1 December 2026.
