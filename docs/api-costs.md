@@ -1,6 +1,6 @@
 # AI costs and the API key setup
 
-Last updated 30 Nov 2026. Figures are from the Claude Console (Cost & spend), in UTC, which lags by up to an hour (latest reading: 30 Nov, 19:58 UTC). Costs are in US dollars.
+Last updated 1 Dec 2026. Figures are from the Claude Console (Cost & spend), in UTC, which lags by up to an hour (latest reading: 1 Dec, 21:00 UTC). Costs are in US dollars.
 
 This file explains which API key pays for what, how to check each part is wired correctly, and what the AI work has cost so far. It contains no key values: keep those only in `config/database.local.php`.
 
@@ -72,17 +72,17 @@ Expected:
 
 All six were confirmed on 12 Nov 2026.
 
-## 6. What has been spent (last 30 days, read 30 Nov 2026, 19:58 UTC)
+## 6. What has been spent (last 30 days, read 1 Dec 2026, 21:00 UTC)
 
 | Key | Total | Notes |
 |---|---|---|
 | ff-website | $13.93 | Read on 12 Nov, not re-read since. Everything before 5 Nov: building, testing and the first pages (Pension Tax Relief and VAT cost over $2 each before the loop was cut back) |
 | ffl-pages | $3.90 | Live-site page work since 5 Nov, **unchanged since 21 Nov: the last spend was 19 Nov, so Claude Code drafting is costing nothing here**. Of that, **about $0.41 was local testing** (Sonnet 4.6) billed here until the Mac's config was fixed on 12 Nov, so the page-only figure is about $3.49. No Sonnet 4.6 spend since 11 Nov |
-| ffl-sources | $5.87 | Daily source and page checks, since 5 Nov. Daily bars read off the chart: about $0.25 (20 Nov), $0.24 (21), $0.47 (22), $0.35 (23), $0.41 (24), $0.30 (25), $0.47 (26), $0.37 (27), $0.63 (28), $0.56 (29), $0.40 (30, may be partial). The 28 Nov bar read $0.44 on 28 Nov and $0.63 on 30 Nov, so a day's bar is not final until the next day. Each of those days was 5 page checks (see section 8), so **about $0.05 to $0.09 a page, average about $0.07** (the last three days run nearer $0.11 a page) |
-| ffl-multicountry | $0.30 | Two days of use, 16 and 18 Nov. Nothing since (unchanged on 24 Nov) |
-| **All keys** | **about $22.72** | Uses ff-website as read on 12 Nov |
+| ffl-sources | $6.33 | Daily source and page checks, since 5 Nov. Daily bars read off the chart: about $0.25 (20 Nov), $0.24 (21), $0.47 (22), $0.35 (23), $0.41 (24), $0.30 (25), $0.47 (26), $0.37 (27), $0.63 (28), $0.56 (29), $0.41 (30, final), $0.46 (1 Dec, the first all-pages queue run: 5 pages, about $0.09 a page). The 28 Nov bar read $0.44 on 28 Nov and $0.63 on 30 Nov, so a day's bar is not final until the next day. Each of those days was 5 page checks (see section 8), so **about $0.05 to $0.09 a page, average about $0.07** (the last three days run nearer $0.11 a page) |
+| ffl-multicountry | $0.32 | Two days of use, 16 and 18 Nov, then $0.02 on 1 Dec (not from a drafting or check run; source not identified, probably a local test) |
+| **All keys** | **about $23.15** | Uses ff-website as read on 12 Nov |
 
-Balance: **$6.38** on 30 Nov, 19:58 UTC (the Console's badge). (It was $7.13 on 28 Nov, 16:53 UTC, after a top-up of about $5 by Richard: $2.57 on 27 Nov - $0.44 + $5.00. It was $3.41 on 25 Nov, $3.71 on 24 Nov, $4.94 on 21 Nov, $6.19 on 19 Nov, $3.38 on 12 Nov). The drop from 24 Nov to 25 Nov, $0.30, equals the rise on ffl-sources ($0.30), and the drop from 21 to 24 Nov ($1.23) equals its rise then ($1.22), so the keys account for all of the spend.
+Balance: **$6.38** on 30 Nov, 19:58 UTC (the Console's badge); **about $5.90 on 1 Dec by estimate** ($6.38 less the 1 Dec spend of $0.46 and $0.02; not a Console reading). (It was $7.13 on 28 Nov, 16:53 UTC, after a top-up of about $5 by Richard: $2.57 on 27 Nov - $0.44 + $5.00. It was $3.41 on 25 Nov, $3.71 on 24 Nov, $4.94 on 21 Nov, $6.19 on 19 Nov, $3.38 on 12 Nov). The drop from 24 Nov to 25 Nov, $0.30, equals the rise on ffl-sources ($0.30), and the drop from 21 to 24 Nov ($1.23) equals its rise then ($1.22), so the keys account for all of the spend.
 
 ## 7. Cost of one page
 
@@ -152,4 +152,4 @@ If nightly drafting is resumed, set `DRAFTS_PER_NIGHT` to the number of pages ac
 - For Cash ISA, Average Savings Rates and Buy-to-Let, the job estimates were not all recorded. Note each page's "Estimated cost" line when it finishes.
 - Update the stale "about ten minutes" comment in `run-polish-jobs.php`.
 - Optional: a separate Console workspace with a monthly spend limit for the multi-country key.
-- **Top up this week.** The balance was $6.38 on 30 Nov (the sample is finished). The all-pages nightly check (plain `check-page-text.php`, live since 30 Nov evening, about 110 pages queued) costs about $0.35 to $0.45 a night, so $6.38 lasts about two weeks and does not quite cover the 110 pages (about $7.70). Top up before any further AI work (a new country's drafting is Claude Code, so $0).
+- **Top up by the weekend.** The balance was $6.38 on 30 Nov and about $5.90 after the first queue run on 1 Dec (the sample is finished). At the run's real cost of about $0.09 a page, the 107 pages still queued need roughly $9.60, and $5.90 covers about 12 nights. The all-pages nightly check (plain `check-page-text.php`, live since 30 Nov evening, about 110 pages queued) costs about $0.35 to $0.45 a night, so $6.38 lasts about two weeks and does not quite cover the 110 pages (about $7.70). Top up before any further AI work (a new country's drafting is Claude Code, so $0).
