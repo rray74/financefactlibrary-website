@@ -5,6 +5,10 @@
     Header set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
 
+# Any address nothing else answers (for example /xyz or /old-page.php) shows the site's own 404 page, with the normal
+# navigation, instead of the web server's bare error page. The status stays 404. See public/404.php.
+ErrorDocument 404 /404.php
+
 # ------------------------------------------------------------
 # Clean URLs
 #
