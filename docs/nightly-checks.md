@@ -118,6 +118,8 @@ From 154 findings on 30 pages, nearly everything falls into five patterns that a
 | 30 Nov (5) | 26 | 24 | 0 |
 | **Total (30 pages)** | **154 (5.1 a page)** | **about 112 (73%)** | **0** |
 
+**First all-pages queue run, 1 Dec 2026 (5 pages, all `source_changed`):** 18 findings, 0 wrong figures. Scottish LBTT 4 (2 real, 1 style, 1 near copy), Junior ISA 5 (4 real, 1 style), NS&I Savings Rates 5 (4 real, 1 style), Scottish Income Tax Rates 4 (all style, no change), Bank Rate 0. 10 real findings led to a text change on 3 pages (`36ea641`, `6dc572c`, `901fb7b`); each was read against its source page and recorded handled (Scottish Income Tax as `no_change`). Two things found on the way: a source page with a random CAPTCHA sum re-queued LBTT every night (fixed, `bad0456`), and the Standard Variable Rate flag was a real, stable change to the Bank of England Bank Rate page.
+
 The older API-drafted baseline was 105 findings on 32 pages (3.3 a page, about 8 real; 36 house style, 24 missing exception, 12 contradicts source). The Claude Code pages were checked with their reference sources read, which lets the check raise exact conditions it could not have seen from the card sources alone. Cost was about $0.07 a page ($2.10 for the 30) and a fix pass took 5 to 10 minutes a page. The re-queue loop did not run away because each page got one fix round; a second check of a fixed page has not been tested.
 
 ## 8. Current state and decisions
