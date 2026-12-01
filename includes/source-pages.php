@@ -123,6 +123,23 @@ function fetchPageText(string $url): string
 }
 
 /**
+ * The fingerprint of a source page's text: what sources.content_hash holds and what a text check
+ * records, so that check-page-text.php can tell when a page has changed since a check.
+ *
+ * Both places MUST use this function. A page can carry text that changes on every visit and is
+ * nothing to do with its content, and that made every fetch a "change": the Revenue Scotland
+ * residential property page has a feedback form with a random maths question ("Math question
+ * (12 + 3 =)"), so Scottish LBTT went back into the nightly check queue the morning after each
+ * check (found 1 Dec 2026). A sum like "(12 + 3 =)" is taken out before hashing. A page with no
+ * such text hashes exactly as it did before, so nothing else is rechecked because of this.
+ */
+function sourceFingerprint(string $text): string
+{
+    $text = preg_replace('/\(\s*\d+\s*[+\-\x{2212}\x{00D7}*x]\s*\d+\s*=\s*\)/u', '()', $text) ?? $text;
+    return hash('sha256', $text);
+}
+
+/**
  * The reference sources of a page: official pages that support its TEXT but that no figure card
  * cites (migration 030, scripts/import-reference-sources.php). Returns rows with url, publisher
  * and note, in the order they were added. Returns an empty list, and never fails, if the table
@@ -221,7 +238,7 @@ function readSourcePagesForFacts(array $facts, int $maxCharsEach = 50000, int $s
         $sources[$url] = ['name' => $name ?: $url, 'url' => $url, 'read' => false, 'error' => null, 'hash' => null, 'reference' => $isReference];
         try {
             $text = fetchPageText($url);
-            $sources[$url]['hash'] = hash('sha256', $text); // of the whole page, whatever part is used
+            $sources[$url]['hash'] = sourceFingerprint($text); // of the whole page, whatever part is used
             $used = textFromExcerpt($text, $excerptFrom);
             $texts[$url] = preg_match('/^.{0,' . $maxCharsEach . '}/su', $used, $m) ? $m[0] : $used;
             $sources[$url]['read'] = true;

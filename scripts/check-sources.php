@@ -197,7 +197,7 @@ try {
         if (!$dryRun) {
             $pdo->prepare(
                 "UPDATE sources SET last_fetched_at = NOW(), last_fetch_status = 'ok', content_hash = :h WHERE id = :id"
-            )->execute(['h' => hash('sha256', $text), 'id' => $source['id']]);
+            )->execute(['h' => sourceFingerprint($text), 'id' => $source['id']]);
         }
 
         // Figures not found on this page, for the AI step after the loop.
