@@ -1,0 +1,274 @@
+<?php
+/**
+ * Checks the structure of every public page: headings, structured data, titles and descriptions, the skip link,
+ * and that pages kept out of the sitemap are also kept out of search results. Free: it only fetches pages over
+ * HTTP, so it needs no database access and no AI key, and it works the same on the Mac (MAMP) and the server.
+ *
+ * It exists because pages are added every week (the country drips and new drafts), and a template change can quietly
+ * break something on all of them. Run it before pushing a template, header or schema change, and after a deploy.
+ *
+ * Usage, from the project root:
+ *   php scripts/check-site.php                                  check MAMP (http://finance-fact-library:8888)
+ *   php scripts/check-site.php --base=https://financefactlibrary.com    check the live site (read-only GET requests)
+ *   php scripts/check-site.php --limit=10                       only the first 10 sitemap pages (a quick run)
+ *   php scripts/check-site.php --verbose                        also list warnings page by page
+ *
+ * Pages come from the site's own sitemap.xml plus the bare home page. Exit code 0 = no failures (warnings are
+ * allowed), 1 = at least one failure, 2 = the sitemap could not be read.
+ *
+ * FAIL (must fix):  not HTTP 200, not exactly one h1, a skipped heading level (h2 then h4), no or invalid JSON-LD,
+ *                   a JSON-LD reference that points nowhere, a relative URL in the JSON-LD, missing title or
+ *                   description, a title over 65 or a description over 160 characters, a title or description shared
+ *                   by two pages, a canonical that is not the page's own address, a sitemap page marked noindex,
+ *                   no skip link or no <main id="main">, a subject page without its "Last updated" line, an unknown
+ *                   address that does not show the branded 404 page, and a page linked from a country home that is
+ *                   not in the sitemap but is not marked noindex (an empty category in a country mid-drip).
+ * WARN (worth a look): a title over 60 or a description under 70 characters.
+ */
+
+// Not an AI script and it loads none of the site's code, so there is no AI key to choose.
+
+$options = getopt('', ['base:', 'limit:', 'verbose']);
+$base = rtrim($options['base'] ?? 'http://finance-fact-library:8888', '/');
+$limit = isset($options['limit']) ? max(1, (int) $options['limit']) : 0;
+$verbose = isset($options['verbose']);
+
+/** GET a page. Returns [status, body]. Redirects are not followed: a page in the sitemap must answer 200 itself. */
+function fetchPage(string $url): array
+{
+    $ch = curl_init($url);
+    curl_setopt_array($ch, [
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_FOLLOWLOCATION => false,
+        CURLOPT_TIMEOUT        => 30,
+        CURLOPT_ENCODING       => '', // accept gzip/brotli, as a browser does
+        CURLOPT_USERAGENT      => 'FFL-site-check',
+    ]);
+    $body = curl_exec($ch);
+    $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+    curl_close($ch);
+    return [$status, $body === false ? '' : (string) $body];
+}
+
+/** Parse HTML into a DOMXPath, quietly (the HTML5 tags are unknown to the parser, which is harmless). */
+function loadXPath(string $html): DOMXPath
+{
+    $dom = new DOMDocument();
+    libxml_use_internal_errors(true);
+    $dom->loadHTML('<?xml encoding="UTF-8">' . $html);
+    libxml_clear_errors();
+    return new DOMXPath($dom);
+}
+
+/** All @id references (objects holding only an @id) anywhere in a decoded JSON-LD value. */
+function jsonLdRefs($value): array
+{
+    $refs = [];
+    if (is_array($value)) {
+        if (count($value) === 1 && isset($value['@id'])) {
+            $refs[] = $value['@id'];
+        }
+        foreach ($value as $v) {
+            $refs = array_merge($refs, jsonLdRefs($v));
+        }
+    }
+    return $refs;
+}
+
+function charCount(string $s): int
+{
+    return (int) preg_match_all('/./su', $s);
+}
+
+// ---------------------------------------------------------------- the list of pages
+
+[$status, $sitemap] = fetchPage($base . '/sitemap.xml');
+if ($status !== 200 || !preg_match_all('#<loc>([^<]+)</loc>#', $sitemap, $m)) {
+    fwrite(STDERR, "Could not read $base/sitemap.xml (HTTP $status).\n");
+    exit(2);
+}
+$paths = ['/'];
+foreach ($m[1] as $loc) {
+    $paths[] = parse_url(html_entity_decode($loc), PHP_URL_PATH) ?: '/';
+}
+$paths = array_values(array_unique($paths));
+if ($limit) {
+    $paths = array_slice($paths, 0, $limit);
+}
+$inSitemap = array_flip($paths);
+
+$fails = [];  // [path => [messages]]
+$warns = [];
+$fail = function (string $path, string $msg) use (&$fails) { $fails[$path][] = $msg; };
+$warn = function (string $path, string $msg) use (&$warns) { $warns[$path][] = $msg; };
+
+$titles = [];       // title => [paths], to find duplicates
+$descriptions = [];
+$countryHomes = []; // bodies of the /xx/ pages, to find the links they carry
+
+// ---------------------------------------------------------------- every page in the sitemap
+
+foreach ($paths as $path) {
+    [$status, $html] = fetchPage($base . $path);
+    if ($status !== 200) {
+        $fail($path, "HTTP $status (a sitemap page must answer 200)");
+        continue;
+    }
+    $xp = loadXPath($html);
+    if (preg_match('#^/[a-z]{2}/$#', $path)) {
+        $countryHomes[$path] = $xp;
+    }
+
+    // Headings: exactly one h1, and no level skipped on the way down.
+    $levels = [];
+    foreach ($xp->query('//*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6]') as $h) {
+        $levels[] = (int) $h->nodeName[1];
+    }
+    $h1s = count(array_filter($levels, fn($l) => $l === 1));
+    if ($h1s !== 1) {
+        $fail($path, "$h1s h1 elements (should be exactly 1)");
+    }
+    for ($i = 1; $i < count($levels); $i++) {
+        if ($levels[$i] > $levels[$i - 1] + 1) {
+            $fail($path, 'heading level skipped: h' . $levels[$i - 1] . ' then h' . $levels[$i]);
+            break;
+        }
+    }
+
+    // Title and description: present, within length, and (checked after the loop) unique.
+    $title = trim($xp->evaluate('string(//title)'));
+    $desc = trim($xp->evaluate('string(//meta[@name="description"]/@content)'));
+    if ($title === '') {
+        $fail($path, 'no <title>');
+    } else {
+        $titles[$title][] = $path;
+        if (charCount($title) > 65) {
+            $fail($path, 'title is ' . charCount($title) . ' characters (over 65)');
+        } elseif (charCount($title) > 60) {
+            $warn($path, 'title is ' . charCount($title) . ' characters (over 60)');
+        }
+    }
+    if ($desc === '') {
+        $fail($path, 'no meta description');
+    } else {
+        $descriptions[$desc][] = $path;
+        if (charCount($desc) > 160) {
+            $fail($path, 'description is ' . charCount($desc) . ' characters (over 160)');
+        } elseif (charCount($desc) < 70) {
+            $warn($path, 'description is ' . charCount($desc) . ' characters (under 70)');
+        }
+    }
+
+    // Canonical must be this page's own address; a sitemap page must not be noindex.
+    $canonical = trim($xp->evaluate('string(//link[@rel="canonical"]/@href)'));
+    if ($canonical === '' || parse_url($canonical, PHP_URL_PATH) !== $path) {
+        $fail($path, 'canonical is "' . $canonical . '", not this page');
+    }
+    if (stripos($xp->evaluate('string(//meta[@name="robots"]/@content)'), 'noindex') !== false) {
+        $fail($path, 'marked noindex but listed in the sitemap');
+    }
+
+    // Accessibility basics: the skip link and the target it jumps to.
+    if ($xp->query('//a[@href="#main"]')->length === 0 || $xp->query('//main[@id="main"]')->length === 0) {
+        $fail($path, 'skip link or <main id="main"> missing');
+    }
+
+    // Structured data: one block, valid JSON, WebSite and Organization present, every reference resolves, absolute URLs.
+    $blocks = $xp->query('//script[@type="application/ld+json"]');
+    if ($blocks->length !== 1) {
+        $fail($path, $blocks->length . ' JSON-LD blocks (should be 1)');
+    } else {
+        $raw = $blocks->item(0)->textContent;
+        $data = json_decode($raw, true);
+        if (!is_array($data) || !isset($data['@graph'])) {
+            $fail($path, 'JSON-LD is not valid JSON with a @graph');
+        } else {
+            $ids = $types = [];
+            foreach ($data['@graph'] as $node) {
+                $types[] = $node['@type'] ?? '';
+                if (isset($node['@id'])) {
+                    $ids[$node['@id']] = true;
+                }
+            }
+            if (!in_array('WebSite', $types, true) || !in_array('Organization', $types, true)) {
+                $fail($path, 'JSON-LD lacks WebSite or Organization');
+            }
+            foreach (jsonLdRefs($data['@graph']) as $ref) {
+                if (!isset($ids[$ref])) {
+                    $fail($path, "JSON-LD refers to $ref, which is not in the graph");
+                }
+            }
+            if (preg_match('#"(url|item)":"(?!https?://)#', $raw)) {
+                $fail($path, 'JSON-LD has a relative url');
+            }
+        }
+    }
+
+    // Subject pages (four segments, /uk/category/subcategory/subject/) show when they were last updated.
+    if (substr_count(trim($path, '/'), '/') === 3 && strpos($html, 'Last updated') === false) {
+        $fail($path, 'no "Last updated" line');
+    }
+}
+
+foreach (['title' => $titles, 'description' => $descriptions] as $kind => $seen) {
+    foreach ($seen as $text => $where) {
+        if (count($where) > 1) {
+            foreach ($where as $p) {
+                $fail($p, "same $kind as " . (count($where) - 1) . ' other page(s): "' . mb_substr($text, 0, 50) . '"');
+            }
+        }
+    }
+}
+
+// ---------------------------------------------------------------- pages linked but not in the sitemap
+
+// A category or subcategory with nothing published (a country mid-drip) is left out of the sitemap. It may still be
+// linked from the menu, so Google can reach it: it must say noindex until it has a page.
+$linked = [];
+foreach ($countryHomes as $xp) {
+    foreach ($xp->query('//a/@href') as $href) {
+        $p = preg_replace('/[#?].*$/', '', $href->nodeValue);
+        if ($p !== '' && $p[0] === '/' && substr($p, -1) === '/' && !isset($inSitemap[$p])
+            && !preg_match('#^/(admin|assets)/#', $p)) {
+            $linked[$p] = true;
+        }
+    }
+}
+if (!$limit) { // a --limit run does not see every page, so it cannot tell what is "not in the sitemap"
+    foreach (array_keys($linked) as $p) {
+        [$status, $html] = fetchPage($base . $p);
+        if ($status === 200 && stripos(loadXPath($html)->evaluate('string(//meta[@name="robots"]/@content)'), 'noindex') === false) {
+            $fail($p, 'linked from a country home, not in the sitemap, and not marked noindex');
+        }
+    }
+}
+
+// ---------------------------------------------------------------- the 404 page
+
+$probe = '/check-site-' . bin2hex(random_bytes(4));
+[$status, $html] = fetchPage($base . $probe);
+if ($status !== 404 || strpos($html, 'Finance Fact Library') === false || stripos($html, 'Not found') === false) {
+    $fail($probe, "an unknown address should show the site's own 404 page (got HTTP $status)");
+}
+
+// ---------------------------------------------------------------- report
+
+$total = count($paths);
+echo "Checked $total pages at $base\n";
+foreach ($fails as $path => $msgs) {
+    foreach (array_unique($msgs) as $msg) {
+        echo "FAIL  $path  $msg\n";
+    }
+}
+if ($verbose) {
+    foreach ($warns as $path => $msgs) {
+        foreach (array_unique($msgs) as $msg) {
+            echo "warn  $path  $msg\n";
+        }
+    }
+}
+$failPages = count($fails);
+$warnCount = array_sum(array_map('count', $warns));
+echo $failPages === 0 ? "No failures" : "$failPages page(s) with failures";
+echo ", $warnCount warning(s)" . ($warnCount && !$verbose ? ' (use --verbose to list them)' : '') . ".\n";
+exit($failPages === 0 ? 0 : 1);

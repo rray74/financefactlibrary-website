@@ -85,6 +85,12 @@ needed for.
    line in the message after each Propose fix button, give tokens and an
    estimated cost (set AI_PRICES in config/database.local.php).
 
+10. **After a deploy, or any template, header or schema change, run the free site check** (added 1 Dec 2026):
+    `php scripts/check-site.php` on the Mac, and `php scripts/check-site.php --base=https://financefactlibrary.com`
+    once the push has deployed. It reads every page in the sitemap and fails on a skipped heading level, broken
+    structured data, a duplicate or over-long title or description, a missing skip link or "Last updated" line, an
+    empty page that is not marked noindex, or an unbranded 404. No AI cost, about 3 seconds locally.
+
 ## When to stop
 
 If you have run Check with AI more than twice, stop. The checker raises a
