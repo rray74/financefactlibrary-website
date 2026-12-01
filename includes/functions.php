@@ -505,6 +505,72 @@ function formatHistoryValue(array $change, string $side): string
 }
 
 /**
+ * "rose", "fell" or "changed" for a history row: the direction in words for figures that are numbers, "changed" for
+ * everything else. One place for the wording, used by the subject page timeline, the Recent changes page and its feed.
+ */
+function changeVerb(array $change): string
+{
+    if ($change['old_value_numeric'] !== null && $change['new_value_numeric'] !== null) {
+        return (float) $change['new_value_numeric'] > (float) $change['old_value_numeric'] ? 'rose' : 'fell';
+    }
+    return 'changed';
+}
+
+/**
+ * Recent recorded value changes for one country, newest first, for the Recent changes page and its feed.
+ *
+ * Each change is listed once, under the page that owns the figure (facts.primary_subject_id), and only if that page
+ * is published, so a hidden draft's figures never show. The filter is the same as getRecentChangesForSubject(): a
+ * first recorded value, an unchanged re-check, or a change that left the number the same is not a change. A change
+ * dated in the future is left out until its date arrives. The window is the last 12 months, but never fewer than
+ * the 20 most recent changes (so a quiet country still shows something), and never more than $limit.
+ */
+function getRecentChangesForCountry(int $countryId, int $limit = 100): array
+{
+    $pdo = getDbConnection();
+    $stmt = $pdo->prepare(
+        "SELECT fh.id AS history_id, fh.old_value, fh.old_value_numeric, fh.new_value, fh.new_value_numeric,
+                COALESCE(fh.effective_from, DATE(fh.changed_at)) AS changed_on,
+                GREATEST(COALESCE(fh.effective_from, DATE(fh.changed_at)), DATE(fh.changed_at)) AS recorded_on,
+                f.label, f.unit, f.value_type,
+                s.name AS subject_name, s.slug AS subject_slug,
+                sc.slug AS subcategory_slug, c.slug AS category_slug, j.url_prefix AS country_prefix
+         FROM fact_history fh
+         JOIN facts f ON f.id = fh.fact_id AND f.status = 'published'
+         JOIN subjects s ON s.id = f.primary_subject_id AND s.status = 'published'
+         JOIN subcategories sc ON sc.id = s.subcategory_id
+         JOIN categories c ON c.id = sc.category_id
+         JOIN jurisdictions j ON j.id = c.jurisdiction_id AND j.parent_id IS NULL
+         WHERE j.id = :country
+           AND fh.old_value IS NOT NULL
+           AND fh.old_value <> fh.new_value
+           AND NOT (fh.old_value_numeric IS NOT NULL AND fh.new_value_numeric IS NOT NULL
+                    AND fh.old_value_numeric = fh.new_value_numeric)
+           AND COALESCE(fh.effective_from, DATE(fh.changed_at)) <= CURDATE()
+         ORDER BY changed_on DESC, fh.id DESC
+         LIMIT " . (int) $limit
+    );
+    $stmt->execute(['country' => $countryId]);
+    $rows = $stmt->fetchAll();
+
+    $cutoff = date('Y-m-d', strtotime('-12 months'));
+    $recent = array_values(array_filter($rows, fn($r) => $r['changed_on'] >= $cutoff));
+    return count($recent) >= 20 ? $recent : array_slice($rows, 0, 20);
+}
+
+/** The address of a country's Recent changes page, e.g. /uk/changes/. */
+function changesUrl(string $countryPrefix): string
+{
+    return '/' . $countryPrefix . '/changes/';
+}
+
+/** The address of that page's Atom feed, e.g. /uk/changes/feed.xml. */
+function changesFeedUrl(string $countryPrefix): string
+{
+    return '/' . $countryPrefix . '/changes/feed.xml';
+}
+
+/**
  * Live figures for the "How we check our figures" page, so the claims
  * it makes about sourcing are always true: how many facts are published,
  * which publishers they come from, and when a figure was last checked.

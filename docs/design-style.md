@@ -342,6 +342,12 @@ and again after any palette override.*
 - `<html lang>` comes from the country's locale (for example `en-GB`). Don't hard-code it.
 - Navigation, breadcrumbs, tables and headings use real elements (`<nav aria-label>`, `<table>`, `<h1>` to `<h3>`), and
   pages carry breadcrumb JSON-LD.
+- Recent changes (1 Dec 2026), `public/changes.php` at `/uk/changes/` (one per country) and an Atom feed at `/uk/changes/feed.xml`: a `<header>`
+  (h1, intro `text-lg opacity-80 max-w-xl`, and a "Subscribe with an Atom feed" `link` with the `rss` icon and `min-h-11`), then one
+  `<section class="mb-10">` per month with an h2 (`font-display text-2xl font-semibold mb-3`) and a `ul.max-w-2xl` whose items are
+  `py-3 border-b border-base-300`: a `<time class="text-xs opacity-70 block">`, the page as a `link inline-block py-1`, then "figure rose
+  from **old** to **new**" (`font-semibold tabular-nums`). The country home links to it under the intro (`link`, `arrow-right` icon, `min-h-11`).
+  The wording comes from `changeVerb()` in `includes/functions.php`, shared with each page's "What's changed" timeline.
 - Page dates (1 Dec 2026): under a subject page's intro, `text-xs opacity-70 mt-3`: "Last updated <date> · Text reviewed <date>", each in a
   `<time datetime>`. They match `dateModified` and `lastReviewed` in the structured data; the review date appears only once a person has reviewed the text.
 - Page outline (29 Nov 2026): headings never skip a level (h1, then h2, then h3). Category and subcategory cards are h2; on a subject

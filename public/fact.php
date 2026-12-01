@@ -276,11 +276,8 @@ include __DIR__ . '/../includes/header.php';
     <ul class="timeline timeline-vertical timeline-compact max-w-2xl [&_hr]:bg-base-content/40">
         <?php foreach ($changes as $i => $change): ?>
         <?php
-        // Describe the direction of numeric changes in words as well as figures.
-        $direction = 'changed';
-        if ($change['old_value_numeric'] !== null && $change['new_value_numeric'] !== null) {
-            $direction = (float) $change['new_value_numeric'] > (float) $change['old_value_numeric'] ? 'rose' : 'fell';
-        }
+        // Describe the direction of numeric changes in words as well as figures (changeVerb() is in includes/functions.php).
+        $direction = changeVerb($change);
         ?>
         <li>
             <?php if ($i > 0): ?><hr /><?php endif; ?>

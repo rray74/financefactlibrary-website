@@ -1,0 +1,95 @@
+<?php
+/**
+ * Recent changes for one country, at /uk/changes/ (routed by public/.htaccess).
+ *
+ * A dated list of every recorded change to a figure on the country's published pages: which page, which figure,
+ * from what to what, and the date it took effect. It is built from the same history table as each page's own
+ * "What's changed" section (getRecentChangesForCountry() in includes/functions.php), so it is always in step with
+ * the pages and needs no writing. An Atom feed of the same list is at /uk/changes/feed.xml (changes-feed.php).
+ */
+require_once __DIR__ . '/../includes/functions.php';
+// SITE_NAME is used before header.php loads it, so load it here (require_once is safe to repeat).
+require_once __DIR__ . '/../includes/site-info.php';
+
+$country = resolveCountryFromRequest();
+if (!$country) {
+    showErrorPage(404, 'Page not found.');
+}
+
+$canonicalPath = changesUrl($country['url_prefix']);
+redirectToCanonical($canonicalPath);
+
+$adjective = countryAdjective($country);
+$changes = getRecentChangesForCountry((int) $country['id']);
+
+$pageTitle = $adjective . ' figure changes';
+$metaDescription = 'A dated record of changes to ' . $adjective
+    . ' figures on this site: what changed, from what to what, and the date it took effect.';
+
+// With nothing to list yet (a country that has just launched) the page stays out of search results, and out of the
+// sitemap by the same rule, until the first change is recorded.
+$noindex = empty($changes);
+
+// Lets feed readers and browsers find the feed from this page.
+$feedUrl = changesFeedUrl($country['url_prefix']);
+$feedTitle = SITE_NAME . ': ' . $adjective . ' figure changes';
+
+include __DIR__ . '/../includes/header.php';
+
+// Structured data (see jsonLdTag() in includes/functions.php): a collection page, dated by the latest change.
+$collection = [
+    '@type' => 'CollectionPage', 'url' => absoluteUrl($canonicalPath), 'name' => $pageTitle,
+    'description' => $metaDescription, 'inLanguage' => $country['locale'] ?? 'en',
+    'isPartOf' => ['@id' => absoluteUrl('/#website')],
+];
+if ($changes) {
+    $collection['dateModified'] = max(array_column($changes, 'recorded_on'));
+}
+echo jsonLdTag([$collection, schemaWebSite(), schemaOrganization()]);
+?>
+
+<header class="mb-10">
+    <h1 class="font-display text-4xl font-semibold mb-3">Recent changes to <?= e($adjective) ?> figures</h1>
+    <p class="text-lg opacity-80 max-w-xl">
+        Every time a figure on this site changes, the change is recorded here with the date it took effect and the page
+        it belongs to. A figure that was checked and found unchanged is not listed.
+    </p>
+    <p class="mt-3">
+        <a href="<?= e($feedUrl) ?>" class="link inline-flex items-center gap-1 min-h-11">
+            <?= icon('rss', 'size-4') ?>Subscribe with an Atom feed
+        </a>
+    </p>
+</header>
+
+<?php if (empty($changes)): ?>
+<p class="opacity-70">No changes have been recorded yet.</p>
+<?php else: ?>
+<?php
+// Grouped by month, newest first. The query already orders them, so a new heading starts whenever the month changes.
+$month = null;
+foreach ($changes as $change):
+    $thisMonth = date('Y-m', strtotime($change['changed_on']));
+    if ($thisMonth !== $month):
+        if ($month !== null) {
+            echo "</ul>\n</section>\n";
+        }
+        $month = $thisMonth;
+?>
+<section class="mb-10">
+    <h2 class="font-display text-2xl font-semibold mb-3"><?= e(date('F Y', strtotime($change['changed_on']))) ?></h2>
+    <ul class="max-w-2xl">
+<?php endif; ?>
+        <li id="change-<?= (int) $change['history_id'] ?>" class="py-3 border-b border-base-300">
+            <time class="text-xs opacity-70 block" datetime="<?= e(date('Y-m-d', strtotime($change['changed_on']))) ?>"><?= date('j F Y', strtotime($change['changed_on'])) ?></time>
+            <a href="<?= e(subjectUrl($change['country_prefix'], $change['category_slug'], $change['subcategory_slug'], $change['subject_slug'])) ?>" class="link inline-block py-1"><?= e($change['subject_name']) ?></a>:
+            <?= e($change['label']) ?> <?= e(changeVerb($change)) ?> from
+            <span class="font-semibold tabular-nums"><?= e(formatHistoryValue($change, 'old')) ?></span>
+            to
+            <span class="font-semibold tabular-nums"><?= e(formatHistoryValue($change, 'new')) ?></span>.
+        </li>
+<?php endforeach; ?>
+    </ul>
+</section>
+<?php endif; ?>
+
+<?php include __DIR__ . '/../includes/footer.php'; ?>

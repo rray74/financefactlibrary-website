@@ -49,6 +49,15 @@ foreach ($rows as $row) {
     $touch(subjectUrl($row['url_prefix'], $row['category_slug'], $row['subcategory_slug'], $row['subject_slug']), $date);
 }
 
+// Recent changes pages (/uk/changes/), one per live country, listed only once the country has a recorded change, and
+// dated by the latest one. An empty page is noindex (see changes.php), so it stays out of the sitemap by the same rule.
+foreach (getActiveCountries() as $liveCountry) {
+    $countryChanges = getRecentChangesForCountry((int) $liveCountry['id']);
+    if ($countryChanges) {
+        $touch(changesUrl($liveCountry['url_prefix']), max(array_column($countryChanges, 'recorded_on')));
+    }
+}
+
 // Site information pages, dated by when their file last changed.
 $infoPages = [
     '/about/'                    => 'about.php',

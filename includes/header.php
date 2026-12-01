@@ -98,6 +98,11 @@ if (!empty($metaDescription)) {
     <meta name="robots" content="noindex, nofollow">
     <?php endif; ?>
 
+    <?php // Feed discovery (Recent changes): a page that sets $feedUrl lets feed readers and browsers find its Atom feed. ?>
+    <?php if (!empty($feedUrl)): ?>
+    <link rel="alternate" type="application/atom+xml" title="<?= e($feedTitle ?? SITE_NAME) ?>" href="<?= e(absoluteUrl($feedUrl)) ?>">
+    <?php endif; ?>
+
     <?php
     // Brand assets (restyle follow-up, 28 Nov 2026). The SVG icon is used by modern browsers and scales to any size; the
     // 32px PNG and /favicon.ico (48px, in the web root because browsers ask for that address by default) cover older ones;

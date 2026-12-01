@@ -55,6 +55,11 @@ ErrorDocument 404 /404.php
     RewriteRule ^disclaimer/?$ disclaimer.php [L,QSA]
     RewriteRule ^privacy/?$ privacy.php [L,QSA]
 
+    # --- Recent changes (per country): the page and its Atom feed. Must come before the generic country rules below,
+    # which would read "changes" as a category slug. ---
+    RewriteRule ^([a-z]{2})/changes/?$ changes.php?country=$1 [L,QSA]
+    RewriteRule ^([a-z]{2})/changes/feed\.xml$ changes-feed.php?country=$1 [L]
+
     # --- Country URLs ---
     RewriteRule ^([a-z]{2})/?$ index.php?country=$1 [L,QSA]
     RewriteRule ^([a-z]{2})/([^/]+)/?$ category.php?country=$1&slug=$2 [L,QSA]

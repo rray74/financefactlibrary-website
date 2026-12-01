@@ -1,5 +1,7 @@
 <?php
 require_once __DIR__ . '/../includes/functions.php';
+// SITE_NAME is used for the feed title before header.php loads it, so load it here (require_once is safe to repeat).
+require_once __DIR__ . '/../includes/site-info.php';
 
 // The bare domain (/) has no country. Instead of redirecting visitors
 // to a country home (which was a 302 and meant the homepage never
@@ -82,6 +84,10 @@ $metaDescription = 'Rates, thresholds and figures that matter for ' . $countryAd
     . ' personal finance, checked against primary sources and dated.';
 $categories = getCategoriesForCountry((int) $country['id']);
 
+// Feed discovery for the country's Recent changes feed (see header.php), and the link to the page itself below.
+$feedUrl = changesFeedUrl($country['url_prefix']);
+$feedTitle = SITE_NAME . ': ' . $countryAdjective . ' figure changes';
+
 include __DIR__ . '/../includes/header.php';
 
 // Structured data: the site, its publisher, and this country home as a collection of the categories.
@@ -103,6 +109,12 @@ echo jsonLdTag([
         <?php // Country taken from the URL, not hard-coded, so each country home gets its own intro. ?>
         Rates, thresholds and figures that matter for <?= e($countryAdjective) ?> personal finance,
         checked against primary sources and dated, so you always know how current a figure is.
+    </p>
+    <?php // Recent changes (page and feed): every recorded change to a figure, newest first. ?>
+    <p class="mt-3">
+        <a href="<?= e(changesUrl($country['url_prefix'])) ?>" class="link inline-flex items-center gap-1 min-h-11">
+            See recent changes to <?= e($countryAdjective) ?> figures<?= icon('arrow-right', 'size-4') ?>
+        </a>
     </p>
 </section>
 

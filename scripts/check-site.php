@@ -243,6 +243,42 @@ if (!$limit) { // a --limit run does not see every page, so it cannot tell what 
     }
 }
 
+// ---------------------------------------------------------------- Atom feeds
+
+// Every country home advertises its feed (<link rel="alternate" type="application/atom+xml">). The feed must answer 200
+// as Atom, be well-formed XML, have the required elements, and give every entry an id, a link and a date.
+foreach ($countryHomes as $homePath => $xp) {
+    $feedHref = trim($xp->evaluate('string(//link[@rel="alternate"][@type="application/atom+xml"]/@href)'));
+    if ($feedHref === '') {
+        $fail($homePath, 'no feed link (rel="alternate" type="application/atom+xml")');
+        continue;
+    }
+    $feedPath = parse_url($feedHref, PHP_URL_PATH);
+    [$status, $xml] = fetchPage($base . $feedPath);
+    if ($status !== 200) {
+        $fail($feedPath, "feed answered HTTP $status");
+        continue;
+    }
+    libxml_use_internal_errors(true);
+    $feed = simplexml_load_string($xml);
+    libxml_clear_errors();
+    if ($feed === false || $feed->getName() !== 'feed') {
+        $fail($feedPath, 'feed is not well-formed Atom XML');
+        continue;
+    }
+    foreach (['title', 'id', 'updated', 'author'] as $element) {
+        if (!isset($feed->$element)) {
+            $fail($feedPath, "feed has no <$element>");
+        }
+    }
+    foreach ($feed->entry as $entry) {
+        if (!isset($entry->title, $entry->id, $entry->updated, $entry->link)) {
+            $fail($feedPath, 'an entry is missing its title, id, link or updated date');
+            break;
+        }
+    }
+}
+
 // ---------------------------------------------------------------- the 404 page
 
 $probe = '/check-site-' . bin2hex(random_bytes(4));
