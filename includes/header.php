@@ -5,6 +5,8 @@
  *   $metaDescription  the search result snippet (trimmed to 160 characters)
  *   $canonicalPath    the page's one true path, e.g. /uk/mortgages/, which
  *                     becomes the canonical tag's full URL
+ *   $ogType           'website' (default) or 'article' (subject pages), for the social sharing tags
+ *   $ogModified       a date (Y-m-d) for article:modified_time; used with 'article'
  *   $noindex          true to keep the page out of search results (admin,
  *                     previews, error pages)
  *   $country          the page's country, which decides the navigation
@@ -71,7 +73,17 @@ if (!empty($metaDescription)) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <?php // Site name taken from SITE_NAME rather than typed out here. ?>
-    <title><?= e($pageTitle) ?> — <?= e(SITE_NAME) ?></title>
+    <?php
+    // The site name goes on the end of the title only when the whole title stays within about 60 characters, which is
+    // roughly what a search result shows before cutting it off. A longer title keeps its own words instead (the site's
+    // name is also given to Google by the WebSite structured data). The home page's title is just the site name, not
+    // "Finance Fact Library — Finance Fact Library".
+    $fullTitle = $pageTitle === SITE_NAME ? SITE_NAME : $pageTitle . ' — ' . SITE_NAME;
+    if (preg_match_all('/./su', $fullTitle) > 60) {
+        $fullTitle = $pageTitle;
+    }
+    ?>
+    <title><?= e($fullTitle) ?></title>
 
     <?php if (!empty($metaDescription)): ?>
     <meta name="description" content="<?= e($metaDescription) ?>">
@@ -108,7 +120,10 @@ if (!empty($metaDescription)) {
             ? $metaDescription
             : 'Rates, thresholds and figures for personal finance, each checked against an official source and dated.';
     ?>
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="<?= e($ogType ?? 'website') ?>">
+    <?php if (($ogType ?? '') === 'article' && !empty($ogModified)): ?>
+    <meta property="article:modified_time" content="<?= e($ogModified) ?>">
+    <?php endif; ?>
     <meta property="og:site_name" content="<?= e(SITE_NAME) ?>">
     <meta property="og:title" content="<?= e($pageTitle) ?>">
     <meta property="og:description" content="<?= e($shareDescription) ?>">

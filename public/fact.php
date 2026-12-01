@@ -88,6 +88,9 @@ foreach ($facts as $f) {
         $modified = date('Y-m-d', strtotime($f['last_updated']));
     }
 }
+// Social sharing tags in the header: a subject page is an article, last modified on the same date as the structured data.
+$ogType = 'article';
+$ogModified = $modified;
 $webPage = [
     '@type'        => 'WebPage',
     '@id'          => absoluteUrl($canonicalPath) . '#webpage',

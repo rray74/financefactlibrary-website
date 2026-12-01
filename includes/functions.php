@@ -965,6 +965,29 @@ function absoluteUrl(string $path): string
  * FAQPage, Review, Product or Dataset markup, which would claim more than the page shows.
  */
 
+/**
+ * Title and meta description for a category or subcategory page, as [$title, $description].
+ * The title is prefixed with the country ("UK Tax", "Australian Income Tax") unless the name already says it. A
+ * description of 100 characters or fewer gets a country line added, which also lifts it into the length search
+ * results show. Longer descriptions are left as written.
+ */
+function seoListingText(array $country, string $name, string $description): array
+{
+    $adjective = countryAdjective($country);
+    $title = stripos($name, $adjective) === false ? $adjective . ' ' . $name : $name;
+
+    $description = trim($description);
+    if (preg_match_all('/./su', $description) <= 100) {
+        $line = $adjective . ' figures, each checked against an official source and dated.';
+        if ($description === '') {
+            $description = $name . ': ' . $line;
+        } else {
+            $description = rtrim($description, '. ') . '. ' . $line;
+        }
+    }
+    return [$title, $description];
+}
+
 /** The publisher, as a schema.org Organization. Same details on every page, so Google links them to one entity. */
 function schemaOrganization(): array
 {

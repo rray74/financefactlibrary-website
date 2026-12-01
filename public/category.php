@@ -13,9 +13,22 @@ if (!$category) {
 $canonicalPath = categoryUrl($country['url_prefix'], $category['slug']);
 redirectToCanonical($canonicalPath);
 
-$pageTitle = $category['name'];
-$metaDescription = $category['description'] ?? '';
 $subcategories = getSubcategoriesByCategoryId($category['id']);
+
+// SEO (step 4): the same category name exists in several countries ("Tax", "Work & Benefits"), which gave identical
+// titles and descriptions on different pages. The title now names the country ("UK Tax", "Australian Tax"); a short
+// description gets a country line added. seoListingText() is in includes/functions.php.
+[$pageTitle, $metaDescription] = seoListingText($country, $category['name'], $category['description'] ?? '');
+
+// An empty category (no published subject under any subcategory yet, such as a country mid-drip) is kept out of search
+// results until it has something. It leaves the sitemap by the same rule, and indexes itself once a page publishes.
+$noindex = true;
+foreach ($subcategories as $sc) {
+    if (getSubjectsBySubcategoryId((int) $sc['id'])) {
+        $noindex = false;
+        break;
+    }
+}
 
 include __DIR__ . '/../includes/header.php';
 

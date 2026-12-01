@@ -16,9 +16,13 @@ if (!$subcategory) {
 $canonicalPath = subcategoryUrl($country['url_prefix'], $subcategory['category_slug'], $subcategory['slug']);
 redirectToCanonical($canonicalPath);
 
-$pageTitle = $subcategory['name'];
-$metaDescription = $subcategory['description'] ?? '';
 $subjects = getSubjectsBySubcategoryId($subcategory['id']);
+
+// SEO (step 4): the title names the country and a short description gets a country line (see seoListingText() in
+// includes/functions.php), so "Income Tax" in four countries no longer shares one title. A subcategory with no
+// published subject yet is kept out of search results until it has one (the sitemap leaves it out by the same rule).
+[$pageTitle, $metaDescription] = seoListingText($country, $subcategory['name'], $subcategory['description'] ?? '');
+$noindex = empty($subjects);
 
 include __DIR__ . '/../includes/header.php';
 
