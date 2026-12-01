@@ -342,6 +342,8 @@ and again after any palette override.*
 - `<html lang>` comes from the country's locale (for example `en-GB`). Don't hard-code it.
 - Navigation, breadcrumbs, tables and headings use real elements (`<nav aria-label>`, `<table>`, `<h1>` to `<h3>`), and
   pages carry breadcrumb JSON-LD.
+- Page dates (1 Dec 2026): under a subject page's intro, `text-xs opacity-70 mt-3`: "Last updated <date> · Text reviewed <date>", each in a
+  `<time datetime>`. They match `dateModified` and `lastReviewed` in the structured data; the review date appears only once a person has reviewed the text.
 - Page outline (29 Nov 2026): headings never skip a level (h1, then h2, then h3). Category and subcategory cards are h2; on a subject
   page the figures sit in a section with a visually hidden h2 "Key figures", each figure is an `<li>` holding an `<article>`
   with its label as an h3. Page-title blocks are `<header>`. Dates use `<time datetime>`. The footer note is a `<div>`, not an `<aside>`.

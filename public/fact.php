@@ -153,6 +153,19 @@ include __DIR__ . '/../includes/header.php';
     <?php // $intro has its placeholders filled in (see the top of this file). ?>
     <p class="text-lg opacity-80 max-w-xl"><?= e($intro) ?></p>
     <?php endif; ?>
+    <?php
+    // Visible dates (page-level, as opposed to the per-card dates below). They are the same dates the structured data
+    // states ($modified, and text_reviewed_at as lastReviewed), because Google expects markup to match what the page
+    // shows, and readers of a "kept current" site should see how fresh the page is. "Last updated" is the latest real
+    // change to the page or one of its figures (not routine re-checks); "Text reviewed" appears only once a person has
+    // reviewed the page text.
+    ?>
+    <p class="text-xs opacity-70 mt-3">
+        Last updated <time class="whitespace-nowrap" datetime="<?= e($modified) ?>"><?= date('j M Y', strtotime($modified)) ?></time>
+        <?php if (!empty($webPage['lastReviewed'])): ?>
+        &middot; Text reviewed <time class="whitespace-nowrap" datetime="<?= e($webPage['lastReviewed']) ?>"><?= date('j M Y', strtotime($webPage['lastReviewed'])) ?></time>
+        <?php endif; ?>
+    </p>
 </header>
 
 <?php if (empty($facts)): ?>
