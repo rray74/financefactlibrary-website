@@ -42,7 +42,11 @@
  *   link_type                'primary' (default), 'also' or 'unlink' (see below)
  *   value_display            display override, e.g. '£0 to £125,000'
  *   effective_from           YYYY-MM-DD the figure took effect (not in the future)
- *   tax_year                 e.g. 2026/27
+ *   tax_year                 e.g. 2026/27. On an existing fact a filled cell now sets it (also when
+ *                            the value is unchanged), blank leaves it alone, and the word none clears it.
+ *                            Clear it for a figure labelled by the year it was measured but still in force
+ *                            after that year ends (e.g. Canada's OAS threshold for 2025 income, used July
+ *                            2026 to June 2027), so the daily check doesn't flag it as past its tax year.
  *   status                   draft | published | retired (new facts default
  *                            to published; existing facts keep their status
  *                            unless this is filled in)
@@ -430,6 +434,12 @@ while (($row = fgetcsv($handle, 0, ',', '"', '\\')) !== false) {
                 if ($get($cell) !== '') {
                     $fields[$column] = $get($cell);
                 }
+            }
+            // Tax year: set when given, cleared by the word 'none', left alone when blank. Without this
+            // an unchanged figure's tax year could never be corrected through the importer, because
+            // updateFactValue() only rewrites it when the value itself changes.
+            if ($get('tax_year') !== '') {
+                $fields['tax_year'] = strtolower($get('tax_year')) === 'none' ? null : $get('tax_year');
             }
             if ($sourceId !== null) {
                 $fields['source_id'] = $sourceId;
