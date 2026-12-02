@@ -28,16 +28,22 @@ $adminLinks = [
 ];
 ?>
 <?php
-// Restyle Step 6: daisyUI tabs for the admin sections, with Log out pushed to the right. The old <style> block that
+// Restyle Step 6: daisyUI tabs for the admin sections (Log out is above them, see below). The old <style> block that
 // forced light text on alerts and buttons is gone: the daisyUI theme sets those colours, in light and dark.
 ?>
+<?php
+// Log out sits on its own line above the tabs, right-aligned (2 Dec 2026 change, at Richard's suggestion). Inside the tab row it
+// wrapped onto a line of its own on tablets and phones; here it is in the same place at every width. min-h-11 = a 44px touch target.
+?>
+<div class="flex justify-end mt-2 -mb-2">
+    <a href="/admin/logout.php" class="link link-hover inline-flex items-center gap-2 min-h-11 text-sm sm:text-base"><?= icon('log-out', 'size-4') ?>Log out</a>
+</div>
 <nav class="tabs tabs-border mb-8 items-center" aria-label="Admin">
     <?php // No visible "Admin" label: with seven section tabs plus Log out the row fills the page width, and the label pushed Log out onto its own line. The nav's aria-label still says "Admin". ?>
     <?php foreach ($adminLinks as $key => [$href, $text, $iconName]): ?>
     <a href="<?= e($href) ?>" class="tab gap-1.5 px-2 sm:gap-2 sm:px-3 text-sm sm:text-base text-base-content <?= $adminSection === $key ? 'tab-active font-semibold' : '' ?>"
         <?= $adminSection === $key ? 'aria-current="page"' : '' ?>><?= icon($iconName, 'size-4') ?><?= e($text) ?></a>
     <?php endforeach; ?>
-    <a href="/admin/logout.php" class="tab gap-1.5 px-2 sm:gap-2 sm:px-3 text-sm sm:text-base text-base-content ml-auto"><?= icon('log-out', 'size-4') ?>Log out</a>
 </nav>
 
 <?php if ($adminFlash): ?>
