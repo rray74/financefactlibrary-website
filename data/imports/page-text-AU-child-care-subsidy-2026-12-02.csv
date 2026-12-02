@@ -1,0 +1,16 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,child-care-subsidy,Child Care Subsidy,"How Child Care Subsidy works, who can get it, how family income sets the subsidy percentage and how withholding and balancing work.","## Child Care Subsidy pays part of the fees at approved child care
+
+Child Care Subsidy (CCS) depends on the child's age and schooling: no older than {fact:au_ccs_age}, and not at secondary school unless an exemption applies. The service has to be approved, you have to be the person liable for its fees, and the residence and immunisation requirements must be met. The subsidy goes directly to the service, which reduces the fees you pay.
+
+## Family income sets the percentage
+
+The standard rate is {fact:au_ccs_pct} for families with income up to {fact:au_ccs_inc_start}. Above that, the percentage drops by 1% for every {fact:au_ccs_step} of extra family income, and at {fact:au_ccs_inc_end} or more it is 0%. The percentage is applied to your hourly fee or the hourly rate cap, whichever is lower, and the cap varies with the type of care and the child's age. Having more than one child aged 5 or younger in care can raise the percentage for one or more of them.
+
+Families can get a minimum of {fact:au_ccs_hours} of subsidised care a fortnight for each child. The amount also depends on the activity you and your partner do.
+
+## The subsidy is based on an estimate and balanced at year end
+
+Services Australia works out CCS from your family income estimate, and a family estimated to be at the top threshold can still claim. When the year ends, the estimate is checked against actual adjusted taxable income. If the estimate was too low, the family has an overpayment to repay, and if it was too high, the missing subsidy is paid to the family.
+
+To lower the risk of an overpayment, {fact:au_ccs_withhold} of the subsidy is withheld each fortnight. You can alter the withholding online up to twice in a financial year. The withheld amount is used to reduce any debt, or paid out with any shortfall.",Child Care Subsidy: Up to {fact:au_ccs_pct},"Child Care Subsidy covers up to {fact:au_ccs_pct} of child care fees, falling as family income passes {fact:au_ccs_inc_start}. See who qualifies and how withholding works.",,
