@@ -163,6 +163,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
             ? 'Nothing is waiting for you.'
             : $waitingTotal . ' item' . ($waitingTotal === 1 ? '' : 's') . ' waiting on the review page.' ?>
     </p>
+    <?php // The glossary has no tab (the tab row is full): it is reached from here. ?>
+    <p class="mt-2"><a href="/admin/glossary.php" class="link inline-flex items-center gap-1 min-h-11">Glossary terms by country<?= icon('arrow-right', 'size-4') ?></a></p>
 </section>
 
 <?php // ---------- Waiting for a decision ---------- ?>

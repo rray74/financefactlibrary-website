@@ -348,6 +348,8 @@ job and AI flows are unchanged: classes and markup only.
 - **Entry points:** a "Look up a <country> finance term" link on the country home (after Recent changes) and a "Glossary"
   footer column on every page of a country that has published terms. Not in the header (it is full at 320px).
 
+- **Admin glossary page (`/admin/glossary.php`, 2 Dec 2026):** read-only, reached from a link on the Dashboard (the admin tab row is full, so there is no tab). A country picker of `btn btn-sm` links with flags and term counts (`btn-primary` for the chosen one), four small totals (`grid grid-cols-2 sm:grid-cols-4 gap-4`, the same cards as Checks and Drip), a `alert-warning` when the country is not live, then one `collapse collapse-arrow` per term inside a `max-w-3xl space-y-2` list. The summary line is the term and badges (`badge-outline` or `badge-error` for status, `badge-success` own page or `badge-ghost` A-Z entry only, a `font-mono` pages-and-terms count, `badge-warning` not reviewed); the content shows the definition, aliases and link mode, the body rendered as on the public term page, the source link and the related pages and terms.
+
 ### Flags
 *Added 2 Dec 2026.* Round country flags from [circle-flags](https://github.com/HatScripts/circle-flags) (MIT; credited in
 `public/assets/fonts/LICENSES.txt`), one SVG per lowercase ISO code in `public/assets/img/flags/` (gb, au, ca, nz, us), drawn by
