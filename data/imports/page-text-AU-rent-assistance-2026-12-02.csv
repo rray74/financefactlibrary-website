@@ -1,0 +1,14 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,rent-assistance,Rent Assistance,"How Rent Assistance works, who gets it, what accommodation costs count, and how much is paid for each dollar of rent above a minimum.","## Rent Assistance is added to your payment when rent is high enough
+
+Rent Assistance is an extra payment for people who pay rent or similar accommodation costs and get an eligible payment from Services Australia. There is no claim to make. Services Australia checks whether you qualify when you claim a payment or tell it that your address, accommodation or rent has changed, and it may ask for a rent certificate or tenancy agreement.
+
+To qualify, you need to get an eligible payment, live in an eligible type of accommodation and pay more than the minimum amount. The payments include Age Pension, Carer Payment, JobSeeker Payment, Youth Allowance, Austudy, Parenting Payment, Disability Support Pension and Family Tax Benefit Part A above the base rate, among others, and some have special rules for people aged 25 or younger. The eligible costs are rent, fees in a retirement village or an over 55s village, lodging, board and lodging, and site or mooring fees.
+
+## The payment rises with rent up to a maximum
+
+You receive {fact:au_ra_rate} for every dollar of rent above the minimum, until you reach the maximum for your situation. The minimum fortnightly rent is {fact:au_ra_single_min} for a single person and {fact:au_ra_couple_min} combined for a couple. The maximum is {fact:au_ra_single_max} a fortnight for a single person, {fact:au_ra_sharer_max} for a single sharer and {fact:au_ra_couple_max} for a couple combined. Different rates apply when it is paid with Family Tax Benefit, depending on the number of children. Indexation to the Consumer Price Index happens twice a year, on 20 March and 20 September.
+
+## Sharers and board and lodging have special rules
+
+The single sharer rate is for a single person with no dependent children who lives in shared private accommodation and gets one of a set list of payments. If you pay board and lodging, only the lodging part counts, and when you cannot say what that is, two thirds of what you pay is treated as rent. Changes to your rent, income, family circumstances or payments can all adjust the amount, and you must tell Services Australia about them.",Rent Assistance for Renters on Payments,"Rent Assistance pays {fact:au_ra_rate} for each $1 of rent over a minimum, up to {fact:au_ra_single_max} a fortnight for a single person. See who is eligible and what rent counts.",,
