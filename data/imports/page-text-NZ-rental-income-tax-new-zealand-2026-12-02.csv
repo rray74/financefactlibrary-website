@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,gst-and-property-tax,rental-income-tax-new-zealand,Rental income tax,"How rental income from residential property is taxed in New Zealand, which expenses you can deduct, how excess deductions are carried forward, and when GST applies.","## Rental income is taxed in the year it is earned
+
+The payments you get from renting out residential property are generally income, whether the property is a house, a room in your home, a sleep-out, a caravan, a holiday home or a property overseas. You work out your taxable rental income by taking your allowable expenses off your gross rental income, and you report it in your annual tax return, with a rental income form (IR3R) for each property. The way you work out income and expenses is not the same for every type of property, so Inland Revenue (IRD) lists the rules by type, from your main home to an investment property.
+
+## Only some expenses can be deducted
+
+You can deduct costs such as insurance, rates, agents' fees, accountants' fees, repairs and maintenance, and the interest part of mortgage repayments. You cannot deduct capital costs: the purchase price, the principal part of mortgage repayments, or additions and improvements to the property. Repairs restore the property to its previous state, so repainting is deductible, while adding a room or installing double glazing is not. Legal fees for buying a rental property can be deducted only up to {fact:nz_rent_legal}.
+
+## Excess deductions are carried forward, not set against your pay
+
+In some years your deductible costs exceed what the property earns. The surplus is called excess deductions, and for residential property the ring-fencing rules stop you using them against other income such as salary, wages or business income. They roll forward into later years, to be used once the residential property produces income. Deductions can be claimed up to the rental income of the year, which includes income from selling a property. If you own more than 1 property, you can choose a portfolio basis, where one property's deductions can be used against another's income, or an individual property basis, where they cannot, or you can use both.
+
+The rules apply to all your residential land, including property overseas and short-stay accommodation that is not your main home. They do not apply to several kinds of property, including your main home, property under the mixed-use asset rules such as a holiday home, and property that will be taxed on sale however long you hold it.
+
+## GST depends on whether the rental is long term
+
+Long-term residential rent is GST-exempt, which means no registration, returns or claims arise from it. Short stays are a different matter, since they count as a taxable activity. Count short-stay takings with any other taxable income, and register if the total passes {fact:nz_gst_thresh} over 12 months.
+
+## Renting out your own home or its rooms
+
+IRD sets a fixed nightly rate per room for short stays, called the short-stay standard cost. If you charge guests up to that rate, there is no tax to pay or return to file, and you pay tax only on what you charge above it. You cannot deduct expenses under this method. Among the conditions, you must be an individual renting out your main home, with stays of no more than {fact:nz_rent_ss_weeks} at a time and no more than {fact:nz_rent_ss_nights} in the year.
+
+Boarder and home-stay income has its own weekly standard cost, meant to cover typical hosting costs such as food, power and internet. IRD sets it each year and adjusts it for inflation. It applies to each boarder, up to {fact:nz_rent_boarders}. If you use the standard cost method and your income from them is below the weekly standard cost, you pay no tax and file no return for that income.
+
+## Who pays, and the records to keep
+
+The tax is usually paid by the property owner. Co-owners in a partnership lodge the partnership's own return, then report their share on a personal return. Married, civil union and de facto couples are the exception: they file no partnership return, and each files an individual return for their share with a copy of the rental accounts. New Zealand tax residents also pay tax on rent from overseas properties, and non-residents pay tax on rent from their New Zealand property. Keep your records for {fact:nz_rent_rec}, including bank statements, invoices and receipts, the tenancy agreement and any mortgage agreement.
+",NZ Rental Income Tax and Excess Deductions,"How tax on residential rental income works in New Zealand: allowable expenses, carried-forward excess deductions, GST on short stays and records to keep.",,
