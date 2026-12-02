@@ -1,0 +1,14 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,superannuation,super-pension-minimum-payments,Super Pension Minimum Payments,"The minimum yearly payment that must come out of a super pension or annuity, how it rises with age, and how it is worked out for a pension that starts part-way through a year.","## Pensions have to pay out a minimum each year
+
+Pensions and annuities that began on or after 1 July 2007 must pay out at least a set share of the account balance every year. The share rises with age, from {fact:au_minpay_u65} for people under 65 to {fact:au_minpay_95} for those aged 95 or more.
+
+Each provider fixes the dollar minimum on 1 July from the balance on that day. A pension that starts part-way through the year gets a minimum scaled to the days left, based on the balance at the start date.
+
+## The percentages are a guide
+
+The Australian Taxation Office (the ATO) calls the factors indicative. Precise amounts are governed by the Superannuation Industry (Supervision) Regulations 1994, which set out pro-rating and rounding, and market-linked streams in particular rely on those rules.
+
+## The halving of earlier years has ended
+
+The minimum was halved for the 2019–20 to 2022–23 financial years. That cut has not continued into later years.",Super Pension Minimum Payments by Age,"Super pensions must pay at least {fact:au_minpay_u65} of the account balance a year under 65, rising to {fact:au_minpay_95} at 95 or more. See the age factors and the part-year rule.",,
