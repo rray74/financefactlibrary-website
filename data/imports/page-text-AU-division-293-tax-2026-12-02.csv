@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,superannuation,division-293-tax,Division 293 Tax,"How Division 293 tax adds to the tax on concessional super contributions for high-income earners, how income and contributions are counted, and how it is assessed.","## Division 293 tax adds tax to contributions once income and contributions pass the threshold
+
+For people with high incomes, Division 293 tax trims the tax concession on super contributions once Division 293 income and Division 293 super contributions combined are over {fact:au_div293_threshold}. The charge is {fact:au_div293_rate} of the lower of two amounts: the part of income and contributions over the threshold, and your taxable super contributions.
+
+## Income and contributions are worked out in particular ways
+
+Division 293 income uses the same calculation as income for the Medicare levy surcharge, but leaves out reportable super contributions. The calculation starts from taxable income and adds total reportable fringe benefits, net losses from financial investments and rental properties, and any amount that has had family trust distribution tax paid on it. Two adjustments reduce that total: the part of a super lump sum that is taxed at nothing, and any assessable amount released under the first home super saver scheme.
+
+What counts is your concessional contributions: employer contributions (including super guarantee), salary sacrifice and personal contributions you claim a deduction for, plus certain roll-over super benefits. Excess concessional contributions are disregarded, but where carried-forward amounts raise your concessional cap, everything within the higher cap is counted.
+
+## One-off events can push income over the threshold
+
+An income below the threshold in most years does not rule the tax out. A termination payment, back pay of salary or wages, a capital gain or another jump in income can lift a single year's income past it, so Division 293 may apply for that year alone.
+
+## The ATO assesses it and you choose how to pay
+
+A Division 293 notice comes from the Australian Taxation Office (the ATO) after it has received both your tax return and your fund's contribution report. If a second fund reports after you lodge, an amended assessment can follow. You can pay with your own money or release money from super to cover it, and paying by the due date avoids interest. The ATO does not have discretion to disregard or reallocate contributions for this tax: excess contributions reallocated to another year still keep their concessional treatment and are added back into the calculation.",Division 293 Tax: {fact:au_div293_rate} Above {fact:au_div293_threshold},Division 293 tax is an extra {fact:au_div293_rate} on concessional super contributions when income and contributions pass {fact:au_div293_threshold}. See how it is worked out and paid.,,
