@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,tax,company-tax,company-tax-rate,Company Tax Rate,"The two company tax rates in Australia, the tests a company must meet to use the lower rate, and what counts as passive income.","## Companies pay {fact:au_co_rate_full} unless they qualify for the lower rate
+
+The same rates are used for corporate unit trusts and public trading trusts as for companies. Any company that does not qualify for the lower rate pays {fact:au_co_rate_full}. Qualifying means being a base rate entity, and a base rate entity pays {fact:au_co_rate_base}. Small business entity status no longer decides it: a company has to be a base rate entity to use the lower rate.
+
+## A company is a base rate entity if it meets two tests
+
+For a given income year, the company's aggregated turnover must be below {fact:au_co_turnover}, and {fact:au_co_passive_max} or less of its assessable income must be base rate entity passive income. Both tests are applied to that income year alone. Turnover from earlier years is irrelevant, and the Australian Taxation Office (the ATO) says the working out should use actual turnover, not previous or estimated turnover.
+
+A company that belongs to a multinational group adds the turnover of its affiliates and connected entities, including foreign resident ones, when it works out aggregated turnover.
+
+## Passive income can keep an active business on the full rate
+
+A company that runs a business can still fail the passive income test. Base rate entity passive income includes:
+
+- corporate distributions and the franking credits on them
+- royalties and rent
+- interest income, with some exceptions
+- gains on qualifying securities
+- a net capital gain
+- amounts from a partnership or trust that can be traced back to income of these kinds
+
+A net capital gain counts even when it comes from selling an asset the company used in its business.
+
+## Some types of company have their own rates
+
+The ATO's company tax rates page lists separate rates for some kinds of entity, including life insurance companies, credit unions, pooled development funds and retirement savings account providers. In-scope multinational groups can also face a top-up tax under the Global Minimum Tax, which applies where their effective tax rate in a jurisdiction falls below 15%.",Australian Company Tax Rate: {fact:au_co_rate_base} or {fact:au_co_rate_full},Companies pay {fact:au_co_rate_full} tax unless they are base rate entities paying {fact:au_co_rate_base}. See the turnover limit and passive income test that decide who gets the lower rate.,,
