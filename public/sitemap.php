@@ -58,6 +58,21 @@ foreach (getActiveCountries() as $liveCountry) {
     }
 }
 
+// Glossary (/uk/glossary/ and one page per term). The A-Z page is listed once the country has a published term; a
+// term's own page only if it meets the quality bar (glossaryTermHasPage), so thin pages never reach search engines.
+foreach (getActiveCountries() as $liveCountry) {
+    $glossaryTerms = getGlossaryTerms((int) $liveCountry['id']);
+    if (!$glossaryTerms) {
+        continue;
+    }
+    $touch(glossaryUrl($liveCountry['url_prefix']), date('Y-m-d', strtotime(max(array_column($glossaryTerms, 'updated_at')))));
+    foreach ($glossaryTerms as $glossaryTerm) {
+        if ($glossaryTerm['has_page']) {
+            $touch(glossaryTermUrl($liveCountry['url_prefix'], $glossaryTerm['slug']), date('Y-m-d', strtotime($glossaryTerm['updated_at'])));
+        }
+    }
+}
+
 // Site information pages, dated by when their file last changed.
 $infoPages = [
     '/about/'                    => 'about.php',

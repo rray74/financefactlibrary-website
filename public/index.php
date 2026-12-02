@@ -122,6 +122,14 @@ echo jsonLdTag([
             See recent changes to <?= e($countryAdjective) ?> figures<?= icon('arrow-right', 'size-4') ?>
         </a>
     </p>
+    <?php // Glossary: only once the country has published terms. ?>
+    <?php if (getGlossaryTerms((int) $country['id'])): ?>
+    <p>
+        <a href="<?= e(glossaryUrl($country['url_prefix'])) ?>" class="link inline-flex items-center gap-1 min-h-11 print:hidden">
+            Look up a <?= e($countryAdjective) ?> finance term<?= icon('arrow-right', 'size-4') ?>
+        </a>
+    </p>
+    <?php endif; ?>
 </section>
 
 <?php foreach ($categories as $category): ?>

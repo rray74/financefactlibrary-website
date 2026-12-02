@@ -71,6 +71,11 @@ ErrorDocument 404 /404.php
     RewriteRule ^search/?$ search.php [L,QSA]
     RewriteRule ^([a-z]{2})/search/?$ search.php?country=$1 [L,QSA]
 
+    # --- Glossary (per country): the A-Z page and one page per term. Before the generic country rules, which would
+    # read "glossary" as a category slug. ---
+    RewriteRule ^([a-z]{2})/glossary/?$ glossary.php?country=$1 [L,QSA]
+    RewriteRule ^([a-z]{2})/glossary/([^/]+)/?$ glossary-term.php?country=$1&term=$2 [L,QSA]
+
     # --- Country URLs ---
     RewriteRule ^([a-z]{2})/?$ index.php?country=$1 [L,QSA]
     RewriteRule ^([a-z]{2})/([^/]+)/?$ category.php?country=$1&slug=$2 [L,QSA]

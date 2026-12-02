@@ -75,7 +75,11 @@ $changes = getRecentChangesForSubject((int) $subject['id']);
 // The longer written explanation (migration 010), edited in the admin.
 // renderExplanation() escapes everything and returns '' when there's
 // none, in which case the section isn't shown.
+// The glossary auto-linker is switched on just for this call, so the first mention of each glossary term in the
+// explanation links to its entry (includes/glossary.php). It is off everywhere else.
+glossaryAutoLinkStart($country);
 $explanationHtml = renderExplanation($fill($subject['explanation'] ?? null));
+glossaryAutoLinkStop();
 
 // Structured data (see jsonLdTag() in includes/functions.php): the page as a WebPage with its dates, plus the
 // Category > Subcategory > Page trail, so search results can show the trail instead of a bare URL.

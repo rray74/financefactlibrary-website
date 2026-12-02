@@ -80,6 +80,8 @@ After approval: one commit per page, push, wait for the deploy, then `import-ref
 
 **The API route is still there** as a fallback: in the editor click **Draft and polish in the background**, then run `php scripts/run-polish-jobs.php` (or wait for cron) and click **Use draft** on all four fields. Nightly auto-drafting (`draft-pages.php`) stays **paused** (`DRAFTS_PAUSED`): review time is the bottleneck and drafts that wait go stale.
 
+**Glossary terms (added 2 Dec 2026).** While drafting, note any official term or acronym a reader would not know. After the page is approved, add the ones missing from the country's glossary (`docs/house-style/glossary.md`; CSV, `scripts/import-glossary.php`, dry run and MAMP first). The glossary is kept up to date as content is made, and is not part of the drip. Auto-linking on the page then needs no text change.
+
 ### Step 5: Free triage first
 Before paying for any AI check:
 

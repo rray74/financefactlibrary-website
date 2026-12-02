@@ -330,6 +330,24 @@ job and AI flows are unchanged: classes and markup only.
   - Explanation text: `renderExplanation()` adds the same `external-link` mark (and `sr-only` words) to links that leave the site.
   - Small inline icons beside text use `size-3.5 inline ml-1 align-[-0.1em]` so they sit on the text baseline. Admin follows in Step 3.
 
+### Glossary
+*Added 2 Dec 2026.* Public pages `public/glossary.php` (A-Z page) and `public/glossary-term.php` (one term); helpers in
+`includes/glossary.php`. Both follow the long-text page patterns: `header.mb-10` with a `font-display text-4xl` h1 and a
+`text-lg opacity-80 max-w-xl` lead.
+- **A-Z page:** a jump bar (`nav` with `flex flex-wrap gap-1`; each letter a `btn btn-ghost btn-square font-mono`), then a
+  `section` per letter (`scroll-mt-6`, `font-display text-2xl` h2 with `border-b border-base-300`). Terms are a `dl max-w-2xl
+  space-y-5`: `dt font-semibold` (a `link` when the term has its own page), optional `dd text-sm opacity-70` aliases, and the
+  short definition in a `dd`. Each term's wrapper has `id=<slug>` so text can link to `/uk/glossary/#slug`.
+- **Term page:** daisyUI `breadcrumbs` (as subject pages), h1, aliases line, lead definition, the body in the same
+  `max-w-2xl leading-relaxed` section as a page explanation, then "Where X is used" (`divide-y` list of links with the
+  Category › Subcategory trail in `text-xs opacity-70`), "Related terms", and a `text-sm` source line with the external-link
+  icon and `sr-only` "(opens in a new tab)".
+- **Glossary links inside page text** (`glossaryLinkText()`): `link decoration-dotted underline-offset-4`, with the short
+  definition as a `title` (a hover extra only: touch readers just tap through). First mention per page only; never in
+  headings, cards or meta text.
+- **Entry points:** a "Look up a <country> finance term" link on the country home (after Recent changes) and a "Glossary"
+  footer column on every page of a country that has published terms. Not in the header (it is full at 320px).
+
 ### Flags
 *Added 2 Dec 2026.* Round country flags from [circle-flags](https://github.com/HatScripts/circle-flags) (MIT; credited in
 `public/assets/fonts/LICENSES.txt`), one SVG per lowercase ISO code in `public/assets/img/flags/` (gb, au, ca, nz, us), drawn by

@@ -1,0 +1,57 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+GB,Personal Allowance,,Personal Allowances,"The amount of income you can receive in a tax year before any Income Tax is due on it. It shrinks, and can fall to nothing, when your adjusted net income is high.","Your Personal Allowance is the part of your income that is tax-free. Income Tax is worked out on the income above it, so it sets the point where tax starts to apply.
+
+For most people the allowance is the same standard amount each tax year. The exact figure is on the Income Tax Personal Allowance page, which is kept up to date.
+
+## When it is reduced
+
+The allowance goes down once your adjusted net income passes a set level. It falls by half of each pound above that level, until it reaches nothing. It is your adjusted net income that counts here, not your salary alone, so some tax reliefs can bring it back within the limit.
+
+## Ways it can change
+
+The standard allowance is not the only tax-free amount. Some people can earn more before paying Income Tax, for example through Blind Person's Allowance.",https://www.gov.uk/income-tax-rates,GOV.UK,auto,published,/uk/tax/income-tax/income-tax-personal-allowance/|/uk/tax/income-tax/income-tax-rates-and-bands/|/uk/tax/income-tax/marriage-allowance/,adjusted-net-income
+GB,Adjusted net income,,,"Your total taxable income before any Personal Allowance, less certain reliefs such as Gift Aid donations and pension contributions paid before tax relief. It decides whether some allowances and charges apply to you.","Adjusted net income is the measure HMRC uses to decide whether some allowances are cut back and whether some charges apply. It is not the same as your salary or your total income.
+
+## How it is built up
+
+You start with your total taxable income, before any Personal Allowance. You then take off certain tax reliefs, such as trading losses and pension payments made without tax relief. That gives your net income.
+
+Your net income is then adjusted. You take off Gift Aid donations and pension contributions where your provider has already added basic rate tax relief. In both cases the amount you take off is the grossed-up amount: what you paid plus the basic rate tax.
+
+## Where it matters
+
+Your adjusted net income affects your tax if you are liable to the income-related reduction to your Personal Allowance, or to the High Income Child Benefit Charge. HMRC's guidance gives worked examples of both.",https://www.gov.uk/guidance/adjusted-net-income,HM Revenue & Customs,auto,published,/uk/tax/income-tax/income-tax-personal-allowance/|/uk/work-benefits/family/child-benefit/,personal-allowance
+GB,National Insurance,,National Insurance contributions,"Contributions paid by employees, the self-employed and employers that count towards certain benefits and the State Pension. Each person has a National Insurance number so their record is kept under their own name.","National Insurance contributions are paid to qualify for certain benefits and the State Pension. Your National Insurance number makes sure your contributions and your tax are recorded against your name only.
+
+## Who pays
+
+Employees pay once their earnings from a job pass a set weekly level. Self-employed people pay once their profits for the year pass a set level. If you fall below the level, your contributions can still be treated as paid, to protect your record, and you may be able to pay voluntary contributions to avoid gaps.
+
+## Classes
+
+There are different types of National Insurance, known as classes. The class you pay depends on your employment status and how much you earn. Employees stop paying Class 1 when they reach State Pension age, and the self-employed stop paying Class 4 from the following 6 April.",https://www.gov.uk/national-insurance,GOV.UK,auto,published,/uk/tax/national-insurance/employee-national-insurance/|/uk/tax/national-insurance/self-employed-national-insurance/|/uk/pensions/state-pension/state-pension-amount/,paye
+GB,PAYE,,Pay As You Earn,Pay As You Earn: the HMRC system for collecting Income Tax and National Insurance from employment. Employers operate it as part of their payroll.,"PAYE is HMRC's system for collecting Income Tax and National Insurance from employment. An employer normally has to operate it as part of their payroll.
+
+## Who has to register
+
+An employer has to register for PAYE when an employee meets one of several conditions. They include being paid above a set weekly amount, getting expenses and company benefits, getting a pension, having had another job, or having received certain benefits.
+
+For what PAYE adds to an employer's costs, see the Employer Payroll Costs page.",https://www.gov.uk/paye-for-employers,GOV.UK,exact,published,/uk/work-benefits/employer-costs/employer-payroll-costs/|/uk/tax/national-insurance/employee-national-insurance/|/uk/tax/income-tax/income-tax-rates-and-bands/,national-insurance
+GB,ISA,,ISAs|Individual Savings Account|Individual Savings Accounts,"An Individual Savings Account: a way to save tax-free, up to a yearly limit. The types are cash ISAs, stocks and shares ISAs, innovative finance ISAs and Lifetime ISAs.","An ISA, or Individual Savings Account, lets you save tax-free. There is a yearly limit on how much you can save across your ISAs, and it is on the ISA allowance pages.
+
+## Types
+
+There are four types: a cash ISA, a stocks and shares ISA, an innovative finance ISA and a Lifetime ISA. Children can have a Junior ISA instead.
+
+## Who can open one
+
+You must be an adult to open an ISA, and you must be resident in the UK, or be a member of the armed forces or a Crown servant, or their spouse or civil partner. An ISA cannot be held jointly with someone else.",https://www.gov.uk/individual-savings-accounts,GOV.UK,auto,published,/uk/savings/isas/cash-isa-allowance/|/uk/savings/isas/junior-isa-allowance/|/uk/savings/isas/lifetime-isa/,
+GB,Stamp Duty Land Tax,,SDLT,A tax paid when you buy a property or land over a set price in England and Northern Ireland. Scotland and Wales have their own property taxes.,"Stamp Duty Land Tax, often shortened to SDLT, is paid on buying property or land over a certain price in England and Northern Ireland.
+
+## When it applies
+
+You pay it when you buy a freehold property, buy a new or existing leasehold, buy through a shared ownership scheme, or are transferred land.
+
+## Scotland and Wales
+
+The tax is different where the property or land is in Scotland, where Land and Buildings Transaction Tax is paid, or in Wales, where Land Transaction Tax is paid. This site has a page on each.",https://www.gov.uk/stamp-duty-land-tax,GOV.UK,auto,published,/uk/tax/stamp-duty/stamp-duty-land-tax-rates/|/uk/mortgages/buying-a-home/buying-your-first-home/|/uk/tax/stamp-duty/scottish-stamp-duty-lbtt/,

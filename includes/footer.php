@@ -13,6 +13,16 @@
                 <a href="/disclaimer/" class="link link-hover py-3">Disclaimer</a>
                 <a href="/privacy/" class="link link-hover py-3">Privacy</a>
             </nav>
+            <?php
+            // The country's glossary, linked from every page of that country once it has published terms. $country is the
+            // page's own country (set by the page before header.php); pages with no country show no glossary link.
+            if (!empty($country['url_prefix']) && getGlossaryTerms((int) $country['id'])):
+            ?>
+            <nav aria-label="Glossary" class="print:hidden">
+                <h2 class="footer-title">Glossary</h2>
+                <a href="<?= e(glossaryUrl($country['url_prefix'])) ?>" class="link link-hover py-3"><?= e(countryAdjective($country)) ?> finance glossary</a>
+            </nav>
+            <?php endif; ?>
             <?php // A <div>, not an <aside>: the copyright and disclaimer note is core footer content, not tangential. ?>
             <div class="max-w-md">
                 <?php // SITE_NAME comes from includes/site-info.php, loaded by header.php, so the name is set in one place. ?>

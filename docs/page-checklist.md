@@ -91,6 +91,11 @@ needed for.
     structured data, a duplicate or over-long title or description, a missing skip link or "Last updated" line, an
     empty page that is not marked noindex, or an unbranded 404. No AI cost, about 3 seconds locally.
 
+11. **Glossary check** (added 2 Dec 2026): read the page's text for a term a reader would not know (an official name
+    or an acronym). If it is not in the country's glossary, add it to the glossary CSV (`docs/house-style/glossary.md`,
+    `scripts/import-glossary.php`) and link its related pages. `php scripts/glossary-candidates.php --country=XX` lists
+    possible terms. The first mention on the page then links to the term by itself.
+
 ## When to stop
 
 If you have run Check with AI more than twice, stop. The checker raises a

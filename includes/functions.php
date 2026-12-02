@@ -5,6 +5,8 @@ require_once __DIR__ . '/placeholders.php';
 require_once __DIR__ . '/icons-helper.php';
 // The header's country switcher (uses flag() and icon()).
 require_once __DIR__ . '/country-switcher.php';
+// The glossary: term lookups and the auto-linker that renderExplanation() calls (migration 044).
+require_once __DIR__ . '/glossary.php';
 
 /*
  * Read-side functions for the public site and admin pages.
@@ -835,9 +837,10 @@ function renderExplanation(?string $text): string
             $flushParagraph();
             $flushList();
             if (strlen($m[1]) === 3) {
-                $html[] = '<h3 class="font-display text-xl font-semibold mt-6 mb-2">' . renderExplanationInline($m[2]) . '</h3>';
+                // Headings are never given glossary links ($linkTerms false): a link in a heading reads as noise.
+                $html[] = '<h3 class="font-display text-xl font-semibold mt-6 mb-2">' . renderExplanationInline($m[2], false) . '</h3>';
             } else {
-                $html[] = '<h2 class="font-display text-2xl font-semibold mt-8 mb-3">' . renderExplanationInline($m[2]) . '</h2>';
+                $html[] = '<h2 class="font-display text-2xl font-semibold mt-8 mb-3">' . renderExplanationInline($m[2], false) . '</h2>';
             }
             continue;
         }
@@ -879,8 +882,11 @@ function renderExplanation(?string $text): string
  * escaped. Links are only made for addresses on this site (/uk/...) or
  * http(s) addresses, so nothing like javascript: can get through. Any
  * other [text](...) is shown as typed.
+ *
+ * $linkTerms: when the page has switched the glossary auto-linker on (glossaryAutoLinkStart() in includes/glossary.php),
+ * the plain text between links gets a link on the first mention of each glossary term. Headings pass false.
  */
-function renderExplanationInline(string $text): string
+function renderExplanationInline(string $text, bool $linkTerms = true): string
 {
     // Split out [text](url) pieces. With a capture group, the links land at
     // the odd positions of $parts and the plain text in between at the even.
@@ -904,7 +910,9 @@ function renderExplanationInline(string $text): string
                 continue;
             }
         }
-        $out .= renderExplanationBold(e($part));
+        $plain = renderExplanationBold(e($part));
+        // Only plain text is linked, never the text of a link above, so a link never sits inside a link.
+        $out .= $linkTerms ? glossaryLinkText($plain) : $plain;
     }
 
     return $out;
