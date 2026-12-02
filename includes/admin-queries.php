@@ -443,3 +443,28 @@ function getSubjectTextCheck(int $subjectId): ?array
     $row['sources'] = json_decode((string) $row['sources'], true) ?: [];
     return $row;
 }
+
+/**
+ * Each subject's country code (GB, AU...) by subject id, for showing a flag beside a page in admin lists that only
+ * hold the subject's id (the Review page's fact and overlap rows). One small query, cached for the request.
+ *
+ * @return array<int,string> subject id => jurisdictions.code
+ */
+function getCountryCodesBySubjectId(): array
+{
+    static $codes = null;
+    if ($codes === null) {
+        $codes = [];
+        $rows = getDbConnection()->query(
+            'SELECT s.id, j.code
+             FROM subjects s
+             JOIN subcategories sc ON sc.id = s.subcategory_id
+             JOIN categories c ON c.id = sc.category_id
+             JOIN jurisdictions j ON j.id = c.jurisdiction_id'
+        )->fetchAll();
+        foreach ($rows as $row) {
+            $codes[(int) $row['id']] = (string) $row['code'];
+        }
+    }
+    return $codes;
+}

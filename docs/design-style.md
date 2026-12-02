@@ -344,7 +344,7 @@ with Tailwind (`size-4` in small print, `size-5` beside text, `size-6` in the sw
   each all-country search result, and the "Browse by country" buttons on search. Not on the changes feed or subject pages
   (the URL and breadcrumbs already say the country). In admin (2 Dec 2026): the country tag beside page names on the dashboard (`printCountryBadge()`, a `badge badge-outline badge-sm`
   with flag and code), the Drip page's country tags and "By country" list, the Checks page's `flag, code, slug` line under each page name
-  (`flex items-center gap-1`), the country in the page editor's breadcrumb, and the scope label on each Lessons entry (flag inline,
+  (`flex items-center gap-1`), the country in the page editor's breadcrumb, the Subjects list (a flag before each page name, because a group mixes countries) and every page or fact name on the Review page (held changes, needs a look, due, overlaps; `size-4 inline-block align-[-0.2em] mr-1.5`), and the scope label on each Lessons entry (flag inline,
   `size-3.5 inline-block align-[-0.15em] mr-1`). A `<select>` cannot hold an image, so the Lessons scope dropdown and the Subjects
   picker stay text only.
 

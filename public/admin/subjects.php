@@ -185,7 +185,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <?php $introLength = textLength($subject['intro']); ?>
                 <tr class="align-top">
                     <td>
-                        <a href="/admin/subject.php?id=<?= (int) $subject['id'] ?>" class="font-semibold link link-hover">
+                        <?php // The groups mix countries (UK and Canada Buying a Home sit together), so each page shows its own flag. ?>
+                        <?= flag((string) $subject['country_code'], 'size-4 inline-block align-[-0.2em] mr-1.5') ?><a href="/admin/subject.php?id=<?= (int) $subject['id'] ?>" class="font-semibold link link-hover">
                             <?= e($subject['name']) ?>
                         </a>
                         <span class="block font-mono text-xs opacity-70"><?= e($subject['slug']) ?></span>

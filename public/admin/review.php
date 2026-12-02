@@ -130,6 +130,11 @@ $heldChanges = getHeldChanges();
 $needsAttention = getFactsNeedingAttention();
 $overlaps = getOverlappingSubjects(0.5);
 
+// A small flag before a page or fact name, found from the subject id (the lists here carry the id, not the country).
+// Decorative: the page's name is beside it. Shows nothing for an unknown subject.
+$countryCodeBySubject = getCountryCodesBySubjectId();
+$subjectFlag = fn($subjectId): string => flag($countryCodeBySubject[(int) $subjectId] ?? '', 'size-4 inline-block align-[-0.2em] mr-1.5');
+
 include __DIR__ . '/../../includes/header.php';
 include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log out and messages
 ?>
@@ -166,7 +171,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                 <?php foreach ($heldChanges as $change): ?>
                 <tr class="align-top">
                     <td>
-                        <a href="<?= e(subjectUrlById((int) $change['primary_subject_id'])) ?>" target="_blank" class="link link-hover">
+                        <?= $subjectFlag($change['primary_subject_id']) ?><a href="<?= e(subjectUrlById((int) $change['primary_subject_id'])) ?>" target="_blank" class="link link-hover">
                             <?= e($change['label']) ?>
                         </a>
                         <?php if ($change['source_url']): ?>
@@ -221,7 +226,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                 <?php foreach ($needsAttention as $fact): ?>
                 <tr class="align-top">
                     <td>
-                        <a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" target="_blank" class="link link-hover">
+                        <?= $subjectFlag($fact['primary_subject_id']) ?><a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" target="_blank" class="link link-hover">
                             <?= e($fact['label']) ?>
                         </a>
                         <span class="block font-mono text-xs opacity-70"><?= e($fact['fact_key']) ?></span>
@@ -290,7 +295,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
             <?php foreach ($dueFacts as $fact): ?>
             <tr class="align-top">
                 <td>
-                    <a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link link-hover" target="_blank">
+                    <?= $subjectFlag($fact['primary_subject_id']) ?><a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link link-hover" target="_blank">
                         <?= e($fact['subject_name']) ?>
                     </a>
                 </td>
@@ -379,12 +384,12 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                 <?php foreach ($overlaps as $pair): ?>
                 <tr class="border-b border-base-300">
                     <td>
-                        <a href="<?= e(subjectUrlById((int) $pair['subject_a_id'])) ?>" target="_blank" class="link link-hover">
+                        <?= $subjectFlag($pair['subject_a_id']) ?><a href="<?= e(subjectUrlById((int) $pair['subject_a_id'])) ?>" target="_blank" class="link link-hover">
                             <?= e($pair['subject_a_name']) ?>
                         </a>
                     </td>
                     <td>
-                        <a href="<?= e(subjectUrlById((int) $pair['subject_b_id'])) ?>" target="_blank" class="link link-hover">
+                        <?= $subjectFlag($pair['subject_b_id']) ?><a href="<?= e(subjectUrlById((int) $pair['subject_b_id'])) ?>" target="_blank" class="link link-hover">
                             <?= e($pair['subject_b_name']) ?>
                         </a>
                     </td>
