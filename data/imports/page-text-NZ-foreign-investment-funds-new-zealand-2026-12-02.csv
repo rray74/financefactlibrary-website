@@ -1,0 +1,30 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,overseas-tax,foreign-investment-funds-new-zealand,Foreign investment funds,"What a foreign investment fund is in New Zealand tax terms, the common exemptions, the methods for working out FIF income and what you may need to disclose.","## A FIF is an offshore investment with its own tax rules
+
+A foreign investment fund (FIF) is an overseas holding that falls into one of four groups: foreign companies, foreign unit trusts, foreign superannuation schemes, and insurers under foreign life insurance policies. FIF income is attributed to the investor, which means you can have FIF income before you have received any money from the investment.
+
+## Three common exemptions
+
+Where an individual's attributing interests in FIFs cost under {fact:nz_fif_demin} in total, the FIF income calculation is not needed. A second exemption covers shares in an Australian company on the official ASX list. It must be Australian resident and not resident elsewhere under a treaty between the two countries, hold a franking account and issue stock that is not stapled. Franking credits attached to an Australian dividend have no use as New Zealand tax credits.
+
+The third covers foreign superannuation schemes. From 1 April 2014, the FIF rules reach a foreign superannuation interest only when it is a 'FIF superannuation interest'. Other interests are taxed later, on receipt of a lump sum or pension or on a move into a New Zealand or Australian scheme.
+
+Even where an exemption applies, you still return the dividend income from the investment. If the shares are held on revenue account, the proceeds of selling them may also have to be returned.
+
+## Several methods work out the income
+
+Without an exemption, income comes from one of these methods:
+
+- fair dividend rate
+- comparative value
+- cost
+- deemed rate of return
+- revenue account method
+- attributable FIF income method.
+
+Inland Revenue (IRD) fixes the deemed rate of return annually. It is the average of the 5-year Government stock rate at the end of each quarter, plus a margin of {fact:nz_fif_margin}, and the card on this page shows the rate for the last published income year and the year before. IRD publishes a guide to the methods (IR461), and an online calculator covers the fair dividend rate, comparative value and cost methods for New Zealand tax residents whose foreign investments cost more than the exemption amount.
+
+## Disclosure is needed in many situations
+
+Many FIF interests have to be disclosed, and your tax return is where that is done. To disclose, you give the investment's name, the country where it is incorporated or tax resident, and its New Zealand dollar market value at the start or end of your income year. If an exemption applies, you may not need to disclose.
+",NZ Foreign Investment Fund (FIF) Rules,"How the foreign investment fund rules work in New Zealand: what counts as a FIF, the {fact:nz_fif_demin} exemption, the calculation methods and disclosure.",,
