@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,carer-payment,Carer Payment,"Who can get Carer Payment, what counts as constant care, how paid work affects it, and how the rate differs for single and partnered carers.","## Carer Payment is for people who give constant care
+
+Constant care of someone with a disability, a medical condition or age-related frailty is what Carer Payment is for. Care must be needed for {fact:au_cp_care_months} or more, or the person cared for must be near the end of life. How much you get varies with your circumstances, and income that you or your partner earn from work is part of that.
+
+Constant care means looking after someone for much of each day, about as long as a normal working day, so that you cannot work full time. That might mean physically lifting or dressing the person, guiding them with tasks like shopping or taking the right medication, or supervising them to keep them safe and independent. The care can be for more than one person, and it takes place in their home.
+
+## Some paid work is allowed
+
+Up to {fact:au_cp_work_hours} of paid or self-employed work in a 4 week period is compatible with receiving the payment. Taking time away from caring does not necessarily end it either.
+
+## Both you and the person you care for must qualify
+
+Both of you must be Australian residents and pass an income and assets test, and the person you care for must also meet rules of their own. Payments from the Department of Veterans' Affairs can affect eligibility.
+
+Single carers and partnered carers are paid different rates, set at a maximum of {fact:au_cp_single} a fortnight for a single person and {fact:au_cp_couple_each} for each person in a couple. Rates are adjusted on 20 March and 20 September. The payment is taxable when you or the person you care for are at Age Pension age or above, but Services Australia does not take tax out unless you ask. Carer Supplement is paid automatically each year to people who receive the payment over 1 July.
+
+You can claim at any time, and payment normally starts from the day the claim is lodged. A combined claim covers Carer Payment and Carer Allowance.",Carer Payment: {fact:au_cp_single} a Fortnight,Carer Payment pays a single carer up to {fact:au_cp_single} a fortnight for constant care of someone with disability or frailty. See the work and eligibility rules.,,
