@@ -1,0 +1,16 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,superannuation,tax-on-super-lump-sums,Tax on Super Lump Sums,"How super lump sums are taxed by age, the tax-free and taxable components, the taxed and untaxed elements, and the low rate cap and untaxed plan cap.","## The tax depends on your age, the type of money and the fund's tax
+
+A super lump sum has two kinds of component. The tax-free component, which generally comes from after-tax contributions, is not taxed when taken as a lump sum. The taxable component generally comes from before-tax contributions and earnings, and is split into a taxed element, on which the fund has already paid tax, and an untaxed element, which is most common in public sector funds. Your fund works out the split from the proportions in your account at the time of each payment, and you cannot choose to take only the tax-free part unless the whole account is tax-free. Money taken before a condition of release has been met is taxed in full.
+
+## Under preservation age, the taxed element is taxed at up to {fact:au_lump_under_taxed}
+
+For someone under their preservation age, the taxed element of a lump sum is taxed at their marginal rate or {fact:au_lump_under_taxed}, whichever is lower, and the untaxed element at their marginal rate or {fact:au_lump_under_untaxed}, whichever is lower. These effective rates include the Medicare levy. Any untaxed element beyond the untaxed plan cap of {fact:au_lump_untaxed_cap}, which is applied plan by plan, is taxed at the top marginal rate.
+
+## Between preservation age and 60, the low rate cap applies
+
+From preservation age until 60, the taxed element of a lump sum is not taxed up to the low rate cap of {fact:au_lump_low_cap}. Above it, the rate is the marginal rate or {fact:au_lump_cap_taxed}, whichever is lower. The untaxed element is taxed at the marginal rate or {fact:au_lump_cap_taxed} up to the cap, and at the marginal rate or {fact:au_lump_cap_untaxed_above} above it. The cap is a lifetime limit and falls with every taxable component received after reaching preservation age, but it cannot go below zero. A lump sum with a taxable component has to go in the tax return even where it falls under the cap and no tax was withheld.
+
+## From 60, the taxed element is not taxed
+
+At 60 and over, lump sums from the taxed element are not taxed, and neither is the tax-free component. An untaxed element is taxed at the marginal rate or {fact:au_lump_60_untaxed}, whichever is lower, unless the untaxed elements received from one plan exceed the untaxed plan cap, in which case the excess is taxed at the top marginal rate. Account-based pensions are tax-free from 60 for the taxed element and the tax-free component.",Tax on Super Lump Sums by Age,"Super lump sums are tax-free from age 60 for the taxed element. Before that, rates run from {fact:au_lump_cap_taxed} to {fact:au_lump_under_untaxed}. See the low rate cap and tax components.",,
