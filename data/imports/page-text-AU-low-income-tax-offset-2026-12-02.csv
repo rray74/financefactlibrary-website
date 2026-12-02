@@ -1,0 +1,12 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,tax,income-tax,low-income-tax-offset,Low Income Tax Offset,"Who can get the low income tax offset, how the offset reduces as taxable income rises, and how it is applied when the tax return is processed.","## The offset is for residents on lower taxable incomes
+
+The low income tax offset (LITO) is for Australian residents for tax purposes who pay tax on their taxable income and whose taxable income is below certain thresholds. Taxable income up to {fact:au_lito_full_to} gets the maximum offset of {fact:au_lito_max}. Above that, the offset reduces in two steps, first faster and then more slowly, and it ends at {fact:au_lito_ceiling}.
+
+## You do not claim it separately
+
+Lodging your tax return is all it takes. You will find the amount on your notice of assessment, under 'Less non-refundable tax offsets', once the Australian Taxation Office (the ATO) has processed your return and calculated it.
+
+## It only reduces the tax you owe
+
+LITO is a non-refundable offset. It lowers the tax you have to pay, but it cannot take your tax bill below zero. It is not a payment in its own right, so any part you cannot use is not refunded.",Low Income Tax Offset (LITO),"The low income tax offset is worth up to {fact:au_lito_max} off the tax you owe, for taxable income up to {fact:au_lito_ceiling}. See how it reduces and when it applies.",,
