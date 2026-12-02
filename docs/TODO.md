@@ -229,6 +229,7 @@ The routine is in `docs/page-checklist.md`: free triage, then read the sources, 
 | Date | What |
 |---|---|
 | **25 Nov to about 1 Dec 2026** | The nightly AI check works through the fixed 30-page sample, 5 a night from 05:30 (cron changed 24 Nov); then it does nothing. Record results in `docs/claude-code-drafting-test.md` and `docs/reference-sources-evaluation.md` |
+| **About 10 Dec 2026** | HSTS went live with a one-week `max-age` (`public/.htaccess`). After a clean week (`check-site.php --base=https://financefactlibrary.com` shows no warnings, no browser complaints) raise it to `max-age=15552000` (6 months). No `includeSubDomains` or `preload` unless asked |
 | **8 Dec 2026** | RBA cash rate decision (2.30 pm Sydney time): the Australian cash rate card is source-checked daily, so check it updates |
 | **17 Dec 2026** | MPC decision: the Bank Rate watch should email you; update Bank Rate |
 | **6 Apr 2027** | ISA reform rules come into force: update the ISA page wording. Also: Making Tax Digital threshold drops to £30,000, cash ISA limit for under-65s becomes £12,000, new savings tax rates apply. |

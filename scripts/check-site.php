@@ -23,7 +23,8 @@
  *                   no skip link or no <main id="main">, a subject page without its "Last updated" line, an unknown
  *                   address that does not show the branded 404 page, and a page linked from a country home that is
  *                   not in the sitemap but is not marked noindex (an empty category in a country mid-drip).
- * WARN (worth a look): a title over 60 or a description under 70 characters.
+ * WARN (worth a look): a title over 60 or a description under 70 characters, or a missing security header
+ *                   (nosniff, Referrer-Policy, Permissions-Policy, HSTS; live https runs only).
  */
 
 // Not an AI script and it loads none of the site's code, so there is no AI key to choose.
@@ -285,6 +286,25 @@ $probe = '/check-site-' . bin2hex(random_bytes(4));
 [$status, $html] = fetchPage($base . $probe);
 if ($status !== 404 || strpos($html, 'Finance Fact Library') === false || stripos($html, 'Not found') === false) {
     $fail($probe, "an unknown address should show the site's own 404 page (got HTTP $status)");
+}
+
+// ---------------------------------------------------------------- security headers
+// Set in public/.htaccess. Checked on the home page, a real page and the 404 (the 404 is served by PHP, so this proves
+// the headers reach error pages too). Only run against https addresses (the live site): MAMP's FastCGI drops these
+// headers on PHP pages (even the long-standing ones), so a local run would only produce false warnings.
+// A missing header is a warning (the site still works), not a failure.
+$headerProbes = strpos($base, 'https://') === 0 ? ['/', $paths[1] ?? '/', $probe] : [];
+foreach (array_unique($headerProbes) as $headerPath) {
+    $ch = curl_init($base . $headerPath);
+    curl_setopt_array($ch, [CURLOPT_NOBODY => true, CURLOPT_HEADER => true, CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT => 30, CURLOPT_USERAGENT => 'FFL-site-check']);
+    $rawHeaders = strtolower((string) curl_exec($ch));
+    curl_close($ch);
+    foreach (['x-content-type-options', 'referrer-policy', 'permissions-policy', 'strict-transport-security'] as $headerName) {
+        if (strpos($rawHeaders, "\n$headerName:") === false) {
+            $warn($headerPath, "missing the $headerName response header");
+        }
+    }
 }
 
 // ---------------------------------------------------------------- report

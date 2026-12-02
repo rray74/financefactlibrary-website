@@ -3,6 +3,12 @@
     Header set X-Content-Type-Options "nosniff"
     Header set X-Frame-Options "SAMEORIGIN"
     Header set Referrer-Policy "strict-origin-when-cross-origin"
+    # HSTS: after one visit, browsers use HTTPS only for this long (seconds). Deliberately short (one week) while it is
+    # new, because a browser can't be told to forget it. Raise to 15552000 (6 months) after a clean week; see docs/TODO.md.
+    # No includeSubDomains and no preload on purpose. Browsers ignore the header over plain HTTP (local MAMP).
+    Header set Strict-Transport-Security "max-age=604800"
+    # The site uses none of these browser features, so switch them off.
+    Header set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
 </IfModule>
 
 # Any address nothing else answers (for example /xyz or /old-page.php) shows the site's own 404 page, with the normal
