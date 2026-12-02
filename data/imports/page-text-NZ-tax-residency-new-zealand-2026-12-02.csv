@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,overseas-tax,tax-residency-new-zealand,Tax residency,"How you become, and stop being, a New Zealand tax resident, how the visitor rules work, and what residency means for tax on income from overseas.","## Tax residency is not the same as immigration status
+
+Immigration status is about staying and working in New Zealand. Tax residency status is about which New Zealand taxes apply to you. Tax law puts you in one of two groups: New Zealand tax resident or non-resident taxpayer.
+
+## Two tests make you a resident
+
+You count as resident from the earlier of two events: passing {fact:nz_res_183} here within a 12-month window, or having a permanent place of abode in New Zealand. Visitors who count as non-resident visitors are an exception to the days test. Days can be spread out, and part-days at arrival and departure are counted in full. If the days test is what applies, residency reaches back to the first day counted.
+
+Having a permanent place of abode means there is somewhere in New Zealand you normally call home, even when you are often elsewhere. You need not own it, and it can be rented out while you are away. Ties such as how often you come back, your family, your investments or superannuation here, your work and whether you intend to return all bear on the question.
+
+Seasonal workers on a Recognised Seasonal Employer Limited Visa and overseas fishing crew on a Fishing Crew Work Visa are treated differently. Their days in New Zealand do not make them tax residents at the same threshold. They are taxed as non-residents unless they set up a permanent place of abode.
+
+## Visitors can stay without becoming residents
+
+Visitors who spend up to {fact:nz_res_275} in total in any 18-month period, and meet some further conditions, count as non-resident visitors. The conditions include that you are not working for, or paid by, a New Zealand resident, you are not selling goods or services to people or businesses here, and neither you nor your partner gets Working for Families, including Best Start. Other conditions cover lawful presence in New Zealand and a liability to tax as a resident of another country.
+
+## Leaving takes two things
+
+Two conditions must both be met before a resident becomes a non-resident taxpayer: nowhere here counts as a permanent place of abode, and the days away exceed {fact:nz_res_325} within any 12-month period. Absences can be spread across the 12 months. The day you leave does not count as a whole day away, and your non-resident status is backdated to the first of the days.
+
+People posted abroad to work for the New Zealand government are the exception. They stay tax residents however long they are away and whether or not they keep a permanent place of abode here. That does not extend to a spouse, partner or children, who work out their own status.
+
+## What residency means for tax on income
+
+A New Zealand tax resident generally pays tax on income from anywhere in the world, even if the money stays overseas or the other country has already deducted tax. Income from New Zealand sources is generally what a non-resident taxpayer pays tax on. Where 2 countries tax the same income, a foreign tax credit is usually available. A double tax agreement between New Zealand and the other country can change how some income is taxed.
+
+New migrants, and New Zealanders returning after 10 years, are transitional residents. For about {fact:nz_res_trans} they can be exempt from tax on most types of overseas income, such as interest, dividends and rent, though not income from overseas employment or personal services.
+",NZ Tax Residency Rules for Individuals,"When you become or stop being a New Zealand tax resident: the {fact:nz_res_183} test, a permanent place of abode, the {fact:nz_res_325} rule and visitor rules.",,
