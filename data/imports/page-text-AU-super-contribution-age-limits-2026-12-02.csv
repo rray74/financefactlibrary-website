@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,superannuation,super-contribution-age-limits,Super Contribution Age Limits,"Which contributions a super fund can accept at different ages, how the work test applies to deductions for personal contributions, and when contributions stop being accepted.","## Under {fact:au_agelim_all}, a fund can accept every type of contribution
+
+Since 1 July 2022, a super fund can accept every type of contribution from members under {fact:au_agelim_all}. What a fund takes in practice still depends on your age, whether it holds your tax file number, whether the work test has to be met, its own rules and, for non-concessional contributions, your total super balance. A fund that cannot accept a contribution because of a restriction must send it back to you or to whoever paid it. Compulsory employer contributions, such as super guarantee, are accepted at any time, whatever the member's age or hours worked.
+
+## From {fact:au_agelim_wt_age}, a deduction for personal contributions needs the work test
+
+Between {fact:au_agelim_wt_age} and 74, personal after-tax contributions and salary sacrifice can be made without the work test. A tax deduction for personal contributions, which is what makes them concessional, still needs the work test or its exemption.
+
+The work test is {fact:au_wt_hours} of work within {fact:au_wt_days} consecutive days in the income year. The exemption is a one-off: it is open to someone who met the work test in the previous income year, had a total super balance under {fact:au_wt_exempt_balance} at the end of that year, and has not used the exemption before.
+
+## At 75, only some contributions are accepted
+
+Compulsory employer contributions and downsizer contributions are accepted by a fund whatever your age, including 75 or over. Voluntary employer contributions, other employer payments such as fees and insurance premiums, and personal and spouse contributions are accepted only in a short window: the {fact:au_agelim_window} following the end of the month you turn 75.
+
+## Downsizer contributions have their own age
+
+Downsizer contributions have their own minimum age of {fact:au_downsizer_age}, and no upper age limit applies.",Super Contribution Age Limits,Super funds can accept every type of contribution under {fact:au_agelim_all}. See when the work test applies from {fact:au_agelim_wt_age} and what funds can accept after 75.,,
