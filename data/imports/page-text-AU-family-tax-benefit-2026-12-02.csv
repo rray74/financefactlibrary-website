@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,family-tax-benefit,Family Tax Benefit,"How Family Tax Benefit Parts A and B work, who can get them, how the income tests reduce them and what the yearly supplements are.","## Family Tax Benefit has two parts for families raising children
+
+A family with a dependent child up to 15 years old, or a full-time secondary student aged 16 to 19 who is not on a payment like Youth Allowance, can qualify for Family Tax Benefit (FTB). Two conditions apply to every claim: you provide at least {fact:au_ftb_care} of the child's care, and your income falls within the income test. Carers who are not the child's biological parents can qualify too, including foster parents, legal guardians, adoptive parents, step parents and same sex couples.
+
+Part A is paid for each child. The base rate is {fact:au_ftba_base} a fortnight, but it is not a floor, and a family can be paid less than it. Maximum rates are {fact:au_ftba_max12} for children aged 0 to 12 and {fact:au_ftba_max13} for those older. Part B is paid per family: single parents, grandparent carers and couples with one main income can get it, and the maximum depends on the age of the youngest child.
+
+## The income tests work differently for each part
+
+Family adjusted taxable income decides Part A. The maximum rate is paid up to {fact:au_ftba_inc_low}, and also when you or your partner get an income support payment that employment income has not reduced to nil. Above that limit the payment falls by {fact:au_ftba_taper1} for each dollar until it reaches the base rate. Over {fact:au_ftba_inc_high}, it falls by {fact:au_ftba_taper2} for each dollar until it reaches nil. How much income a family can have before only the base rate is paid depends on how many children it has and their ages.
+
+Part B uses the parent's own income. A single parent or carer gets the maximum with income up to {fact:au_ftbb_inc}. In a couple, the higher earner must not earn more than that figure, and the lower earner can earn {fact:au_ftbb_free} a year before the payment drops by {fact:au_ftbb_taper} for each dollar above it. A couple can get Part B only while the youngest child is under 13, and it is not paid for days on which Parental Leave Pay is paid.
+
+## Yearly supplements are paid after payments are balanced
+
+Families that get Part A may also get a supplement of up to {fact:au_ftba_supp} for each child, provided family income is {fact:au_ftba_supp_inc} or less. A Part B supplement of up to {fact:au_ftbb_supp} per family is paid on top of Part B. Both come after the financial year ends, when Services Australia compares estimated and actual income.
+
+## Other rules can reduce Part A
+
+A parent caring for a child from an earlier relationship has to take reasonable steps to obtain child support if they are to be paid above the base rate. This is the maintenance action test. Child support received above a free area reduces the payment under the maintenance income test. A child who does not meet immunisation and Healthy Start for School requirements can also lead to a cut.",Family Tax Benefit {tax_year},"Family Tax Benefit Part A pays up to {fact:au_ftba_max12} a fortnight for a child aged 0 to 12, and Part B up to {fact:au_ftbb_max04}. See the income tests and supplements.",,
