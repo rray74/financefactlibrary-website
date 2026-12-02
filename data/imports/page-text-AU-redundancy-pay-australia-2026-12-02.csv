@@ -1,0 +1,16 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,ending-employment,redundancy-pay-australia,Redundancy Pay,"How much redundancy pay the National Employment Standards require, who does not get it, and how small business employers are treated.","## Redundancy pay depends on how long you have worked for the employer
+
+Redundancy pay can be owed when a job is made redundant, provided the employee has {fact:au_red_service} or more of unbroken service, falls under the national workplace relations system, and works for an employer with at least {fact:au_red_small}. Where an award or enterprise agreement covers the employee, its redundancy terms can differ from the National Employment Standards (NES), which otherwise provide the entitlement. A handful of awards, including those for building and construction, manufacturing and plumbing, have industry-specific rules that apply instead of the NES.
+
+Under the NES the minimum grows with each year of continuous service, from {fact:au_red_w1} after one year to {fact:au_red_w9} after nine, and falls to {fact:au_red_w10} at ten years or more. Unpaid leave does not count towards the length of service, but it does not break service either. The calculation uses only the base rate for ordinary hours. Bonuses, incentive payments, loadings, allowances, overtime and penalty rates do not count. Unused annual leave and long service leave are paid out on top, and the employer still has to give notice of termination or pay in lieu of it.
+
+## Some employees do not get redundancy pay
+
+Several groups get nothing under the NES: employees with less than {fact:au_red_service} of service, those hired for a set period, project or season, anyone dismissed for serious misconduct, casuals, trainees engaged only while their training lasts, and apprentices.
+
+## Most small businesses are exempt
+
+Whether an employer is a small business depends on headcount at the time: fewer than {fact:au_red_small}. The headcount takes in the employee being made redundant, other full-time and part-time staff, casuals who work regularly and systematically, and staff of associated entities, even overseas ones. An employer that becomes a small business by downsizing can still owe redundancy pay when it is bankrupt or in liquidation, if the redundancies behind the downsizing happened on or after 15 December 2023 and other conditions are met. Employers covered by an industry-specific redundancy scheme are also not exempt.
+
+The Fair Work Commission can be asked by an employer to cut the amount, either because suitable alternative work has been found for the employee or because the employer cannot afford it in full. This is only possible when the entitlement comes from the NES, not from an award or agreement.",Australian Redundancy Pay,"Redundancy pay runs from {fact:au_red_w1} for one year of service to {fact:au_red_w9} for nine, then {fact:au_red_w10}. See who misses out and how small businesses are treated.",,
