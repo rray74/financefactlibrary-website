@@ -1,0 +1,32 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,income-tax,provisional-tax-new-zealand,Provisional tax,"Who pays provisional tax in New Zealand, the four ways to work out the instalments, when each is due, and when Inland Revenue charges or pays interest.","## Provisional tax spreads your tax over the year
+
+With provisional tax, your income tax is paid in instalments across the year instead of in a single payment after it ends. It applies when your last return showed more than {fact:nz_pt_thresh} still to pay, a figure known as residual income tax (RIT). Payment then starts the year after that return.
+
+People who pay it commonly earn from self-employment, rentals, contracting, a partnership or sources overseas. Other situations can also lead to it:
+
+- PAYE, interest or dividends taxed with an incorrect code or rate
+- a lump sum paid without tax deducted, or with too little deducted
+- employee share scheme income paid without tax deducted
+- a property sale subject to the bright-line test.
+
+Someone who is not yet a provisional taxpayer, but expects RIT above that amount, can opt in. The request goes in with that year's return. Two further conditions apply: that amount must already be paid by the final instalment date, and when you made your first payment you must have been reasonably confident of owing provisional tax for the year.
+
+## There are four ways to work out the amount
+
+IRD uses the standard option unless you choose another. Estimation lets you aim your payments at what you expect to owe, to avoid paying too much or too little. Under the accounting income method (AIM), a payment is due only when the business is in profit. With the ratio option, payments track how cash moves through the business. AIM or estimation can replace the standard option at any point. The ratio option cannot take its place within the same year.
+
+## The standard option builds on your last return
+
+Standard instalments are worked out on one of two bases: last year's RIT with a {fact:nz_pt_up1} uplift, or the RIT from 2 years back with a {fact:nz_pt_up2} uplift. The basis used for an instalment turns on two things: whether your previous return is filed by the time the instalment is due, and whether you have an extension of time to file. Without an extension, your instalments are the previous year's RIT plus {fact:nz_pt_up1}.
+
+You pay 3 instalments in the year. Two instalments apply instead if you are GST-registered and file your GST returns every 6 months, and GST registration can open up other instalment options with their own dates. If you expect your RIT for the year to be {fact:nz_pt_rit60} or more, you can work out your final instalment from that expected tax, less what you have already paid, without leaving the standard option.
+
+## Due dates depend on the option
+
+For a 31 March balance date, the standard and estimation options generally fall due on 28 August, 15 January and 7 May. Six instalments fall under the ratio option: 28 June, 28 August, 28 October, 15 January, 28 February and 7 May. AIM due dates follow your GST schedule. A different balance date gives different dates, which you can find in myIR under 'View provisional tax'.
+
+## Interest is a charge for the use of money
+
+Interest here is payment for the use of money, not a penalty. Late or short payments of provisional or end-of-year tax can attract interest, while an overpayment of provisional tax can earn it. It is calculated after you file your income tax return, and none is charged or paid when you are out by {fact:nz_pt_int} or less.
+",NZ Provisional Tax: Options and Due Dates,"Provisional tax in New Zealand: who pays it above {fact:nz_pt_thresh} of residual income tax, the four ways to work out instalments, due dates and interest.",,
