@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,gst-and-property-tax,rental-property-interest-deductions-new-zealand,Rental property interest deductions,"Whether the interest on a loan for a rental property can be deducted in New Zealand, what the interest limitation rules were and who they covered, and what happens when you sell.","## Interest on a rental loan is deductible when the general rules are met
+
+Rental income can be reduced by the interest portion of your mortgage repayments. Principal repayments are not deductible, nor is interest on money borrowed for another purpose, even if the rental secures the loan. It also has to be non-private, and the general deductibility tests have to be passed. For interest incurred on residential rental property from 1 April 2025, {fact:nz_int_share} is claimable.
+
+## The interest limitation rules ended on 31 March 2025
+
+Between 1 October 2021 and 31 March 2025, the interest claims of New Zealand residential property owners were restricted by the interest limitation rules. The amount you could claim in the 2022, 2023 and 2024 returns turned on when the money was borrowed. They reached any property with a house or apartment on it, plus bare land suitable for housing, and it made no difference whether it was let long or short term, used for short stays or left empty. They did not apply to property outside New Zealand.
+
+## Who the rules covered
+
+Close companies, trusts, partnerships and look-through companies were covered, along with individuals. A company that is not a close company came under the rules only if it was a residential land company, meaning residential property made up {fact:nz_int_company} or more of its total assets at any time in the income year. Exempt Māori companies were outside the rules, and so were Kāinga Ora and its subsidiaries.
+
+Interest on a property rented out part of the time and used privately the rest, as many holiday homes are, was also caught. Main homes were generally not affected. Flatmates or boarders in your main home are different: some interest could be set against that income, though none for private use.
+
+## Exemptions applied even where the rules did
+
+Some borrowers kept the right to claim interest because of an exemption:
+
+- a land business
+- property development
+- new build land.
+
+
+## Selling can bring disallowed interest back into play
+
+When a sale is taxed under the bright-line test, the disallowed interest can be added to the property's cost, which lowers the taxable gain. If that creates a loss, it can be set only against other taxable land sale gains, and any excess carries forward to later years. A sale caught by a different land sale rule lets you claim the disallowed interest. A sale outside the tax net gives you no claim.
+",NZ Rental Property Interest Deductions,"How interest on a rental property loan is treated in New Zealand: what is deductible from 1 April 2025, who the old limits covered and what a sale changes.",,
