@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,pay-and-leave,casual-employment-australia,Casual Employment,"What makes an employee a casual, which entitlements casuals get, and how the employee choice pathway lets eligible casuals change to permanent employment.","## A casual employee has no firm advance commitment to ongoing work
+
+Someone is casual when their job carries no firm advance commitment to ongoing work from the start and they receive a casual loading or a specific casual rate. The Fair Work Ombudsman says the question is decided on the real substance of the arrangement, not just the contract, and looks at several things: whether the employer can offer or withhold work, whether the employee can accept or turn it down, how likely future work is, whether permanent staff do the same work, and whether there is a regular pattern of work. A regular pattern alone does not make someone permanent.
+
+## What casuals get
+
+The National Employment Standards give casuals access to a route into permanent work. Each time it is needed they have 2 unpaid days of carer's leave and 2 unpaid days of compassionate leave, and each year 10 days of paid family and domestic violence leave, plus unpaid community service leave. They are also paid either a casual loading or a casual rate under their award or agreement. No matter how regularly they work, casuals miss out on most paid leave, notice of termination and redundancy pay. Long service leave is available to long-serving casuals in some states and territories.
+
+A casual who has worked on a regular and systematic basis for {fact:au_cas_regular}, and reasonably expects that to continue, can also ask for flexible working arrangements and take unpaid parental leave.
+
+## Casuals can ask to become permanent
+
+A casual and an employer can agree to a permanent role whenever they both wish. The employee choice pathway, which began on 26 August 2024, also lets a casual give written notice after {fact:au_cas_choice} of employment ({fact:au_cas_choice_small} at a small business) if they think they no longer count as casual. After consulting the employee, the employer has {fact:au_cas_reply} to answer in writing, either agreeing or refusing. Refusal is allowed only if the employee still meets the casual definition, if there are fair and reasonable operational grounds, or if accepting would break a legally required recruitment process.
+
+A casual cannot give notice while a dispute about the same change is unresolved, or within 6 months of an earlier refusal. An employer cannot cut a casual's hours, change their pattern of work or end their employment to avoid the pathway.
+
+## Sham casual arrangements are illegal
+
+Employers act illegally if they knowingly give a current or former full-time or part-time employee false information to push them into casual work doing the same job, or dismiss them in order to re-hire them as casuals for it.",Casual Employment: Rights and Conversion,A casual employee has no firm advance commitment to ongoing work. See what casuals get and how to become permanent after {fact:au_cas_choice} or {fact:au_cas_choice_small}.,,
