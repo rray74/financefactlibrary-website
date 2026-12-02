@@ -394,3 +394,13 @@ Not in the launch set. Each needs its sources found first.
 | Launch, 19 November 2026 | Preflight: `AU 0`, 15 draft subjects. `is_active` set to 1, `/au/` answered 200, drip queued (job #1, 3 a week). First page published by hand at 22:35: Tax-Free Threshold, next slot in 2 days 8 hours. Live at `/au/tax/income-tax/tax-free-threshold/` and in the sitemap. hPanel cron row set up and proven with a touch test on 20 November |
 | HELP loan repayments, 24 November 2026 | `au-batch-13.csv`: 2026–27 thresholds and rates from the ATO page: minimum repayment income $69,528 (previous $67,000), 15% up to $129,717 (previous $125,000), then $9,028 (previous $8,700) plus 17% up to $186,050 (previous $179,285), and 10% of total repayment income above that. A web-search summary gave $67,000 for 2026–27; the ATO page says $69,528. |
 | 5% Deposit Scheme, Financial Claims Scheme and capital gains tax discount, 24 November 2026 | Allowlist: `firsthomebuyers.gov.au` and `apra.gov.au` added. `au-batch-14.csv`: 5% and 2% deposits and 17 price caps. `au-batch-15.csv`: $250,000 and $5,000. `au-batch-16.csv`: 50%, 12 months, 33.33%, 30%. All four last pages imported on the server, stamped reviewed and queued as drafts for the drip (about 17 waiting at 3 a week). |
+
+## Second batch: 31 more pages (started 2 December 2026)
+
+Plan agreed 2 December 2026: 31 more federal pages on allowlisted domains only (ATO, Fair Work, Services Australia, RBA, APRA, First Home Buyers). Tax first (9 planned), then Super (7), Retirement and payments (8), Families and work (7). State-based pages (stamp duty, land tax, first home owner grants, long service leave, state public holidays) wait for the state revenue-office domains.
+
+| Page | Status |
+|---|---|
+| Medicare Levy Surcharge, Low Income Tax Offset, Foreign Resident Tax Rates, Company Tax Rate (2 December 2026) | `au-batch-17.csv` to `au-batch-20.csv`, one per page, with page-text and reference-source CSVs. All read live from the ATO. Surcharge: 2026–27 thresholds with the 2025–26 previous values from the same page. LITO: fixed in law, no tax year. Foreign resident rates: 2026–27 table. Company tax: 25% and 30%, $50 million turnover, 80% passive income (ATO "company tax rate changes" page). New subcategory Company Tax. Imported on the server and stamped reviewed the same day (hidden drafts for the global drip). |
+| Working holiday maker tax rates | Deferred: the ATO page stops at 2025–26, so the 2026–27 rates are not published yet. Build once they are. |
+| Surcharge: spouse's own-income limit | Left out: the only figure found sits on a page headed 2025–26. Add if the ATO states it for 2026–27. |
