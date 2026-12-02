@@ -1,0 +1,16 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,tax,business-tax,instant-asset-write-off,Instant Asset Write-Off,"How the instant asset write-off lets an eligible business deduct an asset's cost straight away, what the limit applies to, and where larger assets go.","## Eligible businesses can deduct an asset's cost straight away
+
+An eligible business can deduct the business share of an asset's cost in one go, in the income year the asset starts being used or is installed ready to use. Previously owned assets qualify as well as unused ones, and several assets can be written off in the same year because the limit is applied to each asset separately. Small businesses must apply the simplified depreciation rules to use it.
+
+For businesses with aggregated turnover below {fact:au_iawo_turnover}, the limit is {fact:au_iawo_limit} per asset, where the asset was first used or installed ready for use from 1 July 2023 onwards. Aggregated turnover adds the business's own annual turnover to the turnover of any affiliates and connected entities.
+
+## The whole cost has to be under the limit, not just the business share
+
+An asset qualifies only when its full cost is below the limit. The private use share comes off afterwards, to work out how much can be deducted. An asset that costs more than the limit stays outside the write-off even if only a small part of it is used for business. A trade-in does not lower the cost for this test: the cost is the purchase price before any trade-in credit.
+
+## Assets at or above the limit go into the small business pool
+
+An asset that costs the limit or more has to be placed in the small business pool, and the business portion of its cost is added there. Certain passenger vehicles have a separate cost limit, and a few assets are not eligible under the simplified depreciation rules at all.
+
+For a business registered for GST that can claim the whole GST credit, the asset's cost is counted without the GST.",Instant Asset Write-Off: {fact:au_iawo_limit} Limit,"Eligible businesses can deduct assets costing under {fact:au_iawo_limit} straight away. See how the limit applies to each asset, private use and what happens above it.",,
