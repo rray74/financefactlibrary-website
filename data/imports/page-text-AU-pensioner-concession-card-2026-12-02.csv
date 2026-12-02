@@ -1,0 +1,12 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,pensioner-concession-card,Pensioner Concession Card,"Which payments qualify for a Pensioner Concession Card, who gets it automatically, how long it can be kept, and what it gives.","## The card is sent automatically to people on certain payments
+
+You do not apply for a Pensioner Concession Card. People on Age Pension, Carer Payment, Disability Support Pension or Parenting Payment single are posted a card by Services Australia. A person on Parenting Payment single can keep the card for {fact:au_pcc_weeks} after the payment ends, which happens when the youngest child turns {fact:au_pcc_child_age}.
+
+## Other payments qualify in some situations
+
+People aged {fact:au_pcc_age} or older get the card if they have been on JobSeeker Payment, Parenting Payment partnered or Special Benefit for more than {fact:au_pcc_months} and are Australian residents. The card is also sent to people with a partial capacity to work who get JobSeeker Payment, Parenting Payment partnered or Youth Allowance as a job seeker, and to single principal carers who get JobSeeker Payment or Youth Allowance as a job seeker. The card can also go to people whose eligible payment is made under Australia's social security agreement with New Zealand. Someone who thinks they should have a card but has not been sent one can call their usual Centrelink payment line.
+
+## What the card gives you
+
+Holders pay less for medicine and can get doctor visits bulk billed, and the card helps with hearing services. A card sent as a replacement or renewal may be either the newer laminated style or the older one, and both are valid proof of concession.",Pensioner Concession Card,"The Pensioner Concession Card is sent automatically to people on Age Pension, Carer Payment and some other payments. See who qualifies and what it gives.",,
