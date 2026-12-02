@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,savings-and-investments,investing,dividends-and-imputation-credits-new-zealand,Dividends and imputation credits,"How dividends are taxed for New Zealand residents, what imputation credits are, when resident withholding tax is deducted and the limit on credits a company can attach.","## Residents pay tax on dividends from anywhere
+
+A resident's interest and dividends are taxable wherever the bank account or investment sits, in New Zealand or overseas. Non-residents are taxed on their New Zealand investments. Cash is one way to pay a dividend. Supplying goods or services is another, and that is called a non-cash dividend.
+
+## Imputation credits pay the tax on a dividend
+
+A dividend from a company will usually carry imputation credits. The credits represent income tax the company has already paid, and you use them to pay tax on the dividend you receive. Up to {fact:nz_imp_max} of credit per $1 of gross dividend is the most a company can attach. The limit stops the credits on a dividend exceeding the tax paid on the profits behind it.
+
+## A dividend that is not fully imputed has tax deducted
+
+Where the company has not paid enough tax to fully impute the dividend, resident withholding tax should come off. The rate for dividends is {fact:nz_rwt_div}.
+
+## The first dividend of the year sets the ratio
+
+The first dividend a company pays in a tax year is the benchmark dividend, and the ratio of credits attached to it must be used for the rest of that year. Where that first dividend carries no credits, later dividends that year cannot carry any either. Changing the ratio is allowed only when the later dividends are not part of a tax-advantage arrangement and the company first sends IRD a ratio change declaration.
+
+## Overseas dividends follow different rules
+
+How overseas interest and dividends are treated turns on your circumstances. Franking credits that come with an Australian dividend are of no use as tax credits in New Zealand.
+",NZ Dividends and Imputation Credits,"How dividends are taxed in New Zealand: what imputation credits are, the {fact:nz_imp_max} limit per dollar of dividend and when withholding tax applies.",,
