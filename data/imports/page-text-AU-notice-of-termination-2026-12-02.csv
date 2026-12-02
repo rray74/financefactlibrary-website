@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,ending-employment,notice-of-termination,Notice of Termination,"How much notice of termination an employer must give, how continuous service is counted, what payment in lieu involves and who does not get notice.","## Most employees are entitled to written notice or payment in lieu
+
+Ending someone's job can create two duties for the employer under the National Employment Standards (NES): confirming the last day in writing, and giving a notice period. Either the employee works through the notice period or the employer pays it out in its place. Counting begins the day after the employee is told, and the last day of employment ends it. Notice can be handed over in person, left at or posted to the employee's last known address, or sent electronically where the employee agrees and can readily open it. An employee is entitled to notice during a probation period too.
+
+## The length depends on continuous service
+
+The minimum is {fact:au_notice_1} for one year of service or less, {fact:au_notice_3} for more than one year and up to three, {fact:au_notice_5} for more than three years and up to five, and {fact:au_notice_5plus} beyond five. An employee over {fact:au_notice_age} with at least {fact:au_notice_service} of continuous service gets {fact:au_notice_extra} more. Longer notice can come from an award, agreement or contract. Employment contracts cannot undercut the NES, an award or an agreement.
+
+Service is counted on the day notice is given. It includes unpaid leave, such as unpaid parental leave, but not unauthorised absences, and time worked as a casual usually does not count.
+
+## Paying out the notice period has to match what the employee would have earned
+
+If the employment ends on the day notice is given, the payment in lieu must equal everything the employee would have been paid by working to the end of the period, including incentive payments, bonuses, loadings, allowances, overtime and penalty rates. Employment then ends that day, and leave stops accruing. An employer may choose between letting the employee work the notice period, paying it out, or a mix of the two.
+
+## Some employees do not get notice
+
+The NES gives no notice period to casual employees, to employees hired for a specific period, season or task, to those dismissed for serious misconduct, and to some people on training arrangements. Daily hire workers in building and construction or in meat slaughter, and weekly hire workers in the meat industry whose job ends only for seasonal reasons, are also outside it. An apprentice does get notice unless they were employed for a set period or fired for serious misconduct. Even without notice, the employer has to pay outstanding entitlements such as wages for time worked and unused annual leave.",Notice of Termination: {fact:au_notice_1} to {fact:au_notice_5plus},"Employers must give {fact:au_notice_1} to {fact:au_notice_5plus} of notice or pay in lieu, depending on service, plus {fact:au_notice_extra} for over 45s. See who does not get notice.",,
