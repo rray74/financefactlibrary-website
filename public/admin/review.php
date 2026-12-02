@@ -2,6 +2,8 @@
 require_once __DIR__ . '/../../includes/functions.php';
 require_once __DIR__ . '/../../includes/fact-writer.php';
 require_once __DIR__ . '/../../includes/admin-auth.php';
+// getCountryCodesBySubjectId(), for the flag beside each page name.
+require_once __DIR__ . '/../../includes/admin-queries.php';
 
 // Must be first: sends anyone not logged in to /admin/login.php. It also
 // starts the admin session that the code below uses.
