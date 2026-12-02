@@ -1,0 +1,14 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,superannuation,low-income-super-tax-offset,Low Income Super Tax Offset,"How the low income super tax offset refunds tax on concessional super contributions for people on low incomes, who is eligible and how the payment is made.","## The offset returns tax on contributions for people on low incomes
+
+The low income super tax offset (LISTO) is a payment into your super fund equal to {fact:au_listo_rate} of the concessional contributions made for you in the year, by you or by your employer, up to {fact:au_listo_max}. Its purpose is to stop people on low incomes from paying a higher rate of tax on super contributions than on their take-home pay. If the entitlement works out to less than {fact:au_listo_min}, it is lifted to {fact:au_listo_min}.
+
+## Every condition has to be met
+
+The contributions must be concessional, which includes super guarantee, and must go to a complying super fund. The income limit is {fact:au_listo_income} of adjusted taxable income. Anyone who held a temporary resident visa at some point in the income year is excluded, except New Zealand citizens living in Australia. Finally, at least a tenth of your total income has to come from business or employment if you lodge a tax return, or from employment alone if you do not lodge one.
+
+## You do not apply for it
+
+The Australian Taxation Office (the ATO) works out the payment and sends it to your fund, which has to hold your tax file number or it cannot take the payment. For people who lodge a return, the calculation draws on the return and on fund data. For those who do not, it uses fund data and other sources.
+
+Once you have reached your preservation age and retired, you can ask for the payment to come to you instead, through ATO online services or the application for payment of ATO-held super. The estate of someone who has died may also be entitled, with the income tests applied as if they had kept earning at the same rate all year.",Low Income Super Tax Offset (LISTO),"The low income super tax offset pays {fact:au_listo_rate} of concessional super contributions into your fund, up to {fact:au_listo_max}, if you earn {fact:au_listo_income} or less. See who qualifies.",,
