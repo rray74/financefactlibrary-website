@@ -450,8 +450,9 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <ul class="space-y-3 max-w-2xl">
         <?php foreach ($recentChanges as $change): ?>
         <li class="border-l-2 border-base-300 pl-4">
-            <span class="font-mono text-xs uppercase tracking-wide opacity-70 block">
-                <?= date('j M Y', strtotime($change['changed_at'])) ?> &middot; <?= e((string) $change['change_source']) ?>
+            <?php // Flag of the page's country, from $countryBySubjectId (built from the page list above). Decorative: the figure's name follows. ?>
+            <span class="font-mono text-xs uppercase tracking-wide opacity-70 flex items-center gap-1.5">
+                <?= flag((string) ($countryBySubjectId[(int) $change['primary_subject_id']] ?? ''), 'size-3.5') ?><?= date('j M Y', strtotime($change['changed_at'])) ?> &middot; <?= e((string) $change['change_source']) ?>
             </span>
             <a href="<?= e(subjectUrlById((int) $change['primary_subject_id'])) ?>" target="_blank" class="link link-hover">
                 <?= e($change['label']) ?></a>:
