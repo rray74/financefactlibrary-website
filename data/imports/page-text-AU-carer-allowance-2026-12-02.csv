@@ -1,0 +1,12 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,carer-allowance,Carer Allowance,"Who can get Carer Allowance, the daily care it is paid for, how the income limit works, and what happens when care is shared.","## Carer Allowance supports people who give daily care
+
+Carer Allowance is a fortnightly payment of {fact:au_ca_rate} for people who give care and support to someone with disability, a medical condition or frailty because of age. The person cared for must need ongoing daily care for at least 12 months, or have a terminal medical condition. Carer Allowance can be paid alongside Carer Payment, and one claim can cover both.
+
+## The income limit is the only means test
+
+You must satisfy the residence rules, and the daily care and attention you give can be at the other person's home or at yours. Assets are not tested, and the person receiving care faces no income test. Combined adjusted taxable income for you and your partner has to stay below {fact:au_ca_income_limit} a financial year. Below that, work income does not change the amount, and the payment is not counted as taxable income.
+
+## Shared care leads to part payments
+
+When you share care with another carer who is not your partner and who also claims, each of you may receive a part payment based on your share of the care. If you care for a child under 16, you are sent a Health Care Card as well. Anyone who gets the allowance for a period that includes 1 July is automatically paid Carer Supplement, and carers of a child with disability or a severe medical condition also get the Child Disability Assistance Payment.",Carer Allowance: {fact:au_ca_rate} a Fortnight,"Carer Allowance pays {fact:au_ca_rate} a fortnight for daily care of someone with disability or frailty. See the care rules, income limit and shared care.",,
