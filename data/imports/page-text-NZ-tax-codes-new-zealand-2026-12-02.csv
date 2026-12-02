@@ -1,0 +1,35 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,income-tax,tax-codes-new-zealand,Tax codes,"How tax codes work in New Zealand, when a secondary code is needed, what happens if you give your payer no code, and the options if your tax bill or refund is often large.","## Each source of income needs a tax code
+
+A tax code is the instruction a payer follows when taking tax out of what it pays you, whether that is wages, a benefit or a pension. It is not only for wages: a Work and Income benefit, a pension, Student Allowance, an ACC compensation payment and paid parental leave all need one. Your biggest source of income gets one code of its own, chosen for the type and amount of that income. Anything else you receive counts as secondary income.
+
+## You give your code on a declaration form
+
+You tell a payer your code on a tax code declaration (IR330), which has a flowchart to help you pick the right one. Employees hand the form to their employer. If you get a Work and Income benefit, NZ Super, Veteran's Pension or Student Allowance, it goes to Work and Income instead, and NZ Super recipients can also update their code through the Ministry of Social Development's website. If you give no declaration, your employer deducts tax at {fact:nz_tc_nondecl}.
+
+Inland Revenue (IRD) can also step in. Where a code looks wrong for you, for instance the M code applied to two income sources together, IRD asks the payer to switch it and lets you know.
+
+## A secondary code taxes each layer of income
+
+Income from two or more sources at once can lift your total into a higher tax bracket. Income is taxed in layers, with a higher rate on each layer above the last. A payer cannot see what you earn elsewhere, so a secondary code tells it how much to deduct from its share. With the right code in place, deductions track what you owe, so there is less chance of a shortfall in March or of overpaying along the way.
+
+The secondary codes are SB, S, SH, ST and SA. The one you use depends on your estimated annual total income from all sources, and the cards on this page show the rate for each. Each payer has to be given your code when income from them begins.
+
+## Change your code when your situation changes
+
+A different code is needed if you take out a student loan or pay one off, so a code such as M SL becomes M once the loan is cleared. The same applies when your expected income for the year changes, you move to another employer or you take on a second job. Each change means another IR330 for your payer.
+
+## Tailored options when your bill or refund is often large
+
+People who regularly end up with a large bill or refund can apply for a tailored tax code, a tailored tax rate or a certificate of exemption, so that the right amount of tax is paid. They can be used where your income comes from sources such as:
+
+- salary or wages
+- schedular income
+- NZ Super or Veteran's Pension
+- a second job
+- a benefit or ACC payments while you work
+- a taxable overseas pension
+- losses from a business in earlier years, if you are on a salary or wages.
+
+Approval gives a tailored option a life of at most one tax year: it runs from the approval date to 31 March.
+",NZ Tax Codes: Main and Secondary Codes,"How tax codes work in New Zealand, when you need a secondary code, what changes during the year and the {fact:nz_tc_nondecl} rate used if you give your payer no code.",,
