@@ -272,7 +272,7 @@ job and AI flows are unchanged: classes and markup only.
   `clipboard-check`, `lightbulb`, `log-out`). The tabs wrap onto two rows on a phone, where they use `text-sm` and tighter padding. There is no
   visible "Admin" label (removed 2 Dec 2026: with seven tabs plus Log out it pushed Log out onto its own line on a wide screen); the nav keeps `aria-label="Admin"`.
   Tabs wrap onto extra rows on a tablet or phone, which is fine now Log out is not in the row.
-- **Drip page (`/admin/drip.php`, 30 Nov 2026):** stat cards as on Checks; the timeline is one `rounded-box border border-base-300` panel per day with a `divide-y` list; country shown as a `badge badge-sm font-mono` (GB `badge-primary`, AU `badge-secondary`, NZ `badge-accent`, CA `badge-info`, US `badge-success`); tier badges `badge-error` (pinned), `badge-warning` (urgent), `badge-ghost` (scored); per-country progress uses daisyUI `progress progress-primary`, with the name and counts stacked on a phone (`flex-col sm:flex-row`). New icon `calendar-days` for the nav link.
+- **Drip page (`/admin/drip.php`, 30 Nov 2026):** stat cards as on Checks; the timeline is one `rounded-box border border-base-300` panel per day with a `divide-y` list; country shown as a `badge badge-sm badge-ghost font-mono gap-1` holding the round flag (`size-3.5`) and the code (the per-country badge colours were dropped on 2 Dec 2026, because the flag tells countries apart); tier badges `badge-error` (pinned), `badge-warning` (urgent), `badge-ghost` (scored); per-country progress uses daisyUI `progress progress-primary`, with the name and counts stacked on a phone (`flex-col sm:flex-row`). New icon `calendar-days` for the nav link.
 - **Costs page (`/admin/costs.php`, 2 Dec 2026):** same stat cards as Drip and Checks (four across on a wide screen), one `table table-sm` in the usual `overflow-x-auto rounded-box border border-base-300 bg-base-100` panel with right-aligned `font-mono` money columns and a `badge badge-sm badge-ghost` on the unfinished day, a `alert alert-warning items-start` for a missing table or unpriced calls, and a one-line balance form. New nav icon `coins`. (`calendar-days` was in the Drip nav link but missing from `src/build-icons.js`, so the tab showed no icon until 2 Dec: it is in the build list now.)
 - **Flash message:** a daisyUI `alert` (`alert-success`, `alert-info` or `alert-error`), set in `admin-nav.php`.
 - **Panels:** the same card as the public site, `card card-border border-base-content/20 bg-base-100`, with `p-5` directly on
@@ -342,7 +342,11 @@ with Tailwind (`size-4` in small print, `size-5` beside text, `size-6` in the sw
   country name as `$label` only for a flag that stands alone. A flag is never the only signal.
 - **Where they appear:** the country switcher, the landing page cards, a kicker line above the country home heading, the country in
   each all-country search result, and the "Browse by country" buttons on search. Not on the changes feed or subject pages
-  (the URL and breadcrumbs already say the country). The admin drip and checks pages could take them later (low priority).
+  (the URL and breadcrumbs already say the country). In admin (2 Dec 2026): the country tag beside page names on the dashboard (`printCountryBadge()`, a `badge badge-outline badge-sm`
+  with flag and code), the Drip page's country tags and "By country" list, the Checks page's `flag, code, slug` line under each page name
+  (`flex items-center gap-1`), the country in the page editor's breadcrumb, and the scope label on each Lessons entry (flag inline,
+  `size-3.5 inline-block align-[-0.15em] mr-1`). A `<select>` cannot hold an image, so the Lessons scope dropdown and the Subjects
+  picker stay text only.
 
 ### Other daisyUI components
 *Rewritten in Step 4.* Every component is a daisyUI component (card, badge, table, timeline, alert, navbar, menu, dropdown,

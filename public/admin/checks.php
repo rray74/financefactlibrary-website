@@ -201,7 +201,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <tr class="align-top">
                     <td>
                         <a href="/admin/subject.php?id=<?= (int) $page['id'] ?>" class="font-semibold link link-hover"><?= e($page['name']) ?></a>
-                        <span class="block font-mono text-xs opacity-70"><?= e((string) $page['country_code']) ?> &middot; <?= e($page['slug']) ?></span>
+                        <span class="flex items-center gap-1 font-mono text-xs opacity-70"><?= flag((string) $page['country_code'], 'size-3.5') ?><?= e((string) $page['country_code']) ?> &middot; <?= e($page['slug']) ?></span>
                     </td>
                     <td><?= $statusBadge($page) ?></td>
                     <td class="whitespace-nowrap"><?= e(date('j M Y', strtotime($page['check']['checked_at']))) ?></td>
@@ -258,7 +258,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     <td class="font-mono text-xs"><?= $index + 1 ?></td>
                     <td>
                         <a href="/admin/subject.php?id=<?= (int) $page['id'] ?>" class="font-semibold link link-hover"><?= e($page['name']) ?></a>
-                        <span class="block font-mono text-xs opacity-70"><?= e((string) $page['country_code']) ?> &middot; <?= e($page['slug']) ?></span>
+                        <span class="flex items-center gap-1 font-mono text-xs opacity-70"><?= flag((string) $page['country_code'], 'size-3.5') ?><?= e((string) $page['country_code']) ?> &middot; <?= e($page['slug']) ?></span>
                     </td>
                     <td>
                         <?= $statusBadge($page) ?>
@@ -297,7 +297,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <tr class="align-top">
                     <td>
                         <a href="/admin/subject.php?id=<?= (int) $row['subject_id'] ?>" class="font-semibold link link-hover"><?= e($row['name']) ?></a>
-                        <span class="block font-mono text-xs opacity-70"><?= e((string) $row['country_code']) ?> &middot; <?= e($row['slug']) ?></span>
+                        <span class="flex items-center gap-1 font-mono text-xs opacity-70"><?= flag((string) $row['country_code'], 'size-3.5') ?><?= e((string) $row['country_code']) ?> &middot; <?= e($row['slug']) ?></span>
                     </td>
                     <td class="text-sm"><?= $row['outcome'] === 'fixed' ? 'Text fixed' : 'Read, no change' ?></td>
                     <td class="text-sm whitespace-nowrap"><?= e(date('j M Y, H:i', strtotime($row['handled_at']))) ?></td>

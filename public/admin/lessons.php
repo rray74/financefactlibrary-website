@@ -102,6 +102,8 @@ $countryNames = array_column($countries, 'name', 'code');
 
 /** "All countries" or the country's name, for a lesson's scope. */
 $scopeLabel = fn(string $scope) => $scope === 'all' ? 'All countries' : ($countryNames[$scope] ?? $scope) . ' only';
+/** The country's flag for a lesson's scope, inline before the label (nothing for "all"). The label's words sit beside it. */
+$scopeFlag = fn(string $scope): string => $scope === 'all' ? '' : flag($scope, 'size-3.5 inline-block align-[-0.15em] mr-1');
 
 $pageTitle = 'Lessons for the AI';
 $noindex = true; // admin page, keep it out of search results
@@ -159,7 +161,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <input type="hidden" name="lesson_id" value="<?= (int) $lesson['id'] ?>">
             <p class="font-mono text-xs uppercase tracking-wide opacity-70 mb-2">
                 <?= e(lessonReference((int) $lesson['id'])) ?> &middot;
-                <?= e($scopeLabel($lesson['scope'])) ?>
+                <?= $scopeFlag($lesson['scope']) ?><?= e($scopeLabel($lesson['scope'])) ?>
                 <?php if ($lesson['subject_name']): ?>
                 &middot; from <?= e($lesson['subject_name']) ?>
                 <?php endif; ?>
@@ -239,7 +241,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <div class="flex-1">
                     <span class="font-mono text-xs uppercase tracking-wide opacity-70 block">
                         <?= e(lessonReference((int) $lesson['id'])) ?>
-                        &middot; <?= e($scopeLabel($lesson['scope'])) ?>
+                        &middot; <?= $scopeFlag($lesson['scope']) ?><?= e($scopeLabel($lesson['scope'])) ?>
                         &middot; <?= e(date('j M Y', strtotime($lesson['decided_at'] ?? $lesson['created_at']))) ?>
                         &middot; <?= e($lesson['origin'] === 'manual' ? 'written by you' : ($lesson['origin'] === 'chat' ? 'from a review' : 'from an edit')) ?>
                     </span>

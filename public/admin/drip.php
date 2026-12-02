@@ -71,8 +71,9 @@ $recent = $pdo->query(
 )->fetchAll();
 
 // daisyUI colour per country, tokens only. Anything new falls back to neutral.
-$countryClass = ['GB' => 'badge-primary', 'AU' => 'badge-secondary', 'NZ' => 'badge-accent', 'CA' => 'badge-info', 'US' => 'badge-success'];
-$badge = fn(string $code): string => '<span class="badge badge-sm font-mono ' . ($countryClass[$code] ?? 'badge-neutral') . '">' . e($code) . '</span>';
+// Country tag: the round flag and the code. The flag now tells the countries apart, so the per-country badge colours are gone
+// (a coloured badge around a coloured flag was noisy). A country with no flag file still shows its code.
+$badge = fn(string $code): string => '<span class="badge badge-sm badge-ghost font-mono gap-1">' . flag($code, 'size-3.5') . e($code) . '</span>';
 // The small pin / needed-by / reason form shown under each timeline row.
 $priorityForm = function (array $it): string {
     return '<form method="post" class="flex flex-wrap items-end gap-3 mt-2">' . adminCsrfField()

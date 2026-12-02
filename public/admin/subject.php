@@ -502,6 +502,9 @@ include __DIR__ . '/../../includes/admin-nav.php';
 <nav class="font-mono text-xs uppercase tracking-wide opacity-70 mb-4">
     <a href="/admin/subjects.php" class="link link-hover">Subjects</a>
     <span class="opacity-70" aria-hidden="true">/</span>
+    <?php // The page's country, with its flag (decorative: the name is beside it). ?>
+    <span class="whitespace-nowrap"><?= flag((string) $subject['country_code'], 'size-3.5 inline-block align-[-0.15em] mr-1') ?><?= e($subject['country_name']) ?></span>
+    <span class="opacity-70" aria-hidden="true">/</span>
     <?= e($subject['category_name']) ?>
     <span class="opacity-70" aria-hidden="true">/</span>
     <?= e($subject['subcategory_name']) ?>

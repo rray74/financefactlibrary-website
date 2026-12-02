@@ -131,11 +131,12 @@ foreach (getAdminSubjectList() as $listedSubject) {
 // lists them too. Their names fill the search table's title gap: path => name and country.
 $listingNamesByPath = getAdminListingNamesByPath();
 
-/** A small country tag (GB, AU...) shown beside a page name. Prints nothing if the country isn't known. */
+/** A small country tag (flag and code: GB, AU...) shown beside a page name. Prints nothing if the country isn't known. */
 function printCountryBadge(?string $code): void
 {
     if ($code) {
-        echo '<span class="badge badge-outline badge-sm font-mono ml-1">' . e($code) . '</span>';
+        // The flag sits beside the code, so it is decorative (flag() in includes/icons-helper.php).
+        echo '<span class="badge badge-outline badge-sm font-mono ml-1 gap-1">' . flag($code, 'size-3.5') . e($code) . '</span>';
     }
 }
 
