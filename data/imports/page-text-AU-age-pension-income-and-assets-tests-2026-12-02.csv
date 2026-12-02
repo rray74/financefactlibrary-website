@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,retirement,age-pension-income-and-assets-tests,Age Pension Income and Assets Tests,"How the Age Pension income test and assets test work, what counts as income and assets, and how the free areas, limits and cut-off points differ for singles and couples.","## Two tests decide whether you get Age Pension and how much
+
+Services Australia applies an income test and an assets test when it works out Age Pension. Each has a free area or limit below which nothing is taken off, a stretch where the pension reduces, and a cut-off point beyond which no pension is paid. Asset limits and cut-off points go through a review by the Department of Social Services three times a year, in March, July and September.
+
+## The income test looks at both partners' income from every source
+
+For a couple, the income of both partners is assessed. It takes in income from financial assets such as savings, shares and super, and because those assets do not pay a set amount, Services Australia estimates what they earn using deeming. If you or your partner work, the pay has to be reported, though payslips are only needed if Services Australia asks for them.
+
+A single person has a fortnightly free area of {fact:au_ap_inc_free_single}, and each dollar above it takes {fact:au_ap_inc_taper_single} off the pension. A couple has a combined free area of {fact:au_ap_inc_free_couple}, and each partner's pension falls by {fact:au_ap_inc_taper_couple} for every dollar of combined income above it. The pension for a fortnight is nil once income passes the cut-off point, {fact:au_ap_inc_cut_single} for a single person or {fact:au_ap_inc_cut_couple} combined for a couple living together. Rent Assistance or the Work Bonus can lift the cut-off, and living outside Australia can lower it.
+
+Some pensioners are on a transitional rate, which has its own reduction rates and cut-off points. Someone who is permanently blind is outside the income test, with two exceptions: getting Rent Assistance, or having a partner on a payment who is not also blind.
+
+## The assets test depends on whether you own your home
+
+Anything you own wholly or partly, or have a stake in, counts as an asset, including assets held overseas and debts owed to you. The limit for a full pension is higher for people who do not own their home. A single homeowner can hold up to {fact:au_ap_full_single_home} and a single non-homeowner up to {fact:au_ap_full_single_rent} before the pension reduces. For couples the limits are combined: {fact:au_ap_full_couple_home} for homeowners and {fact:au_ap_full_couple_rent} for non-homeowners.
+
+Part pensions end when assets pass the cut-off point, such as {fact:au_ap_cut_single_home} for a single homeowner. Anyone who gets Rent Assistance has a higher cut-off. People in severe financial hardship because of their assets can apply for asset hardship provisions, and the Home Equity Access Scheme is another option.",Age Pension Income and Assets Tests,"Above {fact:au_ap_inc_free_single} a fortnight of income, a single person's Age Pension starts to reduce. See how the income and assets tests work and the limits that apply.",,
