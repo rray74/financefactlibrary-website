@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,income-tax,donation-tax-credits-new-zealand,Donation tax credits,"How donation tax credits work in New Zealand, who can claim, what does not count, how to share a credit with a partner and the deadline for submitting receipts.","## A credit is available on gifts to approved organisations
+
+Gifts to approved donee organisations earn a tax credit. They include charities, religious organisations, schools and kindergartens, and Inland Revenue (IRD) keeps a list of approved ones. Only voluntary gifts of money that give the donor no direct benefit count, and receipts must back up the claim. The credit is {fact:nz_dtc_rate} of eligible donations.
+
+## Your taxable income caps the credit
+
+Your yearly credit is the smaller of two amounts: a third of your taxable income, or a third of everything you donated. Claims are for individuals only, never on behalf of a trust, partnership or company. You must also have earned taxable income in the year and been a New Zealand tax resident at any time between 1 April and 31 March. Losses carried forward that exceed your taxable income leave you with none, so no credit can be claimed.
+
+## Some gifts do not qualify
+
+You cannot claim a credit for:
+
+- childcare or housekeeper payments
+- donations made through payroll giving at work, because that credit has already been given during the year
+- gifts that are not money, such as food, artworks, goods or services
+- donations that give you or your family a direct benefit
+- gifts made by writing off a debt or through a will.
+
+## Sharing, transferring and returned donations
+
+Donations beyond your taxable income can be divided so that a spouse or partner claims the remainder, within their own taxable income. You say how much to share when you submit the receipt, and your partner does not need to submit it again or be named on it. A credit can also be redirected to settle other money you owe IRD. Any overdue debt you hold when claiming will usually soak up the credit first.
+
+When an organisation gives a donation back to you or an associated person, the credit has to be repaid. That applies only to donations returned on or after 26 August 2025.
+
+## When and how you claim
+
+myIR is the simplest way in, and receipts can go in there at any point during the year. People without myIR post form IR526 and their receipts once the tax year has ended on 31 March. Claims are processed only after the tax year they relate to has ended. The exceptions are claims for someone who has died, and claims by people leaving New Zealand permanently or for a significant time. Where you file an individual tax return (IR3), the claim is processed only once that return is in, because IRD checks your taxable income against it. The window for submitting receipts is {fact:nz_dtc_years}, and each must come from an approved organisation and show the required details.
+",NZ Donation Tax Credits: How They Work,"How donation tax credits work in New Zealand: the {fact:nz_dtc_rate} credit on gifts to approved organisations, who can claim, what is excluded and when to claim.",,
