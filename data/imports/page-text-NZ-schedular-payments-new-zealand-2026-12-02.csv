@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,income-tax,schedular-payments-new-zealand,Schedular payments,"What schedular payments to contractors are in New Zealand, how a contractor sets the tax rate a payer deducts, the minimum rates, and what happens with the wrong rate.","## Schedular payments are paid to some contractors, with tax deducted
+
+These payments are made to contractors in particular lines of work, where what is supplied is mainly labour. Tax comes off these payments, though they are not treated as salary or wages. Contractors may be individuals, partnerships, trusts or companies, resident in New Zealand or not. Examples include a project manager supplied through a recruitment agency, a freelance writer paid for an article, an insurance agent on commission, a company director paid fees and a commercial cleaning partnership. Certain prize money winnings count as well.
+
+## You tell your payer which rate to deduct
+
+A contractor chooses how the tax is set. The options are the standard schedular rate for the activity, which the Tax rate notification form (IR330C) helps you find, a tailored tax rate, your own rate or, for some contractors, a certificate of exemption. With an exemption, you pay your own tax instead of having it deducted, and you show your certificate to the payer.
+
+A rate you choose yourself cannot be lower than {fact:nz_sch_min}. Non-residents on a temporary work or entry visa face a higher floor, {fact:nz_sch_min_visa}. You can go lower than the minimum only by applying for a tailored rate.
+
+## A wrong rate leaves a bill at the end of the year
+
+Failing to declare the correct rate leaves tax to pay at year end. An unpaid tax debt can lead Inland Revenue (IRD) to set a prescribed withholding rate. It can include a schedular rate IRD sets plus a percentage of each payment that goes towards the unmet liabilities.
+
+## Expenses and GST
+
+Expenses linked to your schedular payments may be claimable. In myIR, you add them as schedular expenses when you file your return. Registering for GST is required once your schedular payments reach {fact:nz_gst_thresh} a year before expenses, and also if you add GST to your prices.
+
+## If you are the payer
+
+As payer, you will in most cases withhold tax from a contractor's schedular payments and file employment information. A contractor passes on whichever applies: a schedular or tailored rate, an exemption certificate, or a prescribed withholding rate. Withholding tax may also apply to prize money from competitions and events.
+",NZ Schedular Payments for Contractors,"How schedular payments to contractors work in New Zealand: who gets them, the {fact:nz_sch_min} floor for your own rate, exemptions, expenses, GST and prescribed rates.",,
