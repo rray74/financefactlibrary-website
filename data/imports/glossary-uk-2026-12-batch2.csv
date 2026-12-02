@@ -1,0 +1,157 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+GB,Self Assessment,,Self Assessment tax return|Self Assessment tax returns,The system HMRC uses to collect Income Tax from people and businesses whose income is not all taxed automatically through wages or pensions. They report that income each year in a Self Assessment tax return.,"Tax is usually taken from wages and pensions automatically. People and businesses with other income have to report it to HMRC in a Self Assessment tax return, and HMRC then works out what is owed.
+
+## How it works
+
+A return is filled in after the end of the tax year it applies to. It can be sent online or on paper, and there are separate deadlines for telling HMRC you need to complete a return, registering for Self Assessment, sending the return and paying what you owe. Interest and a penalty can apply if a return is filed or paid late.
+
+You need to keep records, such as bank statements or receipts, so the return can be filled in correctly. How much Income Tax you pay depends on the Income Tax band you are in, and Capital Gains Tax has its own rate if it applies to you, for example when you sell shares or a second home.
+
+## Sole traders and landlords
+
+Sole traders and landlords with income above a set level have a newer way of reporting their income and expenses. It is covered on the Making Tax Digital page.",https://www.gov.uk/self-assessment-tax-returns,GOV.UK,auto,published,/uk/tax/self-employment-and-property/making-tax-digital-income-tax/|/uk/tax/national-insurance/self-employed-national-insurance/|/uk/tax/self-employment-and-property/trading-and-property-allowances/|/uk/tax/investment-taxes/dividend-tax-rates/,tax-year|capital-gains-tax
+GB,Tax code,,tax codes,A code HMRC gives your employer or pension provider so they know how much Income Tax to take from your pay or pension. You get a separate code for each job or pension you have.,"Your employer or pension provider uses your tax code to work out how much Income Tax to take from your pay or pension. HMRC tells them which code to use, and you get a code for each employment or pension.
+
+## Where to find yours
+
+You can check your tax code for the current year in your HMRC online account or the HMRC app. It also appears on your payslip, and on a Tax Code Notice letter if HMRC sends you one. Online, you can see your codes for earlier tax years too and sign up for emails when your code changes.
+
+If you want HMRC to adjust your code, for example to claim back tax relief on a charity donation, you contact HMRC and ask them to amend it.",https://www.gov.uk/tax-codes,GOV.UK,auto,published,/uk/tax/income-tax/income-tax-personal-allowance/|/uk/tax/income-tax/income-tax-rates-and-bands/|/uk/tax/income-tax/marriage-allowance/|/uk/savings/savings-tax/personal-savings-allowance/,paye|tax-year
+GB,Tax year,,tax years,"The period Income Tax is worked out for. In the UK it runs from 6 April to 5 April, so it does not match the calendar year.","A tax year is the period HMRC uses to work out how much Income Tax you owe. In the UK it runs from 6 April in one year to 5 April in the next, so it spans parts of two calendar years.
+
+## Why it matters
+
+How much Income Tax you pay in each tax year depends on how much of your income is above your Personal Allowance and how much falls within each tax band. Rates and allowances are set for a tax year, and the pages below show the figures for it.",https://www.gov.uk/income-tax-rates,GOV.UK,auto,published,/uk/tax/income-tax/income-tax-rates-and-bands/|/uk/tax/income-tax/income-tax-personal-allowance/|/uk/pensions/pension-allowances/pension-annual-allowance/|/uk/tax/income-tax/marriage-allowance/,self-assessment|personal-allowance
+GB,Capital Gains Tax,,CGT,"A tax on the profit you make when you sell, give away or otherwise dispose of something that has increased in value. It is the gain that is taxed, not the money you receive.","Capital Gains Tax is charged on the profit when you sell, or dispose of, an asset that has increased in value. Only the gain is taxed, not the full amount you receive.
+
+## What counts as disposing
+
+Disposing of an asset includes selling it, giving it away or transferring it to someone else, swapping it for something else, and getting compensation for it, such as an insurance payout for something lost or destroyed.
+
+## When no tax is due
+
+Some assets are tax-free. You also do not pay Capital Gains Tax if all your gains in a year are below your tax-free allowance. If you sell UK residential property and have tax to pay on the gain, you can report and pay through a Capital Gains Tax on UK property account.",https://www.gov.uk/capital-gains-tax,GOV.UK,auto,published,/uk/tax/investment-taxes/capital-gains-tax-rates/|/uk/tax/investment-taxes/dividend-tax-rates/,self-assessment
+GB,Inheritance Tax,,IHT,"A tax on the estate (the property, money and possessions) of someone who has died. There is normally nothing to pay if the estate is below a threshold or is left to a spouse, civil partner or charity.","Inheritance Tax is charged on the estate of someone who has died, meaning their property, money and possessions. There is normally no tax to pay if the estate is below the threshold, or if everything above the threshold is left to a spouse, civil partner, a charity or a community amateur sports club. The estate's value may still need to be reported even when no tax is due.
+
+## Who pays
+
+The tax is paid to HMRC out of the estate's funds, by the person dealing with the estate, called the executor when there is a will. The people who inherit do not normally pay tax on what they receive, although related taxes can apply, for example on rental income from a house left to them.
+
+## Reliefs and gifts
+
+Gifts made while someone is alive can be taxed after their death, and taper relief can reduce the tax on a gift depending on when it was given. Other reliefs, such as Business Relief and Agricultural Relief, let some assets pass on free of the tax or with a reduced bill. A lower rate can apply to part of an estate when some of it is left to charity.",https://www.gov.uk/inheritance-tax,GOV.UK,auto,published,/uk/tax/inheritance-tax/inheritance-tax-thresholds/|/uk/tax/inheritance-tax/inheritance-tax-gifts/,
+GB,Gift Aid,,,"A scheme that lets charities and community amateur sports clubs claim extra money from the government on a donation you make, at no extra cost to you.","When you donate through Gift Aid, the charity or community amateur sports club can claim extra money from the government on your gift. It does not cost you any more.
+
+## How it works
+
+You make a Gift Aid declaration to each charity you want to give through Gift Aid, and it can cover current and future donations. The charity must have an HMRC charity reference number. Your donations qualify as long as you have paid enough tax in the tax year to cover what the charity reclaims. If it reclaims more than you have paid, HMRC may ask you to pay the difference.
+
+## Higher-rate taxpayers
+
+If you pay Income Tax above the basic rate, you can claim back the difference between the tax you paid on the donation and what the charity reclaimed, through your Self Assessment tax return or by asking HMRC to amend your tax code.
+
+Payroll Giving is a different route. The donation is taken before Income Tax is deducted, so no Income Tax is paid on it, but National Insurance still is.",https://www.gov.uk/donating-to-charity/gift-aid,GOV.UK,auto,published,/uk/tax/income-tax/income-tax-personal-allowance/|/uk/tax/income-tax/income-tax-rates-and-bands/|/uk/work-benefits/family/child-benefit/,adjusted-net-income|self-assessment|tax-code
+GB,VAT,,Value Added Tax,Value Added Tax: a tax added to most products and services sold by VAT-registered businesses. A business has to register once its VAT taxable turnover passes a set level.,"VAT is a tax added to most products and services sold by VAT-registered businesses. Businesses have to register for VAT when their VAT taxable turnover goes above a set level, and can choose to register below it.
+
+## What a registered business does
+
+A VAT-registered business includes VAT in the price of its goods and services at the correct rate, keeps records of the VAT it pays on what it buys, and accounts for VAT on goods it imports into the UK. It reports the VAT it charged its customers and the VAT it paid to other businesses on a VAT return to HMRC, usually on a regular cycle, and pays any VAT it owes.
+
+The amount paid is usually the difference between the VAT paid to other businesses and the VAT charged to customers. If more was paid than charged, HMRC usually repays the difference. There are VAT schemes a business can join that change how it calculates and reports what it owes.",https://www.gov.uk/how-vat-works,GOV.UK,exact,published,/uk/tax/business-taxes/vat-rates-and-thresholds/|/uk/tax/business-taxes/corporation-tax-rates/|/uk/tax/self-employment-and-property/trading-and-property-allowances/,
+GB,Annual allowance,,pension annual allowance,"The most you can save into your private pensions in a tax year, across all of them, before a tax charge can apply. It can be lower if you have flexibly accessed your pension or have a high income.","The annual allowance is a limit on how much can go into your private pensions in a tax year before tax is due. You only pay tax if you go above it. It applies to all your private pensions together.
+
+## What counts
+
+It counts the total paid into a defined contribution scheme in a tax year by you or anyone else, such as your employer, and any increase in the value of a defined benefit scheme. If you use all of your allowance in a tax year, you may be able to carry over unused allowance from earlier years.
+
+## When it is lower
+
+Your allowance can be lower if you have flexibly accessed your pension, when it becomes the money purchase annual allowance, or if you have a high income, when it is reduced or tapered.
+
+## If you go over it
+
+Your pension provider tells you if you go above the allowance in their scheme. Either you or the provider pays the tax, and you report it in the Pension savings tax charges section of a Self Assessment tax return. You can still claim tax relief on your contributions. HMRC does not charge anyone for going over the allowance in a tax year in which they retired and took all their pension pots because of serious ill health, or died.",https://www.gov.uk/tax-on-your-private-pension/annual-allowance,GOV.UK,auto,published,/uk/pensions/pension-allowances/pension-annual-allowance/|/uk/pensions/private-pensions/pension-tax-relief/|/uk/pensions/private-pensions/tax-free-pension-lump-sum/,money-purchase-annual-allowance|lump-sum-allowance|self-assessment
+GB,Money purchase annual allowance,,MPAA,"A lower annual allowance that can apply once you have flexibly accessed your pension, for example by taking cash from a flexi-access drawdown fund or certain lump sums from a pension pot.","The money purchase annual allowance is the lower annual allowance that can apply if you flexibly access your pension. Flexible access can include taking cash or a short-term annuity from a flexi-access drawdown fund, or taking cash from a pension pot through what are called uncrystallised funds pension lump sums.
+
+Once it applies, the limit on how much can go into your private pensions in a tax year before a tax charge is lower than the standard annual allowance. The current figure is on the pension allowances page.",https://www.gov.uk/tax-on-your-private-pension/annual-allowance,GOV.UK,auto,published,/uk/pensions/pension-allowances/pension-annual-allowance/|/uk/pensions/private-pensions/pension-tax-relief/|/uk/pensions/private-pensions/tax-free-pension-lump-sum/,annual-allowance
+GB,Lump sum allowance,,,The limit on how much tax-free cash you can take from your pensions in total. A lump sum above it is taxed as Income Tax on the extra amount.,"The lump sum allowance is the most tax-free lump sum you can take across your pensions. If you take a lump sum that goes above your allowances, you pay Income Tax on the extra amount, and your pension provider takes off the charge before you get your payment.
+
+## A second allowance
+
+There is a separate lump sum and death benefit allowance, which covers certain situations such as a lump sum taken because of serious illness, or lump sum death benefits paid to beneficiaries. Anything that counts towards the lump sum allowance also counts towards this second allowance.
+
+## Keeping track
+
+You add up what you have used across all the pension schemes you are in, and your provider can tell you how much you have used. If you hold a protected allowance, it may increase the tax-free lump sums you can take. The old lifetime allowance no longer exists, but protection applied for earlier can carry across to these allowances.",https://www.gov.uk/tax-on-your-private-pension/lump-sum-allowance,GOV.UK,auto,published,/uk/pensions/private-pensions/tax-free-pension-lump-sum/|/uk/pensions/pension-allowances/pension-annual-allowance/|/uk/pensions/private-pensions/minimum-pension-age/,annual-allowance
+GB,Relief at source,,,A way of getting tax relief on pension contributions in which your pension provider claims basic-rate tax relief from the government and adds it to your pension pot.,"Relief at source is one of the two ways tax relief on pension contributions is given automatically. Your pension provider claims tax relief from the government at the basic rate and adds it to your pension pot. In the other, your employer takes workplace pension contributions out of your pay before deducting Income Tax.
+
+## Where it applies
+
+You get relief at source in all personal and stakeholder pensions and in some workplace pensions. To get it you agree to certain conditions about your contributions, called making declarations, and give your pension provider details such as your name, address, date of birth, National Insurance number and employment status. Your employer may do this for you if you are automatically enrolled.
+
+## When you claim more
+
+If you pay Income Tax at a rate above the basic rate and your provider claims the first part for you, you need to claim the rest yourself. If you do not pay Income Tax, your provider can still claim relief for you, up to a limit.",https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief,GOV.UK,auto,published,/uk/pensions/private-pensions/pension-tax-relief/|/uk/pensions/workplace-pensions/auto-enrolment-pension/|/uk/pensions/pension-allowances/pension-annual-allowance/,automatic-enrolment|annual-allowance
+GB,Automatic enrolment,,Auto-enrolment|auto-enrolment|automatic enrolment,The rule that employers must put eligible workers into a workplace pension scheme and pay into it. Workers can leave the scheme if they want to.,"All employers must provide a workplace pension scheme, and the rule that your employer must enrol you into it is called automatic enrolment.
+
+## Who is enrolled
+
+Your employer must automatically enrol you and make contributions if you are classed as a worker, are above a minimum age and below State Pension age, earn above a set level, and usually work in the UK. If you do not meet those conditions, you can usually still join their pension if you want to, and your employer cannot refuse. Your employer does not have to contribute if you earn at or below a set low level.
+
+## What happens next
+
+Your employer must write to you when you have been enrolled, telling you the date, the type of scheme and who runs it, how much they will contribute and how much you pay in, how to leave, and how tax relief applies to you. They can delay your enrolment date by a limited time.",https://www.gov.uk/workplace-pensions/joining-a-workplace-pension,GOV.UK,auto,published,/uk/pensions/workplace-pensions/auto-enrolment-pension/|/uk/pensions/private-pensions/pension-tax-relief/|/uk/work-benefits/employer-costs/employer-payroll-costs/,relief-at-source
+GB,State Pension age,,,The earliest age you can start receiving your State Pension. It can be different from the age you can get a workplace or personal pension.,"Your State Pension age is the earliest age at which you can start receiving your State Pension. It may be different from the age at which you can get a workplace or personal pension.
+
+State Pension age is reviewed regularly, so the age that applies to you can change in the future. GOV.UK has a tool to check when you reach it. The same tool also shows your Pension Credit qualifying age and when you become eligible for free bus travel.
+
+You can keep working after you reach State Pension age. A forced retirement age no longer exists.",https://www.gov.uk/state-pension-age,GOV.UK,auto,published,/uk/pensions/state-pension/state-pension-age/|/uk/pensions/state-pension/state-pension-amount/|/uk/pensions/private-pensions/minimum-pension-age/|/uk/pensions/retirement-benefits/pension-credit/,pension-credit
+GB,Pension Credit,,,Extra money to help with living costs if you are over State Pension age and on a low income. It is separate from the State Pension and can also help with housing costs.,"Pension Credit gives you extra money towards your living costs if you are over State Pension age and on a low income. It can also help with housing costs such as ground rent or service charges, and you might get extra help if you are a carer, severely disabled, or responsible for a child or young person.
+
+It is separate from your State Pension. You can get it even if you have other income or savings, or own your home. GOV.UK's guide covers England, Scotland and Wales, and Northern Ireland has its own.
+
+## Other help it can unlock
+
+Getting Pension Credit can also open up other help, such as Housing Benefit if you rent, Cold Weather Payments (Winter Heating Payments in Scotland), Support for Mortgage Interest if you own your home, a Council Tax Reduction, and a free TV licence for some older people.",https://www.gov.uk/pension-credit,GOV.UK,auto,published,/uk/pensions/retirement-benefits/pension-credit/|/uk/pensions/state-pension/state-pension-age/|/uk/pensions/state-pension/state-pension-amount/|/uk/work-benefits/disability-and-caring/carers-allowance/,state-pension-age|council-tax
+GB,Land and Buildings Transaction Tax,,LBTT,Scotland's tax on residential and commercial land and building transactions where a chargeable interest is acquired. It replaced Stamp Duty Land Tax in Scotland.,"Land and Buildings Transaction Tax, or LBTT, applies to residential and commercial land and building transactions, including commercial leases, where a chargeable interest is acquired. It replaced Stamp Duty Land Tax in Scotland.
+
+## How the bands work
+
+The rate for each band applies only to the part of the price above that band's threshold and up to the next one. If you buy a property for less than the first threshold, there is no LBTT to pay. Different rates and bands apply to different types of property.",https://revenue.scot/taxes/land-buildings-transaction-tax,Revenue Scotland,auto,published,/uk/tax/stamp-duty/scottish-stamp-duty-lbtt/|/uk/mortgages/buying-a-home/buying-your-first-home/|/uk/tax/stamp-duty/stamp-duty-land-tax-rates/,stamp-duty-land-tax|land-transaction-tax
+GB,Land Transaction Tax,,LTT,Wales's tax on buying or leasing property or land over a set price. It replaced Stamp Duty Land Tax in Wales and is collected by the Welsh Revenue Authority.,"Land Transaction Tax, or LTT, is paid when you buy property or land over a certain price in Wales, or lease it. It replaced Stamp Duty Land Tax in Wales. The Welsh Revenue Authority collects and manages it for the Welsh Government.
+
+## Who pays
+
+You pay LTT if you buy a property or land over a price threshold in Wales. The threshold is where the tax starts to apply, and the rates and bands are set by the Welsh Government. There are different rules if you already own one or more residential properties.",https://www.gov.wales/land-transaction-tax-guide,Welsh Revenue Authority,auto,published,/uk/tax/stamp-duty/welsh-stamp-duty-ltt/|/uk/mortgages/buying-a-home/buying-your-first-home/|/uk/tax/stamp-duty/stamp-duty-land-tax-rates/,stamp-duty-land-tax|land-and-buildings-transaction-tax
+GB,Tenancy deposit protection,,TDP|tenancy deposit scheme|tenancy deposit schemes,"The rule that a landlord must put a tenant's deposit in a government-approved scheme for the tenancies it applies to, so the deposit is protected until the tenancy ends.","Where tenancy deposit protection applies, your landlord must put your deposit in a government-approved tenancy deposit scheme. In England and Wales deposits can be registered with the Deposit Protection Service, MyDeposits or the Capita Tenancy Deposit Scheme. Scotland and Northern Ireland have separate schemes.
+
+## Timing and returns
+
+The landlord or letting agent must put the deposit in the scheme within a set time of getting it. At the end of the tenancy the landlord must return the deposit within a set time of you both agreeing how much you get back. If you are in a dispute, the deposit stays protected in the scheme until it is sorted out.
+
+## What is not covered
+
+A holding deposit, the money paid to hold a property before an agreement is signed, does not have to be protected. It becomes a deposit once you become a tenant.",https://www.gov.uk/tenancy-deposit-protection,GOV.UK,auto,published,/uk/mortgages/housing-costs/tenancy-deposits/,
+GB,Bank Rate,,,The interest rate set by the Bank of England's Monetary Policy Committee. It affects other interest rates in the economy and is a tool the Bank uses to keep inflation stable.,"Bank Rate is the interest rate set by the Bank of England. It affects other interest rates in the economy, and the Bank uses it as a tool to keep inflation stable.
+
+## Who sets it
+
+The Monetary Policy Committee is responsible for maintaining monetary stability by keeping inflation low and stable. It meets regularly through the year to decide what level of Bank Rate is needed to bring inflation back to its target, or keep it there, over time.
+
+## Where it matters
+
+The pages below cover interest rates that Bank Rate affects, including mortgage and savings rates.",https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate,Bank of England,exact,published,/uk/mortgages/interest-rates/bank-of-england-base-rate/|/uk/mortgages/variable-rate-mortgages/standard-variable-rate/|/uk/mortgages/fixed-rate-mortgages/2-year-fixed-mortgage-rates/|/uk/savings/savings-accounts/average-savings-rates/,
+GB,Universal Credit,,,"A payment to help with your living costs, paid monthly, for people who are on a low income, out of work or unable to work.","Universal Credit is a payment to help with your living costs. It is paid monthly, or twice a month for some people in Scotland. You may be able to get it if you are on a low income, out of work or cannot work. Northern Ireland has its own version.
+
+## What it is replacing
+
+Universal Credit replaces Housing Benefit and income-related Employment and Support Allowance, so people who get one of those may be told to move across. They do not need to do anything unless their circumstances change or they receive a letter telling them they must claim Universal Credit.",https://www.gov.uk/universal-credit,GOV.UK,auto,published,/uk/work-benefits/low-income-support/universal-credit-rates/|/uk/savings/savings-accounts/help-to-save/|/uk/work-benefits/disability-and-caring/carers-allowance/,pension-credit|council-tax
+GB,Council Tax,,Council Tax Reduction,"A local tax on domestic property, charged by your local council. Your bill depends on the valuation band of your home, what your council charges for that band, and any discounts or exemptions.","Council Tax is the tax your local council charges on your home. To work out your bill you need to know three things: the valuation band of your home, how much your local council charges for that band, and whether you can get a discount or exemption from the full bill.
+
+## Help and challenges
+
+You may be able to get Council Tax Reduction if you are on a low income or get benefits. You can challenge your Council Tax band if you think your home is in the wrong valuation band.
+
+## When a band can change
+
+A property can be put in a different band in some circumstances, such as significant changes to the local area, or a similar property in your area having its band changed. The Valuation Office can tell you whether changes to your property will affect your band.",https://www.gov.uk/council-tax,GOV.UK,auto,published,/uk/mortgages/housing-costs/council-tax-bands/,universal-credit|pension-credit
