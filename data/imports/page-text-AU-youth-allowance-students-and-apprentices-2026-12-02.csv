@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,youth-allowance-students-and-apprentices,Youth Allowance for Students and Apprentices,"Who can get Youth Allowance as a student or Australian Apprentice, how rates depend on age and where you live, and what the higher rates need.","## Youth Allowance supports students and apprentices aged {fact:au_ya_age} or younger
+
+Four groups can get Youth Allowance as a student or apprentice: full-time students aged 18 to {fact:au_ya_age}, full-time Australian Apprentices aged 16 to {fact:au_ya_age}, 16 and 17 year olds who are independent or must live away from home to study, and 16 and 17 year olds studying full time who have finished year 12 or the equivalent. Every group needs to satisfy the residence rules and both means tests, and the study or apprenticeship must be an approved, full-time one. Someone already on the payment at 25 can stay on it until the course or apprenticeship ends. Full-time secondary students under 18 normally cannot get it, unless they qualify for the away-from-home rate, meet the independence criteria, or moved straight over from Youth Allowance for job seekers.
+
+## Rates depend on age, living arrangements and family
+
+The maximum fortnightly rate is {fact:au_ya_u18_home} for someone under 18 living at a parent's home and {fact:au_ya_u18_away} if living away from home. From 18, the rates are {fact:au_ya_18_home} at home and {fact:au_ya_18_away} away from home. Single people with children get {fact:au_ya_single_kids}, and couples get {fact:au_ya_couple} without children or {fact:au_ya_couple_kids} with them. These are maximums, set on 1 January each year, and a person's own income and assets reduce them.
+
+Dependent young people face a parental means test too, so nothing is paid when their parents or guardians have a high enough income. When a dependent person is under 18, the parent or guardian will usually receive the payment to help manage it. Youth Allowance is taxable for people aged 16 or over.
+
+## Higher rates apply in particular cases
+
+The higher rates, {fact:au_ya_high_home} at a parent's home and {fact:au_ya_high_away} when needing to live away from home, are for students and apprentices on the long term income support rate and for people studying an English language course. The long term rate is for students who are 22 or older with no dependent child, who study full time or at a concessional load, who began the course after turning 22, and who spent at least 26 of the 39 weeks before it on an income support payment other than a student or apprentice payment. A student who was on JobSeeker Payment immediately beforehand needs a course lasting at least 12 months. Also, the English language rate needs the person to be 22 or older, without a dependent child, and not to have English as their first language.
+
+## Payments are reviewed each year
+
+Services Australia asks dependent recipients for their parents' taxable income in September or October, and asks students about their study plans four weeks before the course ends.",Youth Allowance: Students and Apprentices,Youth Allowance pays students and apprentices up to {fact:au_ya_u18_away} a fortnight if living away from home. See who qualifies and the rates for different situations.,,
