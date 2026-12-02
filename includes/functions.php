@@ -3,6 +3,8 @@ require_once __DIR__ . '/../config/database.php';
 // {fact:key} and {tax_year} in page text, filled in on display (see that file).
 require_once __DIR__ . '/placeholders.php';
 require_once __DIR__ . '/icons-helper.php';
+// The header's country switcher (uses flag() and icon()).
+require_once __DIR__ . '/country-switcher.php';
 
 /*
  * Read-side functions for the public site and admin pages.

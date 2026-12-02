@@ -218,7 +218,7 @@ if (!empty($metaDescription)) {
     // Buttons are the default size (3rem tall) so they are comfortable touch targets.
     ?>
     <header class="bg-base-100 border-b border-base-300">
-        <div class="navbar max-w-4xl mx-auto px-4 sm:px-6 min-h-16 gap-1">
+        <div class="navbar max-w-4xl mx-auto px-4 sm:px-6 min-h-16 gap-0 sm:gap-1">
             <div class="navbar-start w-auto flex-1 min-w-0 gap-1">
                 <?php if (!empty($navCategories)): ?>
                 <div class="dropdown md:hidden print:hidden">
@@ -238,7 +238,7 @@ if (!empty($metaDescription)) {
                 </a>
             </div>
             <?php // Light and dark toggle, wired by the script in <head>. Icon only on a phone, icon and words from sm up. ?>
-            <div class="navbar-end w-auto flex-none print:hidden gap-1">
+            <div class="navbar-end w-auto flex-none print:hidden gap-0 sm:gap-1">
                 <?php
                 // Search: inside a country it searches that country; on pages with no country (the landing page, About and so on)
                 // it searches every country. From md up there is a field; on a phone the field would crowd the wordmark, so
@@ -251,6 +251,13 @@ if (!empty($metaDescription)) {
                     <button type="submit" class="btn btn-ghost btn-square" aria-label="Search"><?= icon('search', 'size-6') ?></button>
                 </form>
                 <a href="<?= e($headerSearchUrl) ?>" class="btn btn-ghost btn-square md:hidden" aria-label="Search"><?= icon('search', 'size-6') ?></a>
+                <?php
+                // Country switcher: only on pages that belong to a country. The landing page has its own country cards,
+                // and About, Privacy and error pages have no country (the navigation falls back to the default one there).
+                if (!empty($country['url_prefix'])) {
+                    echo countrySwitcher($country);
+                }
+                ?>
                 <button type="button" class="btn btn-ghost px-3" data-theme-toggle aria-label="Switch to dark mode">
                     <?php // Both icons are drawn; the script in <head> shows the one for the action (moon to go dark, sun to go light). ?>
                     <span data-theme-icon="dark"><?= icon('moon', 'size-6') ?></span>

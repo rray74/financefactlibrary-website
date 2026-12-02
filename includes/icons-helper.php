@@ -32,3 +32,30 @@ function icon(string $name, string $class = 'size-5', ?string $label = null): st
         . ' stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 '
         . htmlspecialchars($class, ENT_QUOTES, 'UTF-8') . '" ' . $a11y . '>' . $shapes[$name] . '</svg>';
 }
+
+/**
+ * flag() draws a country's round flag (circle-flags, MIT licence, https://github.com/HatScripts/circle-flags).
+ *
+ * The files live in public/assets/img/flags/, one SVG per lowercase ISO 3166 code (gb.svg, au.svg ...), so a new
+ * country needs only its file added; no code changes. $code is the jurisdictions.code value (GB, AU ...).
+ * It is an <img>, not inline SVG, because every circle-flags file uses the same internal mask id and several
+ * inlined together would clash.
+ *
+ * If the file is missing (a country launched before its flag was added) it returns '' so the page shows nothing
+ * rather than a broken image. Decorative by default (empty alt): put the flag beside the country's name. Pass
+ * $label (the country name) only for a flag that stands alone with no words next to it.
+ *
+ * @param string      $code  ISO 3166 code, any case, e.g. 'GB'.
+ * @param string      $class Extra classes (size, margin). Default size-5.
+ * @param string|null $label Accessible name; null means decorative.
+ */
+function flag(string $code, string $class = 'size-5', ?string $label = null): string
+{
+    $slug = strtolower($code);
+    // Only two-letter codes have a file; this also keeps odd input out of the file path.
+    if (!preg_match('/^[a-z]{2}$/', $slug) || !is_file(__DIR__ . '/../public/assets/img/flags/' . $slug . '.svg')) {
+        return '';
+    }
+    return '<img src="/assets/img/flags/' . $slug . '.svg" alt="' . htmlspecialchars($label ?? '', ENT_QUOTES, 'UTF-8')
+        . '" width="24" height="24" class="shrink-0 rounded-full ' . htmlspecialchars($class, ENT_QUOTES, 'UTF-8') . '">';
+}

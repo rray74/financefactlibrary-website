@@ -52,7 +52,9 @@ if (($_GET['country'] ?? '') === '') {
                 <?php // daisyUI card as a link (restyle Step 5): the whole card is the tap target. ?>
                 <a href="<?= e(countryUrl($liveCountry['url_prefix'])) ?>"
                     class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
-                    <span class="card-body p-5">
+                    <span class="card-body p-5 flex-row items-center gap-3">
+                        <?php // Decorative flag: the country's name sits right beside it. ?>
+                        <?= flag($liveCountry['code'], 'size-8') ?>
                         <span class="card-title font-display text-2xl"><?= e($liveCountry['name']) ?></span>
                     </span>
                 </a>
@@ -102,6 +104,10 @@ echo jsonLdTag([
 ?>
 
 <section class="mb-14">
+    <?php // Flag and country name above the heading, so the country is obvious at a glance. ?>
+    <p class="flex items-center gap-2 font-mono text-xs uppercase tracking-wide opacity-70 mb-3">
+        <?= flag($country['code'], 'size-5') ?><?= e($country['name']) ?>
+    </p>
     <h1 class="font-display text-4xl sm:text-5xl font-semibold leading-tight mb-4 max-w-2xl">
         Finance facts, kept current.
     </h1>

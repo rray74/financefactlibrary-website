@@ -158,6 +158,15 @@ Rules:
   `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
   icon `btn btn-ghost btn-square` linking to the search page (a field would crowd the wordmark at 320px). Inside a country it searches
   that country; on pages with no country it searches all.
+- Country switcher (2 Dec 2026), in `navbar-end` between search and the toggle, built by `countrySwitcher()` in
+  `includes/country-switcher.php`. A `dropdown dropdown-end` (opens on focus, no JavaScript, like the mobile menu) whose button is
+  `btn btn-ghost` with the current country's round flag (`size-6`), a Lucide `chevron-down`, and from `sm` up the short code
+  (`font-mono text-sm uppercase`, from the URL prefix: "UK"). On a phone it is the flag and chevron only, with tighter padding
+  (`px-1.5`) and the navbar's gaps set to `gap-0 sm:gap-1`, so the wordmark still fits on two lines at 320px (checked 2 Dec 2026).
+  Its `aria-label` is "Country: <name>. Change country". The list is a `menu dropdown-content` (`w-56`) of every live country
+  from `getActiveCountries()` (flag, name; the current one has `menu-active`, `aria-current` and a check icon) and goes to that
+  country's home page. It shows only on pages that belong to a country: not on the landing page (the country cards do the job),
+  About, Privacy or error pages. Hidden if only one country is live. Header only, not in the footer.
 
 ### Footer
 *Restyled in Step 3.* `includes/footer.php`, a daisyUI `footer` on `bg-base-200` with `border-t border-base-300`. It stacks on a
@@ -320,6 +329,20 @@ job and AI flows are unchanged: classes and markup only.
     `circle-dot` when the change has no numeric direction), in a `timeline-middle px-2` cell.
   - Explanation text: `renderExplanation()` adds the same `external-link` mark (and `sr-only` words) to links that leave the site.
   - Small inline icons beside text use `size-3.5 inline ml-1 align-[-0.1em]` so they sit on the text baseline. Admin follows in Step 3.
+
+### Flags
+*Added 2 Dec 2026.* Round country flags from [circle-flags](https://github.com/HatScripts/circle-flags) (MIT; credited in
+`public/assets/fonts/LICENSES.txt`), one SVG per lowercase ISO code in `public/assets/img/flags/` (gb, au, ca, nz, us), drawn by
+`flag($code, $class, $label)` in `includes/icons-helper.php` from a jurisdiction's `code`. They are `<img>` tags, not inline SVG,
+because every file uses the same internal mask id and several inlined together would clash. Always round (`rounded-full`), sized
+with Tailwind (`size-4` in small print, `size-5` beside text, `size-6` in the switcher button, `size-8` on landing cards).
+- **Adding a country's flag:** copy its two-letter SVG (e.g. `ie.svg`) into the folder; no code change. A missing file draws nothing
+  (never a broken image), so a country can go live before its flag is added.
+- **Accessibility:** decorative by default (empty `alt`), because the country's name is always written beside it. Pass the
+  country name as `$label` only for a flag that stands alone. A flag is never the only signal.
+- **Where they appear:** the country switcher, the landing page cards, a kicker line above the country home heading, the country in
+  each all-country search result, and the "Browse by country" buttons on search. Not on the changes feed or subject pages
+  (the URL and breadcrumbs already say the country). The admin drip and checks pages could take them later (low priority).
 
 ### Other daisyUI components
 *Rewritten in Step 4.* Every component is a daisyUI component (card, badge, table, timeline, alert, navbar, menu, dropdown,
