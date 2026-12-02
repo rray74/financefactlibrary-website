@@ -1,0 +1,12 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,pay-and-leave,maximum-weekly-hours-australia,Maximum Weekly Hours,"The maximum weekly hours in the National Employment Standards, when additional hours are reasonable, and how hours can be averaged over longer periods.","## Employers cannot require more than {fact:au_hours_max} in a week unless the extra hours are reasonable
+
+Weekly hours are capped by the National Employment Standards (NES), which reach every employee in the national workplace relations system, whatever their award, agreement or contract provides. A full-time employee cannot be asked or required to work more than {fact:au_hours_max} a week unless the extra hours are reasonable or their award or agreement provides other hours. For anyone else, the limit is the lesser of {fact:au_hours_max} and their agreed ordinary hours. Authorised leave, paid or unpaid under the NES, counts towards the hours worked in a week. Unreasonable extra hours can be turned down by the employee.
+
+## Reasonableness depends on the circumstances
+
+Whether extra hours are reasonable turns on a range of factors. They include any health and safety risk, the employee's personal circumstances such as family responsibilities, the needs of the workplace, whether overtime, penalty rates or higher pay compensates for the extra hours, the notice either side gave, how work is normally organised in the industry, and the employee's role and seniority.
+
+## Hours can be averaged over longer periods
+
+An award or agreement may let hours be averaged over a period longer than a week. The average still must not go over the weekly limit, unless the extra hours are reasonable, so a single heavy week can still need to be checked for reasonableness. An employer and an award or agreement free employee can also agree in writing to average ordinary hours, over no more than {fact:au_hours_averaging}. Nobody has to agree to averaging, and an employer who forces or attempts to force the choice either way acts unlawfully. Because employees without an award or agreement do not get higher overtime rates, the level of their pay can be part of the reasonableness question.",Maximum Weekly Hours: {fact:au_hours_max},Employers cannot require more than {fact:au_hours_max} a week from a full-time employee unless the extra hours are reasonable. See the factors and averaging.,,
