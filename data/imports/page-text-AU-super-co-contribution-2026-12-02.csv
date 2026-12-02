@@ -1,0 +1,14 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,superannuation,super-co-contribution,Super Co-Contribution,"Who can get the super co-contribution, how the two income tests work, and what counts as a personal after-tax contribution that the government matches.","## The government matches after-tax savings from low and middle income earners
+
+When someone on a low or middle income pays money from their take-home pay into a super fund, the government may top it up with a co-contribution of up to {fact:au_cocon_max}. It matches {fact:au_cocon_match} of the contribution, so paying in {fact:au_cocon_contrib} is enough for the full amount if total income is no higher than the lower threshold. There is no application. The Australian Taxation Office (the ATO) checks eligibility when the tax return is lodged and, provided the fund has the tax file number, pays the money in automatically. Once paid, it is subject to the same preservation rules as your other super.
+
+## Two income tests apply
+
+First, total income has to stay under the higher threshold of {fact:au_cocon_higher}. Up to the lower threshold of {fact:au_cocon_lower} the full entitlement is available, and above it the entitlement falls as income rises. Excess concessional contributions, any assessable first home super saver released amount and, for businesses, allowable business deductions come off a total made up of assessable income, reportable fringe benefits and reportable employer super contributions.
+
+The second test looks at where the money comes from: {fact:au_cocon_eligible} or more of total income must be earned through work, a business or both. Business deductions are not subtracted here, so that self-employed people with thin margins are not penalised. Pay, business profits and director fees count. Non-business partnership and trust distributions do not, nor do interest, rent and dividends from assets, termination payments, or lump sums that relate to another year.
+
+## Further conditions apply
+
+The contribution must be a personal non-concessional one, paid to a complying fund during the financial year and received by 30 June. You need to be younger than {fact:au_cocon_age} when the year ends, to have lodged your return, and to have held no temporary visa during the year, apart from New Zealand citizens and holders of certain prescribed visas. Your total super balance on the previous 30 June has to be below the general transfer balance cap, and your non-concessional contributions must not exceed their cap. Salary sacrifice amounts, and personal contributions that you claim as a deduction, are left out of the calculation.",Super Co-Contribution {tax_year},The government can add up to {fact:au_cocon_max} to your super if you make after-tax contributions and earn under {fact:au_cocon_higher}. See who is eligible and how it is paid.,,
