@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,tax,study-loans,student-loan-interest-and-fees-new-zealand,Student loan interest and fees,"When interest is added to a New Zealand student loan, the late payment interest that applies to overdue repayments, the reduced rate and the administration fee.","## A loan is interest-free while you are based in New Zealand
+
+If you are a New Zealand-based customer, your student loan is interest-free. Moving overseas starts interest on the loan, with some situations where none is charged. Inland Revenue (IRD) calculates it each day on the balance owed, using that year's rate. You can see it in myIR, but it joins the loan only after 31 March. Each year's rate takes effect on 1 April.
+
+## Late repayments cost more
+
+Missed repayment dates can bring late payment interest, at the rate shown on the cards. It applies only to the overdue amount, and only once that amount reaches {fact:nz_sl_late_min}. The charge continues until you are back up to date, while the rest of the loan stays at the standard rate.
+
+## An instalment plan can lower the rate
+
+Contacting IRD about late payments lets you set up an instalment plan for the overdue amount. An instalment plan that is kept to can bring in the reduced late payment rate.
+
+## The annual administration fee
+
+A {fact:nz_sl_fee} administration fee applies when the balance stands at $20 or more on 31 March. It covers the cost of managing the loan, and it is not charged in the same year as an establishment fee.
+",NZ Student Loan Interest and Fees,"When interest is charged on a New Zealand student loan: the {fact:nz_sl_int} rate for borrowers overseas, late payment interest, a reduced rate and the annual fee.",,
