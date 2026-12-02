@@ -1,0 +1,22 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,tax,capital-gains-tax,main-residence-exemption,Main Residence Exemption,"When the sale of your home is exempt from capital gains tax, what makes a property a main residence, and how the exemption works when you move or rent your home out.","## Your home is exempt from CGT if three conditions are met
+
+The main residence exemption takes capital gains tax (CGT) off the sale of your home when you are an Australian resident and the dwelling passes three tests. Throughout your ownership it must have been the family home: yours, your partner's and any dependants'. It must never have earned income, so no business run from it, no rent and no buying to renovate and sell at a profit. And it must sit on no more than {fact:au_mre_land} of land.
+
+If all three hold, you pay no tax on the gain and ignore any capital loss. Meeting only some of them can still leave you with a partial exemption, and the ATO has a property exemption tool for working out the exempt share.
+
+## A dwelling has to be on the land and lived in
+
+A vacant block of land is not covered. A dwelling covers anything lived in wholly or mainly as accommodation, such as a house, apartment, strata unit, retirement village unit, caravan or houseboat. Where you live in it, keep your belongings there, have your mail delivered there, are on the electoral roll there and have services connected, it will generally count as your main residence. A garage or storeroom with a flat can be covered when it is sold together with the flat.
+
+If you were not an Australian resident for tax purposes while you lived in the property, you are unlikely to meet the conditions, and a foreign resident may not be entitled to claim the exemption when a CGT event happens.
+
+## Moving house has its own rules
+
+The exemption starts when you acquire the home, which for a purchase is the settlement date, provided you move in as soon as practicable. A delay from illness or unforeseen circumstances does not break that, but if you cannot move in because the property is rented out, it only becomes your main residence once you do.
+
+Buying a second home before selling the first lets you treat both as your main residence for as long as {fact:au_mre_overlap}. Three conditions apply: you lived in the first home as your main residence for at least {fact:au_mre_prior} without a break during the 12 months before disposing of it; it earned no income during any part of those 12 months when it was not your main residence; and the second home becomes your main residence.
+
+## A former home can stay exempt for a time
+
+After you move out, you may elect to carry on treating the property as your main residence. If you did not use it to produce income, there is no time limit. If you rented it out, the choice can run for up to {fact:au_mre_income}, and the limit applies afresh to each separate absence. While the choice is in force you cannot treat another property as your main residence, apart from the overlap when moving house.",Main Residence Exemption (CGT),Your home is exempt from capital gains tax if it is on {fact:au_mre_land} or less and was never used to produce income. See moving house and renting your home out.,,
