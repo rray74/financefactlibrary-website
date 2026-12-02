@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,tax,income-tax,medicare-levy-surcharge,Medicare Levy Surcharge,"Who pays the Medicare levy surcharge, how income for surcharge purposes is worked out, and how the income tiers and rates differ for singles and families.","## The surcharge applies if you earn above a threshold and lack appropriate hospital cover
+
+Once your income passes a threshold, the Medicare levy surcharge (MLS) can be triggered by anyone in your family, whether you, your spouse or a dependent child, who is without an appropriate level of hospital cover as a private patient. If all of you are covered at that level, there is no surcharge. The rate depends on the income tier you fall in: {fact:au_mls_rate_t1}, {fact:au_mls_rate_t2} or {fact:au_mls_rate_t3}. Nothing is charged at or below the base tier.
+
+Your tier's rate is charged on three amounts together: taxable income, reportable fringe benefits and any sum already taxed under the family trust distribution rules. Your employer does not withhold it. The Australian Taxation Office (the ATO) works it out when it processes your tax return, so it can shrink a refund or add to a tax bill. The ATO adds the surcharge to your Medicare levy, so your notice of assessment shows a single figure labelled 'Medicare levy and surcharge'.
+
+## Income for MLS purposes is wider than taxable income
+
+The tier you fall in depends on your income for MLS purposes, which the ATO defines differently from taxable income. It combines four things: your taxable income, your reportable fringe benefits, your net losses from financial investments and rental properties, and your reportable super contributions, which include reportable employer contributions and personal contributions that are deductible.
+
+If you have a spouse, the ATO combines the figures for both of you. A few other amounts are added in some cases, such as exempt foreign employment income and a spouse's share of trust income that is not in their taxable income.
+
+## Families have higher thresholds
+
+If you have a spouse or dependent children, the family thresholds apply. From the second MLS dependent child on, {fact:au_mls_child_increase} is added to the family base threshold for each one.
+
+## A change in circumstances can make you liable part of the way through the year
+
+If you gain or lose a spouse or dependent children during an income year, the ATO can apply the single threshold for the days you were single and the family threshold for the days you had a spouse or dependent children. Changes in your income, your spouse, your dependants or your private health insurance can all make you liable. Cancelling private patient hospital cover while you travel overseas can also make you liable.",Medicare Levy Surcharge {tax_year},"Singles without private patient hospital cover pay the surcharge above {fact:au_mls_single_base}, families above {fact:au_mls_family_base}. See the rates and how income is counted.",,
