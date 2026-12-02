@@ -1,0 +1,16 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,disability-support-pension,Disability Support Pension,"Who can get Disability Support Pension, the medical and non-medical rules, how rates differ for people under 21 and what else comes with the payment.","## Disability Support Pension needs both medical and non-medical eligibility
+
+Disability Support Pension (DSP) is financial help for people whose physical, intellectual or psychiatric condition is likely to last more than 2 years and stops them from working. Not everyone with a disability or medical condition qualifies, and to get it a claimant has to meet both the non-medical rules and the medical rules.
+
+The non-medical rules are that the claimant is at least 15 years and 9 months old and under Age Pension age when they claim, meets the residence rules, and passes the income and assets tests. A claim can start up to 13 weeks before the 16th birthday, but a person under 16 can only be paid from their 16th birthday. The medical rules can be met in one of two ways, by satisfying the manifest medical rules or, failing that, the general medical rules.
+
+## Rates depend on age and circumstances
+
+People aged 21 or older, and people under 21 with a child in their care, receive up to {fact:au_dsp_single} a fortnight if single and {fact:au_dsp_couple} each if in a couple. Their rates change on 20 March and 20 September. People under 21 with no dependent children have separate rates that change on 1 January, and these depend on whether Services Australia assesses them as dependent or independent: {fact:au_dsp_u18_dep} for someone under 18 who is dependent, {fact:au_dsp_u18_ind} for one who is independent, {fact:au_dsp_1820_dep} for someone aged 18 to 20 who is dependent, and {fact:au_dsp_1820_ind} for one who is independent or part of a couple. Their parents' income does not affect these rates. Some people on the transitional rate of pension get a different rate.
+
+DSP is taxable once the person reaches Age Pension age.
+
+## Other parts of the system interact with it
+
+While a claim is assessed, a person may be able to get JobSeeker Payment or Youth Allowance, and a person already on an income support payment does not have to meet mutual obligation requirements during that time. Claiming or getting DSP does not stop access to NDIS services. Some Department of Veterans' Affairs payments can affect eligibility. If DSP stops, a Pensioner Concession Card may be kept, and people nearing Age Pension age can choose to move to the Age Pension.",Disability Support Pension: {fact:au_dsp_single},"Disability Support Pension pays a single person 21 or older up to {fact:au_dsp_single} a fortnight. See the medical rules, non-medical rules and the under 21 rates.",,
