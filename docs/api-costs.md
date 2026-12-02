@@ -144,6 +144,17 @@ If nightly drafting is resumed, set `DRAFTS_PER_NIGHT` to the number of pages ac
 4. A page's cost is the change in the **ffl-pages** total before and after it. Note the total before you start, and read it again about an hour after you finish.
 5. The API keys list (Settings, API keys) shows each key's spend for the current month.
 
+## 10a. Reading costs without the Console (from 2 Dec 2026)
+
+An individual Console account ("Richard's Individual Org") cannot create an Admin API key, so Anthropic's usage and cost API is not open to us (checked 2 Dec: no `admin-keys` page). Instead the site keeps its own log:
+
+- `callClaude()` saves every successful call (tokens, model, key purpose, script, UTC time) to `ai_usage_log` (migration 043, code in `includes/ai-usage-log.php`). Tokens are stored, not dollars; cost is worked out from `AI_PRICES` when reported.
+- **`/admin/costs.php`** (Costs tab) shows spend per UTC day and key for 14 days, yesterday, today so far, and an **estimated balance** = the latest Console reading minus the logged spend since it. Record a reading on that page, or with `php scripts/report-api-costs.php --record-balance=5.10`.
+- **`php scripts/report-api-costs.php [--days=14]`** prints the same in the terminal. Free: no AI call.
+- Key labels in the log: `default` (the pages key on the server), `sources`, `multicountry`.
+- Limits: only calls made by code on that machine are logged (a Mac's calls go to MAMP's database, not the server's); nothing before the migration ran is in the log; Claude Code's own usage is not on these keys; costs are estimates and can drift a few cents from the Console. **Enter a Console balance about weekly and after every top-up** to correct the drift. Console screenshots are no longer needed for daily figures.
+- Section 6 above stays as the record of the Console readings up to 1 Dec 2026.
+
 ## 11. Open items
 
 - Disable the **ff-website** key (no spend since 5 Nov).

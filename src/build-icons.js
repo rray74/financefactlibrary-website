@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ICONS = [
-  'menu', 'rss', 'search', 'sun', 'moon', 'external-link', 'house', 'triangle-alert', 'arrow-right', 'trending-up', 'trending-down', 'circle-dot', 'sparkles', 'check', 'x', 'plus', 'save', 'archive', 'log-in', 'log-out', 'circle-check', 'circle-x', 'circle-dashed', 'refresh-cw', 'lightbulb', 'info', 'eye-off', 'clock', 'layout-dashboard', 'files', 'clipboard-check',
+  'menu', 'rss', 'search', 'sun', 'moon', 'external-link', 'house', 'triangle-alert', 'arrow-right', 'trending-up', 'trending-down', 'circle-dot', 'sparkles', 'check', 'x', 'plus', 'save', 'archive', 'log-in', 'log-out', 'circle-check', 'circle-x', 'circle-dashed', 'refresh-cw', 'lightbulb', 'info', 'eye-off', 'clock', 'layout-dashboard', 'files', 'clipboard-check', 'calendar-days', 'coins',
 ];
 
 const dir = path.join(__dirname, '..', 'node_modules', 'lucide-static', 'icons');

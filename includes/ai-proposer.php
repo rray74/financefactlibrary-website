@@ -37,6 +37,7 @@ require_once __DIR__ . '/fact-writer.php';
 // functions.php. Nothing in that file runs on load (no sessions, no output),
 // so it is safe to load from the cron scripts too.
 require_once __DIR__ . '/functions.php';
+require_once __DIR__ . '/ai-usage-log.php'; // logAiUsage(): our own record of spend (migration 043)
 
 // ------------------------------------------------------------
 // Settings. Each can be overridden in config/database.local.php by
@@ -473,13 +474,19 @@ function callClaude(
         }
 
         // Billed whether or not the reply has any text in it.
-        claudeUsageLedger([
+        $usageRow = [
             'model'       => (string) ($data['model'] ?? ($model ?? ANTHROPIC_MODEL)),
             'input'       => (int) ($data['usage']['input_tokens'] ?? 0),
             'output'      => (int) ($data['usage']['output_tokens'] ?? 0),
             'cache_read'  => (int) ($data['usage']['cache_read_input_tokens'] ?? 0),
             'cache_write' => (int) ($data['usage']['cache_creation_input_tokens'] ?? 0),
-        ]);
+        ];
+        claudeUsageLedger($usageRow);
+        // Also saved, so daily spend can be read without the Console (includes/ai-usage-log.php, migration 043).
+        // Tests pass their own transport and make no real call, so they are not logged.
+        if ($transport === 'claudeTransport') {
+            logAiUsage($usageRow);
+        }
 
         $text = '';
         $kinds = [];
