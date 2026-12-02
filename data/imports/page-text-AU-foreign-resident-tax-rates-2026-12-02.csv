@@ -1,0 +1,14 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,tax,income-tax,foreign-resident-tax-rates,Foreign Resident Tax Rates,"The tax rates for people who are foreign residents for tax purposes for the full income year, how residency is decided, and the Medicare levy.","## These rates are for people who were foreign residents for the full income year
+
+They cover individuals who were foreign residents for tax purposes throughout the income year. They start at {fact:au_fr_rate1} from the first dollar of taxable income and rise through three bands to {fact:au_fr_rate3} on the part of taxable income above {fact:au_fr_top2}. The Australian Taxation Office (the ATO) publishes a separate table for each income year, and the bands have changed between years.
+
+## Tax residency is not decided by citizenship or visa
+
+The ATO does not use the Department of Home Affairs' rules to decide residency for tax purposes. Being an Australian resident for tax does not require citizenship or permanent residence. A visa alone does not settle the question either. To find out which applies, the ATO has residency tests that sort people into Australian, foreign and temporary residents for tax purposes.
+
+The main test is the resides test, which looks at things such as physical presence, intention and purpose, family, business or employment ties, where your assets are, and your social and living arrangements. If you do not meet it, you are still an Australian resident if you meet one of three statutory tests: the domicile test, the 183-day test or the Commonwealth superannuation test.
+
+## Foreign residents do not have to pay the Medicare levy
+
+The Medicare levy is not payable by a foreign resident. Income earned as a working holiday maker, on a Working Holiday (subclass 417) or Work and Holiday (subclass 462) visa, is taxed under a separate set of rates.",Foreign Resident Tax Rates {tax_year},"Foreign residents pay {fact:au_fr_rate1} on all taxable income up to {fact:au_fr_top1}, then {fact:au_fr_rate2} and {fact:au_fr_rate3}. See how tax residency is decided and the Medicare levy rules.",,
