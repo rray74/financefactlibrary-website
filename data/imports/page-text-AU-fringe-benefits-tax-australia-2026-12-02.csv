@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,tax,business-tax,fringe-benefits-tax-australia,Fringe Benefits Tax,"What fringe benefits tax is, who pays it, how the grossed-up value and the two gross-up rates work, and which benefits are not fringe benefits.","## Employers pay fringe benefits tax on certain benefits
+
+Employers, not employees, pay fringe benefits tax (FBT), on certain benefits given to staff or to their family members and other associates. It is separate from income tax and is worked out on the taxable value of the benefit. A benefit supplied by an outside party under an arrangement with the employer is still the employer's tax to pay.
+
+Liability is self-assessed for each FBT year, a period that starts on 1 April and ends on 31 March. An employer with a liability lodges an FBT return and pays the tax, generally by 21 May.
+
+## The tax is charged on a grossed-up value
+
+Taxable value is first multiplied up to the pre-tax pay an employee would need to earn, at the top marginal rate plus the Medicare levy, to afford the same benefit. The Australian Taxation Office (the ATO) uses the Type 1 rate of {fact:au_fbt_gross1} for benefits that include GST the employer can claim back as a credit, and the Type 2 rate of {fact:au_fbt_gross2} for those that do not. The FBT rate of {fact:au_fbt_rate} is then applied to the total.
+
+## Not every benefit to a worker is a fringe benefit
+
+The ATO lists several things that sit outside FBT:
+
+- salary and wages
+- employer contributions to complying super funds
+- shares or rights issued through an approved employee share scheme
+- employment termination payments
+- benefits to volunteers and contractors
+
+Sole traders and partners in a partnership are not employees, so benefits they give themselves are outside FBT. Clients are not employees either, so entertainment provided to them is not a fringe benefit.
+
+## Some benefits are also reported and some employers pay in instalments
+
+When certain fringe benefits given to one employee have a combined taxable value above {fact:au_fbt_report} in an FBT year, the employer also reports their grossed-up value on that employee's income statement. Four quarterly instalments are due when the previous year's FBT liability was {fact:au_fbt_instalment} or more. Cars provided as fringe benefits from 1 April 2014 are valued under a flat statutory rate of {fact:au_fbt_car_rate}, whatever the distance driven.",Australian FBT Rate: {fact:au_fbt_rate},Employers pay fringe benefits tax at {fact:au_fbt_rate} of the grossed-up value of benefits given to employees. See the gross-up rates and what is excluded.,,
