@@ -112,7 +112,7 @@ echo jsonLdTag([
     </p>
     <?php // Recent changes (page and feed): every recorded change to a figure, newest first. ?>
     <p class="mt-3">
-        <a href="<?= e(changesUrl($country['url_prefix'])) ?>" class="link inline-flex items-center gap-1 min-h-11">
+        <a href="<?= e(changesUrl($country['url_prefix'])) ?>" class="link inline-flex items-center gap-1 min-h-11 print:hidden">
             See recent changes to <?= e($countryAdjective) ?> figures<?= icon('arrow-right', 'size-4') ?>
         </a>
     </p>

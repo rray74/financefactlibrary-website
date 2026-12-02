@@ -209,7 +209,7 @@ if (!empty($metaDescription)) {
     // shows as a button at the top left. It jumps past the header and menu to <main id="main">, so keyboard and
     // screen-reader users do not tab through the navigation on every page.
     ?>
-    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-5 focus:py-3 focus:shadow-lg btn btn-primary">Skip to main content</a>
+    <a href="#main" class="print:hidden sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-5 focus:py-3 focus:shadow-lg btn btn-primary">Skip to main content</a>
 
     <?php
     // Restyle Step 3: daisyUI navbar. Below the md breakpoint the category links collapse into a dropdown
@@ -221,7 +221,7 @@ if (!empty($metaDescription)) {
         <div class="navbar max-w-4xl mx-auto px-4 sm:px-6 min-h-16 gap-1">
             <div class="navbar-start w-auto flex-1 min-w-0 gap-1">
                 <?php if (!empty($navCategories)): ?>
-                <div class="dropdown md:hidden">
+                <div class="dropdown md:hidden print:hidden">
                     <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Open menu">
                         <?= icon('menu', 'size-6') ?>
                     </div>
@@ -238,7 +238,7 @@ if (!empty($metaDescription)) {
                 </a>
             </div>
             <?php // Light and dark toggle, wired by the script in <head>. Icon only on a phone, icon and words from sm up. ?>
-            <div class="navbar-end w-auto flex-none">
+            <div class="navbar-end w-auto flex-none print:hidden">
                 <button type="button" class="btn btn-ghost px-3" data-theme-toggle aria-label="Switch to dark mode">
                     <?php // Both icons are drawn; the script in <head> shows the one for the action (moon to go dark, sun to go light). ?>
                     <span data-theme-icon="dark"><?= icon('moon', 'size-6') ?></span>
@@ -252,7 +252,7 @@ if (!empty($metaDescription)) {
         // fits at any width (five or more beside the wordmark and toggle do not). menu-horizontal wraps if needed.
         ?>
         <?php if (!empty($navCategories)): ?>
-        <nav class="hidden md:block max-w-4xl mx-auto px-4 sm:px-6 pb-2" aria-label="Main">
+        <nav class="hidden md:block print:hidden max-w-4xl mx-auto px-4 sm:px-6 pb-2" aria-label="Main">
             <ul class="menu menu-horizontal -ml-5 flex-wrap">
                 <?php foreach ($navCategories as $cat): ?>
                 <li><a href="<?= e(categoryUrl($navCountry['url_prefix'], $cat['slug'])) ?>"<?= $navCurrent($cat) ?>><?= e($cat['name']) ?></a></li>

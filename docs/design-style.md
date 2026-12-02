@@ -342,6 +342,12 @@ and again after any palette override.*
 - `<html lang>` comes from the country's locale (for example `en-GB`). Don't hard-code it.
 - Navigation, breadcrumbs, tables and headings use real elements (`<nav aria-label>`, `<table>`, `<h1>` to `<h3>`), and
   pages carry breadcrumb JSON-LD.
+- Print (1 Dec 2026): `@media print` in `src/input.css`. Printing always uses the light palette (the light theme's tokens are re-applied, so a
+  device in dark mode or a saved dark theme still prints dark text on white), external links in `main` print their address after the text,
+  headings stay with the text after them, and cards, table rows and list items are not split across pages. Things with no use on paper carry
+  `print:hidden` in the templates (menu button, theme toggle, main nav, footer links, the feed and "recent changes" links, the 404 button). The
+  wordmark stays. The footer has a print-only paragraph (`hidden print:block`) giving the page's address and saying figures change. When adding
+  a control that only works on screen, give it `print:hidden`.
 - Recent changes (1 Dec 2026), `public/changes.php` at `/uk/changes/` (one per country) and an Atom feed at `/uk/changes/feed.xml`: a `<header>`
   (h1, intro `text-lg opacity-80 max-w-xl`, and a "Subscribe with an Atom feed" `link` with the `rss` icon and `min-h-11`), then one
   `<section class="mb-10">` per month with an h2 (`font-display text-2xl font-semibold mb-3`) and a `ul.max-w-2xl` whose items are

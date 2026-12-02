@@ -129,3 +129,48 @@
   --font-sans: "IBM Plex Sans", sans-serif;
   --font-mono: "IBM Plex Mono", monospace;
 }
+
+/* PRINT (suggestion 7, 1 Dec 2026). People print tax and benefit figures, so a printed page needs to be readable and
+   to say where each figure came from. Elements that are no use on paper (the menu, theme toggle, footer links, feed
+   link) carry the Tailwind print:hidden class in the templates. The rules that need CSS are here:
+   1. Always print in the light palette. Printing from a device in dark mode would otherwise give pale text on white
+      paper. The tokens below are the light theme's own (same colour variables as the "light" theme above); the
+      repeated :root raises their specificity above the dark theme's :root:not([data-theme]) rule.
+   2. A link to another site prints its address after the text, so a printed source can still be followed.
+   3. A heading stays with the text after it, and a card, table row or list item is not split across two pages. */
+@media print {
+  :root:root:root:root {
+    color-scheme: light;
+    --color-base-100: var(--color-white);
+    --color-base-200: var(--color-slate-50);
+    --color-base-300: var(--color-slate-200);
+    --color-base-content: var(--color-slate-900);
+    --color-primary: var(--color-indigo-600);
+    --color-primary-content: var(--color-white);
+    --color-secondary: var(--color-pink-600);
+    --color-secondary-content: var(--color-white);
+    --color-accent: var(--color-teal-700);
+    --color-accent-content: var(--color-white);
+    --color-neutral: var(--color-slate-800);
+    --color-neutral-content: var(--color-slate-50);
+    --color-info: var(--color-sky-700);
+    --color-info-content: var(--color-white);
+    --color-success: var(--color-green-700);
+    --color-success-content: var(--color-white);
+    --color-warning: var(--color-amber-400);
+    --color-warning-content: var(--color-amber-950);
+    --color-error: var(--color-red-600);
+    --color-error-content: var(--color-white);
+  }
+  main a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    overflow-wrap: anywhere;
+  }
+  h1, h2, h3 {
+    break-after: avoid;
+  }
+  .card, tr, li {
+    break-inside: avoid;
+  }
+}

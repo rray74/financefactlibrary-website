@@ -55,7 +55,7 @@ echo jsonLdTag([$collection, schemaWebSite(), schemaOrganization()]);
         it belongs to. A figure that was checked and found unchanged is not listed.
     </p>
     <p class="mt-3">
-        <a href="<?= e($feedUrl) ?>" class="link inline-flex items-center gap-1 min-h-11">
+        <a href="<?= e($feedUrl) ?>" class="link inline-flex items-center gap-1 min-h-11 print:hidden">
             <?= icon('rss', 'size-4') ?>Subscribe with an Atom feed
         </a>
     </p>

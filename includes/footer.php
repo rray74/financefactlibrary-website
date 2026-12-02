@@ -6,7 +6,7 @@
     ?>
     <footer class="bg-base-200 border-t border-base-300 mt-8">
         <div class="footer sm:footer-horizontal max-w-4xl mx-auto px-4 sm:px-6 py-8 text-sm gap-y-6">
-            <nav aria-label="About this site">
+            <nav aria-label="About this site" class="print:hidden">
                 <h2 class="footer-title">About this site</h2>
                 <a href="/about/" class="link link-hover py-3">About</a>
                 <a href="/how-we-check-our-figures/" class="link link-hover py-3">How we check our figures</a>
@@ -16,6 +16,16 @@
             <?php // A <div>, not an <aside>: the copyright and disclaimer note is core footer content, not tangential. ?>
             <div class="max-w-md">
                 <?php // SITE_NAME comes from includes/site-info.php, loaded by header.php, so the name is set in one place. ?>
+                <?php
+                // Printed copies only: where the page came from, because a printout goes out of date. Hidden on screen. Not on
+                // pages kept out of search results (404s, previews), which have no address worth citing.
+                ?>
+                <?php if (!empty($canonicalPath) && empty($noindex)): ?>
+                <p class="hidden print:block font-semibold">
+                    Printed from <?= e(absoluteUrl($canonicalPath)) ?>. Figures change, so check the online page for the
+                    current ones and the date each was checked.
+                </p>
+                <?php endif; ?>
                 <p>&copy; <?= date('Y') ?> <?= e(SITE_NAME) ?>. Every figure is sourced and dated individually.</p>
                 <?php
                 // States plainly that this is an independent information site, not a
