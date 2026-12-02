@@ -1,0 +1,12 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,austudy,Austudy,"Who can get Austudy, how it differs from Youth Allowance, what the basic and higher rates are, and which tests decide the amount.","## Austudy is for full-time students and apprentices aged {fact:au_au_age} or older
+
+Austudy is financial help for people aged {fact:au_au_age} or older who are studying full time in an approved course at an approved education provider, or doing a full-time Australian Apprenticeship or traineeship. It is an income support payment, so any other income support payment stops when Austudy begins. Applicants must meet the residence rules and pass an income test and an assets test. Someone already on Youth Allowance when they reach that age does not move to Austudy, and stays on Youth Allowance until the course or apprenticeship is over. Some Department of Veterans' Affairs payments can affect eligibility.
+
+## The basic rates depend on family circumstances
+
+The maximum fortnightly rate is {fact:au_au_single} for a single person with no children and {fact:au_au_single_kids} for a single person with children. For couples the maximum is {fact:au_au_couple} with no children and {fact:au_au_couple_kids} with children. The amount actually paid depends on income and assets, and on a partner's circumstances. Austudy is a taxable payment.
+
+## Higher rates need particular circumstances
+
+A higher rate of {fact:au_au_high_single} for a single person with no children, or {fact:au_au_high_couple} for a couple with no children, applies to people who were on another income support payment for a long time before starting, and to those studying an English language course whose first language is not English. The long term rate is for students without a dependent child who study full time or at a concessional load, who started their course after turning 21, and who spent at least 26 of the 39 weeks before it on an income support payment that is not a student payment. Apprentices have an equivalent set of conditions. The higher rate continues through a change of course or apprenticeship if there is no break in qualifying study and the person keeps meeting progress and allowable time rules.",Austudy for Students and Apprentices,"Austudy supports students and apprentices aged {fact:au_au_age} or older, paying a single person up to {fact:au_au_single} a fortnight. See the rates and who is eligible.",,
