@@ -1,0 +1,16 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,superannuation,transfer-balance-cap,Transfer Balance Cap,"What the transfer balance cap limits, how much super can move into the retirement phase, and how the cap links to contributions and defined benefit income streams.","## The cap limits how much super can move into the retirement phase
+
+Since 1 July 2017 there has been a ceiling on how much super can be transferred into the retirement phase. You can keep moving money across while your total stays under it. Investment earnings are taxed at 15% while a fund is in the accumulation phase and are tax-free in the retirement phase, within this ceiling.
+
+The general cap is {fact:au_transfer_balance_cap}. The ATO's table shows that it has risen in steps over the years.
+
+## Defined benefit income streams are treated separately
+
+These streams have their own rules and a separate yearly cap, the defined benefit income cap of {fact:au_dbic}. Going over the cap can mean tax on the tax-free part of a super income stream.
+
+## The cap also reaches back to contributions
+
+The general transfer balance cap is the benchmark for the non-concessional cap. If your total super balance is at or above it on 30 June, your non-concessional cap for the next financial year is nil, and any non-concessional contributions you make that year are excess contributions.
+
+Contributions can also count towards the cap itself. A downsizer contribution, for example, adds to your transfer balance cap amount once your super goes into a retirement phase account.",Transfer Balance Cap {tax_year}: {fact:au_transfer_balance_cap},"The transfer balance cap is {fact:au_transfer_balance_cap}, the limit on super moved into the retirement phase. See the defined benefit cap and contribution links.",,
