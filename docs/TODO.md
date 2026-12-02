@@ -54,7 +54,7 @@ The to-do list lives in this file. Items are added as they come up and removed f
 - **Sources moved:** the First Home Guarantee was renamed and its price caps now sit on `firsthomebuyers.gov.au`; `fcs.gov.au` redirects to `apra.gov.au`. Both domains were added to `FACT_SOURCE_ALLOWLIST` (approved, tested on MAMP first).
 - **CGT:** the ATO confirms the Budget reform is law. From 1 July 2027 the 50% discount is replaced by cost base indexation for gains that accrue from then, with a 30% minimum tax on certain gains.
 - **A web-search summary was wrong:** it gave $67,000 as the 2026–27 HELP threshold; the ATO page says $69,528. Always read the official page itself.
-- All 53 UK and 19 Australian pages are written: 72 pages. Australia's second batch (31 more planned, started 2 Dec 2026) has 4 written so far: Medicare Levy Surcharge, Low Income Tax Offset, Foreign Resident Tax Rates, Company Tax Rate (`docs/content-maps/au-content-map.md`).
+- All 53 UK and 19 Australian pages are written: 72 pages. Australia's second batch (31 more planned, started 2 Dec 2026) has 8 written so far: Medicare Levy Surcharge, Low Income Tax Offset, Foreign Resident Tax Rates, Company Tax Rate, Instant Asset Write-Off, Fringe Benefits Tax, Main Residence Exemption, Division 293 Tax (`docs/content-maps/au-content-map.md`).
 
 ### Done in Claude Code, 24 Nov 2026 (earlier): the last two UK pages, so every UK page is written
 
