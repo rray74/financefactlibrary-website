@@ -1,0 +1,14 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,work-and-benefits,government-payments,parenting-payment,Parenting Payment,"Who can get Parenting Payment, how the rules differ for single and partnered parents, how much it pays and how the payments relate to Family Tax Benefit.","## Parenting Payment is the main income support for a young child's main carer
+
+Anyone who is the principal carer of a young child may qualify. A single parent qualifies while the youngest child is under {fact:au_pp_age_single}, and a partnered parent while the youngest is under {fact:au_pp_age_partner}. You must also meet the residence rules, pass the income and assets tests, and, if you have a partner, your partner cannot be getting Parenting Payment, because only one parent or carer is paid. It cannot be claimed before a child is born. Payments from the Department of Veterans' Affairs can rule it out.
+
+A single parent whose youngest child has turned {fact:au_pp_obligation_age} has to meet mutual obligation requirements, unless Services Australia grants an exemption.
+
+## Rates differ for single and partnered parents
+
+The most paid each fortnight is {fact:au_pp_single} for a single parent, {fact:au_pp_partnered} for each partnered parent, and {fact:au_pp_separated} for a partnered parent who is separated because of illness, respite care or prison. Energy Supplement is added, and Rent Assistance may be, and Rent Assistance does not need its own claim. The payment is taxable. Rates change on 20 March and 20 September, and the amount can be lower if income or assets are high.
+
+## It sits alongside other family payments
+
+Family Tax Benefit and Parental Leave Pay are separate payments, and parents can claim family payments for their children too. Anyone who has lost a job in a natural disaster can claim Parenting Payment once Disaster Recovery Allowance ends. Parents can also join Parent Pathways, a voluntary service in which a mentor helps set and reach goals.",Parenting Payment: {fact:au_pp_single},Parenting Payment pays a single parent up to {fact:au_pp_single} a fortnight while their youngest child is under {fact:au_pp_age_single}. See the partnered rate and eligibility.,,
