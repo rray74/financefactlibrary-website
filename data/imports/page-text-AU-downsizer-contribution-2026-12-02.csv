@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+AU,super-and-retirement,superannuation,downsizer-contribution,Downsizer Contribution,"How downsizer contributions let older homeowners put proceeds from selling their home into super, who qualifies, and how the contribution is treated.","## Proceeds from selling a home can go into super outside the usual caps
+
+People aged {fact:au_downsizer_age} or older can pay up to {fact:au_downsizer_limit} of the proceeds from selling all or part of their home into a complying super fund. The limit is per person, so a couple who both qualify can each pay in that much, though together they cannot put in more than the sale proceeds.
+
+The contribution does not use up either the concessional or the non-concessional contributions cap. It is counted in your total super balance at the end of the financial year, which may affect later eligibility under some super rules, and it counts towards the transfer balance cap once super moves into a retirement phase account. Income support payments such as the Age Pension can be affected by the sale and the contribution, and Services Australia has the details.
+
+## The conditions all have to be met
+
+You must be {fact:au_downsizer_age} or older when you contribute, and you or your spouse, or both, must have owned the home for at least {fact:au_downsizer_owned} before selling. The home must be a residential building in Australia, so caravans, houseboats and mobile homes are out, and the sale must qualify in full or in part for the main residence capital gains tax exemption. A home bought before 20 September 1985 counts if it would have qualified had it been subject to capital gains tax.
+
+It must also be your first: a downsizer contribution from an earlier home sale, or from an earlier part sale of the same home, rules it out. Your fund needs the downsizer contribution form before or when you contribute, and the money has to go in within {fact:au_downsizer_deadline} of receiving the proceeds.
+
+## Late and invalid contributions are handled differently
+
+If you cannot or do not want to contribute within the {fact:au_downsizer_deadline}, you can apply to the Australian Taxation Office (the ATO) for more time, ideally within that period. Extensions cannot be granted to get around the age requirement, and you must not contribute once the period has passed until an extension is approved.
+
+When a contribution turns out not to meet the requirements, the ATO tells your fund. The fund then decides whether it could have accepted the money as another type of contribution. Where it can be taken as an after-tax personal contribution it uses up part of your non-concessional cap, and where it cannot be accepted at all the fund gives it back. A false or misleading declaration of eligibility can carry penalties.",Downsizer Contribution: Up to {fact:au_downsizer_limit},"People aged {fact:au_downsizer_age} or older can put up to {fact:au_downsizer_limit} of home sale proceeds into super. See the ownership rule, deadline and how it is treated.",,
