@@ -32,7 +32,7 @@ $adminLinks = [
 // forced light text on alerts and buttons is gone: the daisyUI theme sets those colours, in light and dark.
 ?>
 <nav class="tabs tabs-border mb-8 items-center" aria-label="Admin">
-    <span class="tab hidden sm:inline-flex font-mono text-xs uppercase tracking-wide text-base-content pointer-events-none">Admin</span>
+    <?php // No visible "Admin" label: with seven section tabs plus Log out the row fills the page width, and the label pushed Log out onto its own line. The nav's aria-label still says "Admin". ?>
     <?php foreach ($adminLinks as $key => [$href, $text, $iconName]): ?>
     <a href="<?= e($href) ?>" class="tab gap-1.5 px-2 sm:gap-2 sm:px-3 text-sm sm:text-base text-base-content <?= $adminSection === $key ? 'tab-active font-semibold' : '' ?>"
         <?= $adminSection === $key ? 'aria-current="page"' : '' ?>><?= icon($iconName, 'size-4') ?><?= e($text) ?></a>

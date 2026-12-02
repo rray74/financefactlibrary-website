@@ -260,8 +260,9 @@ job and AI flows are unchanged: classes and markup only.
 
 - **Section nav:** daisyUI `tabs tabs-border` (Dashboard, Subjects, Review, Lessons), the current one `tab-active` with
   `aria-current="page"`, and Log out pushed right with `ml-auto`. Each tab has a Lucide icon (`layout-dashboard`, `files`,
-  `clipboard-check`, `lightbulb`, `log-out`). The tabs wrap onto two rows on a phone, where they use `text-sm` and tighter padding and the "Admin"
-  label is hidden.
+  `clipboard-check`, `lightbulb`, `log-out`). The tabs wrap onto two rows on a phone, where they use `text-sm` and tighter padding. There is no
+  visible "Admin" label (removed 2 Dec 2026: with seven tabs plus Log out it pushed Log out onto its own line on a wide screen); the nav keeps `aria-label="Admin"`.
+  If more tabs are added, check Log out still fits on the first row at 1024px and up.
 - **Drip page (`/admin/drip.php`, 30 Nov 2026):** stat cards as on Checks; the timeline is one `rounded-box border border-base-300` panel per day with a `divide-y` list; country shown as a `badge badge-sm font-mono` (GB `badge-primary`, AU `badge-secondary`, NZ `badge-accent`, CA `badge-info`, US `badge-success`); tier badges `badge-error` (pinned), `badge-warning` (urgent), `badge-ghost` (scored); per-country progress uses daisyUI `progress progress-primary`, with the name and counts stacked on a phone (`flex-col sm:flex-row`). New icon `calendar-days` for the nav link.
 - **Costs page (`/admin/costs.php`, 2 Dec 2026):** same stat cards as Drip and Checks (four across on a wide screen), one `table table-sm` in the usual `overflow-x-auto rounded-box border border-base-300 bg-base-100` panel with right-aligned `font-mono` money columns and a `badge badge-sm badge-ghost` on the unfinished day, a `alert alert-warning items-start` for a missing table or unpriced calls, and a one-line balance form. New nav icon `coins`. (`calendar-days` was in the Drip nav link but missing from `src/build-icons.js`, so the tab showed no icon until 2 Dec: it is in the build list now.)
 - **Flash message:** a daisyUI `alert` (`alert-success`, `alert-info` or `alert-error`), set in `admin-nav.php`.
