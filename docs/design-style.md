@@ -154,6 +154,10 @@ Rules:
   JavaScript. From `md` up the same links sit on a second row (`menu menu-horizontal`), so any number of categories fits at
   any width. Links come from the country's categories, never typed into a page.
 - The wordmark is `text-lg` on a phone and `text-2xl` from `sm`, so it fits beside the hamburger and toggle at 320px.
+- Search (2 Dec 2026), in `navbar-end` before the toggle. From `md` up, a `form[role=search][aria-label="Site search"]` with an
+  `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
+  icon `btn btn-ghost btn-square` linking to the search page (a field would crowd the wordmark at 320px). Inside a country it searches
+  that country; on pages with no country it searches all.
 
 ### Footer
 *Restyled in Step 3.* `includes/footer.php`, a daisyUI `footer` on `bg-base-200` with `border-t border-base-300`. It stacks on a
@@ -348,6 +352,13 @@ and again after any palette override.*
   `print:hidden` in the templates (menu button, theme toggle, main nav, footer links, the feed and "recent changes" links, the 404 button). The
   wordmark stays. The footer has a print-only paragraph (`hidden print:block`) giving the page's address and saying figures change. When adding
   a control that only works on screen, give it `print:hidden`.
+- Search results (2 Dec 2026), `public/search.php` at `/uk/search/` and `/search/` (all countries): `noindex`, not in the sitemap. A `<header>`
+  (h1, one line saying which country is searched plus a `link` to widen or narrow it), a `form[role=search][aria-label="Search this page"]`
+  (`label` `font-semibold`, `input flex-1 min-w-0` and `btn btn-primary` with the `search` icon, in a `max-w-xl` flex row), a `role="status"`
+  count line (`opacity-80`), then `ul.grid.grid-cols-1.gap-4` of link cards in the same style as subcategory cards (h2 `card-title
+  font-display text-xl`, a `text-xs opacity-70` trail, a `text-sm opacity-80` description). `grid-cols-1` is needed or a long word makes
+  the column 1px too wide at 320px. No results (or no country chosen) shows buttons to browse instead of a dead end. Matching and ranking:
+  `includes/search.php`.
 - Recent changes (1 Dec 2026), `public/changes.php` at `/uk/changes/` (one per country) and an Atom feed at `/uk/changes/feed.xml`: a `<header>`
   (h1, intro `text-lg opacity-80 max-w-xl`, and a "Subscribe with an Atom feed" `link` with the `rss` icon and `min-h-11`), then one
   `<section class="mb-10">` per month with an h2 (`font-display text-2xl font-semibold mb-3`) and a `ul.max-w-2xl` whose items are

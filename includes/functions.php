@@ -564,6 +564,15 @@ function changesUrl(string $countryPrefix): string
     return '/' . $countryPrefix . '/changes/';
 }
 
+/**
+ * The address of a country's search page, e.g. /uk/search/. With no prefix, the all-countries search, /search/.
+ * (public/search.php; the query goes on the end as ?q=.)
+ */
+function searchUrl(?string $countryPrefix = null): string
+{
+    return $countryPrefix === null ? '/search/' : '/' . $countryPrefix . '/search/';
+}
+
 /** The address of that page's Atom feed, e.g. /uk/changes/feed.xml. */
 function changesFeedUrl(string $countryPrefix): string
 {

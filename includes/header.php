@@ -238,7 +238,19 @@ if (!empty($metaDescription)) {
                 </a>
             </div>
             <?php // Light and dark toggle, wired by the script in <head>. Icon only on a phone, icon and words from sm up. ?>
-            <div class="navbar-end w-auto flex-none print:hidden">
+            <div class="navbar-end w-auto flex-none print:hidden gap-1">
+                <?php
+                // Search: inside a country it searches that country; on pages with no country (the landing page, About and so on)
+                // it searches every country. From md up there is a field; on a phone the field would crowd the wordmark, so
+                // an icon links to the search page, which has the field (and takes focus). Both are a plain GET, no JavaScript.
+                $headerSearchUrl = !empty($country['url_prefix']) ? searchUrl($country['url_prefix']) : searchUrl();
+                ?>
+                <form role="search" aria-label="Site search" action="<?= e($headerSearchUrl) ?>" method="get" class="hidden md:flex items-center gap-1">
+                    <label class="sr-only" for="site-search-q">Search the site</label>
+                    <input id="site-search-q" type="search" name="q" maxlength="80" placeholder="Search figures" autocomplete="off" class="input w-48 lg:w-60">
+                    <button type="submit" class="btn btn-ghost btn-square" aria-label="Search"><?= icon('search', 'size-6') ?></button>
+                </form>
+                <a href="<?= e($headerSearchUrl) ?>" class="btn btn-ghost btn-square md:hidden" aria-label="Search"><?= icon('search', 'size-6') ?></a>
                 <button type="button" class="btn btn-ghost px-3" data-theme-toggle aria-label="Switch to dark mode">
                     <?php // Both icons are drawn; the script in <head> shows the one for the action (moon to go dark, sun to go light). ?>
                     <span data-theme-icon="dark"><?= icon('moon', 'size-6') ?></span>

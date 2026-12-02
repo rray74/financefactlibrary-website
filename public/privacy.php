@@ -11,7 +11,7 @@ $metaDescription = 'How Finance Fact Library handles your data: no accounts, no 
 // Change this whenever the wording below changes. Several of the privacy
 // laws that apply to visitors (UK GDPR, California's CalOPPA, Australia's
 // Privacy Act) expect a policy to show when it was last revised.
-$lastUpdated = '15 October 2026';
+$lastUpdated = '2 December 2026';
 
 include __DIR__ . '/../includes/header.php';
 
@@ -64,6 +64,14 @@ echo jsonLdTag([
         requested. This is used only to keep the site running securely, is not used to identify you,
         and is kept for a limited period before being deleted. Under UK data protection law, the
         legal basis for this is the legitimate interest in keeping the site secure and working.
+    </p>
+
+    <h2 class="font-display text-2xl font-semibold mb-3">Search</h2>
+    <p class="mb-8">
+        What you type in the search box is used only to show you results. The site does not save it,
+        build a list of searches or link it to you. Because the words are part of the page address,
+        the server logs described above may include them, in the same way as for any other page you
+        visit.
     </p>
 
     <h2 class="font-display text-2xl font-semibold mb-3">Fonts</h2>

@@ -66,6 +66,11 @@ ErrorDocument 404 /404.php
     RewriteRule ^([a-z]{2})/changes/?$ changes.php?country=$1 [L,QSA]
     RewriteRule ^([a-z]{2})/changes/feed\.xml$ changes-feed.php?country=$1 [L]
 
+    # --- Search (public/search.php): one country, or every country at /search/. Before the generic country rules,
+    # which would read "search" as a category slug. ---
+    RewriteRule ^search/?$ search.php [L,QSA]
+    RewriteRule ^([a-z]{2})/search/?$ search.php?country=$1 [L,QSA]
+
     # --- Country URLs ---
     RewriteRule ^([a-z]{2})/?$ index.php?country=$1 [L,QSA]
     RewriteRule ^([a-z]{2})/([^/]+)/?$ category.php?country=$1&slug=$2 [L,QSA]

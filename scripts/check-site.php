@@ -23,6 +23,8 @@
  *                   no skip link or no <main id="main">, a subject page without its "Last updated" line, an unknown
  *                   address that does not show the branded 404 page, and a page linked from a country home that is
  *                   not in the sitemap but is not marked noindex (an empty category in a country mid-drip).
+ *                   Site search: each search page must be 200, noindex with one h1, a search for a page's exact name
+ *                   must find that page, and a query of odd characters must not error.
  * WARN (worth a look): a title over 60 or a description under 70 characters, or a missing security header
  *                   (nosniff, Referrer-Policy, Permissions-Policy, HSTS; live https runs only).
  */
@@ -286,6 +288,53 @@ $probe = '/check-site-' . bin2hex(random_bytes(4));
 [$status, $html] = fetchPage($base . $probe);
 if ($status !== 404 || strpos($html, 'Finance Fact Library') === false || stripos($html, 'Not found') === false) {
     $fail($probe, "an unknown address should show the site's own 404 page (got HTTP $status)");
+}
+
+// ---------------------------------------------------------------- site search
+// Every country's search page and the all-countries one must answer 200, be noindex (so Google does not collect query
+// pages) and have one h1. Then each country is searched for the exact name of one of its own pages (the first subject
+// page in the sitemap for that country), which must come back as a result; a query of odd characters must not error.
+$countryPrefixes = [];
+foreach ($paths as $anyPath) {
+    if (preg_match('#^/([a-z]{2})/#', $anyPath, $m)) {
+        $countryPrefixes[$m[1]] = $m[1];
+    }
+}
+$searchPages = ['/search/'];
+foreach ($countryPrefixes as $prefix) {
+    $searchPages[] = "/$prefix/search/";
+}
+foreach ($searchPages as $searchPath) {
+    [$status, $html] = fetchPage($base . $searchPath);
+    if ($status !== 200) {
+        $fail($searchPath, "search page answered HTTP $status");
+        continue;
+    }
+    $sxp = loadXPath($html);
+    if (stripos($sxp->evaluate('string(//meta[@name="robots"]/@content)'), 'noindex') === false) {
+        $fail($searchPath, 'search page must be noindex');
+    }
+    if ((int) $sxp->evaluate('count(//h1)') !== 1) {
+        $fail($searchPath, 'search page must have exactly one h1');
+    }
+}
+foreach ($countryPrefixes as $prefix) {
+    foreach ($paths as $subjectPath) {
+        // A subject page is /xx/category/subcategory/subject/ : four segments.
+        if (strpos($subjectPath, "/$prefix/") === 0 && count(array_filter(explode('/', $subjectPath))) === 4) {
+            [, $subjectHtml] = fetchPage($base . $subjectPath);
+            $subjectName = trim(loadXPath($subjectHtml)->evaluate('string(//h1)'));
+            [$status, $html] = fetchPage($base . "/$prefix/search/?q=" . rawurlencode($subjectName));
+            if ($status !== 200 || strpos($html, 'href="' . $subjectPath . '"') === false) {
+                $fail("/$prefix/search/", "searching for the exact page name \"$subjectName\" did not find $subjectPath");
+            }
+            break;
+        }
+    }
+}
+[$status] = fetchPage($base . '/uk/search/?q=' . rawurlencode('<script>([[/\\*+?£%'));
+if ($status !== 200) {
+    $fail('/uk/search/', "a query of odd characters answered HTTP $status");
 }
 
 // ---------------------------------------------------------------- security headers

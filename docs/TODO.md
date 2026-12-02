@@ -158,6 +158,9 @@ The to-do list lives in this file. Items are added as they come up and removed f
   - `reorder-figure-cards.csv` run once on the server
 - 5 November 2026 Bank Rate update done
 
+#### Site improvements (1 to 2 Dec 2026)
+- Accessibility, page outline, SEO, schema markup, semantic HTML, page speed, visible dates, branded 404, `scripts/check-site.php`, listing descriptions, Recent changes page and feed, print stylesheet, HSTS (one week; raise about 10 Dec, see key dates) and Permissions-Policy, and **site search** (`/uk/search/`, `/search/`; `includes/search.php`). Search terms are not stored by the site; the web server's logs may hold them, and the privacy page says so. Ideas not done: counting searches anonymously (would need a privacy-page change), a FULLTEXT index if the site grows past a few thousand pages.
+
 #### Multi-country
 - Pilot country chosen: **Australia** (2 Nov 2026), built with its eight states and territories as sub-regions
 - Australia launched at 15 written pages and switched on (`is_active = 1`) on the server on 19 Nov 2026
