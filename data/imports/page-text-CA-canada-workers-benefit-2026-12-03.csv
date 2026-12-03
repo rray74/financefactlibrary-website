@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,benefits,canada-workers-benefit,Canada Workers Benefit (CWB),"Who can claim the Canada Workers Benefit, how much a single person or family can get, how the disability supplement works and how advance payments are made.","## A refundable credit for people on low working income
+
+The **Canada Workers Benefit (CWB)** is a refundable tax credit for people who work and have low income. It has two parts: a basic amount, and a disability supplement for people approved for the disability tax credit. You claim it on line 45300 of your tax return, so you only get it by filing one.
+
+## How much the basic amount can be
+
+For the {tax_year} tax year the most is {fact:ca_cwb_single_max} for a single person and {fact:ca_cwb_family_max} for a family. The amount shrinks as income rises:
+
+- A single person's amount starts to fall once adjusted net income passes {fact:ca_cwb_single_start} and disappears above {fact:ca_cwb_single_end}.
+- A family's amount starts to fall once adjusted family net income passes {fact:ca_cwb_family_start} and disappears above {fact:ca_cwb_family_end}.
+
+Those maximums and cut-offs vary for residents of Quebec, Nunavut and Alberta, where the CRA publishes separate net income levels.
+
+## The disability supplement
+
+The supplement is up to {fact:ca_cwb_dis_max}. Approval for the disability tax credit is needed, shown by a Form T2201 that the CRA has accepted and holds. It also has its own income limits, which are higher than those for the basic amount, and it is not paid above them.
+
+## Who is eligible
+
+For the basic amount, you must earn working income, have net income below the level set for where you live, and have been a resident of Canada throughout the year. On December 31 you must be at least 19, or be living with a spouse, partner or child.
+
+Students lose eligibility if they were enrolled full-time at a designated institution for over 13 weeks, except when they have an eligible dependant on December 31. Being held in prison or a similar institution for at least 90 days in the year, or being exempt from Canadian tax as a diplomat or a diplomat's family member or employee, also rules you out.
+
+## Advance payments
+
+You can get up to {fact:ca_cwb_advance} of your CWB during the year, in 3 payments, with half of any disability supplement paid alongside. For a couple, only one spouse receives the advance payments. If neither spouse gets a disability supplement, the payments go to whichever spouse earns more from work.
+",Canada Workers Benefit {tax_year}: Up to {fact:ca_cwb_family_max},The Canada Workers Benefit pays up to {fact:ca_cwb_single_max} to a single person and {fact:ca_cwb_family_max} to a family on low working income. See who is eligible and the supplement.,,
