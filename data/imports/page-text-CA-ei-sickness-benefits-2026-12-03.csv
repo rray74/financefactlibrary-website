@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,benefits,ei-sickness-benefits,EI Sickness Benefits,"What Employment Insurance sickness benefits pay, how long they last, the medical certificate you need and what other support to check first.","## Pay while illness stops you working
+
+Employment Insurance (EI) **sickness benefits** replace part of your pay if you cannot work for medical reasons. The medical reason can be an illness, an injury, quarantine or any other condition that prevents work. How many weeks you are paid, to a maximum of {fact:ca_eis_weeks}, follows how long you are unable to work.
+
+You are paid {fact:ca_eis_rate} of your average insurable weekly earnings, capped at {fact:ca_eis_max} a week. Service Canada works the average out from your highest-paid weeks, between 14 and 22 of them depending on the unemployment rate where you live.
+
+## What you need to qualify
+
+You have to show three things:
+
+- A medical reason is what stops you working.
+- Your usual weekly earnings have fallen by over two-fifths for at least one week.
+- You have built up {fact:ca_eis_hours} of insured work over the last 52 weeks, or over the time since your previous claim if that is less.
+
+You must also stay otherwise available for work while you are paid, meaning that you would be able to work were it not for your medical condition. An EI claim within the previous 52 weeks can mean fewer weeks than the maximum.
+
+## The medical certificate
+
+You apply with a certificate signed by the professional treating you, using either Service Canada's form or their own. A doctor, nurse practitioner, midwife, dentist, psychologist, chiropractor, podiatrist or optometrist can sign one, and so can a registered nurse in an isolated area when no doctor is available. The professional should practise in Canada or the United States and be treating something within their field. The certificate states your start date and, if known, how long you are expected to be unable to work. Hold on to your copy for 6 years, as it can be requested later.
+
+## Check other sources of support first
+
+Ask your employer first about any sick pay or short-term disability scheme it provides. EI may also be topped up by an employer. A long-term or permanent condition can point to other benefits instead, namely the Canada Pension Plan disability benefit or disability benefits from the Quebec Pension Plan. Health complications during pregnancy may open up sickness or maternity benefits, each with its own conditions.
+
+## A supplement for lower-income families
+
+Families on lower incomes can get a supplement. It needs annual net family income of {fact:ca_eis_family} or less, a child under 18, and the Canada Child Benefit going to you or your spouse. It is added to your weekly payments automatically, and the total still cannot go above {fact:ca_eis_max} a week.
+",EI Sickness Benefits: Up to {fact:ca_eis_weeks},EI sickness benefits pay {fact:ca_eis_rate} of earnings up to {fact:ca_eis_max} a week for up to {fact:ca_eis_weeks} if you cannot work for medical reasons. See who qualifies and the paperwork.,,
