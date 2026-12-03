@@ -27,7 +27,7 @@ not that the figure was checked. Search summaries also quoted figures and dates.
 - [x] Test the main official sites from the Mac (3 December): Revenue, Citizens Information, gov.ie, Central Bank of Ireland, SEAI, the
       Workplace Relations Commission, First Home Scheme, ECB and RTB all read.
 - [x] Read all 22 source pages in migration 046 with `read-source.php` (3 December, from the Mac): see "What the source pages state" below.
-- [ ] **Find the missing pages** listed under "Figures not on the pages we have" (Revenue rate bands chart, Revenue USC rates page, First Home Scheme price ceilings, public holidays, WRC minimum wage poster), test them from the Mac and the server, and add them in a later source migration.
+- [x] **Missing pages found and tested (3 December, Mac and server):** seven read from both and are in migration 047 (Revenue rate bands and credits, Revenue USC rates, gov.ie PRSI Class A rates, First Home Scheme price ceilings, WRC public holidays, WRC minimum wage, a Central Bank compensation schemes page). The WRC minimum wage poster, the 2026 PRSI guide PDF and an older WRC address could not be used.
 - [ ] **Richard approves or edits this plan** (page list, the decisions below).
 - [x] Re-run `check-source-access.php` on the server over SSH (3 December, read-only): **23 of 26 read. Not readable from the server: the 2026 rates-of-payment PDF on `assets.gov.ie` and `myfuturefund.ie` (both "almost empty", the same as from the Mac), and `seai.ie` (HTTP 403 on every variant, though it read from the Mac).** Every Revenue, Citizens Information, gov.ie service page, Central Bank, ECB, First Home Scheme, WRC and RTB address read from the server too.
 - [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
@@ -153,17 +153,26 @@ after the page is read again on the day the CSV is built. "Date" is the page's o
 6. **Reference page:** minimum wage (page 15) reads cleanly from Citizens Information, but the WRC poster, which would be the primary source,
    has not been tested.
 
-### Figures not on the pages we have
+### Figures not on the pages we have: found (3 December 2026)
 
-| Page in the plan | What is missing | Where it probably is (not yet tested) |
+Each missing page below was found, read from the Mac and the server, and added in migration 047. Reading a page now does not replace
+reading it again on the day a CSV is built.
+
+| Page in the plan | Page found (migration 047) | What it states |
 |---|---|---|
-| 1 Income tax rates and bands | The standard rate cut-off point (rate band) for each situation | Revenue's "Tax rates, bands and reliefs" charts, linked from the page we hold |
-| 3 USC | The USC rates and band limits on a primary source (Citizens Information has them) | Revenue's "Standard rates and thresholds of USC" page |
-| 4 PRSI | A primary source for the rates (the Department of Social Protection's contribution rates guide is a PDF, untested) | gov.ie or Revenue PRSI pages |
-| 12 First Home Scheme | The price ceilings by local authority | `firsthomescheme.ie`, "Property Price Ceilings" page |
-| 16 Annual leave | The public holiday count and part-time rules | WRC "Public Holidays" page |
-| 15 Minimum wage | A primary source for the rates | WRC "National Minimum Wage" page and poster |
-| 7 Deposit Guarantee Scheme | A date for the page | Another Central Bank page |
+| 1 Income tax rates and bands, 2 Income tax credits | Revenue, "Tax rates, bands and reliefs" (`https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/tax-relief-charts/index.aspx`) | Rate bands for each personal circumstance and the credits, for 2022 to 2026, with a note that the Budget for 2027 was announced on 6 October 2026. **It also settles the earlier conflict**: a single-person band quoted from Revenue's Ready Reckoner is the announced 2027 band, not the one in force |
+| 3 USC | Revenue, "Standard rates and thresholds of USC" (`https://www.revenue.ie/en/jobs-and-pensions/usc/standard-rates-thresholds.aspx`) | The USC bands for 2022 to 2026, **written as band widths** (first, next, next, balance), not cumulative limits. Citizens Information writes the cumulative limits, so a card must say which it holds |
+| 4 PRSI | gov.ie, "PRSI Class A rates" (`https://www.gov.ie/en/department-of-social-protection/publications/prsi-class-a-rates/`) | Class A rates and weekly bands before and after 1 October 2026, for employee and employer. Updated 10 June 2026 |
+| 12 First Home Scheme | `firsthomescheme.ie`, "Property price ceilings" (`https://www.firsthomescheme.ie/about-the-scheme/property-price-ceilings/`) | A ceiling for each local authority for houses, apartments and self-builds, grouped by amount, with the line that ceilings are reviewed regularly. **No date on the page.** Many cards, so check the card count. Whether the ceilings need county sub-region codes is open (migration 045 added none) |
+| 16 Annual leave | WRC, "Public holidays" (`https://www.workplacerelations.ie/en/what_you_should_know/public-holidays`) | The ten public holidays and the 2026 dates, the employer's four options, the part-time rule. **It settles the nine versus ten conflict**: the page lists ten |
+| 15 Minimum wage | WRC, "National minimum wage" (`https://www.workplacerelations.ie/what_you_should_know/hours-and-wages/national-minimum-wage/`) | The adult rate and the age-based rates with their percentages. Updated 2 January 2026. Now a primary source for the reference page |
+| 7 Deposit Guarantee Scheme | Central Bank, "What compensation schemes protect consumers of authorised firms" (`https://www.centralbank.ie/consumer-hub/explainers/what-compensation-schemes-protect-consumers-of-authorised-firms`) | The protected amount per person per institution. **No date on this page either**, so the card note records the date it was read |
+
+Not usable: the WRC minimum wage poster and the 2026 PRSI contribution rates guide (both PDFs read as almost empty), and an older WRC
+minimum wage address (HTTP 404). Revenue's "what is a tax rate band" page reads but states no figures.
+
+Still open from the list above: page 4's PRSI figures now have a primary source, and page 15's reference page can cite the WRC. Nothing else
+from the original gap list is outstanding. The Citizens Information rows from migration 046 stay as a cross-check, not a primary source.
 
 ## Second wave (not in the launch set)
 
