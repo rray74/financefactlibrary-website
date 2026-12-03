@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,pay-and-leave,federal-hours-of-work-and-overtime,Federal Hours of Work and Overtime,"The standard hours, overtime pay and weekly limits for employees of federally regulated employers, including time off instead of pay and who is excluded.","## The standard working week
+
+For employees of federally regulated employers, the Canada Labour Code sets standard hours of {fact:ca_fo_day} in a day and {fact:ca_fo_week} in a week. The daily figure is counted over any 24 hours in a row, and the weekly one from one Saturday midnight to the next. Each week brings one full day of rest, normally a Sunday, plus breaks and a rest period. In a week that includes a general holiday, the standard hours drop by 8 for each holiday. Provinces and territories set the rules for other workplaces.
+
+## Overtime is anything beyond the standard hours
+
+Every hour past the standard is overtime. The employer pays at least {fact:ca_fo_rate} the regular hourly wage, or gives time off with pay worth {fact:ca_fo_rate} the hours worked. Five overtime hours, for example, would give seven and a half hours off. If your daily and weekly overtime totals differ, your employer uses the larger of the two.
+
+## Time off instead of pay
+
+You have to ask for it, and agree the dates in writing. Under a collective agreement, the time is taken within 3 months after the pay period of the overtime, or a longer period if the agreement says so. Employees without one have the same 3 months, or up to 12 months if they agree this in writing with the employer. If your job ends before you take the time, the overtime has to be paid within 30 days of the end of employment.
+
+## The weekly limit
+
+As a general rule, a working week cannot go beyond {fact:ca_fo_max}. The ceiling can be passed with an excess hour permit, under an averaging plan, or on a modified work schedule. An averaging plan lets an employer average irregular hours over 2 or more weeks, and a modified work schedule can allow, for example, a compressed work week.
+
+## Who is outside these rules, and your right to refuse
+
+These hours provisions leave out managers, superintendents, anyone performing management functions, and architects, dentists, engineers, lawyers and doctors. Different rules apply to truck drivers, some shipping and railway workers, and commission salespeople in broadcasting and banking.
+
+You can refuse overtime to meet family responsibilities for the health or care of a family member, or the education of one under 18, once you have taken reasonable steps to deal with them another way. You cannot refuse when an unforeseeable situation threatens life, health or safety, or risks serious damage to property or interference with normal operations.
+",Federal Overtime: {fact:ca_fo_rate} After {fact:ca_fo_week},Federally regulated employees get overtime of at least {fact:ca_fo_rate} their wage beyond {fact:ca_fo_day} a day or {fact:ca_fo_week} a week. See time off instead and exemptions.,,
