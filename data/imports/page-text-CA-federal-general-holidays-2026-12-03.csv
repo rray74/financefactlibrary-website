@@ -1,0 +1,34 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,pay-and-leave,federal-general-holidays,Federal General Holidays,"The paid general holidays for employees of federally regulated employers, how holiday pay is calculated, and what applies when a holiday falls on a day off or you work on it.","## The paid days
+
+Employees of federally regulated employers are entitled to a day off with pay on each of {fact:ca_fh_days} general holidays under the Canada Labour Code:
+
+- New Year's Day
+- Good Friday
+- Victoria Day
+- Canada Day
+- Labour Day
+- National Day for Truth and Reconciliation
+- Thanksgiving Day
+- Remembrance Day
+- Christmas Day
+- Boxing Day
+
+Part-time employees are entitled to the same days, with the pay adjusted to the hours they work. These rules can be set aside by a collective agreement, though only one that is at least as generous and has third-party dispute settlement. Provinces and territories set holidays for other workplaces.
+
+## When a holiday falls on a day off
+
+A weekend rule covers six of the holidays: the National Day for Truth and Reconciliation, Remembrance Day, Christmas Day, Boxing Day, New Year's Day and Canada Day. If one lands on a Saturday or Sunday that is not a scheduled workday for you, the paid holiday moves to your scheduled workday right before or right after. For the other four, an extra paid holiday can be added to your annual vacation, or given at a time that suits both you and your employer.
+
+## How holiday pay is worked out
+
+For most employees the holiday pay is a minimum of one-twentieth of the wages earned over the 4 weeks that precede the holiday's week, leaving out overtime. If you are paid wholly or partly by commission and have worked 12 weeks or more without a break, it is at least one-sixtieth of the wages earned in the 12 weeks before that week. With less than 12 weeks of service, the one-twentieth rule applies.
+
+## Working on a general holiday
+
+Nothing in the Code stops an employer from asking staff to work on a general holiday. Those entitled to holiday pay who are required to work receive their holiday pay plus at least {fact:ca_fh_premium} their regular wage rate for the hours worked, and no extra day off. A manager or professional who works on a holiday is paid the regular rate and must be given a substitute paid holiday at another time.
+
+## Swapping a holiday for another day
+
+An employer can substitute another day for a general holiday. Where there is a collective agreement, employer, union and employees must agree in writing. Without one, a substitution affecting one employee needs that employee's written approval, and one affecting several needs the approval of at least {fact:ca_fh_vote} of them. The notice has to be on display for a minimum of {fact:ca_fh_post} ahead of the change.
+",Federal General Holidays: {fact:ca_fh_days},Employees of federally regulated employers get {fact:ca_fh_days} of paid general holidays. See how holiday pay is worked out and what applies if you work on one.,,
