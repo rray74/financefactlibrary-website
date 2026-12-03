@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,tax,income-tax,child-care-expenses-deduction,Child Care Expenses Deduction,"Who can claim the child care expenses deduction, which child care costs count, and which parent has to claim it.","## A deduction for care that lets you earn or study
+
+The **child care expenses deduction** lets you deduct amounts paid to someone else to look after an eligible child, so that you or another person could earn income, run a business, do grant-funded research or attend school. It is claimed on line 21400 of the return, using Form T778. Expenses have to be for services provided in the tax year, and unclaimed amounts cannot be carried forward.
+
+## Who counts as an eligible child
+
+The child must be your child or your spouse's or common-law partner's, or else depend on you or your partner and have net income for the year of {fact:ca_cc_child_inc} or less. The child also has to have been under 16 at some point in the year, or to have had a mental or physical infirmity and relied on you or your partner. Living in your home, or the other claimant's, at the time of the expenses is also required.
+
+The care has to be provided in Canada by a Canadian resident, with limited exceptions such as people the CRA treats as factual or deemed residents of Canada.
+
+## What you can include
+
+Payments to caregivers, day nursery schools and daycare centres can be included, as can the child care part of educational institutions' fees. Day camps and day sports schools are included when their main purpose is minding children. Camps and schools where the child stays overnight are dealt with in the note in Part A of Form T778.
+
+Payments for medical or hospital care, clothing, transportation, education fees at an educational institution, and leisure or recreational activities such as tennis lessons cannot be included. If an individual provides the care, they cannot be the child's parent, your spouse or partner where you are the child's parent, a person you or someone else claims an amount for on certain lines, or a related person under 18. A receipt is required, and where an individual provided the care it has to show their Social Insurance Number.
+
+## Which parent claims
+
+If you lived with another person during the year or in the first 60 days of the following year and that person is the child's parent, your spouse or partner, or someone claiming an amount for the child, the person with the lower net income has to claim, even if that income is zero. The higher earner may claim only in the circumstances set out in Part C of the form, or if the lower earner was studying in an educational program. The program must run for three weeks in a row at minimum, with 10 or more hours a week of study if full-time, or 12 or more hours a month if part-time.
+
+Another situation is when the lower-income person could not look after the children because of an infirmity, having been confined to a bed or wheelchair, or in a hospital or similar institution, for at least two weeks. The claim must include a statement from the physician treating them.
+",Child Care Expenses Deduction {tax_year},"Child care costs paid so you can work, study or do research may be deducted on line 21400. See who is an eligible child and which parent claims.",,
