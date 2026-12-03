@@ -1,0 +1,31 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,benefits,temporary-additional-support,Temporary Additional Support,"How Temporary Additional Support helps with essential living costs in New Zealand, who can get it, which costs count, how long it is paid and how to apply or re-apply.","## Weekly help when essential costs cannot be met
+
+Work and Income pays Temporary Additional Support weekly to people whose money falls short of their essential living costs. A person does not have to be on a benefit to qualify. The payment is not taxed. The amount varies with the person's situation, and payment lasts for a maximum of {fact:nz_tas_weeks}.
+
+## Who can get it
+
+Applicants need to be over {fact:nz_tas_age}, and be citizens or permanent residents who normally live in New Zealand and intend to stay. They need essential costs that nothing else covers, and they cannot already be on Special Benefit.
+
+Work and Income also considers how much the person and their partner earn, any money or assets they hold, whether it can help in other ways, the kinds of essential costs involved, and what the person is doing to reduce costs or raise income.
+
+## Which costs count
+
+Costs must recur regularly and be necessary for daily living, for the person and their family. Work and Income gives these groups:
+
+- accommodation, such as rent, board and home ownership costs
+- formula-assessed child support paid through Inland Revenue
+- employment-related costs, such as public transport to work, childcare while a caregiver works, and vehicle repayments or running costs
+- household essentials, for instance a bed, a fridge or freezer, or a washing machine
+- health and disability costs.
+
+Not every essential cost is listed, and a person unsure about one can ask.
+
+## Applying
+
+Work and Income may grant help from the date it was requested. From first contact, applicants get {fact:nz_tas_days} to finish the application. People receiving nothing from Work and Income, or only childcare payments, can use MyMSD or a paper Extra Help form. Proof of costs is needed with a paper form. An existing client, for example someone on a benefit or the Accommodation Supplement, completes a Temporary Additional Support application form with proof of costs. Original government-issued ID has to be taken to a service centre for checking by anyone making a first application for a benefit or ongoing payment.
+
+## Re-applying and changes
+
+After the period ends, a person still in need has to re-apply. Someone already getting it who sees their costs change has to tell Work and Income. The payment can move with other things: if a main benefit or an extra help payment such as Accommodation Supplement or Disability Allowance changes, the amount may change too. Lower costs, for example cheaper prescriptions, may mean a lower payment, and higher costs, such as rent, may mean a higher one.
+",NZ Temporary Additional Support Explained,"Temporary Additional Support in New Zealand: weekly help with essential costs for up to {fact:nz_tas_weeks}, who qualifies, which costs count and how to apply.",,
