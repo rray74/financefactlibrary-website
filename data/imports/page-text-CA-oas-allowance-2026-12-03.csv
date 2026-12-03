@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,retirement-and-pensions,old-age-security,oas-allowance,Allowance (Old Age Security),"Who can get the Allowance for ages 60 to 64, how the couple's income limit works, what counts as income and what residence rules apply.","## A tax-free payment for 60 to 64 year olds with low income
+
+The **Allowance** is a tax-free monthly payment made through the Old Age Security (OAS) system. It goes to 60 to 64 year olds on a low income whose husband, wife or common-law partner is paid the OAS pension and qualifies for the Guaranteed Income Supplement (GIS).
+
+## What you need to qualify
+
+Beyond your age and your partner's pension, you must:
+
+- be a Canadian citizen or a legal resident
+- have spent 10 or more years in Canada after reaching 18
+- not be under a sponsorship agreement
+
+With fewer than 10 years in Canada since age 18, a partial benefit is still possible if you have lived or worked in a country that has a social security agreement with Canada.
+
+## Sponsorship can stop the payment
+
+A sponsorship agreement rules out the GIS, the Allowance and the Allowance for the Survivor for as long as it runs. There are four ways out of that: your sponsor dies, spends more than 6 months in prison, is convicted of an offence against you, or goes bankrupt. From October 1, 2025, sponsorship agreements for parents and grandparents run for 20 years rather than 10 in every province except Quebec. Immigrants who are not sponsored can qualify like anyone else.
+
+## The couple's income decides the amount
+
+Your net income and your partner's are added together, and the total must be less than {fact:ca_allow_inc}. Counted income covers pensions, wages, rent, Employment Insurance and similar benefits, RRSP withdrawals, and taxable interest, dividends and capital gains. It leaves out OAS, GIS, Allowance and Allowance for the Survivor payments, RDSP payments and GST/HST credit payments.
+
+The most paid is {fact:ca_allow_max} a month when your partner receives the GIS and the full OAS pension, and the amount you actually get can be lower. It is based on the previous year's income, and if the current year's income is lower, you can ask Service Canada to use an estimate instead. Amounts are adjusted in January, April, July and October for the cost of living, and never go down.
+
+## Applying, and if your partner dies
+
+Service Canada advises applying between 6 and 11 months before your 60th birthday, or straight away if you are already aged 60 to 64. If your spouse or partner dies while you are receiving the Allowance, you are converted automatically to the Allowance for the Survivor.
+",OAS Allowance: Up to {fact:ca_allow_max},The Allowance pays up to {fact:ca_allow_max} a month to people aged 60 to 64 whose partner gets the GIS. See the {fact:ca_allow_inc} income limit and the residence rules.,,
