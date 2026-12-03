@@ -1,0 +1,34 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,benefits,canadian-dental-care-plan,Canadian Dental Care Plan (CDCP),"Who can apply for the Canadian Dental Care Plan, how family income sets what you pay, which services are covered and why extra charges can still apply.","## Four requirements to apply
+
+The **Canadian Dental Care Plan (CDCP)** contributes toward dental costs for residents who meet its conditions. To apply you must meet all four requirements:
+
+- Private dental insurance is not available to you.
+- Tax returns have been filed in Canada for the previous year, by you and by any spouse or partner.
+- Your adjusted family net income is under {fact:ca_cdcp_inc_max}.
+- You, and any spouse or partner, are residents of Canada for tax purposes.
+
+## What ""no access"" means
+
+The rule is wider than people expect. Coverage through a job or pension plan, a relative's plan, a professional or student body, or a policy you or a relative bought all count, as do health spending accounts that cover dental costs. You are excluded even if you never used the coverage, chose not to enrol, pay a premium for it, or find that it covers only part of your costs.
+
+Retired people are the only exception: those who dropped their pension plan's dental coverage before December 11, 2023, and cannot rejoin it, can still apply. Before you confirm that you have no access, look at box 45 on a T4 slip or box 015 on a T4A slip. The number 1 means your plan reported no access to dental coverage, while 2 to 5 mean coverage was offered. The government may ask for proof if your slip shows access, and removes you from the plan if you do have it.
+
+## Income decides what you pay
+
+The plan reimburses a portion of the cost of treatment, set by your adjusted family net income:
+
+- Below {fact:ca_cdcp_inc_full}, the plan covers 100% of eligible costs at its established fees, with no co-payment.
+- From {fact:ca_cdcp_inc_full} to just under {fact:ca_cdcp_inc_mid}, it covers {fact:ca_cdcp_cov_mid} and you pay the rest.
+- From {fact:ca_cdcp_inc_mid} up to the application limit, it covers {fact:ca_cdcp_cov_high} and you pay the rest.
+
+You pay the dental provider your share directly. Only providers are reimbursed by the plan, so you are not meant to pay the full cost upfront.
+
+## What is covered
+
+Covered services include exams, x-rays, cleanings, fluoride and sealants, fillings, root canal treatments, treatment of the gums, crowns, dentures, tooth removal and other oral surgery, and sedation or anesthesia. Several of these need preauthorization, which means the plan confirms before treatment that it will pay, taking your oral health history into account. Not every request is approved. Orthodontic services are not among those covered.
+
+## Extra charges can still apply
+
+The CDCP's fees may differ from what your provider charges. You can be asked to pay more, on top of any co-payment, if the cost of the services is higher than what the plan reimburses or if you and the provider agree to services the plan does not cover. Asking the provider about charges before treatment is the way to find out.
+",Canadian Dental Care Plan: Under {fact:ca_cdcp_inc_max},The Canadian Dental Care Plan is open to people with adjusted family net income under {fact:ca_cdcp_inc_max} and no private dental coverage. See the co-payments.,,
