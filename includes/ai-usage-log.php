@@ -129,9 +129,24 @@ function getLatestBalanceReading(PDO $pdo): ?array
     return $row ?: null;
 }
 
-/** Record a balance read from the Console (now, UTC). */
-function saveBalanceReading(PDO $pdo, float $balance, string $note = ''): void
+/**
+ * Record a balance read from the Console. $readAtUtc is when it was read, as a UTC datetime
+ * ('2026-12-02 17:30:00'); leave it null for "now". Give the real time for a reading taken from an older
+ * screenshot, so spend logged since THEN is subtracted from it. Throws if the time is not a date, or is in the future.
+ */
+function saveBalanceReading(PDO $pdo, float $balance, string $note = '', ?string $readAtUtc = null): void
 {
-    $pdo->prepare('INSERT INTO ai_balance_readings (read_at, balance_usd, note) VALUES (UTC_TIMESTAMP(), :b, :n)')
-        ->execute(['b' => round($balance, 2), 'n' => substr(trim($note), 0, 255)]);
+    $readAt = gmdate('Y-m-d H:i:s');
+    if ($readAtUtc !== null && trim($readAtUtc) !== '') {
+        $when = date_create(trim($readAtUtc), new DateTimeZone('UTC'));
+        if ($when === false) {
+            throw new InvalidArgumentException("Cannot read '$readAtUtc' as a UTC date and time, for example 2026-12-02 17:30.");
+        }
+        if ($when->getTimestamp() > time() + 60) {
+            throw new InvalidArgumentException('A balance reading cannot be dated in the future.');
+        }
+        $readAt = $when->format('Y-m-d H:i:s');
+    }
+    $pdo->prepare('INSERT INTO ai_balance_readings (read_at, balance_usd, note) VALUES (:t, :b, :n)')
+        ->execute(['t' => $readAt, 'b' => round($balance, 2), 'n' => substr(trim($note), 0, 255)]);
 }

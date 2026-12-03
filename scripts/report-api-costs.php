@@ -5,7 +5,9 @@
  *
  * Usage:
  *   php scripts/report-api-costs.php [--days=14]
- *   php scripts/report-api-costs.php --record-balance=5.10 [--note="after top-up"]
+ *   php scripts/report-api-costs.php --record-balance=5.10 [--note="after top-up"] [--read-at="2026-12-02 17:30"]
+ *     --read-at is when the Console showed that balance, in UTC (default: now). Use it for a reading taken from an older
+ *     screenshot, so the spend logged since then is subtracted from it.
  *
  * No AI calls, no cost. Only calls made by code on the machine whose database this is are in the log.
  */
@@ -17,7 +19,7 @@ define('AI_KEY_PURPOSE', 'SOURCES'); // every AI script sets its purpose first; 
 require_once __DIR__ . '/../config/database.php';
 require_once __DIR__ . '/../includes/ai-proposer.php'; // claudeModelPrice(), and it loads includes/ai-usage-log.php
 
-$opts = getopt('', ['days::', 'record-balance:', 'note::']);
+$opts = getopt('', ['days::', 'record-balance:', 'note::', 'read-at::']);
 $pdo = getDbConnection();
 
 if (isset($opts['record-balance'])) {
@@ -26,8 +28,13 @@ if (isset($opts['record-balance'])) {
         fwrite(STDERR, "--record-balance needs a number, for example 5.10\n");
         exit(1);
     }
-    saveBalanceReading($pdo, (float) $raw, (string) ($opts['note'] ?? ''));
-    echo 'Recorded a balance of $' . number_format((float) $raw, 2) . " (now, UTC).\n";
+    try {
+        saveBalanceReading($pdo, (float) $raw, (string) ($opts['note'] ?? ''), isset($opts['read-at']) ? (string) $opts['read-at'] : null);
+    } catch (InvalidArgumentException $e) {
+        fwrite(STDERR, $e->getMessage() . "\n");
+        exit(1);
+    }
+    echo 'Recorded a balance of $' . number_format((float) $raw, 2) . ' (' . (isset($opts['read-at']) ? 'read at ' . $opts['read-at'] . ' UTC' : 'now, UTC') . ").\n";
 }
 
 try {
