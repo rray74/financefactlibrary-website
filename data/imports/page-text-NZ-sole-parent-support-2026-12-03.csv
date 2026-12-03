@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,benefits,sole-parent-support,Sole Parent Support,"Who can get Sole Parent Support in New Zealand, what it pays, how to apply, when it must be renewed and what happens when the youngest child reaches the age limit.","## A payment for single parents moving towards work
+
+Work and Income pays Sole Parent Support each week. The payment aims to prepare single parents for later work while the youngest child is under 3, and to help them into part-time work once the youngest is 3 to 13. It may also open up help with education and training. Just one parent or caregiver can receive it, and sharing the care of a child might change what is paid.
+
+## Who can get it
+
+Eligibility starts at {fact:nz_sps_age} for a single parent or caregiver who looks after at least one dependent child under {fact:nz_sps_child}, is not in a relationship and lacks adequate financial support. Applicants aged 19 or under may qualify for Young Parent Payment instead.
+
+Three kinds of status qualify: New Zealand citizenship, permanent residence, or a residence visa issued under the 2009 Immigration Act. A further condition is {fact:nz_sps_res} of continuous time lived in New Zealand since gaining that status, and being ordinarily resident in the country at the time of applying. Anyone who meets every criterion except the length of time in New Zealand can talk to Work and Income.
+
+## What it pays
+
+It is paid weekly, and how much a person gets depends on their situation and how much they earn. The card on this page shows the weekly rate before tax. Work and Income publishes the rates and income limits in more detail, along with deduction tables. A person getting the payment also gets the Winter Energy Payment automatically.
+
+## Applying
+
+An application is made online through MyMSD. Work and Income checks at the same time whether other help is available. After submitting, the applicant completes next steps in MyMSD: a Jobseeker profile, agreeing to obligations, providing documents, verifying identity and booking an appointment. A child support application can be made through Work and Income or directly with Inland Revenue, and child support received counts as income for the benefit.
+
+## If it is approved
+
+Work and Income says when payments start and sends a Community Services Card. A family tax credit may also be payable, either with the benefit or from Inland Revenue, depending on the option chosen at application.
+
+## Obligations, renewal and the end of eligibility
+
+There are obligations while on the payment, such as telling Work and Income about changes, finding or preparing for work, and taking part in work ability assessments. If they are not met, the benefit could reduce or stop.
+
+A person still needing the payment after {fact:nz_sps_reapply} has to re-apply. When the youngest child reaches the age limit, the person can no longer get Sole Parent Support, and Work and Income may transfer them to Jobseeker Support.
+",NZ Sole Parent Support: Rate and Rules,"Sole Parent Support in New Zealand: who qualifies, the {fact:nz_sps_rate} weekly rate before tax, how to apply, renewal after a year and when the payment ends.",,
