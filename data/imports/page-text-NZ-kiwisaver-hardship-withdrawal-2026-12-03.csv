@@ -1,0 +1,34 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,kiwisaver-and-retirement,kiwisaver,kiwisaver-hardship-withdrawal,KiwiSaver hardship withdrawal,"How a KiwiSaver member can withdraw savings early for significant financial hardship in New Zealand: what counts, what can be taken, where to apply and how to stop deductions.","## Hardship can allow an early withdrawal
+
+A KiwiSaver member who is suffering significant financial hardship may be able to withdraw some or all of their savings early. Evidence of the hardship is needed. If the application is accepted, only the member's own contributions and their employer's contributions can be withdrawn.
+
+## Where the application goes
+
+The form for a hardship withdrawal comes from the member's scheme provider. Inland Revenue (IRD) only takes the application directly when the member is within the first {fact:nz_ks_hard_months} of their membership.
+
+## What counts as significant financial hardship
+
+IRD says significant financial hardship includes:
+
+- being unable to cover basic living costs
+- being unable to pay the mortgage on the member's own home while the lender is seeking to enforce it
+- having to alter the home for the special needs of the member or a dependent family member
+- healthcare bills for the member or a dependent family member
+- a serious illness
+- the funeral costs of a dependent family member
+- palliative care, whether for the member or someone who depends on them.
+
+## Stopping deductions from pay
+
+Ending contributions from pay requires an application for a savings suspension. Within the first {fact:nz_ks_hard_susp} of membership the test is hardship, or the likelihood of it. Once that period has passed, financial circumstances do not matter.
+
+## Other situations IRD covers
+
+IRD's page on other reasons for withdrawal covers these situations:
+
+- Bankruptcy: the savings count as an asset, yet a KiwiSaver scheme's funds cannot be reached by creditors while they stay in the fund.
+- Relationship property: a member's savings may be relationship property, and IRD suggests contacting a lawyer.
+- Foreign superannuation transfers: where money came into KiwiSaver from a foreign superannuation fund, some savings may be withdrawable to settle tax owed on that scheme or foreign student loans. The provider manages this.
+- Death: the savings become part of the member's estate, and the person looking after the will has to contact the provider.
+",KiwiSaver Hardship Withdrawals in NZ,"How to withdraw KiwiSaver savings early for significant financial hardship in New Zealand: what counts, what can be taken and where to apply.",,
