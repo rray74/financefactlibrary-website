@@ -1,0 +1,30 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,payroll-taxes,backup-withholding,Backup Withholding,"When a payer must withhold tax from payments to you, the flat rate, what triggers backup withholding, which payments it covers, and how to prevent or stop it.","## What backup withholding is
+
+Under backup withholding, a payer keeps back tax from payments that would not otherwise have withholding. Two things can trigger it: not giving a correct taxpayer identification number (TIN) when required, and not reporting interest, dividend, or patronage dividend income. Banks and similar payers send the IRS a Form 1099 listing your payments along with your name and TIN (a Social Security number, employer identification number, or individual taxpayer identification number), plus any withholding.
+
+## When the flat rate applies
+
+A flat {fact:us_bw_rate} is withheld by the payer in these situations:
+
+- The payer never received your TIN in the way the rules require
+- The IRS has reported to the payer that the number you provided is wrong
+- You underreported interest or dividends, and after mailing you {fact:us_bw_notices} over at least {fact:us_bw_days} the IRS has told the payer to start withholding
+- You have not certified, as required, that underreporting of interest and dividends does not subject you to backup withholding
+
+## Payments it can apply to
+
+Backup withholding can apply to most payments reported on Form 1099, including interest, dividends, rents, royalties, commissions and fees for independent contractor work, payments from brokers and barter exchanges, payment card and third party network transactions, and certain government payments. It also covers patronage dividends if at least half is paid in money, original issue discount up to the cash paid, and gambling winnings not already subject to regular gambling withholding.
+
+## Giving your TIN
+
+Opening an account, making an investment, or beginning to receive payments reported on Form 1099 requires you to provide your TIN. For some payments you must give it in writing and certify under penalties of perjury that it is correct, and the payer will give you Form W-9, Request for Taxpayer Identification Number and Certification, or a similar form. For an account that will earn interest or dividends, you also certify that earlier underreporting does not put you under backup withholding.
+
+## Preventing or stopping it
+
+To stop backup withholding, you need to fix whatever caused it. That can mean giving the payer the correct TIN, resolving underreported income and paying what you owe, or filing missing returns. A notice from a payer saying your TIN is wrong can usually be headed off, or ended once withholding has begun, by giving your correct name and TIN with a certification that the TIN is correct. If the same payer sends a second notice, you must verify your correct name and TIN. Publication 1281 has more detail.
+
+## Claiming the amount withheld
+
+Backup withholding shown on your Form 1099 counts as federal income tax withheld, and you claim it on the return for the year the income was received. A partnership or S corporation cannot claim it: the partners and shareholders report their shares on their own returns, and the amounts are not refundable to the entity.
+",Backup Withholding: {fact:us_bw_rate} Flat Rate,Backup withholding takes a flat {fact:us_bw_rate} from certain payments if you give no correct taxpayer ID or underreport interest. See the triggers and how to stop it.,,
