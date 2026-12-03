@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,charitable-contribution-deduction,Charitable Contribution Deduction,"Which charitable gifts you can deduct, the deduction available to people who do not itemize, the records you need, and the extra rules for noncash gifts.","## Who can deduct what
+
+Itemizers deduct charitable contributions on Schedule A (Form 1040), though the deduction may be limited, and Publication 526 covers the details. Beginning with tax year 2026, you can also take a deduction without itemizing: up to {fact:us_char_nonitem}, or {fact:us_char_nonitem_joint} on a joint return, of cash contributions to certain qualified organizations.
+
+## Only qualified organizations count
+
+Gifts to individuals are not deductible, and only qualified organizations can receive deductible contributions. The Tax Exempt Organization Search Tool shows whether an organization qualifies. If you get something back for your gift, such as goods, services, or a ticket to a charity ball, banquet, show, or sporting event, you can deduct only the amount above the fair market value of what you received or expect to receive.
+
+## Records for cash gifts
+
+Every cash gift needs a record, whatever its size: either a bank record or a written note from the organization with its name, the amount, and the date. For a gift of {fact:us_char_ack} or more, whether cash or property, you also need a written acknowledgment from the organization at the time of the gift. That acknowledgment states the cash amount, describes any property, and discloses whether goods or services were provided in return, with a description and a good faith value estimate if so. One document can serve both purposes.
+
+## Gifts of property
+
+Besides cash, you can generally deduct the fair market value of other property you give to qualified organizations, and Publication 561 explains how to value it. If your noncash deduction is more than {fact:us_char_8283}, you file Form 8283 with your return. Items worth more than {fact:us_char_8283} and up to {fact:us_char_appraisal} each, or per group of similar items, go in Section A. Above {fact:us_char_appraisal} you need a qualified appraisal and Section B. For a noncash deduction above {fact:us_char_attach}, you also attach the appraisal to your return. Special rules apply to cars, inventory, and certain other property.
+",Charitable Contribution Deduction Rules,"You can deduct gifts to qualified charities if you itemize, or up to {fact:us_char_nonitem} in cash gifts without itemizing from tax year 2026. See the records needed.",,
