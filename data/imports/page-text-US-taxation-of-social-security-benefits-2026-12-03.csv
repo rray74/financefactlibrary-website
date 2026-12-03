@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,social-security-and-retirement,retirement-benefits,taxation-of-social-security-benefits,Taxation of Social Security Benefits,"When Social Security benefits are taxable, the income base amounts for each filing status, how much of them can be taxed, and how benefits are reported and withheld.","## Whether benefits are taxed
+
+If Social Security or its railroad retirement equivalent is your only income, none of it may be taxable and a return may not be required. Otherwise, add half your benefits to your modified adjusted gross income (MAGI) and compare the total with the base amount for your filing status. For single, head of household, and qualifying surviving spouse filers, and for married people filing separately who lived apart all year, the base amount is {fact:us_ssb_base_s}. Joint filers have a base amount of {fact:us_ssb_base_j}, while married people filing separately who lived with their spouse at any time in the year have $0. At or below it, your benefits are not taxed. Having other income may still oblige you to file, whether or not any benefit is taxable.
+
+## The share that can be taxed
+
+The taxable portion is generally capped at 50% of your benefits. It can reach 85% when half your benefits plus all your other income is above {fact:us_ssb_tier2_s}, or {fact:us_ssb_tier2_j} on a joint return, or when you are married filing separately and lived with your spouse at any time during the year. Publication 915 and the worksheets in the Instructions for Form 1040 work out the amount.
+
+## Joint returns and children
+
+Couples filing jointly pool their incomes and benefits, even when only one of them received benefits. Taxable benefits belong to the person with the legal right to receive them, so a child's share is figured on the child's own return, not yours, even when the check was made out to you.
+
+## The paperwork
+
+Form SSA-1099 or Form RRB-1099 arrives around early February and covers the previous year. It lists payments, repayments, and any reduction for workers' compensation, which is taxed the same way as the benefit it replaces. You carry any taxable amount to Form 1040 or Form 1040-SR. A lump sum that catches up on earlier years may allow a special election, which Publication 915 explains.
+
+## Paying tax as you go
+
+If part of your benefits will be taxable, you can arrange extra withholding from other income, make estimated tax payments, or have tax withheld from the benefits themselves by filing Form W-4V, Voluntary Withholding Request.
+",Taxation of Social Security Benefits,Social Security benefits may be taxable if your income plus half your benefits tops {fact:us_ssb_base_s} single or {fact:us_ssb_base_j} joint. See how much is taxed and reporting.,,
