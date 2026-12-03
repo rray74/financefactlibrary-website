@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,income-tax,universal-social-charge,Universal Social Charge (USC),"What the Universal Social Charge is, the USC rates and bands for the year, who pays a reduced rate and the exemption limit.","## The Universal Social Charge is a tax on your total income
+
+The Universal Social Charge (USC) is charged on your total income from all sources. It is separate from income tax, with its own bands and rates. The charge looks at everything you receive: pay from a job, taxable benefits from an employer, self-employed income, rent, gains from share options and dividends. Some types of income are exempt.
+
+If your total income is more than {fact:ie_usc_exempt_income}, you pay USC on all of it, not only on the part above that amount. USC has no relief for pension contributions that an employee pays. Revenue lets you subtract capital allowances on plant and machinery, and on some buildings, from income before working out the charge.
+
+## The standard rates for {tax_year} are charged in four bands
+
+Revenue writes the bands as widths, meaning the size of each slice of income, rather than as cumulative limits. For {tax_year}:
+
+- The first {fact:ie_usc_b1_width} is charged at {fact:ie_usc_b1_rate}.
+- The next {fact:ie_usc_b2_width} is charged at {fact:ie_usc_b2_rate}.
+- The next {fact:ie_usc_b3_width} is charged at {fact:ie_usc_b3_rate}.
+- The balance is charged at {fact:ie_usc_top_rate}.
+
+Revenue's page shows the same bands for earlier years, and the widths of the second and third bands have changed from one year to the next. The first band has stayed the same size.
+
+## Reduced rates for people aged 70 or over and medical card holders
+
+To qualify for the reduced rates, you must be 70 or over, or hold a full medical card, and your income must not be more than {fact:ie_usc_reduced_income_limit}. A GP visit card does not count. Under the reduced rates, the first band is charged at {fact:ie_usc_b1_rate} and everything above it at {fact:ie_usc_reduced_balance_rate}. Above that limit you pay the standard rates.
+
+If you turn 70 during the year, or hold a full medical card for any part of it, the reduced rates apply to the whole year. Medical card holders have to ask Revenue for the reduced rate.
+
+## Other rates and surcharges
+
+People with more than {fact:ie_usc_surcharge_income} a year of income that is not taxed under PAYE pay an extra {fact:ie_usc_surcharge_rate} surcharge. Revenue lists further rates, including a higher rate on certain bank bonuses and a surcharge on income sheltered by property reliefs. USC is separate from income tax and from Pay Related Social Insurance (PRSI).
+",Ireland USC Rates {tax_year}: {fact:ie_usc_b1_rate} to {fact:ie_usc_top_rate},"The Universal Social Charge is charged in four bands, from {fact:ie_usc_b1_rate} up to {fact:ie_usc_top_rate}. See the band widths, who gets reduced rates and the exemption limit.",,
