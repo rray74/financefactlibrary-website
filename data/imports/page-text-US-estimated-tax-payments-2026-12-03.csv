@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,filing-and-paying,estimated-tax-payments,Estimated Tax Payments,"How estimated tax payments work, when an underpayment penalty can apply, the amounts that avoid it, and when the IRS may waive it.","## Income tax is paid as you earn
+
+Federal income tax works on a pay-as-you-go basis. Tax is due as income is earned or received during the year, not only when you file your return. You can meet that through withholding, through estimated tax payments, or through a mix of both. A shortfall can bring a penalty for underpaying estimated tax.
+
+## Two ways to stay clear of the penalty
+
+Generally, most taxpayers avoid the penalty if either of these holds:
+
+- The balance due after withholding and refundable credits is under {fact:us_est_floor}
+- Their withholding and estimated payments together reach {fact:us_est_current_pct} of the year's tax, or {fact:us_est_prior_pct} of the tax on the prior year's return if that is the smaller amount
+
+Special rules, set out in Form 1040-ES (Estimated Tax for Individuals), cover farmers and fishers, certain household employers, and certain higher earners.
+
+## Payments are normally made in four equal parts
+
+To avoid a penalty, taxpayers generally spread estimated payments over four equal amounts. If your income comes in unevenly, the annualized installment method may let you vary the amounts and avoid or lower the penalty. Form 2210 is the place to check whether you owe a penalty for underpaying.
+
+## When the IRS can waive the penalty
+
+The law lets the IRS waive the penalty in two situations:
+
+- A disaster, casualty, or similarly unusual event caused you to miss a required payment, and the penalty would be unjust in the circumstances
+- You retired at 62 or older, or became disabled, in the year of the payments or the year before, and the shortfall had a reasonable cause rather than willful neglect
+
+The Instructions for Form 2210 and the IRS Penalties page give the detail.
+",Estimated Tax Underpayment Penalty,"You generally avoid the estimated tax penalty by owing under {fact:us_est_floor}, or paying {fact:us_est_current_pct} of the year's tax or {fact:us_est_prior_pct} of the prior year's. See exceptions.",,
