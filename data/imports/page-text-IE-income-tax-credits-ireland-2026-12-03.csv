@@ -1,0 +1,31 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,income-tax,income-tax-credits-ireland,Income Tax Credits,"What an income tax credit is in Ireland, what the main credits are worth, and how the Employee Tax Credit and the Earned Income Credit fit together.","## A tax credit reduces the tax you owe
+
+In Ireland, income tax is worked out at the tax rates first, and tax credits are then taken off the result. A credit reduces the tax itself, not the income it is charged on. To use credits you must have paid tax in your employment.
+
+Under PAYE, Revenue spreads your credits evenly across the year. If you work the full year, a weekly-paid employee gets 52 equal amounts and a monthly-paid employee gets 12. You can see your credits on your Tax Credit Certificate, but your employer is told only the total. If you have a second job, you can divide your credits between your jobs in myAccount.
+
+A credit you do not use in one pay period carries forward to a later period in the same tax year. You cannot get a refund of unused credits, and you cannot carry them into another year.
+
+## The main credits for {tax_year}
+
+- The Single Person Tax Credit is {fact:ie_tc_single}.
+- The Married Person or Civil Partner Tax Credit is {fact:ie_tc_married} for a couple.
+- The Employee Tax Credit is up to {fact:ie_tc_employee} for income taxed under PAYE.
+- The Earned Income Credit is up to {fact:ie_tc_earned_income} for earned income that does not qualify for the Employee Tax Credit.
+- Revenue's tax credits chart also lists the Home Carer Tax Credit, up to {fact:ie_tc_home_carer}, and the Single Person Child Carer Credit, {fact:ie_tc_single_carer}. Check Revenue for who can claim them.
+
+Revenue's chart lists more credits than these. The chart also notes that the Minister for Finance announced changes in the budget on 6 October 2026, and those changes are not in the amounts on this page.
+
+## How the Employee Tax Credit and the Earned Income Credit work
+
+The Employee Tax Credit is for income taxed under PAYE, including salary, benefits in kind, occupational pensions and Department of Social Protection income. The full credit goes to anyone with PAYE income of {fact:ie_tc_employee_full_income} a year or more. On a lower income, the credit is {fact:ie_tc_employee_share} of that income. You get one credit however many jobs you have. Proprietary directors cannot claim it on income from their directorship.
+
+The Earned Income Credit is a separate credit that self-employed people and proprietary directors can claim on their earnings. The amount is {fact:ie_tc_earned_income_share} of your qualifying earned income, capped at {fact:ie_tc_earned_income}. Passive income, such as rent and bank deposit interest, does not qualify. If you have income that qualifies for both credits, together they cannot be worth more than the maximum Employee Tax Credit.
+
+A spouse or civil partner cannot take over either credit. Couples who both qualify each claim separately.
+
+## How to claim
+
+You claim through myAccount, Revenue's online service. Under PAYE Services there is an option to manage the current year's tax, and adding a credit is done from there.
+",Ireland Tax Credits {tax_year}: Single {fact:ie_tc_single},Tax credits in Ireland reduce the tax you pay. The Single Person credit is {fact:ie_tc_single} and the Employee Tax Credit is up to {fact:ie_tc_employee}. See the other main credits.,,
