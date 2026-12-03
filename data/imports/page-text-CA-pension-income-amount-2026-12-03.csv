@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,tax,income-tax,pension-income-amount,Pension Income Amount,"Who can claim the pension income amount on line 31400, the federal maximum, which pension income counts and how the provincial amounts differ.","## A credit for eligible pension income
+
+The **pension income amount** is a federal credit for people who report eligible pension, superannuation or annuity payments. What qualifies is eligible annuity or pension income on line 11500, eligible pension income on line 11600, and line 12900 annuity payments (T4RSP slips) that arose on the death of a spouse or common-law partner or in an elected pension split.
+
+## Age changes what counts
+
+Not all pension income qualifies for everyone. The CRA publishes a chart listing which slips and boxes count, and it depends on whether you were 65 or older at the end of the year. Lifetime retirement benefits from a registered pension plan count at any age. Before 65, other types such as RRIF income and regular annuities count only where they were received because a spouse or common-law partner died, and the chart gives a separate list for people aged 65 or older.
+
+## How much you can claim
+
+The federal claim is the lesser of {fact:ca_pia_max} and the amount you work out in the chart for line 31400 on the Federal Worksheet. Provinces and territories have their own pension amounts, which are claimed on the provincial or territorial Form 428 and vary by place of residence. Several provinces use $1,000, and other provinces and territories use different figures. Residents of Quebec use Revenu Québec.
+
+## Splitting pension income
+
+Both spouses' line 31400 amounts follow Step 4 of Form T1032 where pension income is split under a joint election.
+
+## Where to enter it
+
+The federal amount is entered on line 31400. Special rules cover a claim on behalf of someone who has died.
+",Pension Income Amount {tax_year}: {fact:ca_pia_max},You can claim up to {fact:ca_pia_max} federally on line 31400 for eligible pension income in {tax_year}. See which income counts and how the provincial amounts differ.,,
