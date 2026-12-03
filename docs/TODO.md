@@ -1,6 +1,6 @@
 # Finance Fact Library: to-do list
 
-*The running to-do list for the project. Started 21 November 2026 as a handover from the claude.ai "Finance fact library to-do list" chat (the handover is done, so the file is now simply the list); last updated 24 November 2026, night; API costs re-read 24 Nov (balance $3.71, needs a top-up). Read alongside `docs/api-costs.md` (key setup and spend) and `docs/page-checklist.md` (the per-page routine).*
+*The running to-do list for the project. Started 21 November 2026 as a handover from the claude.ai "Finance fact library to-do list" chat (the handover is done, so the file is now simply the list); last updated 3 December 2026 (Ireland launch); API costs re-read 24 Nov (balance $3.71, needs a top-up). Read alongside `docs/api-costs.md` (key setup and spend) and `docs/page-checklist.md` (the per-page routine).*
 
 ---
 
@@ -164,6 +164,7 @@ The to-do list lives in this file. Items are added as they come up and removed f
 #### Multi-country
 - Pilot country chosen: **Australia** (2 Nov 2026), built with its eight states and territories as sub-regions
 - Australia launched at 15 written pages and switched on (`is_active = 1`) on the server on 19 Nov 2026
+- **Ireland launched 3 Dec 2026 with one page** (Minimum Wage, subject 253, pinned in the global drip, due about 5 Dec 10:45 UTC). Migrations 045 to 048 (country row, 29 source rows, launch), `workplacerelations.ie` on the code allowlist, `COUNTRY_WORDING`, `COUNTRY_TAX_YEARS`, `COUNTRY_TEXT_RULES` and `docs/house-style/ie.md`. Plan and log: `docs/content-maps/ie-content-map.md`
 
 ---
 
@@ -188,6 +189,16 @@ NZ is live with 50 pages built (25 more on 2 to 3 Dec 2026, all imported on the 
 - [ ] **Link Tenancy to Boarding houses once Boarding houses is live:** the Tenancy bonds and rent increases page now has a plain-text sentence about boarding houses (26 Nov 2026) because Boarding houses was still a hidden draft. When the drip publishes it, make the sentence a link to it (check the NZ internal link path format first).
 - [ ] **Retest the held NZ pages** when their sources change. **Retested 27 Nov 2026: both still held.** Student loan repayments: all 74 IRD student-loan pages read, none states a threshold for the year to 31 March 2027 (the main page still says "For the 2026 tax year" $24,128, last updated 27 Nov 2025; the only 2027 mention is the interest rates table). Official Cash Rate: rbnz.govt.nz still returns HTTP 403 from the Mac and the server. Retest again in about two weeks, or when IRD's pages change. See the key dates below.
 - [ ] **Remaining NZ second-wave pages** (all optional; nine second-wave pages were built on 25 Nov): Family Boost, LVR rules and mortgage rates (RBNZ unreadable), ACC weekly compensation (acc.co.nz unreadable). Plan: `docs/content-maps/nz-content-map.md`.
+
+### Ireland follow-ups (added 3 Dec 2026)
+Ireland is switched on (`is_active = 1`, migration 048, pushed `738aa1b`) with one page written, imported on the server and stamped reviewed: Minimum Wage (subject 253, pinned, due about 5 Dec 10:45 UTC behind three other pinned pages). Launched early on Richard's instruction, so `/ie/` is public with no published page until then.
+- [ ] **Write the other launch pages** (16 left of the 17 in `docs/content-maps/ie-content-map.md`, in its order of work). One commit per page, preview on MAMP first.
+- [ ] **Decisions still open in the map:** `gov.ie` on the allowlist (needed for the Department of Social Protection pages), how much weight Citizens Information carries, the ECB rate page, a Northern Ireland note, category names, county codes for First Home Scheme ceilings, drip pace.
+- [ ] **Provisional rules to confirm:** the six `COUNTRY_TEXT_RULES['IE']` rules and `docs/house-style/ie.md` were drafted without Richard's review.
+- [ ] **Home page and Ireland landing page:** check how `/ie/` looks with nothing published, and that the home page country list reads sensibly.
+- [ ] **Fix "and later" in `docs/house-style/core.md` line 7** (the style file list), now that `ie.md` exists.
+- [ ] **Add Ireland to the nightly AI check** once pages are published, as for the other countries.
+- [ ] **Budget 2027 dated wording:** measures start from 7 Oct 2026 or 1 Jan 2027, so recheck figures and wording on each tax page when it is written.
 
 ### Canada follow-ups (added 26 Nov 2026)
 Canada is live with 20 launch pages built (Federal Minimum Wage published, 19 hidden drafts for the drip; the global drip, job #5, since 30 Nov). **30 more pages were written on 3 Dec 2026** (second wave, federal only, subjects 193 to 222 on MAMP; approved by Richard, committed one page at a time and pushed; claims tables in `docs/ca-claims-tables-2026-12-03.md`). They go to the server as hidden drafts and join the drip. Work on the calendar:

@@ -1,6 +1,6 @@
 # Ireland content map
 
-Status: **plan only, first written 3 December 2026 (source tests run from the Mac and the server the same day). Nothing is built, nothing is decided, nothing in code or the database has changed.**
+Status: **Ireland is switched on (3 December 2026, migration 048) with one page written: Minimum Wage, imported on the server, stamped reviewed and pinned in the global drip. The other launch pages are not written. Several decisions below are still open.**
 Ireland here means the Republic of Ireland. The plan proposes **17 launch pages** (18 are listed, with page 14, SEAI grants, held back because the server cannot read the site) and a second wave, in the shape of
 `nz-content-map.md` (the template). The tables hold **no figure values**: a value goes into a CSV only after it has been read off its
 official source page on the day the CSV is built (`core.md`, `scripts/read-source.php`). Where a page's *kind* of figure is named, it is a label.
@@ -14,15 +14,16 @@ not that the figure was checked. Search summaries also quoted figures and dates.
 
 | Where | What is there |
 |---|---|
-| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | **Nothing for `IE`.** Ireland's tax year is the calendar year, so the existing `'single'` style (as US and Canada, `month 1, day 1`) fits |
-| `includes/functions.php`, `COUNTRY_WORDING` | **Nothing for `IE`.** Needs short "Ireland", adjective "Irish", sources "Revenue, the Department of Social Protection and the Central Bank of Ireland" (to confirm) |
-| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | No `IE` rules yet |
-| `jurisdictions` row, sources, `FACT_SOURCE_ALLOWLIST` | **Nothing yet** |
+| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | `IE`: month 1, day 1, style `single` (added 3 Dec 2026) |
+| `includes/functions.php`, `COUNTRY_WORDING` | `IE`: short "Ireland", adjective "Irish", sources "Revenue, the Department of Social Protection and the European Central Bank" |
+| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | `IE`: six provisional rules (see `docs/house-style/ie.md`) |
+| `jurisdictions` row and sources | Migration 045 (row), 046 and 047 (29 source rows), 048 (launch, `is_active = 1`) |
+| `FACT_SOURCE_ALLOWLIST` | `workplacerelations.ie` only. `revenue.ie`, `gov.ie`, `citizensinformation.ie`, `ecb.europa.eu`, `centralbank.ie` and `firsthomescheme.ie` are not on it yet (code change, ask first) |
 | Slugs | Generic slugs are taken by other countries (`minimum-wage`, `annual-leave`, `income-tax-rates`, `capital-gains-tax` and others appear in earlier CSVs), so Ireland needs a `-ireland` suffix on generic subjects |
 
 ## To do
 
-`[x]` done, `[ ]` still to do. Last updated 3 December 2026.
+`[x]` done, `[ ]` still to do. Last updated 3 December 2026 (after the launch).
 
 - [x] Test the main official sites from the Mac (3 December): Revenue, Citizens Information, gov.ie, Central Bank of Ireland, SEAI, the
       Workplace Relations Commission, First Home Scheme, ECB and RTB all read.
@@ -30,11 +31,13 @@ not that the figure was checked. Search summaries also quoted figures and dates.
 - [x] **Missing pages found and tested (3 December, Mac and server):** seven read from both and are in migration 047 (Revenue rate bands and credits, Revenue USC rates, gov.ie PRSI Class A rates, First Home Scheme price ceilings, WRC public holidays, WRC minimum wage, a Central Bank compensation schemes page). The WRC minimum wage poster, the 2026 PRSI guide PDF and an older WRC address could not be used.
 - [ ] **Richard approves or edits this plan** (page list, the decisions below).
 - [x] Re-run `check-source-access.php` on the server over SSH (3 December, read-only): **23 of 26 read. Not readable from the server: the 2026 rates-of-payment PDF on `assets.gov.ie` and `myfuturefund.ie` (both "almost empty", the same as from the Mac), and `seai.ie` (HTTP 403 on every variant, though it read from the Mac).** Every Revenue, Citizens Information, gov.ie service page, Central Bank, ECB, First Home Scheme, WRC and RTB address read from the server too.
-- [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
-- [ ] Migration for the `IE` jurisdiction row (next free number is **045**, check the folder), then source rows.
-- [ ] `COUNTRY_TAX_YEARS` and `COUNTRY_WORDING` entries, and `docs/house-style/ie.md` modelled on `uk.md` and `au.md`.
-- [ ] Run the slug collision query (below) on MAMP.
-- [ ] Build the reference page first (page 15, minimum wage), then the rest in the order under "Order of work".
+- [x] Allowlist change: `workplacerelations.ie` only, added 3 December (commit `335f9a5`). The other domains wait for Richard's decision, see "The source allowlist".
+- [x] Migrations 045 (jurisdiction row, hidden), 046 and 047 (source rows), applied on MAMP and the server.
+- [x] `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, and `docs/house-style/ie.md` (provisional).
+- [x] Slugs checked while building page 15 (`minimum-wage-ireland` was free).
+- [x] Reference page built: page 15, minimum wage (see the build log).
+- [x] **Ireland switched on** (3 December, migration 048) with one page, on Richard's instruction.
+- [ ] Write the remaining 16 launch pages in the order under "Order of work".
 
 ## Decisions waiting
 
@@ -208,7 +211,7 @@ Public addresses would be `/ie/<category>/<subcategory>/<slug>/`. Take the real 
 
 ## The jurisdiction row
 
-A migration (**045**, check the folder first), modelled on `022_australia_jurisdiction.sql`. No semicolons in comments or text.
+A migration (**045**, done), modelled on `022_australia_jurisdiction.sql`. No semicolons in comments or text.
 
 | Column | Value |
 |---|---|
@@ -217,7 +220,7 @@ A migration (**045**, check the folder first), modelled on `022_australia_jurisd
 | `url_prefix` | `ie` |
 | `currency_code`, `locale` | `EUR`, `en-IE` |
 | `tax_year_start_month`, `tax_year_start_day` | 1, 1 (must agree with `COUNTRY_TAX_YEARS`) |
-| `is_active` | **0** until launch |
+| `is_active` | 0 at first (045), set to **1** on 3 December 2026 (048) |
 | Sub-regions | None |
 
 ## The source allowlist
@@ -247,4 +250,9 @@ A migration (**045**, check the folder first), modelled on `022_australia_jurisd
 
 ## Build log
 
-Nothing built yet.
+**3 December 2026**
+- Migrations 045 to 048 written and applied on MAMP and the server (country row hidden, 29 source rows, launch). Commits `6da323a`, `4a82295`, `89fc54b` and `738aa1b`.
+- Code: `COUNTRY_WORDING`, `COUNTRY_TAX_YEARS`, `COUNTRY_TEXT_RULES` for `IE`; `ie.md` house style; `workplacerelations.ie` on the allowlist.
+- **Page 15, Minimum Wage (`minimum-wage-ireland`, subject 253).** Four rates read live from the WRC page (adult, under 20, under 19, under 18, effective 1 January 2026), about 690 words, four sections. Page text triage clean except fixed-in-law percentages. Previewed and approved by Richard on MAMP, committed in `335f9a5`, imported on the server (facts: 4 created, page text filled), stamped reviewed ("was: never"). Pinned in the global drip.
+- **Launch with one page, on Richard's instruction.** `is_active = 1` on the `IE` row (migration 048, `738aa1b`). Preflight on MAMP: `/ie/` 200, draft page 404, no Irish URLs in the sitemap. Live: `/ie/` 200, the page 404 until the drip publishes it. It is fourth in the queue behind three pinned NZ and US pages, due about 5 December 2026 at 10:45 UTC.
+- Not done: the other 16 launch pages, the open decisions, the AI check on the minimum wage page (not run, costs money), the nightly check for Ireland.
