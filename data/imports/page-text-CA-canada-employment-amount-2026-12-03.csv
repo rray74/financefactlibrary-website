@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,tax,income-tax,canada-employment-amount,Canada Employment Amount,"Who can claim the Canada employment amount on line 31260, how much it is, and what happens if your employment income is lower than the maximum.","## A credit for the cost of working
+
+The **Canada employment amount** is a federal tax credit that gives general recognition to the expenses of having a job. You do not need receipts for it. If you earned employment income and were not self-employed, you can claim it.
+
+## Two conditions
+
+Eligibility needs employment income reported on line 10100 or line 10400 (or both), and no self-employment status. A cook who earned a wage from an employer and reported nothing as self-employment income would meet both.
+
+## How much you can claim
+
+The claim is the smaller of two numbers: {fact:ca_cea_max} for {tax_year}, and the total on lines 10100 and 10400. So anyone whose employment income is below the maximum claims their income instead, and anyone above it claims the maximum.
+
+The maximum was {fact:ca_cea_max} for {tax_year}, up from the figure for the year before. It is adjusted each year, and the CRA lists the amounts for earlier years on the same page.
+
+## Where to enter it
+
+The result goes on line 31260 of the federal return. There is no provincial or territorial equivalent on the same line. Different rules can apply when the claim is made for a person who has died.
+",Canada Employment Amount {tax_year}: {fact:ca_cea_max},"Employees can claim up to {fact:ca_cea_max} on line 31260 for {tax_year}, or their employment income if less. See who qualifies for the Canada employment amount.",,
