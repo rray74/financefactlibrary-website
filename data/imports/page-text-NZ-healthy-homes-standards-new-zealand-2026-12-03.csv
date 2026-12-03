@@ -1,0 +1,31 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,mortgages-and-property,renting,healthy-homes-standards-new-zealand,Healthy homes standards,"What the healthy homes standards require of rental properties in New Zealand: heating, insulation, ventilation, moisture and drainage and draught stopping, plus the compliance statement, records and penalties.","## Minimum standards for rental homes
+
+They are minimums for rentals in five areas: heating, insulation, ventilation, moisture and drainage, and draughts. All rentals must comply unless exempt. The landlord carries the responsibility of meeting the standards and continuing to meet them. Falling short breaches the Residential Tenancies Act 1986, and a financial penalty of up to {fact:nz_hh_penalty} is possible.
+
+## Heating
+
+A fixed heater able to heat the main living room directly is required. By main living room, Tenancy Services means the biggest room used day to day, such as a lounge or family room. Each heater must be fixed, not portable, with a capacity of at least {fact:nz_hh_heater}, and the heaters together must meet the capacity the room needs. Tenancy Services offers three ways to find the capacity needed: its heating assessment tool, the regulations' formula, or a professional's assessment.
+
+Acceptable heaters exclude open fires and unflued combustion heaters, for instance a portable LPG bottle heater. Any heat pump or electric heater needs a thermostat. Electric heaters other than heat pumps are ruled out when the room's required capacity exceeds {fact:nz_hh_elec}, apart from topping up qualifying heating installed before 1 July 2019. Existing heating can be enough without any additions, if it meets a set of conditions that include being installed before 1 July 2019 and having a total capacity of at least 80% of what the room needs. Central heating counts if it heats the main living room directly and meets the capacity.
+
+## Insulation
+
+Rental homes have needed ceiling and underfloor insulation since 1 July 2019, and the healthy homes standard adds to that rule. Some insulation already in place will have to be replaced or added to. Required levels are measured by R-value, and they depend on the climate zone, for properties that received building consent before 3 November 2022. Ceilings need {fact:nz_hh_ceil_a} in zones 1 and 2 and {fact:nz_hh_ceil_b} in zone 3, and underfloor insulation needs {fact:nz_hh_floor} in every zone. Existing insulation has to be in reasonable condition, with no mould, dampness, damage or gaps. Complying with the insulation part of the 2021 Building Code is enough to meet the healthy homes insulation requirement.
+
+## Ventilation
+
+Each bedroom, as well as the living room, dining room and kitchen, must have a window that opens. Each habitable room must have a window, door or skylight that opens outdoors and stays fixed open, and the openable parts in a room together must add up to at least {fact:nz_hh_vent} of its floor area. Kitchens and bathrooms need moisture removed, either by an extractor fan that vents outdoors or by an approved continuous mechanical ventilation system. Fans installed after 1 July 2019 must have an exhaust capacity of at least {fact:nz_hh_fan_k} in the kitchen or {fact:nz_hh_fan_b} in the bathroom, or meet a minimum diameter. Earlier fans must vent outside and work, and be repaired or replaced if they stop.
+
+## Moisture ingress and drainage
+
+A rental needs efficient drainage for stormwater, surface water and groundwater, including an appropriate outfall, with gutters, downpipes and drains taking water off the roof. An enclosed subfloor needs a ground moisture barrier, wherever installing one is possible. An exemption applies where a professional installer could not reach the area without substantial building work, substantial damage or unacceptable risk to health and safety.
+
+## Draught stopping
+
+The landlord has to close any unreasonable gap or hole that causes a noticeable draught, whether in a wall, ceiling, window, skylight, floor or door. The age and condition of the house is not an acceptable reason for leaving them. An open fireplace has to be closed off or the chimney blocked, unless the tenant asks in writing for it to be usable and the landlord agrees, in which case it has to be in good working order. Wood burners do not have to be removed, but they must be correctly installed and consented. Tenancy Services sets no maximum door gap.
+
+## Compliance statement and records
+
+Whenever an agreement is signed again, renewed or varied, it has to carry a signed statement setting out how far the property complies at that point. Leaving the statement out risks a penalty of up to {fact:nz_hh_stmt} per tenancy, or other enforcement. Records showing how the property complies have to be kept by the landlord. A tenant can ask for compliance information, and the landlord must provide it within {fact:nz_hh_records}.
+",NZ Healthy Homes Standards for Rentals,"The healthy homes standards for NZ rentals: heating, insulation, ventilation, drainage and draught rules, compliance statements and penalties up to {fact:nz_hh_penalty}.",,
