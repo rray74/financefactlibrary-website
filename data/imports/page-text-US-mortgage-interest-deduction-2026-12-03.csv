@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,mortgages-and-property,tax-for-homeowners,mortgage-interest-deduction,Mortgage Interest Deduction,"Which mortgage interest you can deduct, how a main home and a second home qualify, the debt limits, and how points and mortgage credit certificates fit in.","## Qualified mortgage interest is an itemized deduction
+
+Interest and points on a loan backed by your main or a second home are deductible as qualified mortgage interest when you are the buyer, as an itemized deduction on Schedule A (Form 1040). The mortgage holder generally reports these amounts to you on Form 1098.
+
+## What counts as a main home or second home
+
+Where you live for most of the year is your main home. It needs sleeping, cooking, and toilet facilities, and it can be a house, co-op apartment, condominium, mobile home, house trailer, or houseboat. Any other residence you own can be treated as a second home if you choose, and using it during the year is not required. If you rent out a second home, you also have to use it personally for more than 14 days, or more than 10 percent of the rental days if that is greater, or the interest does not qualify.
+
+## The debt limits
+
+You can deduct interest on these kinds of mortgage:
+
+- Mortgages from October 13, 1987 or earlier, called grandfathered debt
+- Home acquisition debt: borrowing after that date to buy, build, or improve your home, as long as it and any grandfathered debt stayed within {fact:us_mid_old_limit} all year ({fact:us_mid_old_limit_mfs} for married filing separately)
+
+For a home acquired after December 15, 2017, the most debt that counts is {fact:us_mid_limit}, or {fact:us_mid_limit_mfs} for married people filing separately. A mortgage that fits none of these categories is covered by Publication 936, Home Mortgage Interest Deduction, which shows how to work out the deductible amount.
+
+## Prepaid interest and points
+
+Interest you prepay has to be spread over the tax years it applies to, and you deduct each year only the part for that year. Points paid on a main home are an exception to that rule.
+
+## Mortgage credit certificates and subsidies
+
+If a state or local government agency issued you a mortgage credit certificate, you may be able to take a credit against federal income tax for part of your mortgage interest, worked out on Form 8396, Mortgage Interest Credit. Financing through a federally subsidized program can mean repaying some or all of its benefit when you sell or transfer the home. Publication 530, Tax Information for Homeowners, and Publication 523, Selling Your Home, have more.
+",Mortgage Interest Deduction Debt Limit,"You can deduct interest on a main or second home, with a {fact:us_mid_limit} debt limit for homes acquired after December 15, 2017. See what qualifies.",,
