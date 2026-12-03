@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,retirement-and-pensions,old-age-security,allowance-for-the-survivor,Allowance for the Survivor,"Who can get the Allowance for the Survivor between ages 60 and 64, the income limit, what counts as income and when to apply.","## Support for a low-income widow or widower before 65
+
+The **Allowance for the Survivor** is a monthly, tax-free payment under the Old Age Security (OAS) program. It is for people aged 60 to 64 who have low income and whose spouse or common-law partner has died.
+
+## Who qualifies
+
+You must meet all of these:
+
+- You are a widow or widower who has not since remarried or taken up another common-law relationship.
+- You live in Canada and are aged 60 to 64.
+- You have spent at least 10 years in Canada since your 18th birthday.
+- You are not under a sponsorship agreement.
+- Your annual income is below {fact:ca_afs_inc}.
+
+Having under 10 years in Canada since turning 18 does not always rule you out. Time spent living or working in a country with which Canada has a social security agreement can earn a partial benefit. While a sponsorship agreement is in force you cannot be paid this benefit, unless the sponsor has died, been jailed for more than 6 months, been convicted of an offence against you or gone bankrupt. Immigrants who are not sponsored can qualify.
+
+## What counts as income
+
+All your income is added up: wages, rent, pensions of every kind, Employment Insurance and workers' compensation, RRSP withdrawals, and taxable interest, dividends and capital gains. OAS, GIS, Allowance and Allowance for the Survivor payments, RDSP payments and GST/HST credit payments are not counted.
+
+## How much is paid
+
+The most paid is {fact:ca_afs_max} a month, based on last year's income, and your own payment can be lower. If your income has dropped, for example through retirement or the end of another pension, you can contact Service Canada to have the payment set from an estimate of income for the year the payment covers. Amounts are adjusted in January, April, July and October for the cost of living and do not fall if it does.
+
+## When to apply
+
+You likely have to apply yourself. Applications can be sent no earlier than 11 months before your 60th birthday.
+",Allowance for the Survivor: {fact:ca_afs_max} Max,The Allowance for the Survivor pays up to {fact:ca_afs_max} a month to low-income widowed people aged 60 to 64. See the {fact:ca_afs_inc} income limit and who qualifies.,,
