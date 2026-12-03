@@ -1,0 +1,38 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,savings-and-investments,registered-accounts,canada-education-savings-grant,Canada Education Savings Grant (CESG),"How the Canada Education Savings Grant matches contributions to a child's RESP, how family income changes the amount, and the limits and age rules that apply.","## The grant adds to what you contribute
+
+The **Canada Education Savings Grant (CESG)** is paid by Employment and Social Development Canada (ESDC) into a child's **Registered Education Savings Plan (RESP)**, a plan for saving toward education after high school. The grant is only paid when someone contributes. It is a share of the contributions, not a payment on its own.
+
+The basic grant is {fact:ca_cesg_rate} of the personal contributions made to a child's RESPs in a year, on the first {fact:ca_cesg_cap} contributed. That makes the most a child earns from the basic grant in a year {fact:ca_cesg_annual}, whatever the family's income.
+
+## Lower and middle incomes get a top-up
+
+An additional grant is paid on the first {fact:ca_cesg_add_base} contributed in a year, and its size depends on the family's adjusted family net income:
+
+- Below {fact:ca_cesg_inc_low}, the additional grant is {fact:ca_cesg_add_low} of those contributions.
+- Between {fact:ca_cesg_inc_low} and {fact:ca_cesg_inc_high}, it is {fact:ca_cesg_add_mid}.
+- Above {fact:ca_cesg_inc_high}, there is no additional grant. The basic grant is still paid.
+
+The income limits are for the year, and ESDC says the additional amount can change over time as the family's income changes.
+
+## Unused grant room carries forward
+
+Every year, a child under 18 who lives in Canada builds up {fact:ca_cesg_annual} of grant room, whether or not anything is contributed. If a year's contributions do not earn the full amount, the unused room is carried forward.
+
+With unused room, you can contribute more than {fact:ca_cesg_cap} in a year and still get {fact:ca_cesg_rate} on the extra. A child can then receive up to {fact:ca_cesg_carry} of grant in a calendar year. Whatever the room, the lifetime limit of {fact:ca_cesg_lifetime} for each child still applies.
+
+## The grant stops at the end of the year a child turns 17
+
+The child also needs a Social Insurance Number, must be named as a beneficiary of the plan and must live in Canada when each contribution is made. Eligibility ends when the calendar year of the child's 17th birthday ends.
+
+## Children aged 16 or 17 need earlier savings
+
+For these two ages, saving must have started early. Before the year the child turned 15 ended, either of these needed to happen:
+
+- At least $2,000 had been contributed to the RESP and not withdrawn.
+- At least $100 had been contributed, and not withdrawn, in each of at least four years.
+
+## If the child does not go on to study
+
+The grant, and what it earns, is paid out of the RESP to the student as educational assistance payments. Should the student never go on to post-secondary study, the grant is paid back to the government. Two provinces, British Columbia and Québec, run their own education savings benefits, which are separate from the federal grants.
+",Canada Education Savings Grant: {fact:ca_cesg_lifetime},"The Canada Education Savings Grant adds {fact:ca_cesg_rate} to RESP contributions, up to {fact:ca_cesg_annual} a year and {fact:ca_cesg_lifetime} in all. See the top-up, carry-forward and age rules.",,
