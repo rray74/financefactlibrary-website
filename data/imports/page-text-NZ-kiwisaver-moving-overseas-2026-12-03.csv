@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,kiwisaver-and-retirement,kiwisaver,kiwisaver-moving-overseas,KiwiSaver when moving overseas,"What can be done with KiwiSaver savings when a member moves overseas: the transfer to an Australian scheme, withdrawing savings after living in another country, and what cannot be taken.","## Moving permanently to Australia
+
+Someone moving to Australia for good can have their KiwiSaver savings moved into an Australian superannuation scheme, though doing so is optional. A member who wants this contacts their provider, who explains the steps.
+
+## Living in any other country
+
+After a member has lived overseas, in a country other than Australia, for {fact:nz_ks_os_years}, they can take most of the savings in their KiwiSaver account. They can withdraw:
+
+- their own contributions
+- their employer's contributions
+- the {fact:nz_ks_os_kick} kickstart, if they got it
+- fee subsidies, if they got them
+- interest they have earned.
+
+The government contributions cannot be taken out.
+
+## Transferring to a foreign scheme
+
+As an alternative to withdrawing, a member can ask their provider to send the savings to an approved overseas superannuation scheme, which must meet regulations made under the KiwiSaver Act 2006.
+
+## Locked-in UK pension funds
+
+A member holding locked-in UK pension money in KiwiSaver has had the option, from 1 April 2025, of moving it to a QROPS, short for New Zealand-qualifying recognised overseas pension scheme. Requirements apply. Inland Revenue (IRD) has a separate page on this transfer.
+",KiwiSaver When Moving Overseas,"What happens to KiwiSaver savings when a member moves overseas: the Australia transfer, withdrawing most savings after {fact:nz_ks_os_years} abroad, and limits.",,
