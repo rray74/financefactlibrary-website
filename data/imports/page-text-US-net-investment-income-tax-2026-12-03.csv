@@ -1,0 +1,30 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,capital-gains,net-investment-income-tax,Net Investment Income Tax,"How the net investment income tax works, the income thresholds for each filing status, what counts as net investment income, and what is left out.","## A tax on investment income above a threshold
+
+The net investment income tax (NIIT) is {fact:us_cg_niit_rate}. Individuals, estates, and trusts owe it once their net investment income passes the relevant threshold. Individuals pay it on the smaller of their net investment income or their modified adjusted gross income (MAGI) above the threshold for their filing status.
+
+- Married filing jointly or qualifying surviving spouse: {fact:us_cg_niit_joint}
+- Married filing separately: {fact:us_niit_mfs}
+- Single or head of household: {fact:us_cg_niit_single}
+
+## Estates and trusts
+
+Estates and trusts pay on the smaller of their undistributed net investment income or their adjusted gross income above the point where the top bracket starts for estates and trusts that year.
+
+## What counts as net investment income
+
+Net investment income covers a range of items, including:
+
+- Interest, dividends, some annuities, royalties, and rents, except where they arise in a business the NIIT does not reach
+- Passive business income, and income from trading in commodities or financial instruments
+- Net gains on sales of property such as stocks, bonds, mutual funds, and real estate (so far as they are counted in taxable income), excluding property used in a business the NIIT does not reach
+- Generally, net gains from selling an interest in an active partnership or S corporation
+
+## What it does not cover
+
+Earnings from an active business, wages, and unemployment compensation are not hit by the NIIT. It also leaves out some income you can exclude from regular income tax, such as interest on tax-exempt state or municipal bonds, Veterans Administration benefits, and the excluded part of a gain on selling your main home.
+
+## MAGI and reporting
+
+For the NIIT, MAGI is generally AGI plus the foreign earned income exclusion, with some adjustments for related deductions. Without excluded foreign earned income, MAGI and AGI are generally equal. Form 8960 (Net Investment Income Tax) is where the tax is figured, and individuals carry the result to Form 1040 or 1040-SR. Because it adds to your tax, you may need to raise your withholding or estimated tax payments to avoid penalties.
+",Net Investment Income Tax: {fact:us_cg_niit_rate},"The net investment income tax is {fact:us_cg_niit_rate} on the lesser of net investment income or income over {fact:us_cg_niit_single}, {fact:us_cg_niit_joint} or {fact:us_niit_mfs}. See what counts.",,
