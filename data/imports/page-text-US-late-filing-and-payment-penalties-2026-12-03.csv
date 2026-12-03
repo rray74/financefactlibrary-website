@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,filing-and-paying,late-filing-and-payment-penalties,Late Filing and Late Payment Penalties,"How the IRS charges interest and penalties on late tax returns and late payments, how the penalties are worked out, and the relief that may be available.","## Interest starts on the due date
+
+For most people the deadline to file and pay is generally April 15. Unpaid tax accrues interest starting on the return's due date, extensions ignored, and continuing until it is fully paid. Each quarter the IRS sets the rate at the federal short-term rate plus {fact:us_pen_interest_add}, and interest compounds every day. Any payment you make goes first toward the tax, next toward penalties, and last toward interest.
+
+## The late payment penalty
+
+If you file but do not pay everything by the due date, you generally owe the failure-to-pay penalty. Each month or part of a month adds {fact:us_pen_pay} of the unpaid tax, until the penalty reaches {fact:us_pen_pay_cap}. The rate climbs to {fact:us_pen_pay_levy} a month once the tax has stayed unpaid for 10 days after a notice of intent to levy property is issued. If you filed on time and asked for an installment agreement, the rate falls to {fact:us_pen_pay_plan} for each month the agreement is in effect.
+
+## The late filing penalty
+
+Filing late when you owe tax, with extensions counted, usually draws the failure-to-file penalty of {fact:us_pen_file} of the tax owed for each month or part of a month, capped at {fact:us_pen_file_cap}. Once a return is over 60 days late, a minimum penalty applies: whichever is smaller of {fact:us_pen_min} or 100 percent of the tax owed. That amount applies to returns due to be filed in 2026.
+
+## Relief from penalties
+
+First Time Abate relief may be open to you for a failure to file or pay. If you do not qualify for it, penalties can still be abated when you show reasonable cause and that willful neglect was not behind the failure, and paying in good faith as soon as possible can help support that. Interest generally stays: it keeps accruing until all tax, penalties, and interest are paid.
+
+## Exceptions to the usual deadlines
+
+Filing and payment deadlines can differ for members of the Armed Forces serving in a combat zone or contingency operation, for citizens and resident aliens working abroad, and for victims of certain disasters, where the IRS can postpone them. The penalty shown on a bill is generally the running total to the date of the notice rather than one month's charge.
+",Tax Late Filing and Payment Penalties,"The late payment penalty is {fact:us_pen_pay} a month, up to {fact:us_pen_pay_cap}, and the late filing penalty is {fact:us_pen_file} a month. See how they work, the relief options, and interest.",,
