@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,social-insurance,prsi-contribution-rates,PRSI Contribution Rates,"The Class A PRSI rates paid by employees and employers in Ireland, the weekly pay bands and the PRSI credit for lower earners.","## Class A PRSI is the social insurance paid by most employees and their employers
+
+Pay Related Social Insurance (PRSI) builds your entitlement to social welfare payments. Most employees in Ireland pay it at Class A. It covers employees in industry, commerce and services who work under a contract of service and have at least {fact:ie_prsi_floor} a week of reckonable pay across all their jobs, plus civil and public servants recruited from 6 April 1995. Class A applies from age 16. It stops at 66, or at 70 for people who are not getting a State Pension (Contributory).
+
+Class A contributions count towards payments including Jobseeker's Benefit, Maternity Benefit, Illness Benefit, Paternity Benefit and the State Pension (Contributory).
+
+## The rates for {tax_year}
+
+The Department of Social Protection changed the Class A rates from 1 October 2026. The rates below apply from that date, and the department's page also shows the earlier rates. Revenue's income tax and the Universal Social Charge are separate charges.
+
+Employees pay:
+
+- nothing on weekly pay up to {fact:ie_prsi_a0_top}
+- {fact:ie_prsi_employee_rate} of all of the week's pay once it is above that amount
+
+Employers pay:
+
+- {fact:ie_prsi_employer_rate_low} on weekly pay up to {fact:ie_prsi_employer_threshold}
+- {fact:ie_prsi_employer_rate_high} on weekly pay above that amount
+
+## A credit for lower earners
+
+An employee earning between {fact:ie_prsi_a0_top} and {fact:ie_prsi_taper_top} a week gets a tapered PRSI credit of up to {fact:ie_prsi_credit} a week. It reduces the PRSI they pay in that band, and it phases out as pay rises towards the top of the band.
+
+## Other points
+
+Community Employment participants have their own table, with a much lower employer rate. Where pay comes as shares, employee PRSI can sometimes apply, while employers pay none on it. Self-employed people pay PRSI at a different class, Class S.
+",Ireland PRSI Rates {tax_year}: Employee {fact:ie_prsi_employee_rate},"Employees in Ireland pay Class A PRSI at {fact:ie_prsi_employee_rate} of pay once weekly earnings pass {fact:ie_prsi_a0_top}. See the employer rates, the weekly bands and the PRSI credit.",,
