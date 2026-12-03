@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,social-security-and-retirement,medicare,medicare-late-enrollment-penalties,Medicare Late Enrollment Penalties,"How the Medicare Part A, Part B, and Part D late enrollment penalties are charged, how they grow, how long they last, and when you can avoid them.","## Added to your premium, often for life
+
+If you do not sign up for Medicare when you are first able to, and you have no other coverage similar in value to Medicare, such as coverage from an employer, you may owe a late enrollment penalty. The penalty rides on top of your monthly premium rather than being a single charge, and for most people it lasts as long as that coverage does. Part B and Part D penalties grow the longer you wait.
+
+## The Part B penalty
+
+For each full 12-month period in which you could have signed up for Part B but did not, {fact:us_mcr_b_pct} is added to the standard premium. Waiting two full years, for example, means a 20% penalty on top of the standard premium. No Part B penalty is generally due when a Special Enrollment Period applies or you are in a Medicare Savings Program. A higher premium for income reasons is separate.
+
+## The Part A penalty
+
+Most people get Part A without a premium. If you have to buy it and do not do so when first eligible, your monthly premium may rise by {fact:us_mcr_a_pct}. You pay the penalty for twice the number of years you did not sign up, so two years of waiting means four years of the higher premium. A Special Enrollment Period can spare you the penalty.
+
+## The Part D penalty
+
+The Part D penalty is {fact:us_mcr_d_pct} for every month you wait to join a drug plan after first getting Medicare, if you then spend {fact:us_mcr_d_days} or more without creditable drug coverage (coverage similar in value to Part D). That equals 12% a year. The penalty is worked out from the national base beneficiary premium, which is {fact:us_mcr_d_base} for {tax_year} and changes each year, so the penalty amount can change too. Switching plans does not remove it: the amount stays on your plan premium while you have Medicare drug coverage.
+
+## When you avoid it
+
+Having creditable drug coverage, or qualifying for Extra Help, generally keeps the Part D penalty away.
+",Medicare Late Enrollment Penalties,"Medicare late enrollment penalties are {fact:us_mcr_b_pct} per year for Part B and {fact:us_mcr_d_pct} a month for Part D. See how they work, how long they last, and how to avoid them.",,
