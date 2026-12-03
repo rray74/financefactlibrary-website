@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,work-and-benefits,tax-credits,education-tax-credits,Education Tax Credits (AOTC and LLC),"How the American Opportunity Tax Credit and the Lifetime Learning Credit differ, what each is worth, who can claim them, and the income limits that apply to both.","## Two credits, and one per student
+
+These credits offset the cost of higher education by cutting your tax bill or boosting your refund. The first is the American Opportunity Tax Credit (AOTC), and the second is the Lifetime Learning Credit (LLC). Part of the AOTC is refundable, while the LLC is not refundable at all. Each qualifying student can be the basis for one credit only. Claiming both on one return is allowed only when each covers a different student and different expenses, since the IRS does not allow a double benefit.
+
+## What each credit is worth
+
+The AOTC is worth up to {fact:us_aotc_max} for each eligible student, and {fact:us_aotc_refundable} of it is refundable. The qualified expenses used to work it out cannot be more than {fact:us_aotc_expenses} for each student. For the LLC, you take {fact:us_llc_pct} of the first {fact:us_llc_expenses} of qualified expenses, counting every student on your return, which makes the most it can be worth {fact:us_llc_max} per return.
+
+## How the two credits differ
+
+- **Enrollment:** The AOTC needs the student to be enrolled at least half-time in an academic period that begins in the tax year, or in the first 3 months of the next year when the expenses were paid in the tax year. The LLC needs enrollment in just one or more courses for an academic period.
+- **Program:** An AOTC student has to be on a path to a degree or similar recognized qualification. The LLC also covers individual courses that build or sharpen job skills, with no degree needed.
+- **Years:** The AOTC is for students still within their first 4 years of postsecondary education, and it can be claimed for {fact:us_aotc_years} per student. The LLC applies at any stage of postsecondary study, in as many tax years as needed.
+- **Books and supplies:** Course materials count for the AOTC whenever the student needs them for the course, even if they were bought elsewhere. For the LLC they count only if the school requires you to pay it for them as a condition of enrolling or attending.
+- **Drug felonies:** A student with a state or federal felony conviction for possessing or distributing a controlled substance cannot support an AOTC claim, but that conviction does not stop an LLC claim.
+
+## Who cannot claim a credit
+
+To claim either credit, your modified adjusted gross income (MAGI) must come in under {fact:us_edu_magi_single}, or under {fact:us_edu_magi_joint} when you are married filing jointly. Being claimed as someone else's dependent rules you out, as does a married filing separately status. A nonresident alien who has not chosen to be treated as a resident alien for tax purposes cannot claim one either.
+
+## How to claim
+
+Claims go on Form 8863 (Education Credits), which is submitted along with Form 1040. Form 1098-T, Tuition Statement, comes from the school, generally by January 31, and the student must have received one for a credit to be allowed. If an audit finds your claim was incorrect and you cannot show the documents that prove you qualified, the IRS can ban you from claiming the AOTC for 2 or 10 years.
+",Education Tax Credits: AOTC and LLC,The AOTC is worth up to {fact:us_aotc_max} per student and the Lifetime Learning Credit up to {fact:us_llc_max} a return. See how the two credits differ and who can claim them.,,
