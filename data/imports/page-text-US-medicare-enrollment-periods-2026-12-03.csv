@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,social-security-and-retirement,medicare,medicare-enrollment-periods,Medicare Enrollment Periods,"When you can first sign up for Medicare, how the General and Special Enrollment Periods work, when coverage starts, and which situations do not give extra time.","## Your first chance to sign up
+
+Medicare enrollment normally begins with the Initial Enrollment Period, around the time of your 65th birthday. The window spans {fact:us_mcr_iep_months}, beginning {fact:us_mcr_iep_before} ahead of the month you turn 65 and closing {fact:us_mcr_iep_after} after it. If this window passes, you might have to wait and then pay a monthly late enrollment penalty for the whole time you have Part B, a penalty that rises with each extra wait.
+
+## When coverage starts
+
+A coverage start date is always the first day of a month. If you qualify for premium-free Part A, it starts the month you turn 65, or the month before if your birthday is on the first. For Part B, and for Part A when you pay a premium, the start date depends on when you sign up. Enrolling ahead of your 65th-birthday month means coverage begins in that month. Enrolling during the birthday month or the 3 months after means it begins the following month. Premium-free Part A can be signed up for whenever you like after turning 65, with coverage reaching back 6 months but never to a month before you turned 65.
+
+## The General Enrollment Period
+
+After your Initial Enrollment Period ends, you can sign up for Part B and premium Part A between January 1 and March 31 each year, unless a Special Enrollment Period applies. Coverage starts the month after you sign up, and you might pay a monthly late enrollment penalty.
+
+## Special Enrollment Periods
+
+In certain situations you can enroll in Part B and premium Part A after your first window without a penalty, but each such period is time-limited. They include losing Medicaid coverage, being affected by a declared disaster or emergency, receiving misleading information from your health plan or employer, release from incarceration, other exceptional conditions, volunteering abroad, and having TRICARE.
+
+If you have or had insurance through your job, or your spouse's job, your Special Enrollment Period starts the first month after your Initial Enrollment Period ends and runs {fact:us_mcr_sep_months} after the coverage or employment ends, whichever comes first. COBRA is not group health plan coverage, so it does not extend this period.
+
+## Situations with no Special Enrollment Period
+
+Ending COBRA or retiree coverage, missing the {fact:us_mcr_sep_months} window after leaving work or job-based coverage, having or losing Marketplace coverage, and having End-Stage Renal Disease all fail to qualify you for one.
+",Medicare Enrollment Periods: {fact:us_mcr_iep_months},"Your Medicare Initial Enrollment Period lasts {fact:us_mcr_iep_months}, around the month you turn 65. See the other enrollment periods and when coverage starts.",,
