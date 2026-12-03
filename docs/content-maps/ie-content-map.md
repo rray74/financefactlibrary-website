@@ -26,6 +26,8 @@ not that the figure was checked. Search summaries also quoted figures and dates.
 
 - [x] Test the main official sites from the Mac (3 December): Revenue, Citizens Information, gov.ie, Central Bank of Ireland, SEAI, the
       Workplace Relations Commission, First Home Scheme, ECB and RTB all read.
+- [x] Read all 22 source pages in migration 046 with `read-source.php` (3 December, from the Mac): see "What the source pages state" below.
+- [ ] **Find the missing pages** listed under "Figures not on the pages we have" (Revenue rate bands chart, Revenue USC rates page, First Home Scheme price ceilings, public holidays, WRC minimum wage poster), test them from the Mac and the server, and add them in a later source migration.
 - [ ] **Richard approves or edits this plan** (page list, the decisions below).
 - [x] Re-run `check-source-access.php` on the server over SSH (3 December, read-only): **23 of 26 read. Not readable from the server: the 2026 rates-of-payment PDF on `assets.gov.ie` and `myfuturefund.ie` (both "almost empty", the same as from the Mac), and `seai.ie` (HTTP 403 on every variant, though it read from the Mac).** Every Revenue, Citizens Information, gov.ie service page, Central Bank, ECB, First Home Scheme, WRC and RTB address read from the server too.
 - [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
@@ -105,6 +107,63 @@ Subcategories: First home buyers (11, 12), Renting (13), Energy grants (14).
 Subcategories: Pay and leave (15, 16, 17), Government payments (18).
 
 Rough count: about 60 to 80 figures, depending on pages 12 and 14. **Page 14 (SEAI grants) is blocked from the server: move it to the second wave unless it can be sourced elsewhere, which leaves 17 launch pages. If that is still too many, drop 8 (ECB rate) next.**
+
+## What the source pages state (read 3 December 2026)
+
+All 22 pages in migration 046 were read on 3 December 2026 with `scripts/read-source.php`, from the Mac. This section records what
+each page states **in kind** and what is wrong or missing. **It holds no figure values**: values were seen, but they go into a CSV only
+after the page is read again on the day the CSV is built. "Date" is the page's own date label, and that label is not always right.
+
+| Page (publisher) | Kinds of figure it states | Date label |
+|---|---|---|
+| Revenue, how income tax is calculated | The two rates. A worked example for one year with the rate band and credits. **The rate band chart is a different page** | none |
+| Revenue, USC overview | The income threshold below which no USC is due. **The rates are on a different page** | 12 Dec 2025 |
+| Revenue, how to calculate CGT | The main rate and the other rates, the personal exemption, and a history table of earlier rates | none |
+| Revenue, LPT valuation bands | All 19 bands and their basic charges, the rule above the top band, the local adjustment for every council (stated for the following year) | 27 Oct 2026 |
+| Revenue, Help to Buy: how much can you claim | The maximum for each of the three periods, the 10% test, the income tax and DIRT test | labelled 1 Jan 2026 |
+| Revenue, Rent Tax Credit | Maximum credit for a single person and for a jointly assessed couple, for the years the credit runs | labelled 1 Jan 2026 |
+| gov.ie, State Pension (Contributory) | Maximum personal rate, qualified adult rates, contributions needed, the age | 5 Nov 2026 |
+| gov.ie, Maternity Benefit | The weekly rate, the number of weeks, the PRSI test | 7 Oct 2026 |
+| gov.ie, Jobseeker's Benefit | The full weekly rate, reduced rates by average earnings, the adult increase, duration in months | 7 Oct 2026 |
+| Central Bank, Deposit Guarantee Scheme | The protected amount per person per institution | none |
+| ECB, key interest rates | The three key rates and the date each last changed. **Rate page: never type or placeholder the values** | none |
+| First Home Scheme, eligibility | The maximum share (and the lower share with Help to Buy), the minimum deposit, the borrowing multiple, the minimum equity share. **Price ceilings are on a different page** | none |
+| WRC, annual leave | Statutory weeks and the three calculation methods with their hour thresholds. **Public holidays are on a different page** | none |
+| Citizens Information, tax credits | A table of credit amounts for two years, and the announced changes for the next year | none |
+| Citizens Information, USC | The rates and band limits for the year, the exemption threshold, and an announced change for the next year | none |
+| Citizens Information, PRSI | The Class A employee rate and its start date, the weekly threshold, the tapered credit, and the employer threshold | none |
+| Citizens Information, State Pension (Contributory) | The same maximum as gov.ie, the deferral rates at later ages, the yearly average bands, and an announced change | none |
+| Citizens Information, auto-enrolment | The contribution table by year of membership, the earnings test, the ages, and the cap on contributions | none |
+| Citizens Information, minimum wage | The adult rate with its start date, the rates for under-20s and under-18s, and an announced change for the next year | none |
+| Citizens Information, annual leave | The three methods. No public holidays on this page | none |
+| Citizens Information, Maternity Benefit | The standard rate and an announced change | none |
+| Citizens Information, Jobseeker's Pay-Related Benefit | The percentage and cap for each stage, the durations by contributions, the minimum payment | none |
+
+### What this means for the plan
+
+1. **Announced changes are not in force.** Citizens Information carries the Budget for 2027's increases to credits, the minimum wage, the State
+   Pension, Maternity Benefit and the USC bands, all described as starting in January 2027. Cards hold only the figure in force today. Add each
+   announced change to the key dates in `docs/TODO.md` for the January refresh (as Australia's 1 January 2027 refresh is).
+2. **Revenue's date labels cannot be trusted.** The Help to Buy page is labelled as published on 1 January 2026 but already states the change
+   that began on 7 October 2026. Check the content of a page, never its label, and record the date the page was read in the card note.
+3. **The pages that read are not always the pages that hold the figure.** See the next list.
+4. **No conflict was found between gov.ie and Citizens Information on the pages read.** The out-of-date figures that a web search suggested did
+   not appear on these 22 pages, but they exist elsewhere on the same sites, so a source address must be chosen page by page.
+5. **Rate page:** the ECB page states the rates, but page 8 must not type them, and a placeholder is not allowed on a rate page (core.md, section 2).
+6. **Reference page:** minimum wage (page 15) reads cleanly from Citizens Information, but the WRC poster, which would be the primary source,
+   has not been tested.
+
+### Figures not on the pages we have
+
+| Page in the plan | What is missing | Where it probably is (not yet tested) |
+|---|---|---|
+| 1 Income tax rates and bands | The standard rate cut-off point (rate band) for each situation | Revenue's "Tax rates, bands and reliefs" charts, linked from the page we hold |
+| 3 USC | The USC rates and band limits on a primary source (Citizens Information has them) | Revenue's "Standard rates and thresholds of USC" page |
+| 4 PRSI | A primary source for the rates (the Department of Social Protection's contribution rates guide is a PDF, untested) | gov.ie or Revenue PRSI pages |
+| 12 First Home Scheme | The price ceilings by local authority | `firsthomescheme.ie`, "Property Price Ceilings" page |
+| 16 Annual leave | The public holiday count and part-time rules | WRC "Public Holidays" page |
+| 15 Minimum wage | A primary source for the rates | WRC "National Minimum Wage" page and poster |
+| 7 Deposit Guarantee Scheme | A date for the page | Another Central Bank page |
 
 ## Second wave (not in the launch set)
 
