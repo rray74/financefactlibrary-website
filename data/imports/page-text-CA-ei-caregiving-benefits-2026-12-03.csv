@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,benefits,ei-caregiving-benefits,EI Caregiving Benefits,"The three Employment Insurance caregiving benefits, how many weeks each pays, who counts as a caregiver and what employees and self-employed people need to qualify.","## Three benefits for three kinds of care
+
+Employment Insurance (EI) offers three **caregiving benefits**. Each pays for time away from work to care for a relative, or someone like one, who is critically ill, critically injured or dying:
+
+- **For a child under 18**, the family caregiver benefit pays up to {fact:ca_eic_child}.
+- **For a person aged 18 or over**, the family caregiver benefit pays up to {fact:ca_eic_adult}.
+- **Compassionate care benefits** give up to {fact:ca_eic_comp} when the person, whether child or adult, needs end-of-life care.
+
+All three are paid at {fact:ca_eic_rate} of earnings, with a weekly ceiling of {fact:ca_eic_max}.
+
+## Who counts as a caregiver, and who as critically ill
+
+The caregiver does not have to live with the person or be related to them, but must be a family member or someone considered to be like family. In that second case, the person needing care, or their legal representative, completes an attestation form with the application. Care means taking part in looking after the person, and support means giving them psychological or emotional support.
+
+A doctor or nurse practitioner must certify the condition. A critically ill or injured person has had a major change in their baseline health that puts their life at risk. If they already live with a chronic condition, caregivers do not qualify unless a sudden, life-threatening event changes their health significantly. End-of-life care applies where a serious medical condition carries a significant risk of death inside {fact:ca_eic_comp}.
+
+## What employees and self-employed people need
+
+Employees need {fact:ca_eic_hours} of insured work inside the 52 weeks before the claim, or inside the shorter period since a previous claim. Time off to give care must also have cut their usual weekly earnings by over two-fifths for at least one week.
+
+A self-employed person has to have an agreement with the Canada Employment Insurance Commission that has been active for at least 12 months. The previous calendar year's net self-employed earnings must be at least {fact:ca_eic_self}, and time spent working in the business must have fallen by more than 40% for at least one week. For fishers the test is earnings of $3,760 or more from fishing in the qualifying period.
+
+## Sharing the weeks and using them
+
+The benefits can be used all at once or spread over separate periods, within 52 weeks starting from the date the doctor or nurse practitioner certifies the condition. The weeks can be divided among caregivers, used at the same time or in turn, with a separate application from each. There is a one-week waiting period without pay, and where benefits are shared only one caregiver serves it. After applying, claimants complete a report every 2 weeks to show they are still eligible.
+",EI Caregiving Benefits: Up to {fact:ca_eic_child},"EI caregiving benefits pay {fact:ca_eic_rate} of earnings up to {fact:ca_eic_max} a week, for up to {fact:ca_eic_child} caring for a critically ill child. See the three benefits and the rules.",,
