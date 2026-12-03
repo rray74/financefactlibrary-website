@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,retirement-and-pensions,canada-pension-plan,cpp-death-benefit,CPP Death Benefit,"What the Canada Pension Plan death benefit pays, when the top-up applies, who can receive it and how Quebec contributions are counted.","## A single payment, not a monthly one
+
+A one-off payment goes to the estate, or to another eligible person, when someone who contributed to the Canada Pension Plan (CPP) has died. It is called the **death benefit**. For a death on or after January 1, 2025, it has a basic amount of {fact:ca_cppdb_basic} and a possible top-up of {fact:ca_cppdb_topup}, so the most paid is {fact:ca_cppdb_max}. The total may be lower if eligibility depends on a social security agreement with another country.
+
+## The contributions that count
+
+To qualify, the person who died needs one of two contribution records: at least a third of the calendar years in their contributory period (never fewer than 3 years), or 10 calendar years in all. International social security agreements can be used to meet this where the person lived or worked outside Canada.
+
+## When the top-up is paid
+
+Two conditions apply on top of the basic eligibility. First, no CPP or Quebec Pension Plan (QPP) retirement pension, disability benefit or post-retirement disability benefit was ever paid to the deceased. Second, the person left nobody behind who could claim a survivor's pension as a spouse or partner.
+
+## Contributions to both the CPP and the QPP
+
+Someone can pay into both the CPP and the QPP. For the death benefit, the two sets of contributions are added together. Contact Retraite Québec if the deceased contributed only to the QPP, lived outside Canada with Quebec as their last province of residence, or lived in Quebec when they died.
+
+## Who applies
+
+If there is an estate, the application comes from its executor (named in the will) or its court-appointed administrator, ideally within 60 days of the death. Where there is no estate, or the executor has not applied, payment can go to others who apply, in this order of priority:
+
+1. Whoever paid for the funeral, or is liable to.
+2. The surviving spouse or common-law partner.
+3. The next of kin.
+
+Payment typically arrives 6 to 12 weeks after Service Canada has a completed application. The survivor's pension and benefits for children under 25 may be available as well.
+",CPP Death Benefit: Up to {fact:ca_cppdb_max},The CPP death benefit is a one-time payment of up to {fact:ca_cppdb_max}: a basic {fact:ca_cppdb_basic} plus a possible {fact:ca_cppdb_topup} top-up. See who qualifies and who applies.,,
