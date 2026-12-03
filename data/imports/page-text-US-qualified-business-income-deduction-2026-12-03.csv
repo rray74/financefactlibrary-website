@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,qualified-business-income-deduction,Qualified Business Income Deduction,"How the qualified business income deduction works, who can claim it, what income counts and what does not, and the limits that can reduce it.","## Up to {fact:us_qbi_pct} of business income can be deducted
+
+The qualified business income (QBI) deduction, also known as Section 199A, is there for owners of many sole proprietorships, partnerships, and S corporations, and for some trusts and estates. You can deduct as much as {fact:us_qbi_pct} of QBI, and as much as {fact:us_qbi_pct} of qualified REIT (real estate investment trust) dividends and qualified PTP (publicly traded partnership) income. Earnings from a C corporation and pay from working as an employee are not eligible. You can take the deduction whether you itemize or claim the standard deduction.
+
+## Two components
+
+The first part, the QBI component, is {fact:us_qbi_pct} of QBI from a US business operated alone or through a partnership, S corporation, trust, or estate. Depending on your taxable income, it can be limited by the type of business, the W-2 wages the business pays, and the unadjusted basis of its qualified property. Patrons of agricultural or horticultural cooperatives may face a further reduction.
+
+The second part, for REIT dividends and PTP income, is {fact:us_qbi_pct} of those qualified amounts. W-2 wages and property basis do not limit it, although the amount of PTP income that qualifies can depend on the type of business the PTP runs.
+
+## The overall limit
+
+The deduction cannot exceed the smaller of the two components combined or {fact:us_qbi_pct} of taxable income minus net capital gain. For tax years beginning after 2025, a minimum deduction for active qualified business income (MDA-QBI) also applies, and the deduction is the greater of that minimum or the amount under the limit above. An active business is one in which you materially participate.
+
+## What counts as QBI
+
+QBI is what remains after netting the qualified income, gain, deduction, and loss of a qualifying business. Items netted in include the deduction for part of self-employment tax, self-employed health insurance, and retirement plan contributions.
+
+It does not include capital gains or losses, wage income, interest that is not allocable to a business, income not effectively connected with a business in the United States, commodities transactions and foreign currency gains or losses, certain dividends, annuities unless received in connection with the business, S corporation reasonable compensation, partnership guaranteed payments, qualified REIT dividends, or PTP income. Tip income excluded under Internal Revenue Code section 224 for tax years 2025 through 2028 is also left out.
+
+## Rental real estate
+
+Rental real estate enterprises can meet a safe harbor, set out in Revenue Procedure 2019-38, that counts them as a trade or business for this purpose. Rental interests outside it may still count if they are a section 162 trade or business.
+",Qualified Business Income Deduction: {fact:us_qbi_pct},"Owners of sole proprietorships, partnerships and S corporations may deduct up to {fact:us_qbi_pct} of qualified business income. See what counts and the limits.",,
