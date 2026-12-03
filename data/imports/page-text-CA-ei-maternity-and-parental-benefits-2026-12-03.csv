@@ -1,0 +1,34 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,benefits,ei-maternity-and-parental-benefits,EI Maternity and Parental Benefits,"How Employment Insurance maternity and parental benefits work: the weeks and weekly amounts, the choice between standard and extended parental benefits, and who qualifies.","## Maternity and parental benefits are separate
+
+Employment Insurance (EI) **maternity benefits** are for the person who is pregnant or has given birth, and cannot be shared with another parent. Up to {fact:ca_eimp_mat_weeks} are available. **Parental benefits** are for parents looking after a baby or an adopted child, and can be shared. A person who gets maternity benefits can follow them with parental benefits, and can apply for both at the same time.
+
+## Standard or extended parental benefits
+
+Parents have to choose between two options, and the choice sets both the number of weeks and the weekly amount:
+
+- **Standard:** up to {fact:ca_eimp_std_weeks} when shared, paid at {fact:ca_eimp_rate} of earnings up to {fact:ca_eimp_max} a week. One parent can take at most {fact:ca_eimp_std_one}.
+- **Extended:** up to {fact:ca_eimp_ext_weeks} when shared, paid at {fact:ca_eimp_ext_rate} of earnings up to {fact:ca_eimp_ext_max} a week. One parent can take at most {fact:ca_eimp_ext_one}.
+
+Parents who share must pick the same option, and each files a separate application. The option is locked in as soon as a week of parental benefits has been paid to either parent. The weeks can be taken together or one after the other, and they do not have to be consecutive. They do have to fall within 52 weeks of the week of birth or placement with standard benefits, or within 78 weeks with extended benefits.
+
+## How the weekly amount is worked out
+
+The amount depends on your insurable earnings before tax, which include wages, tips, bonuses and commissions. Service Canada takes your highest-paid weeks, between 14 and 22 of them depending on the unemployment rate where you live, averages them and applies the rate. Some employers add a top-up on top of EI, so it is worth asking yours.
+
+## Who qualifies
+
+You need to show three things:
+
+- For maternity benefits, you are pregnant or have given birth. For parental benefits, you are a parent looking after a baby or an adopted child.
+- For at least one week, your usual weekly earnings have fallen by more than two-fifths.
+- Your insured work adds up to {fact:ca_eimp_hours} within the 52 weeks before the claim, or the period since your last claim when that is shorter.
+
+A recent EI claim can reduce the weeks you are entitled to. Citizenship is not required: a valid Social Insurance Number can be enough. Maternity benefits are open to eligible people whatever their gender identity.
+
+## Timing and Quebec
+
+Maternity benefits can begin up to 12 weeks ahead of the due date or birth. The cut-off is 17 weeks after the due date or the birth, taking the later of the two. Benefits can be lost if the application comes more than 4 weeks after your last working day.
+
+Quebec residents do not use EI for these benefits. Instead, the Québec Parental Insurance Plan pays maternity, paternity, parental and adoption benefits to people living there.
+",EI Maternity and Parental: {fact:ca_eimp_max} a Week,"EI maternity and parental benefits pay {fact:ca_eimp_rate} of earnings up to {fact:ca_eimp_max} a week, with {fact:ca_eimp_mat_weeks} of maternity leave. See the parental options and who qualifies.",,
