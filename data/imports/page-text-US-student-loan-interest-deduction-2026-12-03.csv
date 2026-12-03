@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,student-loan-interest-deduction,Student Loan Interest Deduction,"How much student loan interest you can deduct, who qualifies, what makes a student loan qualified, and how your income can reduce the deduction.","## You deduct the lesser of a set amount or the interest you paid
+
+Interest counts as student loan interest when you paid it on a qualified student loan, whether it was due or paid ahead of time. The deduction equals the interest you actually paid, up to a cap of {fact:us_sli_max}. It is an adjustment to income, which means you can take it without itemizing your deductions.
+
+## Your income can reduce the deduction
+
+Your modified adjusted gross income (MAGI) is compared with an annual limit that depends on your filing status. When MAGI reaches that limit, the deduction is phased out, shrinking gradually until it is gone. The IRS sets that limit each year. Publication 970, Tax Benefits for Education, explains how your MAGI affects the amount.
+
+## Who can claim it
+
+To qualify, every one of these needs to be true:
+
+- Interest on the loan was paid by you in the tax year
+- The loan interest is a legal obligation of yours
+- Your filing status is not married filing separately
+- Your MAGI falls under the limit that applies to your filing status
+- Nobody else claims you, or your spouse on a joint return, as a dependent
+
+## What makes a loan a qualified student loan
+
+To count as a qualified student loan, the money must have been borrowed only to cover qualified higher education expenses. Those expenses must belong to you, your spouse, or a person you could claim as a dependent at the time of borrowing. They must also be for schooling in an academic period of an eligible student, and be paid or incurred reasonably close to the time of the loan.
+
+## Form 1098-E and special cases
+
+Form 1098-E, Student Loan Interest Statement, is what the entity you paid is expected to send once your interest for the year reaches {fact:us_sli_form}. If you file Form 2555 or Form 4563, or you exclude income from sources inside Puerto Rico, Publication 970 has a separate worksheet for working out the deduction.
+",Student Loan Interest Deduction: {fact:us_sli_max},"You can deduct up to {fact:us_sli_max} of student loan interest without itemizing. See who qualifies, what a qualified loan is, and how income reduces it.",,
