@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,foreign-earned-income-exclusion,Foreign Earned Income Exclusion,"Who can exclude foreign earnings from US income, the two tests for qualifying, how the yearly exclusion amount applies, and what does not count as foreign earned income.","## US citizens abroad are taxed on worldwide income
+
+If you are a US citizen or resident alien living abroad, you are taxed on your worldwide income. You may be able to exclude your foreign earnings up to a yearly amount that is adjusted for inflation, which is {fact:us_feie} for tax year {tax_year}. You may also exclude or deduct certain foreign housing amounts, and exclude the value of meals and lodging your employer provides on its premises for its convenience, though that value is not foreign earned income.
+
+## What you need to qualify
+
+To claim these benefits you must have foreign earned income and a tax home in a foreign country. You must also be one of the following:
+
+- A US citizen who has been a bona fide resident of one or more foreign countries without interruption for a period covering a full tax year
+- A US resident alien who is a citizen or national of a country that has an income tax treaty with the United States, and who has been a bona fide resident abroad without interruption for a period covering a full tax year
+- A US citizen or resident alien who spends at least {fact:us_feie_days} in one or more foreign countries within any 12 consecutive months
+
+## Your tax home
+
+A foreign tax home generally exists when you work in a foreign country and plan to be there for an indefinite period rather than a temporary one. Keeping your abode in the United States, where your family, economic, and personal ties are stronger, means no foreign tax home, with an exception for work in a Presidentially-declared combat zone supporting the US Armed Forces.
+
+## What is and is not foreign earned income
+
+Pay for personal services you performed, such as wages, salaries, and professional fees, is foreign earned income. It leaves out pay as a military or civilian employee of the US government, pay for services in international waters or airspace, payments received after the end of the tax year following the year the services were performed, pay that is otherwise excludible, such as meals and lodging for your employer's convenience, and pension or annuity payments, including Social Security benefits. Amounts paid for services to a corporation that really distribute its earnings and profits, rather than reasonable pay, are excluded too.
+
+## Self-employment and the tax on what remains
+
+A self-employed person can claim the exclusion on foreign earned self-employment income. It reduces regular income tax but leaves self-employment tax unchanged. Instead of the housing exclusion, a self-employed person may be able to take the foreign housing deduction. Whatever income is left after the exclusion is taxed at the rates that would apply had you claimed none, using the Foreign Earned Income Tax Worksheet in the Form 1040 instructions.
+",Foreign Earned Income Exclusion {tax_year},"The foreign earned income exclusion is {fact:us_feie} for {tax_year}. See the two qualifying tests, the tax home rule, and which kinds of pay do not count.",,
