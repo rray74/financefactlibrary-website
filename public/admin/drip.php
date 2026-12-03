@@ -95,7 +95,8 @@ foreach ($items as $item) {
 $totalReady = count($items);
 $lastAt = $items ? end($items)['at'] : null;
 $daysToClear = ($perDay > 0 && $totalReady > 0) ? (int) ceil($totalReady / $perDay) : null;
-$nextRelease = $items ? max($plan['now'], $plan['next_due']) : null;
+// The first timeline row is the real next release (it already allows for the drip job's own queued run time).
+$nextRelease = $items ? $items[0]['at'] : null;
 
 $pageTitle = 'Drip';
 $noindex = true; // admin page, keep it out of search results

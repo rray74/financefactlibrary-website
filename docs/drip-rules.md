@@ -30,6 +30,13 @@ Summary cards, pages a day, per-country progress, a day-by-day timeline of every
 score and reason), blocked drafts with reasons, and recent releases. Each timeline row has a Priority form: pin, a
 needed-by date and a reason. The page only plans; the job publishes. The timeline is the same plan the job follows.
 
+**When the timeline starts (fixed 3 Dec 2026).** The first row is the later of now, the last release plus one slot, and the
+queued job's own run time (`jobs.run_after`). Changing pages a day does not move a job that is already waiting: it keeps the
+run time it set under the old pace and only works out the new slot length when it next runs, so a faster pace "takes effect
+at the next slot". Before the fix, the calculated time (last release plus the new, shorter slot) was already in the past, so
+the first row was drawn at the moment the page loaded and looked stuck. The job itself decides from the calculated time, not
+from this display, so what is published and when did not change.
+
 ## Cutover (needs Richard's go-ahead; server over SSH)
 
 1. Deploy, then `php scripts/migrate.php` on the server (adds `drip_priority`, seeds `drip_per_day` = 2).

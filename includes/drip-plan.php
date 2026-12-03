@@ -241,7 +241,20 @@ function buildDripPlan(PDO $pdo): array
 
     // --- Simulate the releases. ---
     $nextDue = dripNextDue($pdo, $rows, $now, $slot);
-    $at = max($now, $nextDue);
+    // WHAT THE TIMELINE STARTS FROM (display only). The list is drawn from the moment the next release will
+    // really happen. That is the later of three times: now, the calculated due time (last release plus one slot),
+    // and the drip job's own queued run time (jobs.run_after). The third one matters right after the pace is
+    // changed: the job set its run time under the OLD slot length, and it only works out a new one when it next
+    // runs, so a faster pace "takes effect at the next slot". Without it, an overdue calculated time clamped to
+    // "now" made the first page look as if it was due at the moment the page was loaded, every time.
+    // The handler does not use this: it decides from 'next_due' below, which is left as the calculated time,
+    // so what gets published and when is unchanged.
+    $jobDue = 0;
+    if ($slot > 0) {
+        $jobRow = $pdo->query("SELECT run_after FROM jobs WHERE job_type = 'drip_global' AND status = 'queued' ORDER BY run_after ASC LIMIT 1")->fetchColumn();
+        $jobDue = $jobRow ? (int) strtotime((string) $jobRow) : 0;
+    }
+    $at = max($now, $nextDue, $jobDue);
     $items = [];
 
     while ($candidates) {
