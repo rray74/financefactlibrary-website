@@ -1,0 +1,41 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,mortgages-and-property,renting,ending-a-tenancy-new-zealand,Ending a tenancy,"How a residential tenancy ends in New Zealand: the notice a landlord and tenant give for a periodic tenancy, what happens when a fixed term expires, ending a fixed term early and the tenant's moving-out steps.","## Notices must be written and signed
+
+A notice ending a tenancy has to be in writing, show the tenancy's address and the end date, and be signed by whoever gives it. Where a landlord or tenant has supplied an electronic address for service, notices can be sent there.
+
+## Periodic tenancies
+
+For a tenant the minimum is {fact:nz_end_tenant} of written notice, and the landlord can agree to less. With several tenants on the agreement, one tenant's notice ends the tenancy for everyone.
+
+A landlord can end one on {fact:nz_end_ll90} of written notice with no reason given, provided it is not retaliation. Notice of {fact:nz_end_ll42} is enough in three situations:
+
+- the owner or an owner's relative wants to live there as a main home
+- the property normally houses the landlord's employees or contractors, which the agreement said, and it is needed for them
+- the landlord has sold the property unconditionally, with vacant possession required.
+
+In the owner case the person must move in within 90 days of the tenancy ending and stay at least 90 days. A notice shorter than the full period has to set out the reasons.
+
+## Other routes
+
+- Overdue rent or anti-social behaviour: three separate occasions within 90 days, each followed by a landlord's notice, allow the landlord to apply to the Tenancy Tribunal. For rent, an occasion means an amount left unpaid for at least 5 working days.
+- Family violence: a tenant or dependant who has experienced it can end their involvement with at least {fact:nz_end_fv} of written notice in the approved form, backed by qualifying evidence. The landlord does not have to agree, no penalty applies and the Tribunal is not involved.
+- Physical assault: a tenant charged by Police over a physical assault on the landlord, the owner, a relative of theirs or the landlord's agent can be given written notice of at least {fact:nz_end_assault} in the approved form.
+
+## Fixed terms
+
+A fixed term runs for the time in the agreement, and is renewed or extended only by agreement. Without proper written notice it becomes periodic. A landlord who does not want it to continue needs no reason, but must give written notice in the effective period, which runs from {fact:nz_end_ft_open} before expiry to {fact:nz_end_ft_close} before. A tenant also gives notice in that period. Notice given before 1 May 2025 may come under earlier laws.
+
+The options are a written, signed renewal or extension, notice in the effective period, or doing nothing so that it becomes periodic. A tenant with a right to renew in the agreement must say so in writing at least 21 days before the end. Where a fixed term is {fact:nz_end_short} or shorter, it is classed as short: it never rolls into a periodic tenancy and ends on the date agreed.
+
+## Ending a fixed term early
+
+This generally needs the landlord and all tenants to agree, ideally in writing. The landlord may charge their actual and reasonable costs, such as advertising. A tenant may assign or sublet, and a landlord must not decline an assignment unreasonably. The family violence and assault routes above also cover fixed terms. The Tenancy Tribunal can end one early for severe hardship, for an unexpected large rent rise causing serious hardship, or after body corporate rule changes, and may order compensation.
+
+## The tenant's moving-out steps
+
+- Final rent covers up to and including the last day; other debts are settled and services such as power and internet cancelled. A tenant who pays for water records the meter reading.
+- Leave the property reasonably clean and tidy, return the keys and leave what the landlord supplied. Minor changes go back as they were unless the landlord agrees otherwise.
+- Do a final inspection with the landlord if possible.
+- The landlord submits the bond refund in Bond Hub, and the tenant confirms the amounts, accepting only an amount they agree with.
+- Leave contact details for forwarded mail and bond queries.
+",NZ Ending a Tenancy: Notice Periods,"Ending a tenancy in New Zealand: {fact:nz_end_tenant} notice from tenants, {fact:nz_end_ll90} or {fact:nz_end_ll42} from landlords, how fixed terms end and the tenant's moving-out steps.",,
