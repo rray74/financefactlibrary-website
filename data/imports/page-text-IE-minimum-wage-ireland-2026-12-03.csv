@@ -1,0 +1,50 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,pay-and-leave,minimum-wage-ireland,Minimum Wage,"The national minimum wage for employees in Ireland, the lower rates for people under 20, who is not covered, and what counts towards it.","## The adult rate applies from age 20, and younger employees get a set share of it
+
+The national minimum wage is the lowest hourly pay most employees in Ireland can be given, under the National Minimum Wage Act 2000. The adult rate is {fact:ie_mw_adult} an hour, before tax and other deductions, and it applies from age 20. The rules apply whether an employee works full time or part time, on a permanent, temporary or casual basis, or only for a season.
+
+Younger employees have lower rates, each a fixed share of the adult rate: 90% at age 19 ({fact:ie_mw_19}), 80% at age 18 ({fact:ie_mw_18}) and 70% under age 18 ({fact:ie_mw_u18}).
+
+An employer can offer more than the minimum. Some sectors, such as contract cleaning and security, have their own minimum rates set by Employment Regulation Orders, but an employer in those sectors must still pay at least the national minimum wage.
+
+## Some people are outside the minimum wage
+
+The minimum wage does not apply to:
+
+- employees who work for a sole trader they are closely related to, for example as a spouse, civil partner, parent, child, grandparent, grandchild or sibling
+- craft apprentices on a statutory apprenticeship
+
+Everyone else must be paid at least the rate for their age. That includes people on work experience placements, work trials and internships.
+
+An employer who cannot afford the full rate can ask the Labour Court for an exemption. The employer has to show that it cannot afford the rate and that paying it would mean laying off or dismissing staff, and a majority of employees must agree. Only one exemption is allowed, for between three months and one year, and it covers the full rate only, not the lower rates for younger employees.
+
+## Only some payments count towards the minimum
+
+The test uses gross reckonable pay: pay before tax and other deductions, but only the parts the rules allow. These count:
+
+- normal basic pay
+- shift allowances and similar payments
+- fees, bonuses and commission
+- zero hours payments
+- service charges paid through the payroll
+
+Board and lodgings can also count, up to set amounts for meals and for accommodation that the Workplace Relations Commission publishes with the rates.
+
+These do not count:
+
+- premiums for overtime, call-outs, unsocial hours, public holidays, Saturdays and Sundays
+- allowances for special duties, on-call time and standby
+- tips paid directly to you or into a central fund
+- payments for time away from work, such as sick pay and holiday pay, and payments when leaving a job, including redundancy
+- employer pension contributions
+- loans and advances
+- any other payment or benefit in kind, apart from board and lodgings
+
+## Pay is checked as an average hourly rate
+
+Your average hourly rate is your gross reckonable pay for the pay reference period divided by the hours counted in it. Your employer chooses the period, which can be a week but no longer than a month, and must put it in your written terms of employment.
+
+The hours counted are the longer of the hours in your contract or written terms and the hours you actually worked or were available for work and were paid for. They include overtime, travel time that is part of the job and approved training in normal working hours. Standby away from the workplace, leave, lay-off, strikes and travelling to and from work are left out.
+
+To check your pay, put a request in writing to your employer for a statement covering any pay period from the last 12 months. It must set out your reckonable pay, your hours, your average hourly pay and the minimum rate you are entitled to, and the employer has four weeks to provide it. Employers must also keep records showing the minimum wage was paid. If you are not paid the minimum, you can complain to the Workplace Relations Commission, which can send an inspector or refer the dispute to an adjudicator. An adjudicator referral can only follow a request for the statement. The law protects you from victimisation or dismissal for asking for the minimum wage.
+",Ireland Minimum Wage {tax_year}: {fact:ie_mw_adult},The adult minimum wage in Ireland is {fact:ie_mw_adult} an hour before tax. See the lower rates for employees under 20 and the groups it does not cover.,,

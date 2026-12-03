@@ -101,6 +101,13 @@ const FACT_SOURCE_ALLOWLIST = [
     'cms.gov'                 => null,
     'medicare.gov'            => null,
     'fhfa.gov'                => null,
+    // Ireland, added 3 Dec 2026 (plan: docs/content-maps/ie-content-map.md), and for ONE domain only, on
+    // Richard's instruction: the Workplace Relations Commission, the state body that publishes the national
+    // minimum wage rates, for the first Irish page (minimum-wage-ireland). Read from the Mac and the server on
+    // 3 Dec 2026. The other Irish domains in the plan (revenue.ie, citizensinformation.ie, gov.ie, centralbank.ie,
+    // ecb.europa.eu, firsthomescheme.ie) are NOT here yet: each needs Richard's approval, and gov.ie and
+    // Citizens Information are open decisions in the content map. Licence is NULL (not verified).
+    'workplacerelations.ie'   => null,
 ];
 
 /**
