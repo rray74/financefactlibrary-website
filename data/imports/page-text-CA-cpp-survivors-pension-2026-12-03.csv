@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,retirement-and-pensions,canada-pension-plan,cpp-survivors-pension,CPP Survivor's Pension,"Who can get the Canada Pension Plan survivor's pension, how the amount is worked out at different ages, and how it combines with other CPP benefits.","## A monthly payment for the contributor's spouse or partner
+
+The **survivor's pension** from the Canada Pension Plan (CPP) goes monthly to the partner a CPP contributor leaves behind. Two situations qualify: being legally married to the contributor when they died, or being their common-law partner at that point. The CPP treats someone as a common-law partner after at least a year of living together in a conjugal relationship.
+
+A legal spouse who had separated from the contributor can qualify too, provided the contributor had no common-law partner. The exception is a separated spouse whose request to split CPP credits was approved in January 2025 or later, unless the couple reunited and lived together for 12 months or more just before the death.
+
+## Remarrying does not stop it
+
+Remarriage does not end the pension. If you are widowed a second time, you are paid one survivor's pension only, whichever is larger. A rule change in 1987 means that anyone who lost the pension earlier because they remarried should contact the CPP to check their eligibility.
+
+## Your age sets the formula
+
+The pension is based on the retirement pension the deceased was receiving, or would have been entitled to at 65. How much is paid then depends on your age:
+
+- At 65 or older, it is {fact:ca_cpps_pct_65} of that retirement pension.
+- Under 65, it is a flat rate amount plus {fact:ca_cpps_pct_u65} of it.
+
+Both formulas assume no other CPP benefit is being paid to you. The most a survivor can receive is {fact:ca_cpps_max_65} a month at 65 or older and {fact:ca_cpps_max_u65} under 65, and many people receive less because the amount reflects the deceased's contributions and for how long they paid in.
+
+## If you already receive another CPP benefit
+
+A survivor who also gets a CPP retirement or disability pension receives a single monthly payment. It is not simply the two benefits added up. The total is capped at the maximum for the larger benefit: {fact:ca_cpps_comb_ret} for survivor and retirement pensions together at 65, and {fact:ca_cpps_comb_dis} for survivor and disability together. The enhanced part of the CPP is added on top of the base part and is not subject to those caps. If more than one of the benefits includes a flat rate amount, you receive just the biggest of them.
+
+## Apply soon after the death
+
+Payments can begin from the month following the death, and no sooner. The CPP can pay back only 12 months of missed payments, which is 11 months plus the month you apply, so waiting can mean losing money. It takes about 6 to 12 weeks from the day Service Canada receives a complete application to receive the first payment.
+",CPP Survivor's Pension: Up to {fact:ca_cpps_max_65},"The CPP survivor's pension pays up to {fact:ca_cpps_max_65} a month at 65 and over, and {fact:ca_cpps_max_u65} under 65. See who qualifies and how combined benefits work.",,
