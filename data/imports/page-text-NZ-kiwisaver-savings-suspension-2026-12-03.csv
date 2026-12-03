@@ -1,0 +1,31 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,kiwisaver-and-retirement,kiwisaver,kiwisaver-savings-suspension,KiwiSaver savings suspension,"How a KiwiSaver savings suspension works in New Zealand: who can take one, how long it lasts, what happens to employer and government contributions, and how to apply.","## A suspension is a temporary stop to contributions
+
+A savings suspension lets a KiwiSaver member pause their contributions for a time. What Inland Revenue (IRD) asks for depends on how long the person has been a member.
+
+## Longer-standing members need no reason
+
+After {fact:nz_ks_sus_member} as a contributing member, an employee can take a break of {fact:nz_ks_sus_min} to {fact:nz_ks_sus_max}, with no reason required. There is no limit on how many a member takes, and one can follow straight on from another.
+
+## What happens to other contributions
+
+During a suspension the member does not receive employer contributions unless their employment agreement says otherwise. Receiving the government contribution in that time could depend on the member paying in voluntarily.
+
+Contributions can be restarted, or stopped again, part-way through a suspension by raising it with the employer. Employer agreement is needed when the change falls inside {fact:nz_ks_sus_change} of the previous one.
+
+## An early suspension needs evidence of hardship
+
+Someone with under a year of membership can ask for an early suspension, provided they have paid at least one KiwiSaver contribution and are in, or heading towards, financial hardship. IRD wants proof that the hardship comes from causes the member could not influence. Where the change in their finances was something they controlled, an application may be declined.
+
+IRD works with the member to decide the length. A suspension of {fact:nz_ks_sus_min} is the starting point, and IRD may allow as long as {fact:nz_ks_sus_max} when circumstances call for it.
+
+## Applying
+
+A member applies in myIR, from the KiwiSaver account panel. Without a myIR account, a request can be made through an online service for people who do not use myIR. Applicants have their IRD number and contact details ready, along with the name, trading name and address of their employer. A member with under a year of membership also needs evidence of financial hardship.
+
+## The notice and changing jobs
+
+A suspension begins on the date IRD approves it. IRD sends a notice showing the start and end dates, which the member shows to their employer. If the member changes jobs during the suspension, they need to show the notice to the next employer. A lost notice can be printed from myIR or reissued by IRD. Until the member has a replacement, deductions are required, and any made are not automatically refunded: the member has to contact IRD to ask for a refund.
+
+IRD tells the member when the suspension is nearly over. If no further suspension is applied for, it asks the employer to start deductions again.
+",KiwiSaver Savings Suspension (Break),"How a KiwiSaver savings suspension works in New Zealand: who can take one without a reason after {fact:nz_ks_sus_member}, its length and what happens to contributions.",,
