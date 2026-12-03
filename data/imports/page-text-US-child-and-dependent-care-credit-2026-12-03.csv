@@ -1,0 +1,30 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,work-and-benefits,tax-credits,child-and-dependent-care-credit,Child and Dependent Care Credit,"How the Child and Dependent Care Credit works, what share of your care expenses it covers, the expense limits, who counts as a qualifying person, and which care providers are allowed.","## The credit is a share of what you pay for care
+
+You may be able to take the Child and Dependent Care Credit when you pay for the care of your child or another qualifying person so that you can work or look for work, and so can your spouse if you file a joint return. Depending on your adjusted gross income (AGI), the credit equals between {fact:us_cdcc_rate_min} and {fact:us_cdcc_rate_max} of the expenses that qualify. A change in federal law raised the credit for tax year 2026 and later years.
+
+## The percentage falls as your income rises
+
+The top percentage of {fact:us_cdcc_rate_max} applies to anyone with an AGI up to {fact:us_cdcc_agi_full}. Beyond that amount, the percentage slips gradually until it reaches 35%. If your income is over {fact:us_cdcc_agi_single}, or {fact:us_cdcc_agi_joint} if you are married filing jointly, it decreases again, and it never falls below {fact:us_cdcc_rate_min}.
+
+## Expense limits and refundability
+
+The expenses you can use are limited to {fact:us_cdcc_expenses_one} for one qualifying person and {fact:us_cdcc_expenses_two} for two or more. Spending on food, lodging, clothing, education, and entertainment is not counted as care. Because it is non-refundable, the credit only lowers the federal income tax you owe, and any part larger than that tax is not refunded.
+
+## Who qualifies and who can provide the care
+
+Dependents younger than 13 are qualifying persons. The same goes for a disabled spouse or dependent, whatever their age, who cannot care for themselves and lives with you over half the year. The credit is open to filers who are single, head of household, a qualifying surviving spouse, or married filing jointly, with some exceptions.
+
+Care can come from an organization or an individual, with these exceptions:
+
+- Your dependent, or your spouse's dependent if you file jointly
+- A child of yours (stepchildren and foster children included) who was younger than 19 at year end, whether or not you claim them as a dependent
+- Your spouse at any time during the year
+- Either parent of a child under 13 who is your qualifying person
+
+The provider is identified on Form 2441 (Child and Dependent Care Expenses), with a name, an address, and either an employer identification number (EIN) or a Social Security number. The form attaches to your return.
+
+## Employer benefits reduce the expenses you can use
+
+Employees can exclude up to {fact:us_cdcc_exclusion} of dependent care benefits from their income. The same expenses cannot count toward both the credit and the exclusion, and excluded benefits generally lower the expenses available for the credit.
+",Child and Dependent Care Credit: Up to {fact:us_cdcc_rate_max},"The Child and Dependent Care Credit covers up to {fact:us_cdcc_rate_max} of care costs, on up to {fact:us_cdcc_expenses_one} for one person. See who qualifies and which care providers count.",,
