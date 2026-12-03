@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,benefits,canada-student-loans-and-grants,Canada Student Loans and Grants,"How Canada Student Grants and Loans work, what the temporary limits are, why federal loans carry no interest and when repayment starts.","## Grants you keep and loans you repay
+
+The Canada Student Financial Assistance Program offers two kinds of help with the cost of post-secondary education. **Canada Student Grants** do not have to be repaid. **Canada Student Loans** are borrowed money repaid after your studies. Both can go toward tuition, living costs and school expenses. Eligible groups include students on low or middle incomes, those supporting dependants and those with disabilities.
+
+## Shared with the provinces
+
+Responsibility for student aid is split between the federal government and the provinces, and the amount depends on assessed need. You make one application through your province or territory to reach both federal and provincial funding. Ottawa pays up to 60% of a student's assessed need and the province or territory is expected to meet what is left. Quebec, the Northwest Territories and Nunavut run their own student aid programs.
+
+## Higher limits are temporary
+
+Each was introduced in 2023-24 and has been renewed annually. The loan limit is {fact:ca_csl_weekly} for each week of study, up from $210. As a result, grant amounts are {fact:ca_csl_grant_up} larger across four groups: full-time students, part-time students, students with disabilities and students with dependants.
+
+## Private for-profit schools
+
+Federal funding stops for students at private, for-profit international schools starting August 1, 2026, with a transition to July 31, 2029 for those already funded for the same program at the same school. In Canada, the full-time grant is withdrawn from most students at private, for-profit schools, although some programs are exempt.
+
+## No interest on federal loans
+
+Interest is not charged on Canada Student Loans. Interest that had already built up before April 1, 2023 remains owing. If part of your loan comes from a province or territory, that part may still carry interest, so check with your province.
+
+## When repayment starts
+
+After you finish your studies, there is a non-repayment period of {fact:ca_csl_pause}. Repayment then begins. With a full-time loan you can raise or lower your monthly payment, change the date and frequency, or extend repayment to as long as {fact:ca_csl_extend}. A longer period means smaller payments but more interest on any part that carries it. Repayment assistance is available for borrowers who cannot afford their payments.
+",Canada Student Loans: {fact:ca_csl_weekly} a Week,"The Canada Student Loan limit is {fact:ca_csl_weekly} a week of study, and grants are {fact:ca_csl_grant_up} higher. See who qualifies, how interest works and when repayment starts.",,
