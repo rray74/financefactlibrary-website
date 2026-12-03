@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,savings-and-investments,retirement-accounts,required-minimum-distributions,Required Minimum Distributions,"When you must start taking required minimum distributions, which accounts they apply to, how the amount is worked out, the deadlines, and the tax for missing one.","## Withdrawals become mandatory
+
+Money in a traditional-style retirement account cannot sit there indefinitely. From age {fact:us_rmd_age} onward, you generally must start taking money out of an IRA, SIMPLE IRA, SEP IRA, or workplace plan account. The yearly minimum is your required minimum distribution (RMD), and larger withdrawals are allowed. All of a withdrawal goes into taxable income, apart from amounts already taxed (your basis) and amounts that can come out tax-free, such as qualified payouts from designated Roth accounts.
+
+## The accounts the rules reach
+
+Traditional, SEP, and SIMPLE IRAs, plus 401(k), 403(b), 457(b), profit sharing, and other defined contribution plans, are all covered, as to original owners and their beneficiaries. Roth IRA beneficiaries are covered too. A living owner of a Roth IRA, or of a designated Roth account in a 401(k) or 403(b), takes no RMD.
+
+## Calculating the amount
+
+Take the prior year-end balance and divide it by a distribution period from an IRS life expectancy table. The Uniform Lifetime Table suits most owners. Owners whose spouse is the sole beneficiary and more than 10 years younger use a joint-life table, and beneficiaries who are not the owner's spouse use a single-life table. Publication 590-B contains the tables.
+
+## When withdrawals are due
+
+The first IRA RMD is due April 1 in the year after you reach age {fact:us_rmd_age}. For a workplace plan, it is generally April 1 after the later of the year you reach that age or the year you retire, provided the plan lets you wait. Every later RMD is due December 31. Because the first one can fall in April, you could face two in that year. Taking the first by December 31 of the year you turn {fact:us_rmd_age} avoids that and puts the two in different tax years. A plan document can also call for payments to start earlier, even while you are still employed.
+
+## What a missed RMD costs
+
+An excise tax of {fact:us_rmd_penalty} applies to the amount that should have been withdrawn but was not, reduced to {fact:us_rmd_penalty_fast} if it is withdrawn within 2 years. Form 5329 may be needed to report it.
+
+## After an owner dies
+
+In the year of death, the RMD is whatever the owner still had to take. Afterwards the amount hinges on the designated beneficiary's characteristics.
+",Required Minimum Distributions at Age {fact:us_rmd_age},"Required minimum distributions generally start at age {fact:us_rmd_age}. See which accounts are covered, when they are due, and the {fact:us_rmd_penalty} excise tax for missing one.",,
