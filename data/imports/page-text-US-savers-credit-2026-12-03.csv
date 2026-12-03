@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,savings-and-investments,retirement-accounts,savers-credit,Saver's Credit,"How the Saver's Credit rewards contributions to retirement accounts, who is eligible, how much it can be worth, and the income limits for each filing status.","## A credit for saving toward retirement
+
+If you make eligible contributions to an IRA or an employer-sponsored retirement plan, you may be able to take the Saver's Credit, formally the Retirement Savings Contributions Credit. If you are the designated beneficiary of an Achieving a Better Life Experience (ABLE) account, contributions to it can earn the credit too. Your adjusted gross income (AGI) sets the rate you get on your contributions: {fact:us_savers_rate_hi}, {fact:us_savers_rate_mid}, or {fact:us_savers_rate_lo}.
+
+## Which contributions count
+
+The credit applies to:
+
+- Contributions to a traditional or Roth IRA
+- Deferrals from your paycheck into a 401(k), a 403(b), a governmental 457(b), a SARSEP, or a SIMPLE plan
+- Contributions to a 403(b), or to a qualified plan such as the federal Thrift Savings Plan, that you make voluntarily from after-tax pay
+- Payments into a 501(c)(18)(D) plan
+- Money you put into an ABLE account where you are the named beneficiary
+
+Rollovers do not count. The amount that counts can be lowered by certain withdrawals from a retirement plan, an IRA, or an ABLE account.
+
+## How much the credit can be worth
+
+The most that can qualify is {fact:us_savers_contrib_s} of contributions, or {fact:us_savers_contrib_j} if you are married filing jointly. That makes the maximum credit {fact:us_savers_max_s}, or {fact:us_savers_max_j} for a joint return. You work out the credit on Form 8880.
+
+## Income limits
+
+For {tax_year}, the IRS sets the income limit for the credit at {fact:us_savers_inc_j} for married couples filing jointly, {fact:us_savers_inc_hoh} for heads of household, and {fact:us_savers_inc_s} for single filers and married people filing separately. Above the limit for your filing status, the credit is 0%.
+
+## Who is eligible
+
+You need to be at least 18, you cannot be a student, and nobody else can claim you as a dependent. A full-time student at a school for any part of 5 calendar months in the tax year is treated as a student under this rule. The student test also covers full-time farm training that a school or a local, county, or state government agency provides. A school can be a technical, trade, or mechanical school. Schools that only offer correspondence or online courses are not included, and neither is on-the-job training.
+",Saver's Credit {tax_year}: Up to {fact:us_savers_max_s},"The Saver's Credit is worth up to {fact:us_savers_max_s}, or {fact:us_savers_max_j} for couples filing jointly, for {tax_year}. See which contributions count and the income limits.",,
