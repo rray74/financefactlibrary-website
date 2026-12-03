@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,pensions-and-retirement,state-pension,state-pension-contributory,State Pension (Contributory),"What the State Pension (Contributory) is in Ireland, the maximum weekly rate, the contributions you need and when you can choose to start it.","## The State Pension (Contributory) is a weekly payment from age 66
+
+Your social insurance (PRSI) contribution record decides what the State Pension (Contributory) pays each week. It is available from {fact:ie_sp_age} old. Anyone who has ever worked in Ireland and paid social insurance can apply. It is not means tested, so other income does not reduce it. It counts as taxable income, but as a sole income it rarely leads to a tax bill. People who have worked or lived elsewhere, such as in the UK, may still qualify, and may get a proportion of a full pension.
+
+## How much it pays
+
+The maximum personal rate is {fact:ie_sp_max} a week. You get the maximum if you have at least {fact:ie_sp_contrib_full} full-rate contributions. With fewer, a reduced rate may apply, and the department also considers time you spent out of work because of unemployment, illness or caring. When you apply, it checks every calculation method and pays you the highest rate it can.
+
+If you have a qualified adult, usually a spouse or civil partner, you may get an increase of {fact:ie_sp_qa_under66} a week for one aged under 66, or {fact:ie_sp_qa_66} for one aged 66 or over. This is means tested. Other extras you may be due include a Living Alone Increase, an Age 80 Allowance, a Child Support Payment and a Fuel Allowance, and some of them are also means tested.
+
+## Who qualifies
+
+In general you must be {fact:ie_sp_age} old or over and have a record of reckonable contributions running from {fact:ie_sp_contrib_min} up to {fact:ie_sp_contrib_full}, with {fact:ie_sp_contrib_min} of them at the full rate. Below that, {fact:ie_sp_contrib_alt} paid at the full rate can still be enough, as long as the person has also been a civil or public servant, or has worked in another EU or EEA country or one with a bilateral social security agreement.
+
+Class A contributions and the PRSI paid by self-employed people at Class S both count as full-rate. Periods of caring for an incapacitated person can count as Long-Term Carers Contributions once you have 1,040 weeks (20 years) of them.
+
+## Choosing when to start
+
+People born on or after 1 January 1958 get to choose their start date anywhere from {fact:ie_sp_age} old to {fact:ie_sp_choice_age} old. Starting later can help you reach the minimum conditions or raise your rate, because the rate is increased to reflect the later start. Your chosen date can be no more than 6 months before the department receives your application, and the department recommends applying about six months before you want to start. You do not pay PRSI once you are getting the pension, if you claim before reaching {fact:ie_sp_choice_age} old.
+
+The department's page points to Budget 2027 measures. They are not in the rates above.
+",Ireland State Pension: {fact:ie_sp_max} a Week,"The maximum State Pension (Contributory) in Ireland is {fact:ie_sp_max} a week, from {fact:ie_sp_age} old. See the contributions you need, the increases and the start date.",,
