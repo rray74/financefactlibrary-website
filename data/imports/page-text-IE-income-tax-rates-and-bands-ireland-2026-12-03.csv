@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,income-tax,income-tax-rates-and-bands-ireland,Income Tax Rates and Bands,"The two rates of income tax in Ireland, the standard rate band that decides where the higher rate starts, and how the band differs for single people and couples.","## Ireland has two rates of income tax, and your rate band decides which one applies
+
+Income tax in Ireland is charged at two rates. The standard rate is {fact:ie_it_standard_rate}, and it applies to income up to your standard rate band. The higher rate is {fact:ie_it_higher_rate}, and it applies to everything above the band. The tax worked out at these rates is then reduced by your tax credits, so what you pay depends on both the band and the credits you are due.
+
+The figures here are Revenue's for the {tax_year} tax year, which in Ireland is the calendar year. Revenue's rates page notes that the Minister for Finance announced changes in the budget on 6 October 2026. Those changes are not in the figures on this page.
+
+## The rate band depends on your circumstances
+
+The band is not the same for everyone. For {tax_year}:
+
+- A single person, a widowed person or a surviving civil partner without qualifying children has a band of {fact:ie_it_band_single}.
+- A single person who qualifies for the Single Person Child Carer Credit has a band of {fact:ie_it_band_single_carer}.
+- A married couple or civil partners with one income have a band of {fact:ie_it_band_married_one}.
+- A married couple or civil partners with two incomes start with a band of {fact:ie_it_band_married_two}. It can be increased by up to {fact:ie_it_band_married_increase}, but the increase is limited to the lower earner's income. The two of them cannot transfer the increase between them.
+
+## How the tax is worked out on payday
+
+Income tax is worked out on taxable pay, which is your gross pay less any ordinary contributions you make. Your band and credits are shown on your Tax Credit Certificate, and your employer uses them to take tax from each payment. The yearly band is divided across pay periods. For someone paid weekly, the band is the yearly amount divided by 52, and pay up to that weekly amount is taxed at the standard rate. Pay above it is taxed at the higher rate.
+
+Tax is normally calculated on a cumulative basis. That adds up your pay and your credits from 1 January, so you get the full benefit of your credits through the year. Sometimes Revenue uses the Week 1 basis instead, which treats each payday on its own.
+
+## Income tax is one of three charges on pay
+
+The Universal Social Charge and Pay Related Social Insurance (PRSI) are charged separately, each with its own rates. The income tax figures on this page are therefore not the whole of what comes out of an employee's pay.
+",Ireland Income Tax Rates {tax_year}: {fact:ie_it_standard_rate} and {fact:ie_it_higher_rate},"Income tax in Ireland has a standard rate of {fact:ie_it_standard_rate} and a higher rate of {fact:ie_it_higher_rate}. See the rate bands for single people, couples and single parents.",,
