@@ -1,0 +1,32 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,home-office-deduction,Home Office Deduction,"Who can deduct expenses for the business use of a home, the tests the space must pass, the regular method, and the simplified option with its set rate per square foot.","## Who can deduct home business expenses
+
+Self-employed people and partners may be able to deduct certain costs of the part of their home used for business. The space has to fall into one of these categories:
+
+- Used regularly and exclusively as your principal place of business
+- Used regularly and only for meeting patients, clients, or customers in the normal course of business
+- A separate building not connected to your home, used regularly and only for business
+- Used regularly to store inventory or product samples for retail or wholesale selling, where your home is the only fixed location of the business
+- Used for rental
+- Used as a daycare facility
+
+## The exclusive use rule
+
+Under the exclusive use rule, any part of the home used for both personal and business purposes yields no deduction. An attorney who writes briefs in a den that is also used personally, for example, gets no deduction. Exclusive use is not required for inventory storage or for daycare.
+
+## The principal place of business test
+
+To qualify, your home has to be the main place of your business once you consider where you do your most important activities and where you spend most of your business time. A part of your home can still qualify if you use it for administrative or management work and have no other fixed location where you do substantial work of that kind.
+
+## Deductible expenses and the regular method
+
+The business part of your home's costs can be deducted, covering real estate taxes, mortgage interest, rent, casualty losses, utilities, insurance, depreciation, maintenance, and repairs. You split the home's costs between personal and business use, deduct direct business costs in full, and allocate indirect costs by the share of floor space used for business. Self-employed people filing Schedule C work this out first on Form 8829. A qualified daycare provider who does not use the space only for business bases the share on time instead.
+
+## The simplified option
+
+Revenue Procedure 2013-13 lets qualifying taxpayers use {fact:us_home_rate} per square foot of the business part of the home, up to {fact:us_home_sqft}. Depreciation is treated as zero, and you claim the deduction directly on Schedule C by entering the square footage of the home and of the office, instead of filing Form 8829. Costs that are allowed anyway, such as qualified residence interest and property taxes, stay fully deductible on Schedule A.
+
+## Limits and carryovers
+
+Whichever method you use, business expenses cannot exceed the gross income limitation. Only the regular method lets you carry forward some expenses to the next year. You can choose the simplified option or leave it in any year. Farmers use Schedule F, and partners generally claim unreimbursed partnership expenses on Schedule E. Publication 587 has the detailed rules.
+",Home Office Deduction: {fact:us_home_rate} a Square Foot,"The simplified home office method allows {fact:us_home_rate} a square foot up to {fact:us_home_sqft}. See who qualifies, the space tests, and how the regular method works.",,
