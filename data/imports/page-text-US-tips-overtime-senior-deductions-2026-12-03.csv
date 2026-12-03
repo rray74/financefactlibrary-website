@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,tips-overtime-senior-deductions,"Tips, Overtime, Car Loan and Senior Deductions","The deductions for tips, overtime pay, car loan interest, and taxpayers aged 65 and over, what each is worth, who qualifies, and the income levels where they phase out.","## Four deductions for tax years 2025 through 2028
+
+The Working Families Tax Cuts, signed into law on July 4, 2025 as Public Law 119-21, created four deductions that apply for tax years 2025 through 2028: one for qualified tips, one for qualified overtime pay, one for car loan interest, and one for people aged 65 and over. You can take each whether you itemize or claim the standard deduction.
+
+## Tips
+
+Voluntary cash or charged tips paid by customers, or shared among workers, count as qualified tips. The job must be on the IRS list of occupations that customarily and regularly received tips on or before December 31, 2024, and the tips must show up on a Form W-2, a Form 1099, another specified statement, or Form 4137. The deduction is up to {fact:us_wftc_tips_max} a year, and it phases out for modified adjusted gross income (MAGI) over {fact:us_wftc_ph_work_s}, or {fact:us_wftc_ph_work_j} for joint filers. People who are self-employed in a specified service trade or business cannot claim it, and neither can employees of such a business. You need to put your Social Security number on the return, and a married couple must file together.
+
+## Overtime
+
+The deduction is for the premium portion of overtime (the extra half in time-and-a-half) that the Fair Labor Standards Act requires, provided a Form W-2, Form 1099, or other specified statement reports it. The most is {fact:us_wftc_ot_max}, or {fact:us_wftc_ot_max_joint} for joint filers, and the same MAGI phase-out as for tips applies. The same Social Security number and joint filing rules apply.
+
+## Car loan interest
+
+Interest on a loan to buy a qualified vehicle for personal use is deductible, up to {fact:us_wftc_car_max} a year. It phases out for MAGI over {fact:us_wftc_ph_car_s}, or {fact:us_wftc_ph_car_j} for joint filers. The loan must have started after December 31, 2024, be secured by a lien on the vehicle, and be for a vehicle whose original use starts with you, so used vehicles do not qualify. Lease payments do not qualify, and a later refinancing of a qualifying loan is generally still eligible.
+
+Cars, minivans, vans, SUVs, pickup trucks, and motorcycles can qualify. The vehicle's gross vehicle weight rating must be below 14,000 pounds, and its final assembly must have been in the United States. The vehicle information label shows where final assembly took place, or you can use the plant of manufacture in the vehicle identification number (VIN). You must put the VIN on your return.
+
+## The senior deduction
+
+If you reach age 65 on or before the last day of the tax year, you can claim an additional {fact:us_wftc_senior_max}. It is per eligible person, so a married couple with two qualifying spouses gets it twice, and it is in addition to the additional standard deduction for seniors. It phases out for MAGI over {fact:us_wftc_ph_sen_s}, or {fact:us_wftc_ph_sen_j} for joint filers. The return must show each qualifying person's Social Security number, and married people must file jointly.
+","Tips, Overtime and Senior Tax Deductions","Deductions for tips ({fact:us_wftc_tips_max}), overtime ({fact:us_wftc_ot_max}) and car loan interest ({fact:us_wftc_car_max}), plus one at age 65+. See who qualifies and when each phases out.",,
