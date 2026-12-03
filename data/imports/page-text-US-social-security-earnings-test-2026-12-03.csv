@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,social-security-and-retirement,retirement-benefits,social-security-earnings-test,Social Security Earnings Test,"How working affects Social Security retirement benefits before full retirement age, the yearly earnings limits, how much is withheld, and what happens once you reach it.","## Working while collecting
+
+Retirement or survivors benefits can be received while you work, but until full retirement age, earnings above a yearly limit can shrink your benefit. Work can also push it up. Each year Social Security rechecks the records of beneficiaries with reported wages and pays an increase if your most recent year of earnings ranks among your best.
+
+## Two limits
+
+If you are under full retirement age for the whole year, each $2 you earn above {fact:us_ret_earn_low} costs you $1 of benefits for {tax_year}. In the year you reach full retirement age, the limit is {fact:us_ret_earn_high} for {tax_year}, and each $3 above it costs $1. Earnings from the month you reach full retirement age onward are ignored for that higher limit.
+
+## Nothing is lost for good
+
+Once you hit full retirement age, no amount of earnings reduces your benefits any longer. Your benefit is then recalculated so that the months when it was reduced or withheld are credited back.
+
+## A first-year rule
+
+In the year you retire, if you expect to earn more than the yearly limit, a special rule pays a full benefit for each whole month Social Security considers you retired, whatever your pay for the year.
+
+## What is counted
+
+Only wages from a job or, for the self-employed, net profit are counted, together with bonuses, commissions, and vacation pay. Money from pensions, annuities, investments, interest, veterans benefits, and other government or military retirement plans is left out.
+
+## Survivors benefits and work abroad
+
+Survivors benefits are tested against your full retirement age for retirement benefits, even where the survivors age is earlier. Working outside the United States is subject to different rules.
+",Social Security Earnings Test {tax_year},"Before full retirement age, Social Security withholds $1 for every $2 you earn above {fact:us_ret_earn_low} in {tax_year}. See the higher limit and what is counted.",,
