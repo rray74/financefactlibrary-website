@@ -1,0 +1,42 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,pay-and-leave,trial-periods-new-zealand,Trial periods,"How trial periods work in New Zealand: when an employer and employee can agree one, what the employment agreement must say, the rights an employee keeps and when a dismissal can still be challenged.","## A set time to see whether the job suits
+
+During a trial period an employer tests, over a fixed length of time, whether an employee is right for the role. An employer and employee can agree to one only on three conditions. The length is capped at {fact:nz_trial_days}, the person has no previous work with that employer, and the trial starts the employment.
+
+A probationary period is a different arrangement, which the two can choose instead. It can be any length, and it can apply to a person starting a job even if they already work for the employer or have worked for them before. The dismissal rules for the two are not the same. Migrant workers on an Accredited Employer Work Visa cannot be given trial periods under Immigration New Zealand's rules.
+
+## What has to happen before it starts
+
+A trial period needs the agreement of both sides, and it has to be set out in the employment agreement. Signing has to happen before the employee starts work. If they sign afterwards, the trial period is not valid.
+
+The agreement must record that the trial applies from the employee's very first day of employment, and its length, which cannot go beyond the maximum. The agreement also has to warn that the employer can dismiss during the trial, and that this closes off a personal grievance over the dismissal (with exceptions) and other legal proceedings about it.
+
+A person on a collective agreement can have extra individual terms, but they cannot contradict the collective agreement. If it rules out trial periods, the individual terms cannot include one.
+
+## Employee rights during a trial
+
+Pay is owed throughout a trial. Their rights, and the way they are treated, match those of employees who are not on a trial. The one difference is dismissal.
+
+## Ending the trial
+
+Where the trial goes well, nothing more is needed and the employee carries on. Ending the trial early, with the job confirmed, is also open to the employer. An employer who decides the employee is unsuitable can give notice while the trial is running. After that, the employee either serves out the notice or is paid to stay away in lieu of notice. The employee's final day may come after the trial ends if notice was given within it.
+
+## Dismissal protections that do not apply
+
+In a dismissal during the trial, an employer need not:
+
+- follow a fair process, though it can choose to
+- have a good reason for the dismissal
+- give the employee information and a chance to comment before deciding, which is the third key principle of good faith
+- put the reason for the dismissal in writing on request.
+
+Apart from a few situations, the employee has no right to bring a personal grievance either.
+
+## Rules that still apply
+
+Two of the three key good faith principles stay in force: no misleading or deceptive conduct, and being responsive and communicative. It must also give the notice set out in the employment agreement, unless the dismissal is for serious misconduct, or reasonable notice if the agreement sets none.
+
+## When a grievance is still possible
+
+Grievances over unjustified dismissal, or unjustified disadvantage connected to dismissal, remain open to a person on a trial in four situations only. Notice was shorter than the agreement requires, or was unreasonable where the agreement is silent. The employee started work before the agreement was signed. No reasonable opportunity was given to take independent advice before signing. Or the agreement says nothing about a trial period. A ruling by the Employment Relations Authority that the trial period was invalid is possible in these cases. A grievance can also be raised for any other reason on Employment New Zealand's list of personal grievances.
+",NZ Trial Periods in Employment,"How employment trial periods work in New Zealand: the {fact:nz_trial_days} limit, what the agreement must say, employee rights and when a dismissal can be challenged.",,
