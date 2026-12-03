@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,capital-taxes,capital-gains-tax-ireland,Capital Gains Tax,"The capital gains tax rate in Ireland, the yearly personal exemption, the other rates for particular gains and how a gain is worked out.","## Capital gains tax is charged on the gain, not on the sale price
+
+Capital gains tax (CGT) is charged when you dispose of an asset, for example by selling a house or giving away a painting. Only the profit is taxed, which Revenue calls the chargeable gain. The chargeable gain is the sale price less what you paid and any allowable expenses. You work it out for the whole tax year, adding your gains together and deducting any losses. A return is required whenever you dispose of an asset, including when there is nothing to pay.
+
+## The rate and the personal exemption
+
+The CGT rate for most gains is {fact:ie_cgt_rate}. It applies where the date of disposal is 7 October 2026 or later. Revenue's page lists the earlier rates.
+
+Each year, the first {fact:ie_cgt_exemption} of an individual's gain is exempt. A gain below that figure means no CGT is due. Otherwise you deduct the exemption, together with any other exemptions, reliefs and allowable losses, to get your taxable gain. You multiply that by the rate. A credit may be available for tax paid on the same gain overseas, and you can claim it on your return.
+
+## Other rates apply to particular gains
+
+Gains of a few specific kinds have their own rates. Foreign life policies and investment products are at {fact:ie_cgt_rate_foreign}, development land is at {fact:ie_cgt_rate_dev_land}, and venture capital fund gains are at {fact:ie_cgt_rate_vc_individual} for individuals and partnerships or {fact:ie_cgt_rate_vc_company} for companies.
+
+## What can be deducted, and when market value is used
+
+Certain costs, called allowable expenses, reduce the gain. They include money you spent that added value to the asset, and fees such as those paid to a solicitor or an auctioneer when you bought or sold it. An asset you held before 2003 may qualify for indexation relief.
+
+Sometimes the asset's market value replaces the actual price. You use market value for a gift to anyone except a spouse or civil partner, and for a sale at an undervalue to help the buyer. It is also used for an inherited asset that you later dispose of, and for an asset bought before 6 April 1974.
+",Ireland Capital Gains Tax {tax_year}: {fact:ie_cgt_rate} Rate,"Capital gains tax in Ireland is {fact:ie_cgt_rate} on most gains, with a personal exemption of {fact:ie_cgt_exemption} a year. See the other rates and how a gain is worked out.",,
