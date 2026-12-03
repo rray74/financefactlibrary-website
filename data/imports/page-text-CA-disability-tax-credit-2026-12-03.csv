@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,tax,income-tax,disability-tax-credit,Disability Tax Credit (DTC),"Who qualifies for the disability tax credit, how the CRA decides, the amounts that can be claimed and how unused amounts can be transferred to a family member.","## Approval by the CRA comes first
+
+The **disability tax credit (DTC)** reduces income tax for people with a severe and prolonged impairment. You do not just claim it. A medical practitioner has to certify the impairment on an application, and the CRA has to approve it. Approval also matters beyond tax, because the Registered Disability Savings Plan and the Canada Disability Benefit both require it.
+
+## Three ways to qualify
+
+The CRA recognizes a person as eligible in one of three situations:
+
+- **A marked restriction in one category.** There are eight categories: walking, mental functions, dressing, feeding, eliminating (bowel or bladder), hearing, speaking and vision.
+- **Significant limitations in two or more categories.** Their combined effect has to be equal to a marked restriction in one.
+- **Life-sustaining therapy.** This is the separate route for people who receive therapy to support a vital function.
+
+## What a marked restriction means
+
+The activity is either out of reach for you or takes about three times longer than it would for someone your age with no impairment, despite appropriate therapy, medication and devices. It has to be there nearly all the time, and the CRA generally reads that as {fact:ca_dtc_pct} or more. The impairment also needs to have gone on for {fact:ca_dtc_months} without a break, or be expected to.
+
+## The amounts for {tax_year}
+
+Once approved, a person aged 18 or older at the end of the year can claim a disability amount of {fact:ca_dtc_amount}. Someone under 18 at the end of the year can also claim a supplement of {fact:ca_dtc_child}, which makes $16,052 in total. The person with the impairment claims it on line 31600 of their return.
+
+## Passing unused amounts to a family member
+
+When the person's own tax is too low to use the whole amount, the unused part can go to a supporting family member who was named on the application. Nothing unused is refunded. Supporting family members are the relatives the person relies on for at least one basic necessity, meaning food, shelter or clothing. The CRA's list covers the person's spouse or common-law partner, their children and grandchildren, and their parents, grandparents, brothers, sisters, uncles, aunts, nieces and nephews. A spouse or common-law partner of the person with the impairment, or a relative of the spouse who fits that list, can also qualify. A spouse claims on line 32600, and other family members claim on line 31800. If more than one person supports the same dependant, they can split the claim, but together they cannot claim more than the maximum.
+
+## Fees for the application
+
+A medical practitioner may charge a fee for completing the form. That fee may be claimed as a medical expense on line 33099 or 33199.
+",Disability Tax Credit {tax_year}: {fact:ca_dtc_amount},"The {tax_year} disability amount is {fact:ca_dtc_amount}, plus {fact:ca_dtc_child} for under 18s. See who qualifies for the disability tax credit and how it can be transferred.",,
