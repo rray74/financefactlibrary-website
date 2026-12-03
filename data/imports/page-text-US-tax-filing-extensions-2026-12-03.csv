@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,filing-and-paying,tax-filing-extensions,Tax Filing Extensions,"How to get more time to file a federal income tax return, the three ways to ask, the extra time for people living abroad, and why an extension does not delay payment.","## More time to file is not more time to pay
+
+Individual filers can request as much as {fact:us_ext_months} beyond the normal deadline. To avoid the late-filing penalty, the request has to reach the IRS by the return's due date. More time to file does not mean more time to pay: the tax you owe is still due by the original date. For most people that date is generally April 15, and interest on unpaid tax runs from the due date without extensions.
+
+## Three ways to ask
+
+- Pay some or all of the tax you expect to owe and tell the IRS the payment is for an extension. A card, your IRS online account, IRS Direct Pay, or a digital wallet can be used (wallets include Click to Pay, PayPal, and Venmo), and a confirmation number comes back for your records.
+- Submit Form 4868, the automatic extension application, electronically, either yourself or through a tax professional who e-files.
+- Mail a paper Form 4868, which is the only option for fiscal year taxpayers.
+
+If you e-file the form, keep your prior year's return handy, because you are asked for its adjusted gross income (AGI) as verification. Free File lets several companies offer Form 4868 e-filing at no cost, and the IRS advises paying electronically if you are making a payment.
+
+## Living or serving abroad
+
+A US citizen or resident alien gets {fact:us_ext_abroad_months} more to file and pay without asking, generally until June 15. This applies if, on the due date, you are on military or naval duty outside the United States and Puerto Rico, or your main business or post of duty is there.
+
+You attach a statement to the return saying which situation applies. Tax not paid by the original due date still accrues interest. Publication 54, Tax Guide for U.S. Citizens and Resident Aliens Abroad, has more.
+
+## The longer extension
+
+Checking the box on line 8 of Form 4868 requests a further {fact:us_ext_extra_months}, which brings the total to six months. Payment is still due on the original date during those extra months too.
+",Tax Filing Extension: Up to {fact:us_ext_months},"You can request up to {fact:us_ext_months} more to file your tax return, but not more time to pay. See the three ways to ask and the extra time for people abroad.",,
