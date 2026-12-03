@@ -459,7 +459,7 @@ function factValueForms(array $fact): array
  * Only rules that cannot give false alarms belong here. A rule such as "no comma before the last
  * 'and'" can't be told apart from an ordinary clause by a program, so that one stays in the style
  * file. A country with no entry has no extra checks, and the UK has none: uk.md has no rule of
- * this kind. AU, NZ and CA have entries (CA added 30 Nov 2026).
+ * this kind. AU, NZ, CA and IE have entries (CA added 30 Nov 2026, IE 3 Dec 2026).
  */
 const COUNTRY_TEXT_RULES = [
     'AU' => [
@@ -568,6 +568,50 @@ const COUNTRY_TEXT_RULES = [
             'pattern' => '/\b(?:organis|recognis|realis|minimis|maximis|summaris|authoris|categoris|capitalis|finalis|utilis|prioritis|specialis|criticis|penalis|annualis|standardis|apologis|emphasis(?=e[sd]?\b)|memoris|customis|legalis)(?:e|es|ed|ing|ation|ations)\b/i',
             'label'   => 'a British "-ise" spelling',
             'fix'     => 'Canadian English spells these with -ize (organize, recognize).',
+        ],
+    ],
+    // Ireland (added 3 Dec 2026, planned and not live: there is no IE jurisdiction row yet). The rules in
+    // docs/house-style/ie.md that a program can check exactly. They are the New Zealand ones (day-first
+    // dates with no ordinal and no comma, no em dashes, single quotation marks) plus a euro rule. The
+    // single-quote and em-dash rules are marked provisional in ie.md, so if Richard decides otherwise
+    // remove them here in the same commit. Left out because they would give false alarms: "programme"
+    // (Irish English keeps it), ranges written with a dash (an official name or code can contain one),
+    // "allowance" (several real payments are called allowances) and "Eire" (an official name can use it).
+    'IE' => [
+        // ie.md (provisional): "don't use em dashes." The en dash is U+2013 and is not matched.
+        [
+            'pattern' => '/\x{2014}/u',
+            'label'   => 'an em dash',
+            'fix'     => 'Irish house style does not use em dashes. Use a comma, a colon or a full stop instead.',
+        ],
+        // ie.md: dates are written 1 January 2027, with no ordinal and no comma before the year.
+        [
+            'pattern' => '/\b\d{1,2}(?:st|nd|rd|th)\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/',
+            'label'   => 'a date with an ordinal',
+            'fix'     => 'Write dates as in 1 January 2027, with no "st", "nd", "rd" or "th".',
+        ],
+        [
+            'pattern' => '/\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December),\s+\d{4}\b/',
+            'label'   => 'a comma between the month and the year',
+            'fix'     => 'Write dates as in 1 January 2027, with no comma between the month and the year.',
+        ],
+        // ie.md (provisional): "use single quotation marks."
+        [
+            'pattern' => '/["\x{201C}\x{201D}]/u',
+            'label'   => 'double quotation marks',
+            'fix'     => 'Irish house style uses single quotation marks.',
+        ],
+        // ie.md: "no '.00' on whole euro" (€1,000, not €1,000.00).
+        [
+            'pattern' => '/€\d[\d,]*\.00(?!\d)/u',
+            'label'   => 'a whole-euro amount with ".00"',
+            'fix'     => 'Write whole euro without cents, as in €1,000.',
+        ],
+        // ie.md: "do not write 'EUR' or 'euro' before a figure": the sign goes in front of the numerals.
+        [
+            'pattern' => '/\b(?:EUR|euro)\s?\d/',
+            'label'   => 'EUR or "euro" written before a figure',
+            'fix'     => 'Write the euro sign straight in front of the numerals, as in €1,000.',
         ],
     ],
 ];
