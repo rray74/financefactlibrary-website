@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,pay-and-leave,federal-bereavement-leave,Federal Bereavement Leave,"How much bereavement leave employees of federally regulated employers get, how many days are paid, how the time limits work and what notice is needed.","## Leave when a family member dies
+
+When an immediate family member dies, an employee of a federally regulated employer can take up to {fact:ca_bl_days} of bereavement leave. It can be split over one or two periods, which must fall between the day of the death and a point 6 weeks after the final one of the funeral, burial or memorial service. A person already on compassionate care leave, or leave for a relative's critical illness, can use it if the person they are looking after dies. Provinces and territories set the rules for other workplaces.
+
+## The death of a child is treated separately
+
+When a child of yours, or of your spouse or common-law partner, dies, the leave is up to {fact:ca_bl_child}. The time limit is longer: 12 weeks past the last of the funeral, burial or memorial service. In this context, a child is a person under 18, or someone for whom you or your spouse or partner is entitled to the Canada caregiver credit.
+
+## How many days are paid
+
+Of the leave taken, {fact:ca_bl_paid} are paid, once an employee has had 3 consecutive months of continuous service. Where pay is irregular or not hourly, the amount is an average of daily earnings, without overtime, across the 20 working days before the leave began.
+
+## Notice and documents
+
+You must tell your employer in writing, as soon as possible, when the leave starts, why you are taking it and how long it will be. No other documents are required. Changing how long the leave lasts is also done in writing. If the leave is over 4 weeks long, written notice of at least 4 weeks is expected for a shortened return unless there is a good reason, and otherwise the employer may delay your return by up to 4 weeks.
+
+You can ask your employer to let you take the leave later than the usual period. On returning, you get your old job back, or a comparable one in the same place on the same wages and benefits.
+",Federal Bereavement Leave: {fact:ca_bl_days},"Federally regulated employees get {fact:ca_bl_days} of bereavement leave, or {fact:ca_bl_child} after a child's death, with the first {fact:ca_bl_paid} paid. See the notice rules.",,
