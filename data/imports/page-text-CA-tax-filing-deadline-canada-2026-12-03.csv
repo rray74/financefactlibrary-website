@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,tax,income-tax,tax-filing-deadline-canada,Tax Filing Deadline and Late-Filing Penalty,"When personal tax returns are due, the later date for self-employed people, how the late-filing penalty is worked out and what happens to interest.","## The usual deadline is April 30
+
+For most people, the return for a tax year is due by April 30 of the next year. A self-employed person, or the spouse or partner of one, normally has until June 15 of the next year. Any tax you owe is still due by April 30, so the later filing date does not delay payment or the start of interest.
+
+A due date on a weekend or CRA-recognized public holiday moves to the next business day, as long as the return arrives or is postmarked by then.
+
+## Filing matters even with no income
+
+Benefit and credit payments are calculated from your return, so the CRA advises filing every year, even with no income, and on time.
+
+## The late-filing penalty
+
+The late-filing penalty needs two things: filing after the due date, and owing money. A refund position means no late-filing penalty. The base is {fact:ca_fd_pen} of the balance owing. For every full month of lateness a further {fact:ca_fd_month} is added, and the additions stop after {fact:ca_fd_max}.
+
+With a $100 balance and a return filed 3 full months late, the penalty rate is 8%, the basic rate plus 3 monthly additions, so the penalty is $8.
+
+Late filing again after a penalty in any of the last 3 years can mean a higher penalty.
+
+## Interest
+
+Interest is charged on the unpaid balance and also on any penalty. Interest runs on a balance not paid by April 30, whichever filing date applies to you.
+",Canada Tax Filing Deadline: April 30,"Most people file by April 30 and the self-employed by June 15, though tax owing is due April 30. See how the {fact:ca_fd_pen} late-filing penalty and interest work.",,
