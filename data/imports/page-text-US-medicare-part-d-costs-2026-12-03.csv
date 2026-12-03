@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,social-security-and-retirement,medicare,medicare-part-d-costs,Medicare Part D Costs,"What Medicare drug coverage (Part D) costs, the yearly out-of-pocket limit, what varies by plan, and the help available for people with limited income.","## A yearly limit on what you pay
+
+Medicare drug coverage (Part D) caps your out-of-pocket drug costs each year. For {tax_year}, the limit is {fact:us_mcr_d_oop}. Your deductible and out-of-pocket spending count toward it, as do certain payments made for you, for example through Extra Help.
+
+## What varies by plan
+
+Premiums depend on the plan, and income can raise what you pay. Deductibles, copayments, and coinsurance also depend on the plan and the pharmacy, so comparing drug plans in your area shows what you would pay.
+
+## Extra Help for limited income
+
+Extra Help pays plan premiums and other drug costs for people with limited income and resources. Qualifying for Extra Help also removes the Part D late enrollment penalty.
+
+## Joining a drug plan
+
+A drug plan can be joined with just Part A or just Part B. A Part D late enrollment penalty is avoided by having drug coverage from the time you first get Medicare and by keeping any gap in creditable drug coverage (similar in value to Part D) under {fact:us_mcr_d_days}.
+",Medicare Part D Out-of-Pocket Limit {tax_year},Medicare drug coverage (Part D) has a yearly limit on what you pay out of pocket: {fact:us_mcr_d_oop} in {tax_year}. See what else varies by plan and how Extra Help works.,,
