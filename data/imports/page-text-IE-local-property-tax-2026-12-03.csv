@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,capital-taxes,local-property-tax,Local Property Tax,"How Local Property Tax is worked out in Ireland: the 19 valuation bands and their basic charges, the rate for the highest-value homes and the local adjustment.","## Local Property Tax is a yearly charge set by your home's valuation band
+
+Local Property Tax (LPT) is a yearly charge that depends on which valuation band your home fell into on 1 November 2025. The table Revenue publishes is for the 2026 to 2030 valuation period. For a home valued below {fact:ie_lpt_band19_top}, you pick its band on your LPT Return.
+
+There are 19 bands, and each has a basic charge. The lowest covers properties worth up to {fact:ie_lpt_band1_top}, with a basic charge of {fact:ie_lpt_band1_charge}. The second band has a basic charge of {fact:ie_lpt_band2_charge}. The top band covers values up to {fact:ie_lpt_band19_top}, and its basic charge is {fact:ie_lpt_band19_charge}. Revenue's page has the full table.
+
+## Homes worth more than the top band are charged on their market value
+
+A property above the top band limit does not get a band. Its charge adds three parts: {fact:ie_lpt_mv_rate_1} on the first {fact:ie_lpt_mv_split} of the value you declare, {fact:ie_lpt_mv_rate_2} on the slice from {fact:ie_lpt_mv_split} up to {fact:ie_lpt_band19_top}, and {fact:ie_lpt_mv_rate_3} on anything above {fact:ie_lpt_band19_top}.
+
+Your LPT Return must state the market value you declare for the property.
+
+## Your council can change the charge
+
+The basic charge is not always what you pay. A council can set its LPT rate as much as {fact:ie_lpt_adj_up_max} above the basic rate or {fact:ie_lpt_adj_down_max} below it. This is the Local Adjustment Factor. The adjustment for your council can make your charge higher or lower than the basic charge for your band.
+
+Revenue's page lists the adjustment for each local authority for 2027, and it has an online calculator for working out your own charge.
+",Ireland Local Property Tax {tax_year} Bands,"Local Property Tax in Ireland starts at {fact:ie_lpt_band1_charge} for a home worth up to {fact:ie_lpt_band1_top}. See all the valuation bands, the higher-value rates and local adjustments.",,
