@@ -1,6 +1,6 @@
 # Ireland content map
 
-Status: **plan only, first written 3 December 2026. Nothing is built, nothing is decided, nothing in code or the database has changed.**
+Status: **plan only, first written 3 December 2026 (source tests run from the Mac and the server the same day). Nothing is built, nothing is decided, nothing in code or the database has changed.**
 Ireland here means the Republic of Ireland. The plan proposes **18 launch pages** and a second wave, in the shape of
 `nz-content-map.md` (the template). The tables hold **no figure values**: a value goes into a CSV only after it has been read off its
 official source page on the day the CSV is built (`core.md`, `scripts/read-source.php`). Where a page's *kind* of figure is named, it is a label.
@@ -27,7 +27,7 @@ not that the figure was checked. Search summaries also quoted figures and dates.
 - [x] Test the main official sites from the Mac (3 December): Revenue, Citizens Information, gov.ie, Central Bank of Ireland, SEAI, the
       Workplace Relations Commission, First Home Scheme, ECB and RTB all read.
 - [ ] **Richard approves or edits this plan** (page list, the decisions below).
-- [ ] Re-run `check-source-access.php` on the server over SSH (needs Richard's OK) before any page rests on a source.
+- [x] Re-run `check-source-access.php` on the server over SSH (3 December, read-only): **23 of 26 read. Not readable from the server: the 2026 rates-of-payment PDF on `assets.gov.ie` and `myfuturefund.ie` (both "almost empty", the same as from the Mac), and `seai.ie` (HTTP 403 on every variant, though it read from the Mac).** Every Revenue, Citizens Information, gov.ie service page, Central Bank, ECB, First Home Scheme, WRC and RTB address read from the server too.
 - [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
 - [ ] Migration for the `IE` jurisdiction row (next free number is **045**, check the folder), then source rows.
 - [ ] `COUNTRY_TAX_YEARS` and `COUNTRY_WORDING` entries, and `docs/house-style/ie.md` modelled on `uk.md` and `au.md`.
@@ -89,7 +89,7 @@ Subcategories: State pension (9), Workplace pensions (10).
 | 11 | **Help to Buy** `help-to-buy-ireland` | A refund of tax paid, for first-time buyers of new homes | Maximum refund, percentage of the price, property value limit, end date | `https://www.revenue.ie/en/property/help-to-buy-incentive/how-much-can-you-claim.aspx` | OK | **Dated wording: a higher cap from 7 October 2026 was reported, with the earlier cap still covering earlier dates. The page may carry both. Search also showed a Revenue statistics page still quoting the original scheme.** Prefer the "how much can you claim" page |
 | 12 | **First Home Scheme** `first-home-scheme` | Shared equity: the State and banks take a share for a first home | Maximum share funded, the lower share when combined with Help to Buy, price ceilings by area | `https://www.firsthomescheme.ie/about-the-scheme/eligibility/` | OK. **Where the ceiling table sits is not known, and ceilings were said to be reviewed during 2025. Read it live. It has many cards (one per area), so check the card count** | When the ceilings are reviewed |
 | 13 | **Rent Tax Credit** `rent-tax-credit` | Irish-only credit for renters | Maximum credit for an individual and for a couple, the years it covers | `https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/index.aspx` | OK | Budget. **Dated wording: a higher credit for 2027 was reported as announced, not yet law** |
-| 14 | **SEAI home energy grants** `home-energy-grants-ireland` | Government grants for insulation and heat pumps. Not a tax page, but the highest-intent home topic | Grant amounts by measure | `https://www.seai.ie/grants/home-energy-grants/` (read on 3 December, the page sent back text, **the grant table was not inspected**) | OK. **Read the table before committing the page** | When SEAI revises grants. Drop first if the page is only a list of links |
+| 14 | **SEAI home energy grants** `home-energy-grants-ireland` | Government grants for insulation and heat pumps. Not a tax page, but the highest-intent home topic | Grant amounts by measure | `https://www.seai.ie/grants/home-energy-grants/` (read from the Mac, **but HTTP 403 from the server on 3 December, so it cannot be a card source**) | **BLOCKED from the server.** Drop to the second wave unless another SEAI page or a gov.ie page reads | When SEAI revises grants. Drop first if the page is only a list of links |
 
 Subcategories: First home buyers (11, 12), Renting (13), Energy grants (14).
 
@@ -104,7 +104,7 @@ Subcategories: First home buyers (11, 12), Renting (13), Energy grants (14).
 
 Subcategories: Pay and leave (15, 16, 17), Government payments (18).
 
-Rough count: about 60 to 80 figures, depending on pages 12 and 14. **Pages to drop first if 18 is too many: 14 (SEAI grants) and 8 (ECB rate).**
+Rough count: about 60 to 80 figures, depending on pages 12 and 14. **Page 14 (SEAI grants) is blocked from the server: move it to the second wave unless it can be sourced elsewhere, which leaves 17 launch pages. If that is still too many, drop 8 (ECB rate) next.**
 
 ## Second wave (not in the launch set)
 
@@ -119,7 +119,7 @@ DIRT and exit tax, Stamp duty, Capital Acquisitions Tax (gift and inheritance th
 5. **No national rate, no regional layer.** There are no states or provinces. Local property tax has a local-authority adjustment, which the page must handle in words only if its source states it.
 6. **Budget timing.** The Budget is in October and most measures start on 1 January, but some start on the day of the Budget or on other dates. **Almost every page in this plan has a "dated wording" risk right now**, since the Budget for 2027 was announced a few weeks before this was written. Build every page against live pages and note exact start dates, and expect a January refresh like Australia's 1 January 2027 one (`docs/TODO.md` key dates).
 7. **Stale official pages are common.** Search showed old gov.ie rate pages and one Revenue statistics page still carrying earlier figures. The live-read rule exists for exactly this: read the dated page, and when two official pages disagree, record both in the card note and ask.
-8. **Not readable.** `assets.gov.ie` booklet PDF (2026 rates of payment) and `myfuturefund.ie` return almost no text. Neither can be a card source until another way is found (the server may read them, to test).
+8. **Not readable, from the Mac or the server (tested 3 December).** The `assets.gov.ie` booklet PDF (2026 rates of payment) and `myfuturefund.ie` return almost no text, and `seai.ie` returns HTTP 403 from the server. None can be a card source until another way is found.
 
 ## Slugs
 
@@ -165,9 +165,9 @@ A migration (**045**, check the folder first), modelled on `022_australia_jurisd
 | `ecb.europa.eu` | Page 8 | **Needed if page 8 stays.** Reads |
 | `firsthomescheme.ie` | Page 12 | **Needed.** Reads |
 | `workplacerelations.ie` | Pages 15, 16 | **Needed.** Reads |
-| `seai.ie` | Page 14 | **Needed if page 14 stays.** Reads |
+| `seai.ie` | Page 14 | **Not usable yet**: HTTP 403 from the server (reads from the Mac) |
 | `rtb.ie` | Second wave | Not needed at launch. Home page reads |
-| `myfuturefund.ie` | Page 10 | **Not usable yet**: page text comes back empty |
+| `myfuturefund.ie` | Page 10 | **Not usable yet**: page text comes back empty from the Mac and the server |
 
 ## Order of work
 
