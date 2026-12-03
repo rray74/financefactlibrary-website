@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,savings-and-investments,retirement-accounts,simple-ira-contribution-limits,SIMPLE IRA Contribution Limits,"How a SIMPLE IRA plan works, the yearly limit on employee contributions, the catch-up amounts, what employers must contribute, and the extra tax on early withdrawals.","## A retirement plan for small employers
+
+A SIMPLE IRA plan, short for Savings Incentive Match PLan for Employees, funnels both employee and employer money into traditional IRAs opened for each employee. It is well suited to a small employer with no other retirement plan. The employer cannot have another retirement plan, and the plan is generally for businesses with 100 or fewer employees. Employers generally have no filing requirement, and employees are always fully vested in the money in their SIMPLE IRAs.
+
+## What employees can contribute
+
+For {tax_year}, the amount employees can generally contribute is {fact:us_simple_limit}. A higher limit of {fact:us_simple_higher} applies in certain applicable plans under SECURE 2.0. The catch-up for employees aged 50 and over in most plans is {fact:us_simple_catchup}, and in certain applicable plans it is {fact:us_simple_catchup_applic}. Employees aged 60 to 63 in SIMPLE plans can make a higher catch-up of {fact:us_simple_catchup_6063}.
+
+## What employers must contribute
+
+Each year the employer has to choose one of two formulas. One is a matching contribution of up to {fact:us_simple_match} of the employee's pay, and it is made only for employees who contribute. The other is a {fact:us_simple_nonelective} contribution for every eligible employee, which applies even to those who contribute nothing themselves. SECURE 2.0 adds options for some employers, including an extra nonelective contribution made in a uniform way.
+
+## Limits and restrictions
+
+Total contributions to each employee's SIMPLE IRA are limited, contributions are inflexible from year to year, and no discrimination testing is needed. Borrowing from the account is not allowed, and it cannot secure a loan.
+
+## Withdrawals
+
+You can withdraw while still working, but the amount is included in income and carries a 10% additional tax if you are under age 59½. For withdrawals in the first two years of participation, that additional tax rises to 25%.
+",SIMPLE IRA Limit {tax_year}: {fact:us_simple_limit},"The SIMPLE IRA employee contribution limit is {fact:us_simple_limit} for {tax_year}, with catch-up amounts from age 50. See employer contributions and early withdrawal tax.",,
