@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,pay-and-leave,maternity-benefit-ireland,Maternity Benefit,"What Maternity Benefit is in Ireland, how much it pays and for how long, who qualifies and when your leave must start.","## Maternity Benefit pays a weekly amount while you are on maternity leave
+
+The payment supports employed and self-employed people with PRSI cover during maternity leave. At the full rate you receive {fact:ie_mb_rate} weekly over {fact:ie_mb_weeks}. Half the rate is paid to some people who already get certain other social welfare payments.
+
+It is taxable, but no USC or PRSI is charged on it. If you have dependants, you may get more: the department compares the flat rate with the Illness Benefit rate you would get if you were off sick, including increases for dependants, and pays the higher one. Payment goes into a current or deposit account at a bank or building society. A mortgage account cannot receive it. Your employer may keep paying your full pay during leave, and may ask for your benefit to be paid to them.
+
+## When your leave must start
+
+The earliest start is {fact:ie_mb_earliest_weeks} ahead of the end of the due week, and leave has to begin at least two weeks ahead of it. The deadline for starting leave is the Monday before the due week. After the paid weeks, a further {fact:ie_mb_unpaid_weeks} of unpaid leave is available, and each week may earn a PRSI credit.
+
+## Who qualifies
+
+You need enough PRSI paid. One route is to have {fact:ie_mb_prsi_weeks} of PRSI paid within the year before your leave begins. Other combinations of paid and credited weeks can also qualify, and the department sets them out. Class A, E and H contributions count. Self-employed Class S contributions can help if you were self-employed before becoming an employee.
+
+## Certificates
+
+Employees need a doctor's certificate confirming the due date, then give it to their employer, who completes an MB2 certificate. The MB2 goes with the application. Self-employed people need their doctor to complete an MB3 form after the 24th week of pregnancy.
+
+## Special cases
+
+If a baby is born early, the benefit can be paid for an extra period. Where a pregnancy ends in a stillbirth or miscarriage, from the 24th week or with a birth weight of 400 grammes or more, {fact:ie_mb_weeks} of maternity leave applies, provided PRSI cover is in place. If your baby is in hospital, the last 12 weeks of leave and benefit can be put off for up to 6 months. A serious health condition can allow you to put part or all of your leave on hold, with medical evidence.
+
+The department's page points to Budget 2027 measures. They are not in the figures above.
+",Ireland Maternity Benefit: {fact:ie_mb_rate} a Week,"Maternity Benefit in Ireland pays {fact:ie_mb_rate} a week for {fact:ie_mb_weeks}. See who qualifies, when your leave must start and what happens after a premature birth.",,
