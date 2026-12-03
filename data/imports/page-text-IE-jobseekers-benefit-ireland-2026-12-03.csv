@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,government-payments,jobseekers-benefit-ireland,Jobseeker's Benefit,"The two jobseeker payments in Ireland: Jobseeker's Pay-Related Benefit linked to your earnings, and Jobseeker's Benefit, with the rates, how long they last and who qualifies.","## Ireland has two payments for people out of work who have paid PRSI
+
+Jobseeker's Pay-Related Benefit covers people left fully unemployed, with a final working day on or after Friday 28 March 2025. It is linked to what you earned before. Jobseeker's Benefit, with fixed rates, is for part-time, casual, short-time and seasonal workers, people whose job follows the school or academic year, retained fire-fighters and those who last worked before 28 March 2025. Both depend on your PRSI record. People short of contributions may instead be able to claim Jobseeker's Allowance, which is means tested.
+
+## Jobseeker's Pay-Related Benefit
+
+Your weekly payment is a share of your average gross weekly earnings over the 12 months before the 8 weeks leading up to your job loss, with the figures taken from Revenue. If you have 5 or more years of contributions (260 or more), it is paid for up to {fact:ie_jprb_weeks_long} at these rates:
+
+- for the first 13 weeks, {fact:ie_jprb_rate1} of earnings, with a ceiling of {fact:ie_jprb_cap1} a week
+- for the next 13 weeks, {fact:ie_jprb_rate2}, with a ceiling of {fact:ie_jprb_cap2}
+- for the last 13 weeks, {fact:ie_jprb_rate3}, with a ceiling of {fact:ie_jprb_cap3}
+
+A record of 2 to 5 years (104 to 259 contributions) brings {fact:ie_jprb_rate3} of earnings, capped at {fact:ie_jprb_cap3} a week, for {fact:ie_jprb_weeks_short}. A minimum of {fact:ie_jprb_min} a week applies in both cases.
+
+To qualify you need at least {fact:ie_jb_contribs} at Class A, H or P, at least 4 in the 10 weeks before you apply and at least 26 in the 52 weeks before your first day of unemployment. The department wants applications within 6 weeks of the job ending. The payment is taxable, but the department pays it without deducting tax and tells Revenue. Redundancy pay has no effect on whether you qualify.
+
+## Jobseeker's Benefit
+
+The age range for Jobseeker's Benefit is 18 up to 66. The payment period is {fact:ie_jb_months_short} or {fact:ie_jb_months_long}, decided by the contributions paid. The full weekly payment is {fact:ie_jb_full}, with an increase of {fact:ie_jb_qa} for a qualified adult. How much you get depends on what you earned each week, on average, in the governing contribution year:
+
+- under {fact:ie_jb_earn_t1}: {fact:ie_jb_rate_t1}
+- from {fact:ie_jb_earn_t1} to under {fact:ie_jb_earn_t2}: {fact:ie_jb_rate_t2}
+- from {fact:ie_jb_earn_t2} to under {fact:ie_jb_earn_t3}: {fact:ie_jb_rate_t3}
+- {fact:ie_jb_earn_t3} or more: {fact:ie_jb_full}
+
+You must be under pension age, able to work and available for full-time work, and genuinely looking for work, with at least 4 days in every 7 without work. You must also meet the contribution tests, one of which is {fact:ie_jb_contribs} employment contributions at Class A, H or P.
+",Ireland Jobseeker's Benefit Rates,"Jobseeker's Pay-Related Benefit in Ireland pays up to {fact:ie_jprb_cap1} a week, and Jobseeker's Benefit pays {fact:ie_jb_full} at most. See the rates, duration and who qualifies.",,
