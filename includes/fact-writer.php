@@ -114,6 +114,12 @@ const FACT_SOURCE_ALLOWLIST = [
     // NULL (not verified). gov.ie, citizensinformation.ie, centralbank.ie, ecb.europa.eu and firsthomescheme.ie
     // are still NOT here.
     'revenue.ie'              => null,
+    // gov.ie, added 3 Dec 2026 on Richard's instruction, for the Irish Department of Social Protection pages
+    // (PRSI, State Pension, Maternity Benefit, Jobseeker's Benefit). gov.ie is the single portal for every
+    // department, so this admits every department's pages, as govt.nz does for New Zealand. Read from the Mac
+    // and the server on 3 Dec 2026. Licence is NULL (not verified). citizensinformation.ie, centralbank.ie,
+    // ecb.europa.eu and firsthomescheme.ie are still NOT here.
+    'gov.ie'                  => null,
 ];
 
 /**
