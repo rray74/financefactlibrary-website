@@ -108,6 +108,12 @@ const FACT_SOURCE_ALLOWLIST = [
     // ecb.europa.eu, firsthomescheme.ie) are NOT here yet: each needs Richard's approval, and gov.ie and
     // Citizens Information are open decisions in the content map. Licence is NULL (not verified).
     'workplacerelations.ie'   => null,
+    // Revenue (the Irish tax authority), added 3 Dec 2026 on Richard's instruction, for the Irish tax pages
+    // (income tax bands and credits, USC, capital gains tax, Local Property Tax). Read from the Mac and the
+    // server on 3 Dec 2026. Subdomains of revenue.ie are allowed with it, as for other entries. Licence is
+    // NULL (not verified). gov.ie, citizensinformation.ie, centralbank.ie, ecb.europa.eu and firsthomescheme.ie
+    // are still NOT here.
+    'revenue.ie'              => null,
 ];
 
 /**
