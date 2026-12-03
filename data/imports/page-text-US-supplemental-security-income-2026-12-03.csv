@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,social-security-and-retirement,disability-benefits,supplemental-security-income,Supplemental Security Income (SSI),"Who can get Supplemental Security Income, the maximum monthly federal payment amounts, how income lowers the payment, and what recipients must report.","## A program for people with little income and few resources
+
+Supplemental Security Income (SSI) is a monthly payment for disabled people and older adults whose income and resources are low or nonexistent. Adults and children qualify when their income and resources are minimal and they have a disability, are blind, or are 65 or older.
+
+## The maximum federal payment
+
+The monthly federal maximums for {tax_year} are {fact:us_ssi_ind} for an eligible individual, {fact:us_ssi_couple} when that individual has an eligible spouse, and {fact:us_ssi_ess} for an essential person. The maximums are indexed: whenever Social Security benefits get a cost-of-living increase, they get it too. Each year, the unrounded annual amount is raised by that increase, divided by 12, and rounded down to the next lower whole dollar.
+
+## What reduces the payment
+
+The monthly maximum is lowered by your monthly countable income. Where an eligible individual has an eligible spouse, the reduced amount is shared equally by the two. Your actual payment also depends on your living situation, the things you own, and other factors, and some states add a supplement to the federal payment.
+
+## What recipients must report
+
+Recipients report wages and other income every month, along with any change to their resources or living arrangements. Social Security offers email or text reminders to help with the monthly wage report.
+
+## Help while on SSI
+
+Programs such as the Supplemental Nutrition Assistance Program (SNAP) and Medicaid can help recipients with basic needs and costs.
+",SSI Payment Amounts {tax_year},The maximum federal SSI payment is {fact:us_ssi_ind} a month for an individual and {fact:us_ssi_couple} for a couple in {tax_year}. See who qualifies and how income reduces it.,,
