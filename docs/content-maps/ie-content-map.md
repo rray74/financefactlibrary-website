@@ -1,0 +1,182 @@
+# Ireland content map
+
+Status: **plan only, first written 3 December 2026. Nothing is built, nothing is decided, nothing in code or the database has changed.**
+Ireland here means the Republic of Ireland. The plan proposes **18 launch pages** and a second wave, in the shape of
+`nz-content-map.md` (the template). The tables hold **no figure values**: a value goes into a CSV only after it has been read off its
+official source page on the day the CSV is built (`core.md`, `scripts/read-source.php`). Where a page's *kind* of figure is named, it is a label.
+
+How the sources were found: addresses came from web search results and were then **tested with `scripts/check-source-access.php`
+from the Mac on 3 December 2026** (VPN state unknown, not yet run from the server). "Read" below means the fetcher got a real page back,
+not that the figure was checked. Search summaries also quoted figures and dates. They are **not recorded here**, but the
+"dated wording" notes below are leads taken from them, **unverified until the page itself is read**.
+
+## What already exists in code for Ireland
+
+| Where | What is there |
+|---|---|
+| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | **Nothing for `IE`.** Ireland's tax year is the calendar year, so the existing `'single'` style (as US and Canada, `month 1, day 1`) fits |
+| `includes/functions.php`, `COUNTRY_WORDING` | **Nothing for `IE`.** Needs short "Ireland", adjective "Irish", sources "Revenue, the Department of Social Protection and the Central Bank of Ireland" (to confirm) |
+| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | No `IE` rules yet |
+| `jurisdictions` row, sources, `FACT_SOURCE_ALLOWLIST` | **Nothing yet** |
+| Slugs | Generic slugs are taken by other countries (`minimum-wage`, `annual-leave`, `income-tax-rates`, `capital-gains-tax` and others appear in earlier CSVs), so Ireland needs a `-ireland` suffix on generic subjects |
+
+## To do
+
+`[x]` done, `[ ]` still to do. Last updated 3 December 2026.
+
+- [x] Test the main official sites from the Mac (3 December): Revenue, Citizens Information, gov.ie, Central Bank of Ireland, SEAI, the
+      Workplace Relations Commission, First Home Scheme, ECB and RTB all read.
+- [ ] **Richard approves or edits this plan** (page list, the decisions below).
+- [ ] Re-run `check-source-access.php` on the server over SSH (needs Richard's OK) before any page rests on a source.
+- [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
+- [ ] Migration for the `IE` jurisdiction row (next free number is **045**, check the folder), then source rows.
+- [ ] `COUNTRY_TAX_YEARS` and `COUNTRY_WORDING` entries, and `docs/house-style/ie.md` modelled on `uk.md` and `au.md`.
+- [ ] Run the slug collision query (below) on MAMP.
+- [ ] Build the reference page first (page 15, minimum wage), then the rest in the order under "Order of work".
+
+## Decisions waiting
+
+1. **Is this the next country after the US, Canada and New Zealand, and how many pages at launch?** The plan proposes 18. The drip runs 2 a day across all countries, so a new country joins the same queue (`docs/drip-rules.md`).
+2. **`gov.ie` on the allowlist.** `gov.ie` is the single portal for every department, so allowing it admits all of them, like `govt.nz` for New Zealand. The Department of Social Protection pages and the rates booklet live there, and the booklet is on the `assets.gov.ie` subdomain. Options: allow `gov.ie` as a whole, or allow only `assets.gov.ie` plus `citizensinformation.ie` for rates and accept slightly weaker sourcing. **Recommend allowing `gov.ie`.** It is one government's own portal, and the alternative leaves welfare pages resting on a secondary summary.
+3. **Citizens Information as a primary source.** It is a statutory body (the Citizens Information Board) and reads cleanly, but it summarises other departments. Rule proposed: use it for rules and rates only when Revenue or gov.ie cannot be read, and read the primary page too whenever both exist.
+4. **Spelling and style.** Irish English follows British spelling. Proposed: as the UK file, "€" written bare as the sources do, dates as "1 January 2027". Irish-language names (Revenue's "Coimisinéirí Ioncaim", "Dáil", "Oireachtas") only where an official page uses them.
+5. **Ireland and Northern Ireland.** The UK pages already cover Northern Ireland. Every Irish page must say "Ireland" or "the Republic of Ireland" at first use and never "Irish" for Northern Ireland topics. Decide whether each page carries a one-line note pointing to the UK page for Northern Ireland.
+6. **Category names.** Proposed: Tax; Savings & Investments; Pensions & Retirement; Mortgages & Property; Work & Benefits. (Categories belong to one country, so Ireland can name its own.)
+7. **Rate page.** The ECB key interest rate (page 8). Ireland has no national central-bank rate of its own, because monetary policy is the ECB's. Decide if it is a launch page: it needs the 42-day check, the no-rising-or-falling rule, and the ECB's meeting calendar read live.
+8. **Drip pace.** Start the Irish drip alongside the others or hold until New Zealand and the US second waves finish?
+
+## The launch set: 18 pages proposed
+
+Fact keys would start `ie_`. Slugs are proposed. **Read** is the result of the 3 December test from the Mac. **Dated wording** marks a page
+where search summaries suggested a recent or announced change (the Budget for 2027, announced in October 2026, and measures said to start on
+7 October 2026 or 1 January 2027). **Treat all of that as a lead, not a fact**: read the live page and write only what it states.
+
+### Tax (6 pages)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 1 | **Income tax rates and bands** `income-tax-rates-and-bands-ireland` | Anchor tax page | Standard and higher rates, standard rate cut-off point for a single person and for couples | `https://www.revenue.ie/en/jobs-and-pensions/calculating-your-income-tax/how-income-tax-is-calculated.aspx` | OK | Each Budget, normally 1 January. **Dated wording.** |
+| 2 | **Income tax credits** `income-tax-credits-ireland` | Credits, not allowances, are how Irish tax works. Personal, employee and earned income credits, and others | Credit amounts | `https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax-credits-and-reliefs/introduction-to-income-tax-credits-and-reliefs/` plus a Revenue credits page (**address to find**) | CI OK, Revenue page not yet found | Each Budget. **Dated wording** |
+| 3 | **Universal Social Charge (USC)** `universal-social-charge` | An Irish-only tax with its own bands | USC rates and the band limits | `https://www.revenue.ie/en/jobs-and-pensions/usc/index.aspx` (tested earlier) and `https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/universal-social-charge/` | OK | Each Budget. **Dated wording** |
+| 4 | **PRSI contribution rates** `prsi-contribution-rates` | Social insurance, the UK National Insurance equivalent | Class A employee and employer rates, the weekly earnings thresholds | `https://www.citizensinformation.ie/en/social-welfare/irish-social-welfare-system/social-insurance-prsi/paying-social-insurance/`; the Department of Social Protection's PRSI guide is a PDF on `assets.gov.ie` (**address to confirm and test**) | CI OK, PDF not tested | Rates change on dates inside the year, not only 1 January. **Dated wording** |
+| 5 | **Capital gains tax** `capital-gains-tax-ireland` | The rate and the yearly exemption | CGT rate, annual exempt amount | `https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx` | OK | Budget. **Dated wording: a rate change from 7 October 2026 was reported, with the old rate still applying before it. Write both only if the page states them** |
+| 6 | **Local Property Tax** `local-property-tax` | A yearly tax on homes with valuation bands | Valuation bands, the rate | `https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx` | OK | Revenue revalues on a multi-year cycle. **Check which cycle the page states** (the archived pages for earlier cycles stay online) |
+
+Subcategories: Income tax (1, 2, 3), Social insurance (4), Capital taxes (5, 6).
+
+### Savings and investments (2 pages)
+
+| # | Page and slug | Why it is in | Planned figures | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 7 | **Deposit Guarantee Scheme** `deposit-guarantee-scheme-ireland` | Like UK FSCS and AU Financial Claims Scheme | Protected amount per person per institution | `https://www.centralbank.ie/consumer-hub/deposit-guarantee-scheme` | OK | Rarely |
+| 8 | **ECB key interest rates** `ecb-interest-rates` (**the rate page**) | Euro-area policy rate that drives Irish mortgages and savings. Decision 7 | ECB main refinancing rate, deposit facility rate | `https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html` | OK | At the ECB's scheduled meetings (read the calendar live). Rate-page rules apply: no rate in any field, no rate placeholder, nothing about rising or falling |
+
+Subcategory: Savings and interest rates (7, 8). A DIRT (deposit interest tax) page is second wave.
+
+### Pensions and retirement (2 pages)
+
+| # | Page and slug | Why it is in | Planned figures | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 9 | **State Pension (Contributory)** `state-pension-contributory` | The public pension, like UK State Pension and AU Age Pension | Pension age, maximum weekly rate, the contributions needed, rate for a qualified adult | `https://www.citizensinformation.ie/en/social-welfare/older-and-retired-people/state-pension-contributory/` and `https://www.gov.ie/en/service/e6f908-state-pension-contributory/` | Both OK. **The rates booklet PDF came back empty, so the weekly rate has to come from a readable page.** **Trap: search showed one gov.ie rates page still carrying the previous year's maximum**, so never take a rate from a page without its date | Each January (Budget). **Dated wording: 2027 rate is announced, not paid** |
+| 10 | **Auto-enrolment (MyFutureFund)** `myfuturefund-auto-enrolment` | New workplace pension, like UK auto-enrolment and AU super guarantee | Employee, employer and State contribution rates by year of membership, earnings band, eligible ages | `https://www.citizensinformation.ie/en/money-and-tax/personal-finance/pensions/auto-enrolment/` (OK). The scheme's own site `myfuturefund.ie` came back **almost empty** (JavaScript), so look for the same figures on a gov.ie page | CI OK, own site unreadable | **Search summaries showed two official sources disagreeing on the year each rate is reached. Read the page and the gov.ie handbook and state only what both agree on** |
+
+Subcategories: State pension (9), Workplace pensions (10).
+
+### Mortgages and property (4 pages)
+
+| # | Page and slug | Why it is in | Planned figures | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 11 | **Help to Buy** `help-to-buy-ireland` | A refund of tax paid, for first-time buyers of new homes | Maximum refund, percentage of the price, property value limit, end date | `https://www.revenue.ie/en/property/help-to-buy-incentive/how-much-can-you-claim.aspx` | OK | **Dated wording: a higher cap from 7 October 2026 was reported, with the earlier cap still covering earlier dates. The page may carry both. Search also showed a Revenue statistics page still quoting the original scheme.** Prefer the "how much can you claim" page |
+| 12 | **First Home Scheme** `first-home-scheme` | Shared equity: the State and banks take a share for a first home | Maximum share funded, the lower share when combined with Help to Buy, price ceilings by area | `https://www.firsthomescheme.ie/about-the-scheme/eligibility/` | OK. **Where the ceiling table sits is not known, and ceilings were said to be reviewed during 2025. Read it live. It has many cards (one per area), so check the card count** | When the ceilings are reviewed |
+| 13 | **Rent Tax Credit** `rent-tax-credit` | Irish-only credit for renters | Maximum credit for an individual and for a couple, the years it covers | `https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/index.aspx` | OK | Budget. **Dated wording: a higher credit for 2027 was reported as announced, not yet law** |
+| 14 | **SEAI home energy grants** `home-energy-grants-ireland` | Government grants for insulation and heat pumps. Not a tax page, but the highest-intent home topic | Grant amounts by measure | `https://www.seai.ie/grants/home-energy-grants/` (read on 3 December, the page sent back text, **the grant table was not inspected**) | OK. **Read the table before committing the page** | When SEAI revises grants. Drop first if the page is only a list of links |
+
+Subcategories: First home buyers (11, 12), Renting (13), Energy grants (14).
+
+### Work and benefits (4 pages)
+
+| # | Page and slug | Why it is in | Planned figures | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 15 | **Minimum wage** `minimum-wage-ireland` (**the reference page**) | One source, no regional layer: settles `ie.md` first | Adult rate, the rates for under-20s as percentages and amounts | `https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/pay-and-employment/minimum-wage/` and the WRC poster on `workplacerelations.ie` (**poster address to test**) | CI OK | 1 January. **Dated wording: a 2027 rise was reported as recommended and then announced, but needing legislation. Write only the rate in force** |
+| 16 | **Annual leave and public holidays** `annual-leave-ireland` | Fixed in law | Statutory weeks, calculation thresholds, number of public holidays | `https://www.workplacerelations.ie/en/what_you_should_know/leave/annual-leave/` and `https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/annual-leave/` | Both OK. **Search showed one WRC guide giving a different public-holiday count from Citizens Information. Read both and check the legislation if they disagree** | Rarely |
+| 17 | **Maternity Benefit** `maternity-benefit-ireland` | Like UK statutory maternity pay and AU Parental Leave Pay | Weeks paid, standard weekly rate, the PRSI contribution test | `https://www.gov.ie/en/department-of-social-protection/services/maternity-benefit/` and `https://www.citizensinformation.ie/en/social-welfare/families-and-children/maternity-benefit/` | Both OK. **Search showed older gov.ie pages carrying older rates** | January. **Dated wording: a 2027 rise was announced, not yet paid** |
+| 18 | **Jobseeker's Benefit** `jobseekers-benefit-ireland` | The unemployment payment, including the newer pay-related benefit | Weekly maximum rate, duration by contributions, pay-related bands and durations | `https://www.gov.ie/en/service/1221b0-jobseekers-benefit/` and `https://www.citizensinformation.ie/en/social-welfare/unemployed-people/jobseekers-pay-related-benefit/` | Both OK. **Search showed an old gov.ie page and an old Citizens Information page with the previous rate. Two schemes sit side by side, so decide whether this is one page or two** | January. **Dated wording** |
+
+Subcategories: Pay and leave (15, 16, 17), Government payments (18).
+
+Rough count: about 60 to 80 figures, depending on pages 12 and 14. **Pages to drop first if 18 is too many: 14 (SEAI grants) and 8 (ECB rate).**
+
+## Second wave (not in the launch set)
+
+DIRT and exit tax, Stamp duty, Capital Acquisitions Tax (gift and inheritance thresholds), Child Benefit, Parent's Leave and Parent's Benefit, Illness Benefit, Pension tax relief and the PRSA limits, Mortgage lending rules (the Central Bank's loan-to-income limits), RTB rent increase rules (`https://www.rtb.ie/` reads, a specific page was not found), the Fuel Allowance and other energy payments. All unresearched.
+
+## Things that differ from the UK and the other countries
+
+1. **Calendar tax year.** No change to the `{tax_year}` logic: `'IE' => ['month' => 1, 'day' => 1, 'style' => 'single']`.
+2. **Euro.** Currency `EUR`, locale `en-IE`. The fetcher must handle the "€" sign and thousands commas as the other countries do.
+3. **Credits, not allowances.** Irish income tax is calculated as tax at 20% and 40% less credits, with no personal allowance. House style should say credits and never "allowance".
+4. **Three charges on pay.** Income tax, USC and PRSI. Each has its own page, and no page may call USC or PRSI "tax" without saying which. (They are not all in one pay line in the sources.)
+5. **No national rate, no regional layer.** There are no states or provinces. Local property tax has a local-authority adjustment, which the page must handle in words only if its source states it.
+6. **Budget timing.** The Budget is in October and most measures start on 1 January, but some start on the day of the Budget or on other dates. **Almost every page in this plan has a "dated wording" risk right now**, since the Budget for 2027 was announced a few weeks before this was written. Build every page against live pages and note exact start dates, and expect a January refresh like Australia's 1 January 2027 one (`docs/TODO.md` key dates).
+7. **Stale official pages are common.** Search showed old gov.ie rate pages and one Revenue statistics page still carrying earlier figures. The live-read rule exists for exactly this: read the dated page, and when two official pages disagree, record both in the card note and ask.
+8. **Not readable.** `assets.gov.ie` booklet PDF (2026 rates of payment) and `myfuturefund.ie` return almost no text. Neither can be a card source until another way is found (the server may read them, to test).
+
+## Slugs
+
+Subject slugs are unique across all countries. Rule used: a plain descriptive slug, with `-ireland` added where the subject is generic.
+Run this on the local database before importing anything. Any row it returns needs a different Irish slug:
+
+```
+SELECT slug, status FROM subjects WHERE slug IN (
+  'income-tax-rates-and-bands-ireland','income-tax-credits-ireland','universal-social-charge',
+  'prsi-contribution-rates','capital-gains-tax-ireland','local-property-tax',
+  'deposit-guarantee-scheme-ireland','ecb-interest-rates','state-pension-contributory',
+  'myfuturefund-auto-enrolment','help-to-buy-ireland','first-home-scheme','rent-tax-credit',
+  'home-energy-grants-ireland','minimum-wage-ireland','annual-leave-ireland',
+  'maternity-benefit-ireland','jobseekers-benefit-ireland');
+```
+
+Public addresses would be `/ie/<category>/<subcategory>/<slug>/`. Take the real address from the sitemap, never from the slug.
+
+## The jurisdiction row
+
+A migration (**045**, check the folder first), modelled on `022_australia_jurisdiction.sql`. No semicolons in comments or text.
+
+| Column | Value |
+|---|---|
+| `code` | `IE` |
+| `name` | Ireland |
+| `url_prefix` | `ie` |
+| `currency_code`, `locale` | `EUR`, `en-IE` |
+| `tax_year_start_month`, `tax_year_start_day` | 1, 1 (must agree with `COUNTRY_TAX_YEARS`) |
+| `is_active` | **0** until launch |
+| Sub-regions | None |
+
+## The source allowlist
+
+`FACT_SOURCE_ALLOWLIST` in `includes/fact-writer.php` is a code change and **needs Richard's approval before any edit**. It must come before any reference source.
+
+| Domain | Needed for | Status |
+|---|---|---|
+| `revenue.ie` | Pages 1, 3, 5, 6, 11, 13 (and 2) | **Needed.** Reads from the Mac |
+| `citizensinformation.ie` | Pages 2, 3, 4, 9, 10, 15, 16, 17, 18 | **Needed** (decision 3). Reads |
+| `gov.ie` (and `assets.gov.ie`) | Pages 9, 17, 18, PRSI guide, rates booklet | **Needed** (decision 2). Pages read, booklet PDF empty |
+| `centralbank.ie` | Page 7 | **Needed.** Reads |
+| `ecb.europa.eu` | Page 8 | **Needed if page 8 stays.** Reads |
+| `firsthomescheme.ie` | Page 12 | **Needed.** Reads |
+| `workplacerelations.ie` | Pages 15, 16 | **Needed.** Reads |
+| `seai.ie` | Page 14 | **Needed if page 14 stays.** Reads |
+| `rtb.ie` | Second wave | Not needed at launch. Home page reads |
+| `myfuturefund.ie` | Page 10 | **Not usable yet**: page text comes back empty |
+
+## Order of work
+
+1. Richard approves the plan and the decisions above.
+2. Re-run `check-source-access.php` on the server (needs Richard's OK).
+3. Allowlist change, migration, `COUNTRY_TAX_YEARS` and `COUNTRY_WORDING` entries, `ie.md` house style.
+4. Build page 15 (minimum wage) first as the reference page, then the tax pages, then the rest. One commit per page, as the other countries.
+5. Import as hidden drafts on MAMP, triage, review, then the server. Launch with `is_active = 1` on the `IE` row and the global drip.
+
+## Build log
+
+Nothing built yet.
