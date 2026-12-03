@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,savings-and-investments,registered-accounts,registered-disability-savings-plan,Registered Disability Savings Plan (RDSP),"How the Registered Disability Savings Plan works: who can have one, the lifetime contribution limit, the grants and bonds the government adds, and the repayment rules.","## A savings plan for people approved for the Disability Tax Credit
+
+A **Registered Disability Savings Plan (RDSP)** is a long-term savings plan for a person with a disability. To be the beneficiary, a person must be approved for the Disability Tax Credit, have a Social Insurance Number, live in Canada when the plan is set up and be under 60. Each person can have a single RDSP at any one time.
+
+Other people, family members included, can pay in if the plan holder gives written permission. There is no yearly limit on contributions, but the lifetime limit for each beneficiary is {fact:ca_rdsp_contrib_life}. The cut-off for contributing is the end of the year of the beneficiary's 59th birthday.
+
+## The government adds grants and bonds
+
+The **Canada Disability Savings Grant** matches contributions. With adjusted family net income of {fact:ca_rdsp_inc_grant} or less, the government pays $3 for every $1 on the first $500 contributed in a year and $2 for every $1 on the next thousand dollars. With higher income, it pays $1 for every $1 on the first thousand dollars. A plan can receive up to {fact:ca_rdsp_grant_annual} in grants in a year and {fact:ca_rdsp_grant_life} over the beneficiary's lifetime.
+
+The **Canada Disability Savings Bond** is paid to people with low income and needs no contributions. It is up to {fact:ca_rdsp_bond_annual} a year, to a lifetime limit of {fact:ca_rdsp_bond_life}. The full bond is paid when adjusted family net income is {fact:ca_rdsp_inc_bond_full} or less. It falls on a formula between that and {fact:ca_rdsp_inc_bond_none}, and nothing is paid at or above it.
+
+Both stop after the year of the beneficiary's 49th birthday. For a beneficiary under 18, the amounts use the parents' or guardians' income from their filed tax returns. Beneficiaries need to file their own tax return every year, starting in the year they turn 17, so that the right amounts are paid from the year they turn 19.
+
+## Unused entitlements carry forward
+
+A plan can also claim grant and bond entitlements from earlier years that went unused, going back {fact:ca_rdsp_carry_years}. Only years in which the beneficiary qualified count, and claims close at the end of the year of their 49th birthday. Catch-up payments are limited to $10,500 in grants and $11,000 in bonds in a year.
+
+## Taking money out can mean repaying grants and bonds
+
+If the plan is closed, stops being an RDSP or the beneficiary dies, the grants and bonds paid in the previous {fact:ca_rdsp_repay_years} have to be repaid. A withdrawal has a similar effect in proportion: for each $1 taken out, $3 of the grants and bonds paid in the previous {fact:ca_rdsp_repay_years} is repaid, up to a limit. Its guidance is to leave at least {fact:ca_rdsp_repay_years} between the last grant or bond and any withdrawal.
+
+## If the beneficiary loses Disability Tax Credit approval
+
+The plan holder can close the plan or keep it open. If it stays open, money can still be withdrawn, but no further contributions, grants or bonds can be paid in. Grants and bonds are not repaid just because the approval was lost.
+",RDSP: {fact:ca_rdsp_contrib_life} Lifetime Contribution Limit,You can contribute up to {fact:ca_rdsp_contrib_life} to an RDSP over a lifetime and get up to {fact:ca_rdsp_grant_life} in government grants. See who qualifies and the repayment rules.,,
