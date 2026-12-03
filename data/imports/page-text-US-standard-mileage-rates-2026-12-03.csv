@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,standard-mileage-rates,Standard Mileage Rates,"The IRS standard mileage rates for business, charity, medical, and military moving use, when the standard rate can be used, and how it differs from actual expenses.","## Rates for four purposes
+
+Driving for business, charity, medical care, or a military move can earn a deduction based on miles. The IRS sets a separate rate for each use: {fact:us_mile_business} a mile for self-employed and business use, {fact:us_mile_charity} for charity, {fact:us_mile_medical} for medical use, and {fact:us_mile_moving} for moving, which is for military only. The IRS can set different rates for the two halves of a year, as it did for 2026.
+
+## Standard rate or actual expenses
+
+Car costs can generally be worked out by the standard mileage rate or by actual expenses. When both methods are open to you, compare the two results before picking. With actual expenses, you divide your costs between business and personal use, then deduct the business share of gas, oil, repairs, tires, insurance, registration fees, licenses, and depreciation or lease payments. Business parking fees and tolls can be deducted on top of either method.
+
+## Who can deduct car expenses
+
+Most employees cannot deduct unreimbursed car expenses. The exceptions are members of the Armed Forces and military reservists, qualified performing artists, fee-basis state or local government officials, and people who are self-employed.
+
+## When the standard rate can be used
+
+You must own or lease the car. The method is unavailable if any of these is true:
+
+- You run a fleet, meaning five or more cars in use together
+- You used any depreciation method besides straight-line, including the Modified Accelerated Cost Recovery System (MACRS)
+- You took a Section 179 deduction or the special depreciation allowance for the car
+- You previously claimed actual expenses for the leased car
+
+With an owned car, the standard rate has to be chosen in the first year the car can be used in your business, and after that either method is open. For a leased car, choosing the standard rate commits you to it for the whole lease, renewals included.
+
+## Where to claim it
+
+Sole proprietors report car expenses on Schedule C (Form 1040), and farmers use Schedule F. Reservists, qualified performing artists, and fee-basis officials use Form 2106. Records or other sufficient evidence must back up what you claim, as the law requires.
+",IRS Standard Mileage Rate: {fact:us_mile_business} a Mile,"The IRS business mileage rate is {fact:us_mile_business} a mile, with {fact:us_mile_charity} for charity and {fact:us_mile_medical} for medical. See when you can use it instead of actual expenses.",,
