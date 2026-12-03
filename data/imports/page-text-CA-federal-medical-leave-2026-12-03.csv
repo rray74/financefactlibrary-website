@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,pay-and-leave,federal-medical-leave,Federal Medical Leave,"How paid and unpaid medical leave work for employees of federally regulated employers: how paid days are earned, what they cover and how long job protection lasts.","## Paid days for illness, appointments and more
+
+Employees of federally regulated employers can take up to {fact:ca_ml_paid} of medical leave with pay a year. Reasons include illness, injury, donating an organ or tissue, going to a medical appointment and quarantine. Only days on which your employer scheduled you, or expected you to be reachable, are eligible. Pay is your usual wage rate for your usual hours, and it is treated as wages in every respect. Provinces and territories set the rules for other workplaces.
+
+The leave can be split into several periods, but an employer can insist that none is shorter than one day.
+
+## How the days are earned
+
+Nothing builds up until you have completed {fact:ca_ml_wait} of continuous employment. Once that has passed, 3 days are credited, and a further day is added at the start of each month after another month of service, up to the yearly maximum. Days you do not use in a year carry over to the next one, within that same maximum.
+
+## Job protection beyond the paid days
+
+Medical leave also protects your job for up to {fact:ca_ml_unpaid} for the same reasons. That period is unpaid, but your employer cannot dismiss, suspend, lay off, demote or discipline you for taking or applying for it.
+
+## Pay, benefits and seniority during leave
+
+During most leaves, pension, health and disability benefits carry on provided you keep making your usual contributions, and your employer keeps paying at least its usual share. You continue to build seniority while away. Where a collective agreement or arrangement does better, the better terms apply.
+",Federal Medical Leave: {fact:ca_ml_paid} Paid,"Federally regulated employees can earn {fact:ca_ml_paid} of paid medical leave a year, with up to {fact:ca_ml_unpaid} of protected unpaid leave. See how the days are earned.",,
