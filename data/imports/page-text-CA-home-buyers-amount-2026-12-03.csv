@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,mortgages-and-property,first-home-buyers,home-buyers-amount,Home Buyers' Amount,"Who can claim the home buyers' amount on line 31270, what counts as a qualifying home, the rule for people with disabilities and how the amount is split.","## A credit that reduces tax owing
+
+The **home buyers' amount** gives first-time buyers a federal tax credit, but one that cannot produce a refund. The amount goes on line 31270 of your federal return, and the most you can enter is {fact:ca_hba_max}. Because it is non-refundable, it only reduces the federal tax you owe. If you have no tax payable you receive nothing for it.
+
+## What a qualifying home is
+
+Two tests apply to the home: it is in Canada, and your name or your partner's appears on it in the land registration system. An existing home or one under construction can qualify. Houses (single-family or semi-detached), townhouses, mobile homes, condominium units and apartments in duplexes, triplexes, fourplexes or apartment buildings all count. A share in a co-operative housing corporation counts if it carries ownership and an equity interest in a Canadian unit, and does not if it only grants tenancy.
+
+## First-time buyer means a four-year look back
+
+Neither you nor your spouse or common-law partner can have lived, in the year of purchase or the four years before, in a home that either of you owned. The rule differs for people with disabilities, who do not have to be first-time buyers.
+
+## People eligible for the disability tax credit
+
+Eligibility for the disability tax credit lifts the first-time buyer condition, and so does buying the home for a related person who has that eligibility. The point of the purchase must be to move the person into a home that is easier to access or fits their needs better. Either you or that related person must plan to make it a main home within a year of the purchase.
+
+## Splitting the credit
+
+When several eligible people share one home, for example spouses or joint buyers, each may claim a portion. The total claimed by everyone for that home cannot exceed the maximum for the year. If only one spouse or partner qualifies, the credit cannot be split. Only the person who qualifies claims it, and can claim the full amount.
+
+Supporting documents stay with you rather than going in with the return, so that you can produce them if the CRA later asks.
+",Home Buyers' Amount {tax_year}: {fact:ca_hba_max},"First-time home buyers can claim up to {fact:ca_hba_max} on line 31270. See what a qualifying home is, who is a first-time buyer and how couples split it.",,
