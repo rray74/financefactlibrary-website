@@ -1,7 +1,7 @@
 # Ireland content map
 
 Status: **plan only, first written 3 December 2026 (source tests run from the Mac and the server the same day). Nothing is built, nothing is decided, nothing in code or the database has changed.**
-Ireland here means the Republic of Ireland. The plan proposes **18 launch pages** and a second wave, in the shape of
+Ireland here means the Republic of Ireland. The plan proposes **17 launch pages** (18 are listed, with page 14, SEAI grants, held back because the server cannot read the site) and a second wave, in the shape of
 `nz-content-map.md` (the template). The tables hold **no figure values**: a value goes into a CSV only after it has been read off its
 official source page on the day the CSV is built (`core.md`, `scripts/read-source.php`). Where a page's *kind* of figure is named, it is a label.
 
@@ -36,7 +36,7 @@ not that the figure was checked. Search summaries also quoted figures and dates.
 
 ## Decisions waiting
 
-1. **Is this the next country after the US, Canada and New Zealand, and how many pages at launch?** The plan proposes 18. The drip runs 2 a day across all countries, so a new country joins the same queue (`docs/drip-rules.md`).
+1. **Is this the next country after the US, Canada and New Zealand, and how many pages at launch?** The plan proposes 17. The drip runs 2 a day across all countries, so a new country joins the same queue (`docs/drip-rules.md`).
 2. **`gov.ie` on the allowlist.** `gov.ie` is the single portal for every department, so allowing it admits all of them, like `govt.nz` for New Zealand. The Department of Social Protection pages and the rates booklet live there, and the booklet is on the `assets.gov.ie` subdomain. Options: allow `gov.ie` as a whole, or allow only `assets.gov.ie` plus `citizensinformation.ie` for rates and accept slightly weaker sourcing. **Recommend allowing `gov.ie`.** It is one government's own portal, and the alternative leaves welfare pages resting on a secondary summary.
 3. **Citizens Information as a primary source.** It is a statutory body (the Citizens Information Board) and reads cleanly, but it summarises other departments. Rule proposed: use it for rules and rates only when Revenue or gov.ie cannot be read, and read the primary page too whenever both exist.
 4. **Spelling and style.** Irish English follows British spelling. Proposed: as the UK file, "€" written bare as the sources do, dates as "1 January 2027". Irish-language names (Revenue's "Coimisinéirí Ioncaim", "Dáil", "Oireachtas") only where an official page uses them.
@@ -45,7 +45,7 @@ not that the figure was checked. Search summaries also quoted figures and dates.
 7. **Rate page.** The ECB key interest rate (page 8). Ireland has no national central-bank rate of its own, because monetary policy is the ECB's. Decide if it is a launch page: it needs the 42-day check, the no-rising-or-falling rule, and the ECB's meeting calendar read live.
 8. **Drip pace.** Start the Irish drip alongside the others or hold until New Zealand and the US second waves finish?
 
-## The launch set: 18 pages proposed
+## The launch set: 17 pages proposed (18 listed; page 14 is held back, see its row)
 
 Fact keys would start `ie_`. Slugs are proposed. **Read** is the result of the 3 December test from the Mac. **Dated wording** marks a page
 where search summaries suggested a recent or announced change (the Budget for 2027, announced in October 2026, and measures said to start on
