@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,medical-expense-deduction,Medical Expense Deduction,"When medical and dental expenses can be deducted, how much of them counts, which costs qualify and which do not, and how self-employed health insurance differs.","## Only the part above a share of income counts
+
+Itemizers on Schedule A (Form 1040) can deduct what they paid for medical and dental care for themselves, a spouse, and dependents, but only the portion above {fact:us_med_pct} of adjusted gross income. The deduction covers only expenses that insurance or someone else did not pay, whether the money went to you or straight to the provider.
+
+## What counts as medical care
+
+Medical care covers payments for diagnosing, curing, treating, or preventing disease, and for treatments that affect a structure or function of the body. Deductible costs can include, but are not limited to:
+
+- Fees charged by physicians, dentists, surgeons, chiropractors, mental health professionals, and nontraditional practitioners
+- Inpatient hospital care, and nursing home care where medical care is the main reason for staying
+- Acupuncture, inpatient treatment for alcohol or drug addiction, and smoking-cessation programs
+- Insulin and prescription medicines
+- Equipment and aids such as false teeth, prescription glasses, contact lenses, hearing aids, wheelchairs, crutches, and service animals
+- Transportation that is primarily for and essential to medical care, including parking, tolls, and ambulance costs
+- Premiums for insurance covering medical care, including qualified long-term care
+
+Some costs related to nutrition, wellness, and general health also count, and a weight-loss program counts when it treats a specific disease diagnosed by a physician, including obesity.
+
+## What does not count
+
+Costs that do not qualify include funeral or burial expenses, nonprescription medicines, toiletries and cosmetics, a trip or program for general health improvement, most cosmetic surgery, and nicotine gum or patches that do not need a prescription. Premiums treated as paid by your employer are also out, such as those paid through a cafeteria plan, unless they appear in box 1 of your Form W-2.
+
+## Self-employed health insurance
+
+If you are self-employed with a net profit, you may be able to take a separate deduction for premiums on a policy covering medical care, including qualified long-term care insurance, for yourself, your spouse, and your dependents. A child who is younger than 27 at year end can also be covered, dependent or not. It reduces income directly instead of being listed as an itemized deduction. If you do not claim all your premiums that way, the rest can go in with your other medical expenses on Schedule A.
+",Medical Expense Deduction Over {fact:us_med_pct} of AGI,You can deduct medical and dental expenses above {fact:us_med_pct} of adjusted gross income if you itemize. See which costs qualify and which do not count.,,
