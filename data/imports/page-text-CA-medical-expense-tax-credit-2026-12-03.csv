@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,tax,income-tax,medical-expense-tax-credit,Medical Expense Tax Credit,"How the medical expense tax credit works: what you can claim, whose expenses count, the 12-month period you choose and the amount that is taken off before you claim.","## Only the part above a threshold counts
+
+The **medical expense tax credit** covers eligible medical costs on your return, though only the amount above a threshold. From the total you take off the lesser of {fact:ca_met_pct} of your net income (line 23600) and {fact:ca_met_cap}, and you claim the difference. A lower-income claimant therefore deducts a smaller amount.
+
+If you and your spouse or common-law partner have different net incomes, the one with the lower net income may be better placed to make the claim, because the amount taken off is smaller.
+
+## Any 12-month period ending in {tax_year}
+
+The expenses must have been paid by you or your spouse or common-law partner within a 12-month stretch that ends in {tax_year}, and must not have been claimed for the year before. The stretch is yours to pick. Expenses paid outside Canada generally count too.
+
+Money that has been or will be paid back to you cannot be claimed. The exception is a reimbursement that counts as income, for example a benefit on a T4 slip, provided it was not deducted elsewhere on the return.
+
+## Whose expenses you can claim, and on which line
+
+- **Line 33099** takes the costs of your own care, your spouse's or partner's, and care for any child of either of you who was under 18 on December 31.
+- **Line 33199** covers other dependants who relied on you for support. These include children aged 18 or older, grandchildren and parents, grandparents, siblings, uncles, aunts, nieces and nephews who were residents of Canada at some point in the year. The calculation is done separately for each dependant, using that dependant's net income.
+
+Residents of Quebec go to Revenu Québec for the provincial side.
+
+## What counts and what does not
+
+The CRA publishes a list of common medical expenses. It is not exhaustive. Examples of eligible expenses include dental services, dentures and dental implants, hearing aids, laser eye surgery, ambulance service, hospital services and medical services outside Canada. Some items need a prescription, a written certification or Form T2201.
+
+Examples that are not eligible include gym and fitness club fees, over-the-counter medications, organic food, blood pressure monitors, non-prescription birth control devices, cosmetic procedures done only for cosmetic reasons, and health plan premiums paid by an employer that are not included in your income.
+",Medical Expense Credit: {fact:ca_met_pct} or {fact:ca_met_cap},You can claim medical expenses above the lesser of {fact:ca_met_pct} of net income or {fact:ca_met_cap} for {tax_year}. See which expenses count and whose you can include on your return.,,
