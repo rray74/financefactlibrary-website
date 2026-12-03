@@ -1,0 +1,34 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,savings-and-investments,retirement-accounts,early-retirement-withdrawal-penalty,Early Retirement Withdrawal Penalty,"When early withdrawals from IRAs and workplace retirement plans trigger an additional tax, the accounts it covers, the main exceptions, and how the tax is reported.","## The basic rule
+
+Using retirement money before age {fact:us_ew_age} generally brings a {fact:us_ew_pct} charge on top of ordinary income tax. It applies only to the taxable part of the distribution, and it exists to steer people away from using retirement funds for other purposes.
+
+## Which accounts it covers
+
+IRAs and workplace plans such as 401(k) and 403(b) plans, along with annuity plans, are covered. In general, state and local government 457 plans are not covered, apart from money moved into them by rollover or transfer from the covered plans.
+
+## Rollovers do not trigger it
+
+Moving money into another IRA or qualified plan is not a taxable event, so the additional tax does not apply. For IRAs, you are still limited to one IRA-to-IRA rollover each year.
+
+## Exceptions that work in every account
+
+- Total and permanent disability, or terminal illness
+- Payouts to a beneficiary or estate after a death
+- Substantially equal periodic payments spread over your life expectancy, or jointly with a beneficiary, where an employer plan owner must have left the employer first
+- An IRS levy on the account, or a qualified reservist distribution
+- A birth or adoption, up to {fact:us_ew_birth}
+- Domestic abuse victims, personal or family emergency expenses, and qualified disasters
+
+## Exceptions only for employer plans
+
+Leaving your employer after reaching age {fact:us_ew_age_sep} excuses the tax on payouts from that employer's plan. So do payments to a spouse or former spouse under a qualified domestic relations order, payments to qualified public safety employees, and medical expenses that exceed {fact:us_ew_medical} of adjusted gross income.
+
+## Exceptions only for IRAs
+
+IRAs also allow a first-home purchase of up to {fact:us_ew_home}, qualified higher education expenses, certain health insurance premiums after unemployment compensation, and corrective distributions such as a contribution returned by the filing due date. Medical costs qualify above a percentage of adjusted gross income.
+
+## Reporting the tax
+
+Put the tax on Schedule 2 of Form 1040. Form 5329 is also required unless Form 1099-R already shows code 1 in its distribution code box. The extra tax can leave your withholding short, so estimated tax payments may be needed.
+",Early Retirement Withdrawal Penalty: {fact:us_ew_pct},Taking money from an IRA or workplace plan before age {fact:us_ew_age} generally triggers a {fact:us_ew_pct} additional tax. See the main exceptions and how it is reported.,,
