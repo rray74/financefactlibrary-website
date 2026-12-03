@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,retirement-and-pensions,canada-pension-plan,rrif-minimum-withdrawal,RRIF Minimum Withdrawal,"How the minimum yearly withdrawal from a Registered Retirement Income Fund is worked out, the percentages at different ages and what happens in the first year.","## What a RRIF is for
+
+A **Registered Retirement Income Fund (RRIF)** turns registered retirement savings into regular income. Through the end of the year you turn 71 you have three choices for RRSP money: move it to a RRIF, use it to buy an annuity, or withdraw it. Money moved directly to a RRIF has no tax withheld by the RRSP issuer. You pay tax on RRIF payments as income in the year you receive them.
+
+## The minimum is a share of the fund
+
+Each year a RRIF must pay out at least a minimum. The minimum is zero in the year the RRIF is set up. From the next year on, it is the fair market value of the fund's property at the start of the year multiplied by a factor that the government sets for your age. The factors are percentages that rise as you get older, so the minimum takes a larger share of the fund each year.
+
+## The factor at different ages
+
+For ages up to 70, the factor is worked out as 1 divided by the result of subtracting your age from 90. From 71, the CRA publishes a table. Examples from it, which apply to a qualifying RRIF and to all other RRIFs:
+
+- At 72, the factor is {fact:ca_rrif_72}.
+- At 80, it is {fact:ca_rrif_80}.
+- At 90, it is {fact:ca_rrif_90}.
+- At 95 or older, it is {fact:ca_rrif_95}.
+
+At 71 the two kinds differ slightly: 5.26% for a qualifying RRIF and 5.28% for all others. A third column of factors applies to RRIFs set up before March 1986, in some circumstances.
+
+## Which age is used
+
+Each January 1, the minimum for the coming year is worked out by your RRIF carrier from your age at that point. Your spouse's or common-law partner's age can be used in place of yours, but that has to be selected on the first RRIF application and is permanent.
+
+## Payments must start by the year after you open it
+
+The first payment is due by the end of the calendar year after the one in which you set the RRIF up. They can start sooner, but any payment above the minimum in the year you set it up has tax withheld. The minimum can be paid in cash or in kind, and the total paid in a year can be spread over more than one payment.
+",RRIF Minimum Withdrawal by Age,"A RRIF must pay out a minimum each year, set by age. At 72 it is {fact:ca_rrif_72} of the fund's value, and {fact:ca_rrif_95} at 95 or older. See how it is worked out.",,
