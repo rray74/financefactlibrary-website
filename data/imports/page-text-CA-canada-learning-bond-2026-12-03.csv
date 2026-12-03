@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,savings-and-investments,registered-accounts,canada-learning-bond,Canada Learning Bond (CLB),"How much the Canada Learning Bond pays into a child's RESP, who is eligible, how the family income limits work and until when it can be claimed.","## The bond is paid without any contributions
+
+The **Canada Learning Bond (CLB)** is paid by the federal government to help low-income families with the cost of education after high school. It goes into a child's **Registered Education Savings Plan (RESP)**, and unlike the Canada Education Savings Grant it needs no contributions at all.
+
+The bond is {fact:ca_clb_initial} for the first year a child is eligible, then {fact:ca_clb_annual} for each further year of eligibility, up to and including the year the child turns 15. The most a child can receive is {fact:ca_clb_max}. A family can also claim for past years in which the child qualified, even when no RESP existed during them.
+
+## Eligibility depends on the child and on family income
+
+Several conditions apply to the child. They were born on January 1, 2004 or later, live in Canada, hold a Social Insurance Number and are named in an RESP. The family's income must also be low, measured by the adjusted family income of the child's primary caregiver.
+
+The caregiver has to have filed a tax return for every year being claimed, and has to qualify for the Canada Child Benefit. A child in care who receives the Children's Special Allowance is eligible as well.
+
+The income limit depends on how many children there are. These limits cover the year starting July 1, 2026 and ending June 30, 2027:
+
+- With 1 to 3 children, adjusted family income must be {fact:ca_clb_inc_3} or less.
+- With 4 children, it must be less than {fact:ca_clb_inc_4}.
+- With 5 children, it must be less than {fact:ca_clb_inc_5}.
+
+Families with more than 5 children need to contact the government to find their limit.
+
+## Who claims the bond, and by when
+
+A primary caregiver can request the bond up to the day before the child's 18th birthday. After that, the young person applies personally, possibly by opening an RESP in their own name, and the deadline is the day before their 21st birthday. The bond builds up year by year, and the last year counted is the one in which the child turns 15.
+
+## What you need to get it
+
+The bond can only be paid into an RESP, though the plan can be empty of the family's own money. An RESP is opened with a promoter such as a bank, a credit union, a certified financial planner or a group plan dealer, and not every promoter offers the bond. The child needs a Social Insurance Number first. Getting the bond has no effect on other federal benefits.
+",Canada Learning Bond: Up to {fact:ca_clb_max},"The Canada Learning Bond adds {fact:ca_clb_initial} the first year and {fact:ca_clb_annual} a year after, up to {fact:ca_clb_max}, with no contributions. See who is eligible and the income limits.",,
