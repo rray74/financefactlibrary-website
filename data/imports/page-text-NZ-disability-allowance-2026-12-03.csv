@@ -1,0 +1,37 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,benefits,disability-allowance,Disability Allowance,"How Disability Allowance helps with regular costs caused by a disability in New Zealand, who can get it, the income limits, which costs count and how to apply.","## Help with regular costs of a disability
+
+Disability Allowance goes to people with recurring disability-related expenses, for example visits to a doctor or hospital, medicines, extra clothing and travel, and it is paid weekly. A benefit is not needed. It can be paid up to the maximum on this page, depending on the costs, and it is paid into a bank account on the same day as any other payments from Work and Income. The payment is not taxed and does not have to be paid back.
+
+Someone appointed as another person's agent, using the relevant form, can apply for them.
+
+## Who can get it
+
+A person may get it if their disability is likely to last at least {fact:nz_da_months} and brings regular, ongoing costs that no other agency fully covers. A person on a Residential Care Subsidy is excluded. Citizens and permanent residents qualify only if New Zealand is where they normally live and they intend to stay. What the person and their partner earn also matters.
+
+## Income limits
+
+Weekly income limits before tax apply, but only to people who get NZ Super or who do not get a main benefit. For a single person aged 16 to 17 the limit is {fact:nz_da_lim_1617}, and for a single person aged 18 or over it is {fact:nz_da_lim_single}. A couple, with or without children, has a limit of {fact:nz_da_lim_couple}. A sole parent with one child has {fact:nz_da_lim_sp1}, and a sole parent with two or more children has {fact:nz_da_lim_sp2}.
+
+## Costs that can count
+
+The costs have to be regular, ongoing and related to the disability, and a health practitioner has to confirm they are needed. Work and Income's list includes medical fees, prescription fees, medical alarms, special foods, power, gas and heating, travel because of the disability and rental equipment, among others. A person unsure whether a cost counts can ask. Proof of the costs is needed when applying.
+
+## A child with a disability
+
+A person can apply for a child aged 18 or under who depends on them financially. The child has to meet the criteria apart from the income limits, while the parent's income has to be under the limits. A child can attract both Disability Allowance and Child Disability Allowance. It is not available where Oranga Tamariki pays board payments for the child.
+
+## Applying
+
+Work and Income can pay from the date a person first contacts it if they complete the application within {fact:nz_da_days}. The steps are:
+
+- complete the form: the Disability Allowance form for people already getting payments, or an online or paper Extra Help application for others
+- obtain a Disability Certificate from a health practitioner, which verifies that the disability is long-term and which costs may be claimed
+- gather proof of the costs, showing what each is for and how much it costs
+- deliver the documents to Work and Income, with ID and other supporting documents for a first application
+- attend an appointment if Work and Income asks for one.
+
+## While getting it
+
+A person should tell Work and Income if costs or circumstances change, including costs that are added, higher, stopped or lower. A medical certificate and proof are needed for any added or increased cost. The certificate may have to be renewed, and Work and Income reviews circumstances at least once every 52 weeks.
+",NZ Disability Allowance: Costs and Limits,"Disability Allowance in New Zealand: up to {fact:nz_da_max} a week for ongoing disability costs, who qualifies, the income limits, costs that count and how to apply.",,
