@@ -1,0 +1,31 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,work-and-benefits,tax-credits,child-tax-credit,Child Tax Credit,"How much the Child Tax Credit is worth for each qualifying child, how much of it can be refunded, who counts as a qualifying child, and the separate credit for other dependents.","## The credit reduces your tax, and part of it can be refunded
+
+Families with a qualifying child can use the Child Tax Credit (CTC) against the tax they owe, and for tax year {tax_year} it is worth up to {fact:us_ctc_max} per child. On its own it cannot produce a refund. A portion can still come back through the Additional Child Tax Credit (ACTC): when the CTC is larger than your tax, the ACTC pays out the difference, up to {fact:us_ctc_refundable} per child in tax year {tax_year}, depending on your income.
+
+## A qualifying child has to meet several tests
+
+Each qualifying child, you, and your spouse on a joint return all need Social Security numbers that allow work in the United States and were issued by the return's due date, extensions included. The child must also:
+
+- Be younger than 17 when the tax year ends
+- Be related to you as your child, stepchild, eligible foster child, or sibling (step- and half-siblings included), or as a descendant of one of them, such as a grandchild, niece, or nephew
+- Not pay for more than half of their own support
+- Have lived in your home for over half of the year
+- Appear on your return as your dependent
+- Not be a joint filer, unless the joint return exists only to get back withheld or estimated tax
+- Be a US citizen, US national, or US resident alien
+
+## Income decides how much you get
+
+Provided you meet every requirement, income of up to {fact:us_ctc_phase_single}, or {fact:us_ctc_phase_joint} on a joint return, keeps the full credit for each child. Higher earners may be able to claim part of it.
+
+The refundable part also depends on earnings. You generally need earned income of at least {fact:us_ctc_earned_min} to get the ACTC, although with three or more qualifying children you may qualify with less.
+
+## Dependents who are not qualifying children
+
+The Credit for Other Dependents (ODC) covers dependents who cannot be used for the CTC or ACTC, and like the CTC it only reduces tax. It is worth up to {fact:us_ctc_odc} for each dependent, and it begins to shrink when your adjusted gross income is over {fact:us_ctc_phase_single}, or {fact:us_ctc_phase_joint} if you are married filing jointly. To count, a dependent must be listed on your return and be a US citizen, national, or resident alien. The dependent also needs a taxpayer identification number.
+
+## How to claim the credits
+
+On Form 1040 you list your children and other dependents, and Schedule 8812 goes with it to work out the credits. Claiming the Earned Income Tax Credit or the ACTC means the IRS holds your whole refund until mid-February at the earliest, not only the part tied to those credits.
+",Child Tax Credit {tax_year}: Up to {fact:us_ctc_max},"The Child Tax Credit is worth up to {fact:us_ctc_max} per child for {tax_year}, and up to {fact:us_ctc_refundable} is refundable. See who qualifies, the income limits and how to claim it.",,
