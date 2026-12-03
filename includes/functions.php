@@ -286,6 +286,14 @@ const COUNTRY_WORDING = [
         'adjective' => 'New Zealand',
         'sources'   => 'Inland Revenue, Work and Income and the Reserve Bank of New Zealand',
     ],
+    // Ireland (the Republic). Planned, not live: there is no IE jurisdiction row yet (docs/content-maps/ie-content-map.md).
+    // The wording is provisional until Richard approves the plan and docs/house-style/ie.md. Revenue is the
+    // Revenue Commissioners, which its own pages call "Revenue". Interest rates are the ECB's, not a national bank's.
+    'IE' => [
+        'short'     => 'Ireland',
+        'adjective' => 'Irish',
+        'sources'   => 'Revenue, the Department of Social Protection and the European Central Bank',
+    ],
 ];
 
 /**

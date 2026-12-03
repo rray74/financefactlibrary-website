@@ -33,7 +33,7 @@
  * When each country's tax year starts, and how it's written:
  *   slash   2026/27  (UK)
  *   dash    2026–27  (Australia and New Zealand, with an en dash)
- *   single  2026     (US, Canada: the tax year is the calendar year)
+ *   single  2026     (US, Canada, Ireland: the tax year is the calendar year)
  * Keyed by jurisdiction code, like COUNTRY_WORDING. A country missing from
  * the list is treated as a calendar-year country.
  */
@@ -45,6 +45,9 @@ const COUNTRY_TAX_YEARS = [
     'AU' => ['month' => 7, 'day' => 1, 'style' => 'dash'],
     'US' => ['month' => 1, 'day' => 1, 'style' => 'single'],
     'CA' => ['month' => 1, 'day' => 1, 'style' => 'single'],
+    // Ireland: the tax year is the calendar year, written as a single year (2027), as the US and Canada.
+    // Must agree with the IE jurisdiction row when it is added (month 1, day 1). Planned, not live yet.
+    'IE' => ['month' => 1, 'day' => 1, 'style' => 'single'],
 ];
 
 /**
