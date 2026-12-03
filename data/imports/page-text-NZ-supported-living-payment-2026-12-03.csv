@@ -1,0 +1,33 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,benefits,supported-living-payment,Supported Living Payment,"Who can get Supported Living Payment in New Zealand for a health condition, injury or disability or for caring full-time for someone, what it pays, how to apply and the reviews that follow.","## A weekly payment for health conditions or caring
+
+Supported Living Payment is paid weekly by Work and Income to a person who has a significant health condition, injury or disability, or who cares for someone who does.
+
+## Requirements that apply to everyone
+
+The starting point is legal status: citizenship, permanent residence or a residence class visa issued under the Immigration Act 2009. Since gaining that status the person must have lived continuously in New Zealand for at least {fact:nz_slp_res}, and they have to be ordinarily resident there when they apply. Income can matter too, and it may include a partner's. Other criteria depend on the reason for applying.
+
+## The health route
+
+On health grounds the applicant must be {fact:nz_slp_age} or older, and be either totally blind or so affected by a health condition, injury or disability that their ability to work is permanently and severely restricted. Work and Income spells out the restriction as a condition limiting the ability to work for over 2 years, or a life expectancy shorter than 2 years. It also rules out anyone who can regularly manage {fact:nz_slp_hours} or more of open employment in a week.
+
+## The caring route
+
+A person applying as a full-time carer must look after someone other than their partner, at home. A carer with no dependent child has to be at least {fact:nz_slp_care18}. A carer with a dependent child has to be at least {fact:nz_slp_care20}. Without this care, the person receiving it would have to be in a hospital or a residential setting, for example a rest home, a residential disability service or an inpatient ward.
+
+## What it pays
+
+The amount depends on the reason for applying and on the person's situation, and on how much they and any partner earn. In some health cases Work and Income may leave part of a person's income out. The cards on this page show the weekly rates before tax for a single adult and a sole parent. Work and Income publishes more detailed rates, including for couples, and the income cut-out points. A person getting the payment also gets the Winter Energy Payment automatically.
+
+## Applying
+
+A person with no benefit applies online, through MyMSD. Someone already on another benefit, such as Jobseeker Support, calls Work and Income. Evidence is needed for the reason: details of the condition and how it limits work, or medical information from the health practitioner of the person being cared for. A child support application can be made at the same time, and any child support received counts as income for the benefit.
+
+## After approval
+
+Work and Income sends a Community Services Card. Families with dependent children under 18 may be entitled to a family tax credit, which is paid either alongside the benefit or by Inland Revenue.
+
+A person getting the payment has obligations, which can include telling Work and Income of changes, preparing for work and taking part in work ability assessments. A partner may have obligations too. If these are not met, the benefit could reduce or stop.
+
+Work and Income reviews circumstances at least once every 52 weeks. If a Confirming your Circumstances form is sent and not returned by the due date, the payment stops. It also reviews annual income each year, and may ask every 2 years for updated medical information. A person can work while getting the payment, even for a few hours a week.
+",NZ Supported Living Payment Explained,"Supported Living Payment in New Zealand: who qualifies on health or caring grounds, the {fact:nz_slp_single} weekly rate for a single adult, how to apply and reviews.",,
