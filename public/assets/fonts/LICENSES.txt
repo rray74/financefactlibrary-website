@@ -8,4 +8,4 @@ IBM Plex Mono       Copyright 2017 IBM Corp. (https://github.com/IBM/plex)
 The files are the Latin and Latin-extended subsets of these fonts as served by Google Fonts, copied on 1 December 2026.
 
 Flags (public/assets/img/flags/): circle-flags, MIT licence, Copyright (c) HatScripts and contributors
-(https://github.com/HatScripts/circle-flags). The GB, AU, CA, NZ and US files were copied on 2 December 2026.
+(https://github.com/HatScripts/circle-flags). The GB, AU, CA, NZ and US files were copied on 2 December 2026, and IE on 3 December 2026.
