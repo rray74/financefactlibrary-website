@@ -1,0 +1,45 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,pay-and-leave,rest-and-meal-breaks-new-zealand,Rest and meal breaks,"The paid rest breaks and unpaid meal breaks employees are entitled to in New Zealand, how many apply for each length of work period, how timing is agreed and the rules for breastfeeding breaks.","## Paid rest breaks and unpaid meal breaks
+
+Set rest and meal breaks are an employee right. At the minimum, a rest break is {fact:nz_rb_rest} long and a meal break {fact:nz_rb_meal} long. Rest breaks at the minimum length are paid, while meal breaks at the minimum length can be unpaid. Their purpose is to let employees rest, recover and deal with personal matters, in a way that fits how long they work each day.
+
+The number of breaks rises with the length of the work period. It is counted from the time an employee starts work until they finish, and it includes all authorised paid and unpaid breaks. Compensation in place of breaks is allowed only under an exemption, and only if further requirements are satisfied.
+
+## How many breaks for each work period
+
+The minimum number of breaks is:
+
+- from {fact:nz_rb_start} up to 4 hours worked: one rest break
+- more than 4 hours and up to 6: one rest break and one meal break
+- more than 6 hours and under 10: two rest breaks and one meal break
+- 10 hours or more and up to 12: three rest breaks and one meal break
+- more than 12 hours and up to 14: three rest breaks and two meal breaks
+- more than 14 hours and up to 16: four rest breaks and two meal breaks.
+
+## Agreeing when breaks are taken
+
+Both sides must be given a fair opportunity to negotiate in good faith about when breaks fall and how long they last. An employer who simply imposes the times is unlikely to have an agreement. The agreement should be written down and followed. An employee who is uneasy about raising the issue alone can take along a representative, such as a union representative or relative, and either side can seek mediation.
+
+Where no agreement is reached, an employer must provide breaks at set points, as long as that is reasonable and practical. For a work period of 2 to 4 hours the rest break falls in the middle. In a work period of over 4 and up to 6 hours, the rest break comes a third of the way in and the meal break two-thirds in.
+
+Employment New Zealand lists things that point to good practice in setting break times:
+
+- the length of the work period
+- the nature of the work
+- health and safety issues such as fatigue
+- the hour at which the work period begins, so that meals can fall at usual meal times
+- the employee's interests
+- the employer's operating environment and resources.
+
+## More than the minimum, and less than it
+
+An employment agreement or workplace policy can give more rest and meal breaks than the law requires, paid or unpaid. A term that removes or reduces the minimum entitlement has no effect and cannot be enforced.
+
+## Exemptions and other laws
+
+Under the Employment Relations Act 2000, essential services and employers who protect national security can be exempt. The employer must show that continuity of service is critical, and that replacing an employee during breaks would cost unreasonably much without compromising safety or security. Where another law requires a break, that law decides how and when it is taken. For example, Land Transport rules set a separate break for drivers, taken outside the vehicle after 5 and a half hours of driving.
+
+## Breaks for breastfeeding or expressing milk
+
+Women who want to breastfeed or express milk during the working day are owed breaks and suitable facilities, so long as that is reasonable and realistic for the employer's operations and resources. The breaks are unpaid unless the employer and employee agree otherwise, and they are on top of rest and meal breaks. Usually a private place to sit is enough, with perhaps a power point, and a fridge for expressed milk. An employer that does not comply may be ordered to by the Employment Relations Authority, or penalised.
+",NZ Rest and Meal Breaks at Work,"Rest and meal breaks in New Zealand: paid rest breaks of at least {fact:nz_rb_rest}, unpaid meal breaks of at least {fact:nz_rb_meal} and how many apply by hours worked.",,
