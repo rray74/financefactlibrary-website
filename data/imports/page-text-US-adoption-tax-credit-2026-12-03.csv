@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,work-and-benefits,tax-credits,adoption-tax-credit,Adoption Tax Credit,"How the Adoption Credit works, how much it is worth, who qualifies, which expenses count, and when to claim it for domestic, foreign, and special needs adoptions.","## A credit for qualified adoption expenses
+
+Adopting an eligible child can make you eligible for the Adoption Credit, an income exclusion for employer-provided adoption benefits, or both, as long as the same expenses are not used twice. International, domestic, private, and public foster care adoptions are all covered. For tax year {tax_year}, the credit equals your qualified adoption expenses up to {fact:us_adopt_max} per child, and up to {fact:us_adopt_refund} of it is refundable. It is a per-child figure, not an annual one. You can carry the non-refundable part forward for up to 5 years, after which any remainder is forfeited.
+
+## Who qualifies
+
+An eligible child is younger than 18 or cannot physically or mentally care for themselves. Income matters too: your modified adjusted gross income (MAGI) must fall within set limits. For tax year 2026, the IRS lists the full credit at {fact:us_adopt_inc_full} or less, a reduced credit above that, and no credit at {fact:us_adopt_inc_end} or more. If you are married you generally must file jointly, with an exception when certain criteria are met. Expenses for adopting your spouse's child do not qualify.
+
+## Which expenses count
+
+Costs qualify when they are reasonable and necessary for the adoption, such as adoption fees, attorney fees, court costs, travel (meals and lodging included) while away from home, and other expenses tied directly to the legal adoption. Costs paid before you identify a child, such as home study fees, count as well. Excluded are expenses tied to a surrogate parent arrangement, costs allowed under another federal credit or deduction, amounts paid by a government program, amounts your employer reimbursed, and anything that violates state or federal law.
+
+## Special needs adoptions
+
+Whether a child has special needs is decided by a state or Indian tribal government. A child qualifies if they are a US citizen or resident, and the government has determined that the child cannot or should not be returned to their parents' home and is unlikely to be adopted without help for the adoptive family. In that case you may claim the full credit even if you had no qualified expenses, and the full income exclusion even if your employer paid nothing.
+
+## When to claim it
+
+- A domestic adoption that has been finalized: claim each year that you incur or pay expenses
+- Domestic adoption not yet final: in the year after expenses are incurred or paid
+- Foreign adoption: in the year it is finalized, with all eligible expenses from earlier years
+- Special needs adoption: in the year it is finalized
+
+## Employer benefits and the form
+
+For tax year 2026, you can exclude up to {fact:us_adopt_excl} of benefits your employer paid under a written qualified adoption assistance program. You claim the exclusion before the credit, subtracting it from your expenses. Both go on Form 8839, Qualified Adoption Expenses, attached to your return.
+",Adoption Tax Credit {tax_year}: Up to {fact:us_adopt_max},"The Adoption Credit covers qualified adoption expenses up to {fact:us_adopt_max} per child for {tax_year}, with up to {fact:us_adopt_refund} refundable. See who qualifies and when to claim.",,
