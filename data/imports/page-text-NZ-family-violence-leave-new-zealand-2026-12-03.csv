@@ -1,0 +1,39 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,pay-and-leave,family-violence-leave-new-zealand,Family violence leave,"How paid family violence leave works in New Zealand: who qualifies, how much leave is available, how it is paid, what proof an employer can ask for and the right to ask for short-term flexible working.","## Paid leave for people affected by family violence
+
+A qualifying employee gets up to {fact:nz_fv_days} of paid leave a year when they, or a child in their household, have been affected by family violence. It sits alongside annual holidays, sick leave and bereavement leave rather than coming out of them. Employment New Zealand gives examples of what it is for: getting support, moving house, attending court or looking after children. People who commit family violence cannot use it; it exists for those affected.
+
+Family violence is any harm or control exercised over a family member, or over a person in a close personal relationship, whether physical, emotional, financial, sexual or non-physical in some other way, or a mixture.
+
+## Who qualifies
+
+One route is continuous employment with the same employer for at least {fact:nz_fv_months}. In the second route, {fact:nz_fv_months} of work with the employer, spread over any period, must average {fact:nz_fv_hours} a week. The hours count if they reach 1 in each week, or 40 across a month. A child living with the employee counts even if the child is not there all the time. It does not matter when the family violence took place, including before the employee started with the employer or before the law began on 1 April 2019. Some employers offer the leave sooner.
+
+## How it is paid
+
+Each leave day that falls on a day the employee would otherwise have worked is paid at their relevant daily pay, or average daily pay where that applies, through the normal pay cycle. No payment is due where the employee is already receiving weekly ACC payments.
+
+The Holidays Act counts leave in whole days. A person who works part of a day and then takes leave for the rest could have it counted as a whole day, although an employer can agree to count hours or part-days.
+
+Unused leave does not carry over once 12 months have passed, and it is not paid out in final pay when someone stops working for the employer. A qualifying employee already on annual holidays can switch to family violence leave, telling the employer as soon as possible.
+
+## Telling the employer and giving proof
+
+An employee has to tell the employer as early as they can. The employer can ask for proof, and does not have to pay until it gets it unless there is a reasonable excuse, such as having had to move home quickly. A letter or email from a support person or organisation, a doctor, a nurse or the child's school can serve as proof. A signed declaration witnessed by a justice of the peace or similar authorised person is also accepted, along with court or police paperwork.
+
+## Privacy and safety
+
+An employer must protect an employee's personal information, including what they say about their experience and any leave they take. It can use the information only where that is necessary to protect someone's safety. Employment New Zealand suggests employers consider letting employees request the leave outside the usual leave system, and showing it as ordinary hours on payslips.
+
+## Short-term flexible working
+
+At any time, an employee affected by family violence may request short-term flexible working lasting no more than {fact:nz_fv_flex}. The changes can cover hours and days, the location of work or duties. The request is made in writing unless the employer has a policy that allows it to be made verbally, and someone else can make it for the employee. A written reply is due from the employer inside {fact:nz_fv_reply}.
+
+## What employers must do
+
+Employers are also expected to weigh flexible working requests, look after employees' safety at work and point them to support services. Employees must not be treated adversely because the employer believes or knows they have experienced family violence.
+
+## A change due in August 2028
+
+Family violence leave will be earned, taken and paid differently from 6 August 2028, when the Employment Leave Act 2026 replaces the Holidays Act. The Holidays Act rules stay in force until that date.
+",NZ Family Violence Leave Explained,"Family violence leave in New Zealand: up to {fact:nz_fv_days} of paid leave a year, who qualifies, how it is paid, proof, privacy and short-term flexible working.",,
