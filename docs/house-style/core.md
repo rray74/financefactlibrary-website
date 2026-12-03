@@ -4,7 +4,7 @@ This guide covers the four fields written for each subject page: the meta
 title, the meta description, the intro and the explanation. It is read by
 people editing pages and by the drafting tool ("Draft this for me"), which
 sends it to the AI with every request. Each country also has its own file
-in this folder (uk.md, and later us.md, ca.md, au.md, nz.md), which adds to
+in this folder (uk.md, and later us.md, ca.md, au.md, nz.md, ie.md), which adds to
 these rules and wins where the two differ.
 
 The figure cards are not covered here. They come from the database, with
