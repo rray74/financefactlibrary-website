@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,social-security-and-retirement,disability-benefits,social-security-disability-sga,Social Security Disability Earnings Limit (SGA),"How Social Security decides whether you can still get disability benefits while working, the monthly earnings level that counts as substantial gainful activity, and the trial work period.","## The test for disability benefits
+
+People whose disability stops or limits their ability to work can receive monthly payments through Social Security Disability Insurance (SSDI). Qualifying takes a disability or blindness, enough work history, and an inability to perform substantial gainful activity (SGA). Monthly earnings above a set level, after impairment-related work expenses, ordinarily show SGA. Your work history from before the disability started determines the payment.
+
+## The monthly levels
+
+The level depends on the disability. A higher figure for statutorily blind people comes from the Social Security Act, and a lower figure for everyone else comes from federal regulations. For {tax_year}, it is {fact:us_sga_blind} a month for blind individuals and {fact:us_sga_nonblind} a month for non-blind individuals. Both figures generally rise or fall with the national average wage index.
+
+## How SGA applies to SSI
+
+The blind SGA figure plays no part in Supplemental Security Income (SSI). The non-blind figure is used for both SSDI and SSI.
+
+## The trial work period
+
+After you become eligible for disability benefits, you can try returning to work. During a trial work period, you can earn money and still be paid. SSI recipients do not get a trial work period, and the earnings that start one are below the SGA amounts.
+
+## Working while on disability
+
+Returning to work, or continuing to work, does not necessarily end your benefits, according to Social Security. After approval, changes to your work, income, and personal details must be reported, and Social Security periodically reviews whether the disability continues.
+",Social Security Disability SGA Limit {tax_year},"In {tax_year}, earning over {fact:us_sga_nonblind} a month ({fact:us_sga_blind} if blind) counts as substantial gainful activity for Social Security disability. See how work counts.",,
