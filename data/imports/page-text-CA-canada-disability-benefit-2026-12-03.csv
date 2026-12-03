@@ -1,0 +1,33 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,benefits,canada-disability-benefit,Canada Disability Benefit (CDB),"Who can get the Canada Disability Benefit, how much it pays, how income and working income affect the amount, and how back payments work.","## Monthly support for working-age people with disabilities
+
+The **Canada Disability Benefit (CDB)** is a monthly payment for people with disabilities aged 18 to 64. The first month of eligibility was June 2025. If you qualify, payments start the month after your application is received and approved, and the first one is paid on the third Thursday of that month.
+
+## Who qualifies
+
+You must meet all of these:
+
+- You are 18 to 64. Someone under 18 can apply up to 6 months before their 18th birthday, but nothing is decided or paid until they turn 18.
+- The disability tax credit has been approved for you.
+- You live in Canada for income tax purposes.
+- Federal tax returns for 2025 have been filed by you and by any spouse or partner.
+- Your immigration or legal status falls into one of these groups: citizens, permanent residents, protected persons, people with Indian Act registration (or entitlement to it), and temporary residents who spent all of the previous 18 months in Canada.
+
+A person in a federal penitentiary on a sentence of 2 years or longer is excluded, apart from the first and last months of their incarceration.
+
+## How much it pays
+
+The most you can receive is {fact:ca_cdb_max} a month for the period from July 2026 to June 2027. It is set from the adjusted family net income on your 2025 tax return, and recalculated each year from the previous year's return, so a change in income only shows up from July of the next year. It is indexed to inflation every year, and the indexing never lowers the payment.
+
+## Income reduces the benefit
+
+The CDB is income-tested. Above a threshold it falls by 20 cents for every dollar of income for a single person, and for a couple where only one partner is eligible. If both partners are eligible, each person's benefit falls by 10 cents per dollar instead. A high enough income reduces it to nothing.
+
+Some working income is left out of the calculation. For July 2026 to June 2027, that is up to {fact:ca_cdb_wi_single} for a single person and up to {fact:ca_cdb_wi_couple} of combined working income for a couple. That covers pay from a job, self-employment earnings and taxable scholarships. Working income above the exemption does not automatically lower the benefit.
+
+## Back payments and the supplemental payment
+
+An application can bring back payments covering up to 24 months before the day it is received, though nothing is paid for months before June 2025. People who are 65 or older may be paid back payments up to the month they turned 65.
+
+Starting in the fall of 2026, a one-time supplemental payment of {fact:ca_cdb_supp} helps cover the cost of getting the disability tax credit. It is paid for each approved certificate that qualifies you for a monthly payment, and you do not need to apply for it.
+",Canada Disability Benefit: {fact:ca_cdb_max} a Month,The Canada Disability Benefit pays up to {fact:ca_cdb_max} a month to people aged 18 to 64 approved for the disability tax credit. See the income rules.,,
