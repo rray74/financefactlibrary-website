@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,work-and-benefits,pay-and-leave,federal-annual-vacation,Federal Annual Vacation,"How much annual vacation and vacation pay employees of federally regulated employers get, how a year of employment is counted and what happens when a job ends.","## Vacation grows with years of service
+
+The Canada Labour Code sets a minimum annual vacation for employees of federally regulated employers. Provinces and territories set the rules for other workplaces. With the same employer, the minimum is:
+
+- {fact:ca_fv_w2} after 1 year of employment.
+- {fact:ca_fv_w3} after 5 consecutive years.
+- {fact:ca_fv_w4} after 10 consecutive years.
+
+A collective agreement can change these terms, but only if it gives rights equal to or better than the Code and includes a way to settle disputes through a third party.
+
+## Vacation pay is a share of your wages
+
+Vacation pay is a percentage of the gross wages earned in your year of employment: {fact:ca_fv_p2} for 2 weeks, {fact:ca_fv_p3} for 3 weeks and {fact:ca_fv_p4} for 4 weeks. For this purpose, wages cover all pay for work done. Tips and other gratuities are left out.
+
+Payment may come in the 14 days before the vacation begins. Where that is not practical, or the workplace has always done it differently, it can be paid during the vacation or right after it.
+
+## A year of employment comes first
+
+You have to finish a year of employment before you can take the vacation it earns. That year is 12 consecutive months of continuous work for the same employer, counted from your hire date or from any anniversary of it. It can also be a calendar year or another 12-month period the employer sets under the Canada Labour Standards Regulations.
+
+## When the vacation is taken
+
+The timing is either agreed between you and your employer, or set by the employer with notice of at least 2 weeks. It must start within 10 months of the end of each year of employment. You can waive, postpone or split your vacation, and when it is split the vacation pay is paid in proportion to the time taken. You can also postpone or interrupt it to take another protected leave, such as maternity or parental leave, bereavement leave or medical leave.
+
+## When a job ends
+
+Any vacation pay still owed for finished years of employment has to be paid within 30 days after your last day. Vacation pay also builds up on wages from the unfinished year, and that is paid too.
+",Federal Vacation: {fact:ca_fv_w2} to {fact:ca_fv_w4},"Employees of federally regulated employers get {fact:ca_fv_w2} of vacation after 1 year, rising to {fact:ca_fv_w4}. See how vacation pay, timing and final pay work.",,
