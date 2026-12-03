@@ -1,0 +1,30 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,tax,income-tax,alternative-minimum-tax,Alternative Minimum Tax,"How the alternative minimum tax works, who it applies to, the exemption amounts and where they phase out, and the credit for AMT paid in earlier years.","## A floor under tax for people with high economic income
+
+Some tax benefits can sharply cut a person's regular tax. The alternative minimum tax (AMT) caps how much those benefits can do for taxpayers with high economic income, so that they pay at least a minimum amount. You owe AMT only when your tentative minimum tax for the year is larger than your regular tax, and the AMT is the difference.
+
+## How the tentative minimum tax is worked out
+
+A separate calculation produces the tentative minimum tax. It runs like this:
+
+1. Start from taxable income, remove or reduce certain exclusions and deductions, and allow for differences in when items are counted. The result is alternative minimum taxable income (AMTI).
+2. Subtract the AMT exemption amount.
+3. Apply the AMT tax rates to what is left.
+4. Subtract the AMT foreign tax credit.
+
+Exemption amounts and AMT rates come from the law itself.
+
+## The exemption amounts
+
+The {tax_year} exemption for unmarried individuals is {fact:us_amt_ex_s}, and it shrinks once income passes {fact:us_amt_ph_s}. Married couples filing jointly get {fact:us_amt_ex_j}, which starts shrinking at {fact:us_amt_ph_j}.
+
+## Gains, dividends, and credits
+
+For AMT purposes, capital gains and qualified dividends keep the regular tax's special gain rates when those rates are lower than the AMT rates. Some credits that lower regular tax do not lower AMT.
+
+## Finding out whether you owe it
+
+To see whether you might be caught by the AMT, look at the AMT line in the Instructions for Form 1040 and Form 1040-SR. People subject to it may have to file Form 6251 (Alternative Minimum Tax – Individuals) with their return.
+
+AMT paid in an earlier year can come back as a minimum tax credit against regular tax, in a year when you owe no AMT, if you are eligible. To claim it, you use Form 8801.
+",Alternative Minimum Tax {tax_year},The AMT exemption is {fact:us_amt_ex_s} for unmarried people and {fact:us_amt_ex_j} for joint filers in {tax_year}. See how the tax works and the credit for AMT paid before.,,
