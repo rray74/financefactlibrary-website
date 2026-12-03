@@ -1,0 +1,33 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,retirement-and-pensions,canada-pension-plan,cpp-disability-benefit,CPP Disability Benefit,"Who qualifies for the Canada Pension Plan disability benefit, how much it pays, how contributions are counted and where Quebec residents apply instead.","## Three requirements, all of which must be met
+
+The **disability benefit** from the Canada Pension Plan (CPP) pays a monthly amount to people whose disability prevents them from working. Three tests apply, and each must be passed:
+
+- **Age.** You are 18 or older and under 65.
+- **Disability.** Your physical or mental condition prevents regular work at any job, and it is long-lasting with no expected recovery, or it is likely to end in death.
+- **Contributions.** You have paid enough into the CPP.
+
+## Enough contributions means a recent record
+
+The test looks back over the six years that ended when your disability stopped you from working. A record of contributions in four of the six years is enough. So is three of the six, as long as your contributions add up to at least 25 years.
+
+Falling short does not always rule you out. Special provisions can help if you worked abroad, took time out to look after young children, or went through a divorce or separation. A late application can succeed as well, if you had enough contributions at the time your disability began.
+
+## The payment has two parts
+
+The monthly payment is a basic amount of {fact:ca_cppd_basic} plus an additional amount based on what you paid into the CPP over your working life. The most it can reach is {fact:ca_cppd_max}, and the average for people starting the benefit is {fact:ca_cppd_avg}. Amounts rise each January with the cost of living, and they never fall if it does. The payment is not meant to cover medication, medical devices or other health costs, which are a matter for your province or territory.
+
+If you receive a private insurance or provincial disability payment, you may still qualify, but the other payer may change what it pays you.
+
+## If you already get a CPP retirement pension
+
+A person who started the retirement pension less than 15 months ago can still be assessed for the disability benefit. Beyond that point the CPP Post-Retirement Disability Benefit may apply, and an application for the disability benefit is automatically assessed for it too.
+
+## Quebec residents apply to the Quebec Pension Plan
+
+Quebec has its own plan, the Quebec Pension Plan (QPP). You claim its disability benefit, and not the CPP's, if you live and work in Quebec, if Quebec is the only place you have worked, or if you live abroad but Quebec was your last home in Canada. A person who paid into both plans applies to the one covering their province of residence, and the contributions are credited across the two.
+
+## Dependent children may also be paid
+
+A child can be paid a monthly amount too, if they are under 18, or aged 18 to 25 and in part-time or full-time study at a recognized school or university. Include their details in your application.
+",CPP Disability Benefit: Up to {fact:ca_cppd_max},The CPP disability benefit pays up to {fact:ca_cppd_max} a month: a {fact:ca_cppd_basic} basic amount plus an amount based on contributions. See who qualifies and how to apply.,,
