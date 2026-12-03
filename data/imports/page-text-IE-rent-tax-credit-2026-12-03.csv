@@ -1,0 +1,33 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,mortgages-and-property,renting,rent-tax-credit,Rent Tax Credit,"What the Rent Tax Credit is in Ireland, how much it is worth, who can claim it and how to claim it.","## The Rent Tax Credit takes money off your income tax if you rent
+
+The Rent Tax Credit is a credit for people who pay rent in Ireland. It is available for the tax years 2022 to 2028. It reduces the Income Tax you owe for a year, so you need an Income Tax bill to use it against. Your Universal Social Charge (USC) and Pay Related Social Insurance (PRSI) bills stay as they are, because only Income Tax is reduced.
+
+Rent means what you pay to use the property. If part of your payment is for extras such as utilities, board or laundry, you leave that part out.
+
+## How much you can claim
+
+Relief is given at {fact:ie_rtc_rate} of the rent you pay, up to a maximum. For 2024 to 2028 the maximum is {fact:ie_rtc_single} for a single person or any other claimant, and {fact:ie_rtc_couple} for a jointly assessed married couple or civil partners. The maximums were lower for 2022 and 2023. They stay the same however many properties you pay rent for.
+
+If the credit you are due is more than your Income Tax for the year, you receive only enough to reduce that tax to nothing.
+
+## Who can claim
+
+Everyone who claims has to meet these conditions:
+
+- You make a formal claim for the year, and the rent was both due and paid in that tax year.
+- You pay under a tenancy that the landlord agreed to. Some tenancies, including student-specific accommodation, must be registered with the Residential Tenancies Board (RTB), and you cannot claim if that registration is not complete.
+- The property is residential and in Ireland. It can be a whole property or some rooms.
+- You do not receive State housing support such as the Housing Assistance Payment (HAP), Rent Supplement or the Rental Accommodation Scheme, even if you pay a top-up on top of it.
+- Your landlord is not a Housing Association or Approved Housing Body.
+
+'Rent-a-room' and 'digs' arrangements can qualify without RTB registration, but not if you are related to the landlord. If you get meals as part of the rent, you split the payment between the rooms and the board and claim on the rooms only.
+
+Further conditions depend on whether the property is your main home, a second home you use for work or a course, or a property your child uses for a course.
+
+## How to claim
+
+PAYE employees can claim for 2022 to 2025 by completing their Income Tax Return in myAccount, and self-assessed people claim through their return in the Revenue Online Service. For 2026, PAYE employees can claim during the year in myAccount, or wait and claim on their 2026 return in 2027.
+
+Give as much detail as you can about the rental, including the RTB number where there is one, and keep your records. Revenue can ask for the number later, and may withdraw the credit if you cannot supply it.
+",Ireland Rent Tax Credit {tax_year}: Up to {fact:ie_rtc_single},"Renters in Ireland can claim a tax credit of up to {fact:ie_rtc_single}, or {fact:ie_rtc_couple} for a jointly assessed couple. See who qualifies and how to claim the credit.",,
