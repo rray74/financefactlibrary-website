@@ -1,0 +1,33 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,mortgages-and-property,first-home-buyers,help-to-buy-ireland,Help to Buy,"What the Help to Buy scheme refunds to first-time buyers of a newly built home in Ireland, how the refund is capped and who can claim it.","## Help to Buy gives first-time buyers a refund of tax they have paid
+
+Help to Buy (HTB) is a scheme that helps first-time buyers find the deposit for a newly built house or apartment, or for building their own home. You must buy or build the property to live in as your own home. What comes back to you is Irish Income Tax and DIRT (Deposit Interest Retention Tax) paid in earlier years. It comes from the {fact:ie_htb_refund_years} of tax before the year you apply, not from the date of your claim, and it leaves out any refund you have already received.
+
+## How much you can claim
+
+For contracts signed, or a first mortgage drawdown for a self-build, between 7 October 2026 and 31 December 2029, the refund is the least of three amounts:
+
+- the maximum of {fact:ie_htb_max}
+- {fact:ie_htb_share} of the home's price (for a self-build, its approved valuation)
+- the Income Tax and DIRT you paid in the years being counted
+
+The maximum is for the property as a whole, however many people buy it together. Universal Social Charge (USC) and Pay Related Social Insurance (PRSI) do not count towards the refund. Contracts signed in earlier periods had lower maximums, and Revenue's page lists them.
+
+## Who can claim
+
+To claim, you must:
+
+- be a first-time buyer when you claim, which means you have never bought or built a house or apartment, alone or jointly, in Ireland or abroad
+- buy or build a qualifying property in the period from 1 January 2017 to 31 December 2029, with a value of no more than {fact:ie_htb_price_limit}
+- make it your main home and stay for {fact:ie_htb_live_years} after you buy it or finish building
+- be up to date with your tax, with tax clearance where it applies
+- borrow at least {fact:ie_htb_mortgage_min} of the value from a qualifying lender
+
+Joint buyers must each be first-time buyers. A property you have inherited or been given may or may not affect your eligibility, depending on the circumstances. Your developer or contractor must be approved by Revenue. A self-builder does not have to use an approved contractor, but a solicitor registered with Revenue as an 'HTB approver' must check the claim.
+
+## Before you apply
+
+Register for myAccount if you are a PAYE employee, or for the Revenue Online Service if you are self-assessed. Employees must file an Income Tax Return for each year they want to count and receive a Statement of Liability for it, and any tax owing for those years must be paid. Self-assessed people must have filed their returns, paid what they owe and hold tax clearance.
+
+When you buy, the money goes to the qualifying contractor. Self-builders are paid into an account they hold with their mortgage provider.
+",Ireland Help to Buy: Up to {fact:ie_htb_max} Refund,"Help to Buy in Ireland refunds up to {fact:ie_htb_max} of tax paid to first-time buyers of a newly built home. See the cap, who can claim and how to apply.",,
