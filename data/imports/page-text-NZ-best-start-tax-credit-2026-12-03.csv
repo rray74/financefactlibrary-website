@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,benefits,best-start-tax-credit,Best Start tax credit,"How the Best Start payment for babies and young children works in New Zealand, how the rules differ for children born before and after 1 April 2026, and how it interacts with paid parental leave.","## Extra support in a child's first years
+
+Best Start is extra help for a family during a child's first {fact:nz_bs_yrs}. It is one of four types of Working for Families payments, and the full entitlement is {fact:nz_wff_bs} a week. A family has to be registered for Working for Families. A registered family with a baby tells Inland Revenue (IRD) about the baby by updating the child's details. A family not yet registered can check whether it meets the requirements.
+
+## The rules depend on the child's birth date
+
+Where a child was born on or after 1 April 2026, family income above {fact:nz_wff_bs_thresh} cuts the weekly payment, starting in the first year.
+
+Where a child was born before 1 April 2026, family income has no effect in the first year, and the full weekly entitlement is paid. The first-year amount for those children was {fact:nz_bs_prev} a week, and from 1 April 2026 it rises to the full entitlement. In the second and third years the payment reduces above the threshold, as it does for every child born later.
+
+## How the reduction works
+
+Above the threshold, Best Start falls by {fact:nz_wff_bs_abate} of each dollar of family income over it, up to the full year's entitlement. IRD rounds instalments down to the nearest dollar, ignoring cents. The rates can differ from one year to the next, IRD says. Each 1 April a fresh tax year starts, and the reduction is recalculated using the income expected for that year.
+
+## All kinds of income count
+
+The type of income does not matter. Wages, self-employment earnings, a main benefit, NZ Superannuation or a student allowance all feed into the family income IRD uses for the entitlement.
+
+## Paid parental leave
+
+A family cannot be paid Best Start and paid parental leave together. For a family claiming both, Best Start waits until the parental leave payments have ended.
+",NZ Best Start: Payments by Birth Date,"How Best Start works in New Zealand: up to {fact:nz_wff_bs} a week in a child's first {fact:nz_bs_yrs}, when it reduces above {fact:nz_wff_bs_thresh} of family income, and birth-date rules.",,
