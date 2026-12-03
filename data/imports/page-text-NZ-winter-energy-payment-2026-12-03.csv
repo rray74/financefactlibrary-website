@@ -1,0 +1,42 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+NZ,work-and-benefits,benefits,winter-energy-payment,Winter Energy Payment,"Who gets the Winter Energy Payment in New Zealand, the weekly rates, the dates it is paid, how couples are paid and what happens when a person travels overseas.","## An extra payment for heating costs
+
+The Winter Energy Payment helps with heating bills across winter. Nobody has to apply: people who qualify are paid automatically by Work and Income from 1 May to 1 October each year, alongside their regular weekly or fortnightly payments. It is never paid as a lump sum.
+
+## Who gets it
+
+A person gets the Winter Energy Payment only if they receive one of these payments from Work and Income:
+
+- NZ Super
+- Veteran's Pension
+- Jobseeker Support
+- Jobseeker Support Student Hardship
+- Sole Parent Support
+- Supported Living Payment
+- Young Parent Payment
+- Youth Payment
+- Emergency Benefit
+- Emergency Maintenance Allowance.
+
+It is not paid to anyone on the Residential Care Subsidy or Residential Support Subsidy, to people living overseas, or to those whose overseas pension means no NZ Super or Veteran's Pension is paid.
+
+## The rates
+
+The rate is {fact:nz_wep_single} a week for a single person without dependent children, and {fact:nz_wep_couple} a week for couples and anyone with dependent children. The payment is non-taxable. It does not affect a person's other payments from Work and Income, or their Income Related Rent.
+
+## Couples on NZ Super or Veteran's Pension
+
+A couple is paid the couple rate whether they live together or separately. It is paid to one person in the couple, because the payment system cannot split it into two bank accounts. Generally it goes to the person with the lowest client number, which is shown on a Community Services Card, a SuperGold Card or letters from Work and Income. A couple who want it switched to the other person's account can call Work and Income.
+
+## Travelling overseas during winter
+
+For a person getting NZ Super or Veteran's Pension, Work and Income can keep paying the Winter Energy Payment for up to {fact:nz_wep_travel} while they are away. Work and Income asks to be told if a person plans to leave New Zealand for longer than that, otherwise it might overpay them and have to ask for some money back. The person can tell it through an online form or by calling the Seniors line.
+
+The same {fact:nz_wep_travel} applies to a person getting a benefit who can keep it while overseas.
+
+If the person returns to New Zealand before 1 October, they have to contact Work and Income so that it can restart the payment. If they return after 1 October, the payment starts again automatically the next year, as long as they still qualify.
+
+## Power redirections
+
+A person whose benefit is redirected to pay power costs may want to check the redirection if their usage changes as winter eases, and Work and Income can alter it.
+",NZ Winter Energy Payment: Rates and Rules,"The Winter Energy Payment in New Zealand: {fact:nz_wep_single} a week for singles and {fact:nz_wep_couple} for couples, who gets it, when it is paid and the overseas travel rule.",,
