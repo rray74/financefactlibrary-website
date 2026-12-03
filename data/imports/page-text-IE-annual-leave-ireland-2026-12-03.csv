@@ -1,0 +1,46 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,pay-and-leave,annual-leave-ireland,Annual Leave and Public Holidays,"How much paid annual leave employees get in Ireland, the three ways it is worked out, how leave carries over and the public holidays and what an employer must give for them.","## Most employees get four weeks of paid annual leave a year
+
+Every employee earns annual leave from the day they start, whether they work full time, part time, on a temporary contract or casually. In a standard leave year, most employees can take {fact:ie_al_weeks} with pay. It is worked out in one of three ways, and if more than one applies the employee gets whichever is greater:
+
+- the full {fact:ie_al_weeks}, if they work at least {fact:ie_al_hours_year} in the leave year, unless they change employer during it
+- a third of a working week for each calendar month in which they work at least {fact:ie_al_hours_month}
+- {fact:ie_al_pct} of the hours worked across the year, never more than four working weeks
+
+The most statutory leave anyone can get is four of their normal working weeks. An employer may give more, and if so it should be in the employee's written terms. The employer decides when leave is taken, after considering work and personal needs and consulting the employee or their union. Holiday pay has to be handed over before the leave starts, based on the employee's usual weekly pay. For agency workers, whoever pays the wages is the employer and provides the leave.
+
+## Leave builds up during some other kinds of leave
+
+Annual leave also builds up during force majeure leave, adoptive leave, parental and parent's leave, paternity and maternity leave, certified sick leave, and the first 13 weeks of carer's leave.
+
+Leave also builds up during certified sick leave. Someone who could not take leave because of illness has {fact:ie_al_carryover_sick} after the end of the leave year to take it, compared with the usual {fact:ie_al_carryover}. If they leave their job within that time, they are paid for the leave they did not take.
+
+## Leaving a job
+
+An employer cannot pay money instead of the statutory minimum leave while the employee is still working. When an employee leaves, they are entitled to be paid for any leave that is outstanding.
+
+## Public holidays
+
+Ireland has {fact:ie_ph_count} public holidays a year:
+
+- New Year's Day, on 1 January
+- the first Monday in February
+- St Patrick's Day, on 17 March
+- Easter Monday
+- the first Monday in May
+- the first Monday in June
+- the first Monday in August
+- the last Monday in October
+- Christmas Day, on 25 December
+- St Stephen's Day, on 26 December
+
+Good Friday is an ordinary working day. The Workplace Relations Commission lists the exact dates for each year.
+
+The employer picks how to give the benefit for each public holiday. The options are an extra day's pay, an extra day of annual leave, a paid day off within a month of the holiday, or a paid day off on the day itself. Full-time employees are entitled straight away. A part-time employee gets the benefit after working {fact:ie_ph_parttime_hours} within the previous 5 weeks.
+
+An employee who works on a public holiday is paid at their agreed rate for the day and still gets the benefit. If the holiday falls on a day the business does not normally work, such as a weekend, employees still get a benefit, but they have no right to the next working day off.
+
+## If there is a problem
+
+Employers and employees are encouraged to settle problems between themselves. If that fails, the employee can complain to the Workplace Relations Commission, which may offer mediation or send the complaint to an Adjudication Officer.
+",Ireland Annual Leave: {fact:ie_al_weeks} a Year,"Most employees in Ireland get {fact:ie_al_weeks} of paid annual leave a year. See the three ways it is worked out, the carry-over rules and the public holidays.",,
