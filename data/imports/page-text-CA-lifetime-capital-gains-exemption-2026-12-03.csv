@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+CA,tax,capital-gains,lifetime-capital-gains-exemption,Lifetime Capital Gains Exemption,"What the lifetime capital gains exemption covers, who can claim it, which properties qualify and how the deduction is claimed on line 25400.","## A deduction against certain capital gains
+
+The **lifetime capital gains exemption (LCGE)** lets you claim a deduction, called the capital gains deduction, against taxable capital gains from certain property. The deduction is half of the exemption, because only half of a capital gain is included in income. You claim it on line 25400, after working it out on Form T657.
+
+## What property qualifies
+
+You can claim it on taxable capital gains from:
+
+- Disposing of qualified small business corporation shares.
+- Disposing of qualified farm or fishing property.
+- A reserve brought into income from the sale of either one.
+- Gains a trust allocates and designates from those sales.
+
+## The limit
+
+The CRA says that under proposed changes the LCGE for {tax_year} is {fact:ca_lcge_limit} for dispositions of qualifying property. That makes the maximum capital gains deduction {fact:ca_lcge_ded}. The limit is indexed to inflation using Consumer Price Index data from Statistics Canada. Because the figure comes from proposed changes, check the CRA's capital gains guide for the position in the year you sell.
+
+## Who can claim it
+
+You must be a resident of Canada throughout the year. The CRA also treats you as resident throughout the year if you were resident for at least part of it and also resident throughout the year before or the year after. Residents include factual and deemed residents. Gains on these properties made while you were a non-resident do not qualify unless you meet the extra conditions the CRA sets out.
+
+## Claiming the deduction
+
+Complete Form T657, Calculation of Capital Gains Deduction. If you have investment income or expenses in any year from 1988 onward, you must also complete Form T936, Calculation of Cumulative Net Investment Loss. You can claim any amount you want in a year, up to the maximum you calculated, and enter it on line 25400.
+",Lifetime Capital Gains Exemption {tax_year},"Under proposed changes, the lifetime capital gains exemption for {tax_year} is {fact:ca_lcge_limit} for qualifying shares and farm or fishing property. See who can claim.",,
