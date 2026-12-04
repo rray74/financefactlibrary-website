@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,capital-and-estate-taxes,capital-gains-tax-south-africa,Capital Gains Tax,"How capital gains tax works in South Africa through an inclusion rate, the highest effective rates and the exclusions for small gains, deaths and a primary home.","## Capital gains tax works through an inclusion rate
+
+South Africa does not have a separate rate of capital gains tax. Instead, part of a net capital gain is added to your taxable income, and that part is taxed at your income tax rates. The part added is set by the inclusion rate: {fact:za_cgt_incl_ind} for individuals and special trusts, and {fact:za_cgt_incl_co} for companies and trusts that are not special trusts.
+
+Applied to the top income tax rate, this gives a highest effective rate of {fact:za_cgt_eff_ind} for individuals and special trusts, {fact:za_cgt_eff_co} for companies and {fact:za_cgt_eff_trust} for other trusts, as SARS states in its Budget 2026 FAQ.
+
+## Exclusions that reduce the gain
+
+- **Annual exclusion.** The first {fact:za_cgt_aex} of a natural person's gains and losses in a year is ignored. In the year a person dies it is {fact:za_cgt_aex_death}.
+- **Primary residence.** The first {fact:za_cgt_residence} of a gain or loss on the sale of your main home is ignored. SARS's primary residence page still shows an older, lower amount from 2018 and 2019, so this figure follows SARS's Budget 2026 FAQ.
+
+The annual exclusion and the death exclusion were raised from 1 March 2026 and the primary residence amount was raised in the same Budget.
+
+## How a gain is worked out
+
+The tax is charged on the difference between what you receive for an asset and what it cost you, which SARS calls the base cost. You add your gains and losses for the year, deduct the annual exclusion, multiply what is left by the inclusion rate, and add the result to your taxable income.
+",South Africa Capital Gains Tax {tax_year},"Capital gains tax in South Africa adds {fact:za_cgt_incl_ind} of an individual's gain to income, up to {fact:za_cgt_eff_ind} at most. The first {fact:za_cgt_aex} of gains each year is excluded.",,
