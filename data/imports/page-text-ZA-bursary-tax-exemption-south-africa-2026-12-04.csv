@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,employment-tax,bursary-tax-exemption-south-africa,Bursary and Scholarship Tax Exemption,"When an employer's bursary or scholarship for an employee's relative is tax-free in South Africa, the income ceiling and the yearly exempt amounts.","## A bursary for an employee's relative can be tax-free
+
+When an employer pays a bursary or scholarship for an employee's relative, the value can be exempt from tax as a fringe benefit in South Africa. The exemption applies only if the employee earns less than an income ceiling each year. SARS's Budget 2026 FAQ gives the figures from 2 March 2026, for the {tax_year} tax year.
+
+## The income ceiling
+
+The employee's yearly remuneration must be below {fact:za_bur_ceiling} for the exemption to apply. SARS says this ceiling was raised from R600,000, along with the other amounts below, for the first time since 2017.
+
+## The yearly exempt amounts
+
+For a relative's primary or secondary education, up to {fact:za_bur_basic} a year is exempt, or {fact:za_bur_basic_dis} for a person with a disability. For a relative's tertiary education, up to {fact:za_bur_tert} a year is exempt, or {fact:za_bur_tert_dis} for a person with a disability.
+
+## Other employer benefits
+
+Travel allowances, subsistence allowances and the use of an employer-owned vehicle have their own page. Income tax rates and rebates are separate pages too.
+",South Africa Bursary Tax Exemption {tax_year},Bursaries for an employee's relatives are tax-free in South Africa if pay is under {fact:za_bur_ceiling}. See the exempt amounts for school and tertiary education.,,
