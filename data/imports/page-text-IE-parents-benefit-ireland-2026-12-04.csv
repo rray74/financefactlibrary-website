@@ -14,7 +14,7 @@ You must be in insurable employment or self-employment at the time you claim, an
 An employee otherwise needs one of the following:
 
 - {fact:ie_pb_emp_a} of PRSI paid during the 12 months before the benefit starts
-- a lifetime total of {fact:ie_pb_emp_a} paid, together with {fact:ie_pb_emp_a} paid or credited in the relevant tax year or the one following
+- {fact:ie_pb_emp_a} paid or credited in the relevant tax year or the one following, on top of a paid total of {fact:ie_pb_emp_a} since you started work
 - {fact:ie_pb_emp_b} paid in each of two consecutive years, the relevant tax year and the one before it
 
 Self-employed parents need {fact:ie_pb_self} of Class S contributions in the relevant tax year, or the year before or after it. Someone who falls short as an employee can draw on earlier self-employment, and the reverse holds too. PRSI paid in another EU country can be combined with Irish contributions. Employees are given credits for the weeks they receive the benefit, which self-employed people are not.
