@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,vat,vat-rates-ireland,VAT Rates,"The VAT rates in Ireland and the goods and services each applies to, including the zero rate, plus when a business must register for VAT.","## Ireland charges VAT at several rates
+
+At {fact:ie_vat_standard}, the standard rate is the one that most goods and services attract under Value-Added Tax (VAT). Motor vehicles, furniture, tyres, batteries, consultancy and solicitor services all come under it. Others are charged at a lower rate, or are exempt. Revenue also has a search facility for the rate on a particular good or service.
+
+## The reduced rate and the second reduced rate
+
+The reduced rate of {fact:ie_vat_reduced} applies to certain goods and services, including hotel lettings, admissions to cinemas, theatres, museums and art galleries, fairground and amusement park services, certain printed matter excluding books, certain fuels, certain building services, repair services, and cleaning and maintenance services.
+
+Certain goods and services, and only those, fall in the second reduced rate band of {fact:ie_vat_second}. They include periodicals and some e-periodicals, sports facilities provided by a person other than a non-profit making organisation, and the supply and construction of qualifying apartments and apartment blocks from 26 November 2025 to 31 December 2030. Electricity, and gas used for domestic or industrial heating or lighting, are at this rate from 1 May 2022 to 31 December 2030. Catering and restaurant supplies, hot take-away food, hot tea and coffee, and hairdressing services moved to it from 1 July 2026, having been at the reduced rate from 1 September 2023.
+
+## The zero rate and the livestock rate
+
+Zero-rating applies to a range of items. Exports, and goods that VAT-registered persons in other EU Member States receive from Ireland, are examples. The list continues with certain food and drink, certain medicines and sanitary products, certain books and newspapers, animal feed, fertilisers and seeds used to produce food, solar panel supply and installation at private homes and recognised schools, and children's clothing and footwear for under-11s. The livestock rate of {fact:ie_vat_livestock} applies to livestock in general, and to horses normally intended for preparing food or for agricultural production. Other live horses are at the reduced rate.
+
+## Who must register for VAT
+
+Registration is required of accountable persons. In general, the obligation starts the moment turnover passes the relevant registration threshold. A transaction that exceeds it makes you accountable immediately, and Revenue must receive your application within 30 days of completing it. A business with turnover under the thresholds can use the SME Scheme, and a farmer can use the Flat Rate Farmers' Scheme. Using one of these schemes generally means no obligation to register, though registering is still an option.
+
+Two further registration thresholds apply to particular transactions: {fact:ie_vat_distance} for mail-order and distance sales of goods within the EU and for cross-border telecommunications, broadcasting and electronic services supplied into Ireland, and {fact:ie_vat_acquisitions} for goods acquired from other EU Member States.
+",Ireland VAT Rates: {fact:ie_vat_standard} Standard Rate,"Ireland's standard VAT rate is {fact:ie_vat_standard}, with reduced rates, a zero rate and a livestock rate. See what each rate covers and who must register for VAT.",,
