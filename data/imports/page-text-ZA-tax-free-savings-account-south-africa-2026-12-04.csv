@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,savings-and-investments,tax-free-savings,tax-free-savings-account-south-africa,Tax-Free Savings Account,"How the Tax-Free Savings Account works in South Africa, the yearly and lifetime contribution limits and the tax on contributions above them.","## A tax-free investment pays no tax on its returns
+
+A tax-free investment, often called a tax-free savings account, is an approved account that lets you keep the returns without paying income tax, dividends tax or capital gains tax on them. SARS has offered the incentive since 1 March 2015, to encourage household savings. Only authorised providers such as licensed banks, long-term insurers and managers of collective schemes can offer one.
+
+## The limits
+
+You can pay in at most {fact:za_tfsa_annual} a year, from 1 March 2026, and {fact:za_tfsa_lifetime} over your lifetime. The yearly limit counts all your tax-free investments together, however many you hold, and anything you do not use in a year is lost, not carried to the next year. A parent can invest for a minor child, and the child has their own limits.
+
+If you go over either limit, the excess is charged at {fact:za_tfsa_penalty} as normal tax, added to your assessment. SARS's example works the charge out on the amount above the annual limit.
+
+## Growth does not count
+
+Returns that stay in the account and grow do not count as contributions. If you take money out, including returns, and put it back in the same or another tax-free investment, it counts as a fresh contribution against both limits.
+
+## The limit was raised
+
+SARS says the yearly limit was R36,000 from the 2021 tax year until it rose to {fact:za_tfsa_annual} from 1 March 2026. Because the lifetime limit stayed at {fact:za_tfsa_lifetime}, a saver who pays in the maximum each year reaches it sooner.
+",South Africa Tax-Free Savings: {fact:za_tfsa_annual},The annual limit for a tax-free savings account in South Africa is {fact:za_tfsa_annual} and the lifetime limit {fact:za_tfsa_lifetime}. See what is tax-free and how excess is taxed.,,
