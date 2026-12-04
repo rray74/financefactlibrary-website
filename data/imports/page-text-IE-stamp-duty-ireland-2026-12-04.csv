@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,mortgages-and-property,buying-property,stamp-duty-ireland,Stamp Duty,"The Stamp Duty rates for residential and non-residential property in Ireland, who pays, what counts as residential, and the higher rate for buying many homes.","## Stamp Duty on a home is charged in bands
+
+Stamp Duty applies to certain legal documents, known as instruments. It is charged on instruments that transfer land and buildings in Ireland, and also on written leases and on instruments that transfer shares in Irish companies.
+
+Residential property is charged in three bands. The first is {fact:ie_sd_res_rate1} on consideration up to {fact:ie_sd_res_t1}. The next is {fact:ie_sd_res_rate2} on consideration above that and up to {fact:ie_sd_res_t2}, and anything above {fact:ie_sd_res_t2} is charged at {fact:ie_sd_res_rate3}. Buyers of three or more apartments in a single block together have only two bands, {fact:ie_sd_res_rate1} up to {fact:ie_sd_res_t1} and {fact:ie_sd_res_rate2} beyond it. You multiply the consideration by the rate. For a gift with no price, the property's market value is what the rate is applied to.
+
+## The person receiving the property pays
+
+The accountable person pays the Stamp Duty. For most property transfers that is the purchaser. For a lease it is the tenant, and for other instruments, such as a gift, the parties to the instrument. Where several people are accountable, each can be liable for the whole amount, which Revenue calls being jointly and severally liable. Payment is made when the Stamp Duty return is filed, so a return is needed in order to pay.
+
+## What counts as residential
+
+Revenue treats an apartment or house that is used as a home as residential, along with a building or part of one that is fit to be lived in, is being built or converted for that purpose, or was built or converted for it and has not been used otherwise. Derelict houses are included. The garden, drive, yard and sheds that go with a house count as residential curtilage up to one acre, and any land beyond that is non-residential. A plot of land counts as non-residential unless the contract to buy it is tied to a contract to build a home on it, which makes the plot residential. Duty is then payable on the price of the plot and the building together, leaving out VAT. A planning permission makes no difference to whether something is treated as residential.
+
+Non-residential property is charged at {fact:ie_sd_nonres}. For mixed-use property, the residential part and the non-residential part are charged at their own rates.
+
+## A higher rate applies to buying many homes
+
+The higher rate of {fact:ie_sd_multi_rate} applies once someone has acquired {fact:ie_sd_multi_units} or more houses, with apartments left out, inside any 12 months. The 12 months is a rolling window, so Revenue looks back 12 months from each purchase. When connected people or companies under common control buy, their purchases are totalled. Buying an apartment in an apartment block of three or more apartments does not count towards the limit. In Revenue's example, the company pays the difference between the higher rate and the rate it already paid on the earlier houses in the same period.
+",Ireland Stamp Duty: {fact:ie_sd_res_rate1} up to {fact:ie_sd_res_t1},"Stamp Duty on a home in Ireland is {fact:ie_sd_res_rate1} up to {fact:ie_sd_res_t1}, with higher bands above. See who pays, what counts as residential and the bulk-buyer rate.",,
