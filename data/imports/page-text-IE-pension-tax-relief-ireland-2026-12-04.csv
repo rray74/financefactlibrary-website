@@ -1,0 +1,32 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,pensions-and-retirement,workplace-pensions,pension-tax-relief-ireland,Pension Tax Relief,"How tax relief on pension contributions works in Ireland, the age-related limits and the earnings cap, special contributions, and how to claim the relief.","## Pension contributions earn Income Tax relief at your highest rate
+
+The plans that count include occupational pension schemes, PRSAs, Retirement Annuity Contracts, Pan-European Personal Pension Products and overseas plans that meet the conditions. Additional Voluntary Contributions (AVCs) are covered too, and the relief is set against your earnings from employment. The relief reduces your Income Tax at your marginal rate, which is the highest rate you pay. Pension contributions made as an employee leave your Universal Social Charge (USC) and Pay Related Social Insurance (PRSI) unchanged.
+
+## How much of your earnings can be relieved depends on your age
+
+The share of earnings that qualifies rises with age:
+
+- under 30: {fact:ie_pen_u30}
+- 30 to 39: {fact:ie_pen_30}
+- 40 to 49: {fact:ie_pen_40}
+- 50 to 54: {fact:ie_pen_50}
+- 55 to 59: {fact:ie_pen_55}
+- 60 or over: {fact:ie_pen_60}
+
+If you have several sources of income, the relief applies only to the one the contributions come from.
+
+## The earnings cap
+
+On top of the age percentage, the total earnings counted come to no more than {fact:ie_pen_cap} a year. Employer contributions play no part in working out an employee's earnings threshold.
+
+## Special contributions and overseas plans
+
+An AVC to a PRSA is limited by applying the age percentage to income from the employment concerned, less any employee contributions to the scheme for it. A once-off contribution can be made after the tax year ends, up to 31 October of the following year, and you may choose to have the relief given for the year before. That choice also has to be made by 31 October. Users of the Revenue Online Service get later deadlines.
+
+People moving to Ireland, or coming back, can claim relief for contributions to an existing plan with an EU provider. It is handled as though the contributions went to the matching Irish plan.
+
+## How to claim
+
+Through PAYE, your employer normally deducts the contributions and gives the relief with them. If it does not, you can claim in myAccount through your Income Tax Return. When claiming AVCs, attach your certificate or a detailed receipt to the return. Self-employed people claim through the Revenue Online Service.
+",Ireland Pension Tax Relief: Limits by Age,"Income Tax relief on pension contributions in Ireland is capped at {fact:ie_pen_u30} to {fact:ie_pen_60} of earnings by age, up to {fact:ie_pen_cap}. See the limits and how to claim.",,
