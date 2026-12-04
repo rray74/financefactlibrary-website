@@ -1,0 +1,15 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,interest-exemption-south-africa,Interest Exemption,"The yearly limit on tax-free interest from South African sources, for people under 65 and for those aged 65 and older.","## Some interest you earn is exempt from income tax
+
+Up to a limit, interest from a South African source is not taxed. For the {tax_year} tax year, which runs from 1 March 2026 to 28 February 2027, SARS's Budget 2026 FAQ sets the limit by age. A person under 65, or a deceased estate, can earn {fact:za_int_under65} tax-free in a year, and a person aged 65 or older can earn {fact:za_int_65}.
+
+Interest above the limit is taxed as part of your income.
+
+## Interest in a tax-free account
+
+Interest earned inside a tax-free savings account does not count against these limits. It is fully exempt, whatever the amount, as long as you stay within the contribution limits for that account.
+
+## What the limits apply to
+
+The limits apply to interest from South African sources. They do not change the other charges on savings: income tax on interest above the limit, and the separate rules for tax-free savings, which have their own page.
+",South Africa Interest Exemption {tax_year},The tax-free interest limit in South Africa is {fact:za_int_under65} a year under 65 and {fact:za_int_65} from 65. See what counts and how a tax-free savings account differs.,,
