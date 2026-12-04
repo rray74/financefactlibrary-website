@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,pensions-and-retirement,retirement-savings,retirement-lump-sum-tax-south-africa,Retirement Lump Sum Tax,"The tax tables for lump sums taken from a retirement fund in South Africa, for withdrawals before retirement and for retirement and severance benefits.","## Lump sums from a retirement fund are taxed on two tables
+
+When you take a lump sum from a retirement fund in South Africa, it is taxed under one of two tables. The figures are from SARS's Budget 2026 FAQ for the {tax_year} tax year, which runs from 1 March 2026 to 28 February 2027, and SARS says both tables are the same as in the two tax years before it.
+
+## Withdrawal benefits
+
+These are lump sums taken before retirement, for example on resignation or retrenchment. A lump sum up to {fact:za_ls_w1_top} is not taxed. The next part, up to {fact:za_ls_w2_top}, is taxed at {fact:za_ls_rate1}. Above that, tax is a fixed amount plus {fact:za_ls_rate2} on the part up to {fact:za_ls_w3_top}, and a fixed amount plus {fact:za_ls_rate3} on anything above it.
+
+## Retirement and severance benefits
+
+These are lump sums on death, retirement, reaching 55 or redundancy. A lump sum up to {fact:za_ls_r1_top} is not taxed, and the part above it up to {fact:za_ls_r2_top} is taxed at {fact:za_ls_rate1}. Above that the rates are a fixed amount plus {fact:za_ls_rate2} up to {fact:za_ls_r3_top}, and a fixed amount plus {fact:za_ls_rate3} beyond it.
+
+All lump sums you have received since 1 October 2007 are added together cumulatively when SARS works out the rate for the next one, so an earlier lump sum can use up part of the lower bands.
+
+## Living annuities
+
+A pensioner can take the whole of a living annuity as cash if its value is below {fact:za_la_commute}, and the cash is taxed under the retirement lump sum table. No annuity has to be bought on retirement if the fund is worth less than {fact:za_la_deminimis}. Both amounts rose from 1 March 2026.
+
+Money taken from the savings pot of the two-pot system is not taxed under these tables.
+",South Africa Retirement Lump Sum Tax,"Lump sums from a retirement fund in South Africa are taxed in bands, up to {fact:za_ls_rate3}. See the limits for withdrawals and for retirement and severance benefits.",,
