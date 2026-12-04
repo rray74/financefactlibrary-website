@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,rental-income,rent-a-room-relief-ireland,Rent-a-Room Relief,"How Rent-a-Room Relief works in Ireland, the income limit, which rooms and tenants qualify, how the relief is claimed and how it affects other taxes.","## Rent from a room in your home is exempt up to a yearly limit
+
+If you let a room in your home, the rent can be exempt from Income Tax, Pay Related Social Insurance (PRSI) and Universal Social Charge (USC), as long as the year's gross rent stays within {fact:ie_rar_limit}. Gross means before any expenses, such as upkeep of the room. Go over the limit and the whole amount is taxable, not just the part above it. Payments for meals or other services you provide add to the gross figure. Claiming the relief means you cannot deduct expenses connected to the letting, including repairs and wear and tear.
+
+## Which homes and rooms qualify
+
+The property must be a residential property in Ireland that is your main residence in the tax year, whether or not you own it. A flat in the basement or a converted garage can count, so long as it is a self-contained unit within the house. If the unit stands apart from the main property, it is not eligible. The letting has to be long term and non-commercial, so bed and breakfast stays, guesthouses and short stays booked online are out.
+
+## Who you can let to
+
+Rent paid by your own child or your civil partner's child, by your employer or by short-term guests cannot be exempted. A letting that does not go beyond {fact:ie_rar_days} is not covered either. There is an exception for residential lettings that are not for leisure or business, such as respite care for incapacitated people and accommodation for students, which includes language students and four-day-a-week 'digs'.
+
+## Claiming the relief
+
+Self-assessed people put the exempt amount on Form 11, filed on the Revenue Online Service (ROS), and PAYE workers put it on Form 12 in myAccount. The income has to be reported even though it is exempt. Claims can go back {fact:ie_rar_years}. You can opt out and have the income taxed. To be taxed on the income instead, ask through MyEnquiries in myAccount, or write to your Revenue office, before the return's filing date.
+
+## Other taxes and reliefs
+
+Mortgage Interest Relief and Owner-Occupier Relief are not affected, and the income is also free of PRSI and USC. Selling the home leaves the Capital Gains Tax principal private residence exemption unaffected.
+",Ireland Rent-a-Room Relief: {fact:ie_rar_limit} Limit,Rent-a-Room Relief in Ireland exempts rent from a room in your home up to {fact:ie_rar_limit} a year. See which rooms and tenants qualify and how to claim the relief.,,
