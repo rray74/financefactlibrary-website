@@ -83,7 +83,80 @@ function glossaryTermHasPage(array $term): bool
     return $term['status'] === 'published'
         && trim((string) $term['body']) !== ''
         && trim((string) $term['source_url']) !== ''
-        && ((int) $term['page_count'] + (int) $term['related_count']) >= GLOSSARY_PAGE_MIN_LINKS;
+        && ((int) $term['page_count'] + (int) $term['related_count']) >= GLOSSARY_PAGE_MIN_LINKS
+        // Released by the glossary drip (migration 049). Until then the term is an A-Z entry only, so term pages go out
+        // slowly like fact pages. A missing column (code live a moment before the migration) reads as not released.
+        && !empty($term['page_released_at']);
+}
+
+// Glossary page drip settings (includes/job-handlers/drip-glossary.php, /admin/drip.php).
+const GLOSSARY_PER_DAY_SETTING = 'glossary_pages_per_day';
+const GLOSSARY_LAST_RELEASE_SETTING = 'glossary_last_release_at';
+const GLOSSARY_DEFAULT_PER_DAY = 4;
+const GLOSSARY_MAX_PER_DAY = 24;
+
+/** Glossary term pages released a day. 0 pauses. */
+function getGlossaryPerDay(PDO $pdo): int
+{
+    try {
+        $stmt = $pdo->prepare('SELECT setting_value FROM app_settings WHERE setting_key = :k');
+        $stmt->execute(['k' => GLOSSARY_PER_DAY_SETTING]);
+        $saved = $stmt->fetchColumn();
+        if ($saved !== false && ctype_digit((string) $saved)) {
+            return min(GLOSSARY_MAX_PER_DAY, (int) $saved);
+        }
+    } catch (Throwable $e) {
+        // app_settings comes from migration 041; use the default if it is missing.
+    }
+    return GLOSSARY_DEFAULT_PER_DAY;
+}
+
+function setGlossaryPerDay(PDO $pdo, int $perDay): void
+{
+    if ($perDay < 0 || $perDay > GLOSSARY_MAX_PER_DAY) {
+        throw new InvalidArgumentException('Pages a day must be between 0 and ' . GLOSSARY_MAX_PER_DAY . '.');
+    }
+    $pdo->prepare(
+        "INSERT INTO app_settings (setting_key, setting_value) VALUES (:k, :v)
+         ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value)"
+    )->execute(['k' => GLOSSARY_PER_DAY_SETTING, 'v' => (string) $perDay]);
+}
+
+/** Seconds since the last glossary release, or null if none yet (so the first release is not delayed). */
+function glossarySecondsSinceRelease(PDO $pdo): ?int
+{
+    $stmt = $pdo->prepare('SELECT TIMESTAMPDIFF(SECOND, setting_value, NOW()) FROM app_settings WHERE setting_key = :k');
+    $stmt->execute(['k' => GLOSSARY_LAST_RELEASE_SETTING]);
+    $v = $stmt->fetchColumn();
+    return ($v === false || $v === null) ? null : (int) $v;
+}
+
+/**
+ * Terms that would qualify for their own page but are still waiting for the glossary drip, best first, across every
+ * active country. Used by the drip_glossary job and /admin/drip.php. Best first = most published fact pages, then most
+ * related terms, then oldest. Only active countries (a hidden country's term page could not be seen anyway).
+ *
+ * @return array[] each: id, term, slug, code (country), page_count, related_count
+ */
+function glossaryReleaseQueue(PDO $pdo): array
+{
+    return $pdo->query(
+        "SELECT x.* FROM (
+            SELECT t.id, t.term, t.slug, j.code,
+                   (SELECT COUNT(*) FROM glossary_term_subjects ts
+                    JOIN subjects s ON s.id = ts.subject_id AND s.status = 'published'
+                    WHERE ts.term_id = t.id) AS page_count,
+                   (SELECT COUNT(*) FROM glossary_term_related r, glossary_terms o
+                    WHERE (r.term_id = t.id OR r.related_term_id = t.id)
+                      AND o.id = IF(r.term_id = t.id, r.related_term_id, r.term_id) AND o.status = 'published') AS related_count
+            FROM glossary_terms t
+            JOIN jurisdictions j ON j.id = t.jurisdiction_id AND j.is_active = 1
+            WHERE t.status = 'published' AND t.page_released_at IS NULL
+              AND t.body IS NOT NULL AND TRIM(t.body) <> '' AND TRIM(t.source_url) <> ''
+         ) x
+         WHERE x.page_count + x.related_count >= " . GLOSSARY_PAGE_MIN_LINKS . "
+         ORDER BY x.page_count DESC, x.related_count DESC, x.id"
+    )->fetchAll();
 }
 
 /** One published term by its address, or null. */

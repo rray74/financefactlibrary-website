@@ -94,7 +94,10 @@ needed for.
 11. **Glossary check** (added 2 Dec 2026): read the page's text for a term a reader would not know (an official name
     or an acronym). If it is not in the country's glossary, add it to the glossary CSV (`docs/house-style/glossary.md`,
     `scripts/import-glossary.php`) and link its related pages. `php scripts/glossary-candidates.php --country=XX` lists
-    possible terms. The first mention on the page then links to the term by itself.
+    possible terms. The first mention on the page then links to the term by itself. Then run
+    `php scripts/glossary-links.php --country=XX` (free) and add the new page to the related pages of every term it uses
+    (edit the term's CSV row, which must hold the full list, then dry-run and import). Term pages are released slowly by
+    the glossary drip, so a new page helps a term qualify; it does not publish the term page itself.
 
 ## When to stop
 

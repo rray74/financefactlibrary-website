@@ -22,8 +22,8 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
 |---|---|
 | `public/` | Web root: pages, `admin/` editor, `assets/` |
 | `includes/` | Shared PHP: AI drafting/polish/fixes (`ai-*.php`), text checks, jobs (`jobs.php`, `job-handlers/`), placeholders, source fetching |
-| `scripts/` | CLI scripts: `check-bank-rate.php`, `triage-page-text.php`, `import-reference-sources.php`, `import-facts.php`, `import-page-text.php`, `export-page-text.php`, `read-source.php`, `mark-page-reviewed.php`, `check-sources.php`, `import-glossary.php`, `glossary-candidates.php`, `check-site.php` (free structure check of every page: headings, JSON-LD, titles, noindex, 404; `--base=https://financefactlibrary.com` for live), `check-page-text.php`, `mark-check-handled.php`, `run-jobs.php`, `run-polish-jobs.php`, `draft-pages.php`, `send-alerts.php`, `fetch-boe-rates.php`, `report-api-costs.php` (AI spend from our own log, free; `--record-balance=` stores a Console reading), `migrate.php` |
-| `sql/migrations/` | Schema changes only. Next free number: **049** (check the folder before using) |
+| `scripts/` | CLI scripts: `check-bank-rate.php`, `triage-page-text.php`, `import-reference-sources.php`, `import-facts.php`, `import-page-text.php`, `export-page-text.php`, `read-source.php`, `mark-page-reviewed.php`, `check-sources.php`, `import-glossary.php`, `glossary-candidates.php`, `glossary-links.php` (free report of fact pages that use a glossary term but are not in its related list), `check-site.php` (free structure check of every page: headings, JSON-LD, titles, noindex, 404; `--base=https://financefactlibrary.com` for live), `check-page-text.php`, `mark-check-handled.php`, `run-jobs.php`, `run-polish-jobs.php`, `draft-pages.php`, `send-alerts.php`, `fetch-boe-rates.php`, `report-api-costs.php` (AI spend from our own log, free; `--record-balance=` stores a Console reading), `migrate.php` |
+| `sql/migrations/` | Schema changes only. Next free number: **050** (check the folder before using) |
 | `data/imports/` | Content CSVs (figures, page text) |
 | `config/` | `database.php` plus `database.local.php` (secrets: never read or committed) |
 | `docs/` | Handover, costs, house style, content maps |
@@ -111,5 +111,5 @@ The old `ff-website` key is retired.
 - `docs/claude-code-drafting-test.md`: the test that made Claude Code drafting the default.
 - `docs/page-checklist.md`: per-page finishing routine.
 - `docs/nightly-checks.md`: how the nightly AI check works, the routine for reading, fixing and recording its results, rules, cost and current decisions (start here for any nightly check work).
-- `docs/house-style/core.md`, `uk.md`, `au.md`: writing rules (the drafting tool reads these). `docs/house-style/glossary.md`: glossary terms (one list per country, no figures, term-page quality bar, auto-linking; import with `scripts/import-glossary.php`).
+- `docs/house-style/core.md`, `uk.md`, `au.md`: writing rules (the drafting tool reads these). `docs/house-style/glossary.md`: glossary terms (one list per country, no figures, term-page quality bar, slow release of term pages by the `drip_glossary` job, auto-linking; import with `scripts/import-glossary.php`, keep related pages current with `scripts/glossary-links.php`).
 - `docs/design-style.md`: visual design guide (theme, type, components). `docs/restyle-plan.md`: step-by-step restyle plan.

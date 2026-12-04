@@ -37,6 +37,15 @@ at the next slot". Before the fix, the calculated time (last release plus the ne
 the first row was drawn at the moment the page loaded and looked stuck. The job itself decides from the calculated time, not
 from this display, so what is published and when did not change.
 
+## Glossary term pages (added 4 Dec 2026)
+
+`/admin/drip.php` also has a "Glossary term pages" section: pages a day (default 4, 0 pauses), the queue (terms that meet the
+quality bar and wait for their page, most published fact pages first) and the pages released in the last 14 days. A second
+job, `drip_glossary`, does the releasing (`includes/job-handlers/drip-glossary.php`, `glossary_terms.page_released_at`,
+migration 049). It is separate from `drip_global` and does not touch fact pages. Terms themselves are not dripped: they show on
+the A-Z page when imported. Start it once per machine: `php scripts/run-jobs.php --enqueue=drip_glossary --payload='{}'
+--unique=drip_glossary`. The same worker row (`run-jobs.php` every 5 minutes) runs both jobs.
+
 ## Cutover (needs Richard's go-ahead; server over SSH)
 
 1. Deploy, then `php scripts/migrate.php` on the server (adds `drip_priority`, seeds `drip_per_day` = 2).

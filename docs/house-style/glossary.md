@@ -32,6 +32,23 @@ A term has its own page only when it has all of: a body, an official source, and
 terms (`related_pages`, `related_terms`). Anything less stays an entry on the A-Z page and has no page of its own, so
 thin pages never reach search engines. The importer says which terms qualify.
 
+**Term pages are released slowly (from 4 Dec 2026, migration 049).** A term shows on the A-Z page the day it is imported
+(up to 50 terms a day is fine). Its own page, its sitemap entry and the auto-link to it wait for the glossary drip
+(`drip_glossary`, `includes/job-handlers/drip-glossary.php`), which sets `glossary_terms.page_released_at` for the best
+qualifying term at the pace set on `/admin/drip.php` (default 4 a day, 0 pauses). Order: most published fact pages, then most
+related terms, then oldest. Until a term is released, auto-links to it go to its entry on the A-Z page. The importer never
+sets the date. The terms that existed on 4 Dec 2026 (UK 50, Australia 50) were stamped released, so their pages stayed live.
+Start the job on a machine with `php scripts/run-jobs.php --enqueue=drip_glossary --payload='{}' --unique=drip_glossary`.
+
+## Keeping related pages current
+
+Auto-linking from fact pages needs no upkeep. A term's related-pages list does: it comes from the CSV, and the importer
+**replaces** a term's related pages and terms with the row's lists, so a row must hold the full list. After new fact pages
+are written, run `php scripts/glossary-links.php --country=XX` (free): it lists the pages whose text uses a term but that
+are not in its related list, and the terms short of the two links their page needs. `--csv` prints the full
+`related_pages` value to paste into the term's CSV row. A passing mention does not have to be a related page: add the
+pages a reader of the term would want. Then dry-run and import as usual.
+
 ## Auto-linking
 
 - The first mention of each term in a page's explanation is linked; later mentions are not. Headings, figure cards and

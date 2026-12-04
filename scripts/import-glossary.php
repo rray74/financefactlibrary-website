@@ -198,8 +198,9 @@ foreach ($rows as $row) {
     // The quality bar, told to the person running it.
     $hasPage = $body !== '' && count($pageIds) + count($relatedSlugs) >= GLOSSARY_PAGE_MIN_LINKS && $status === 'published';
     $action = $current === null ? 'new' : ($changed ? 'update' : 'same');
-    $summary[] = [$code, $term, $action, $status, $hasPage ? 'own page' : 'A-Z entry only'];
-    echo sprintf("%-6s %s  %s  [%s]%s\n", strtoupper($action), $code, $term, $hasPage ? 'own page' : 'A-Z entry only',
+    $summary[] = [$code, $term, $action, $status, $hasPage ? 'qualifies for a page' : 'A-Z entry only'];
+    // A qualifying term's own page is released later by the glossary drip (migration 049); the A-Z entry is at once.
+    echo sprintf("%-6s %s  %s  [%s]%s\n", strtoupper($action), $code, $term, $hasPage ? 'qualifies for a page' : 'A-Z entry only',
         $status === 'draft' ? ' (draft)' : '');
     foreach ($warnings as $w) { echo "         ! $w\n"; }
     if ($status === 'published' && $body !== '' && !$hasPage) {

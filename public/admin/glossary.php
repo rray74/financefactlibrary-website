@@ -57,6 +57,12 @@ if ($terms) {
 $total = count($terms);
 $published = count(array_filter($terms, fn($t) => $t['status'] === 'published'));
 $withPage = count(array_filter($terms, fn($t) => $t['has_page']));
+// A term that meets the quality bar but whose page the glossary drip has not released yet (migration 049): an A-Z entry
+// only for now. $waitingPage($t) is true for those.
+$waitingPage = fn($t) => !$t['has_page'] && $t['status'] === 'published' && trim((string) $t['body']) !== ''
+    && trim((string) $t['source_url']) !== '' && ((int) $t['page_count'] + (int) $t['related_count']) >= GLOSSARY_PAGE_MIN_LINKS
+    && empty($t['page_released_at']);
+$waiting = count(array_filter($terms, $waitingPage));
 $reviewed = count(array_filter($terms, fn($t) => !empty($t['reviewed_at'])));
 
 $pageTitle = 'Glossary';
@@ -99,8 +105,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
 <?php endif; ?>
 
 <?php // Four small totals, as on the Checks and Drip pages. ?>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
-    <?php foreach ([['Terms', $total], ['Published', $published], ['Own page', $withPage], ['Reviewed', $reviewed]] as [$label, $n]): ?>
+<div class="grid grid-cols-2 sm:grid-cols-5 gap-4 mb-8">
+    <?php foreach ([['Terms', $total], ['Published', $published], ['Own page', $withPage], ['Page waiting', $waiting], ['Reviewed', $reviewed]] as [$label, $n]): ?>
     <div class="card card-border border-base-content/20 bg-base-100 p-4">
         <p class="text-sm opacity-70"><?= e($label) ?></p>
         <p class="font-display text-3xl font-semibold"><?= (int) $n ?></p>
@@ -122,6 +128,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <span class="badge badge-sm <?= $term['status'] === 'published' ? 'badge-outline' : 'badge-error' ?>"><?= e($term['status']) ?></span>
                 <?php if ($term['has_page']): ?>
                 <span class="badge badge-sm badge-success">own page</span>
+                <?php elseif ($waitingPage($term)): ?>
+                <span class="badge badge-sm badge-info">page waiting for the drip</span>
                 <?php else: ?>
                 <span class="badge badge-sm badge-ghost">A-Z entry only</span>
                 <?php endif; ?>

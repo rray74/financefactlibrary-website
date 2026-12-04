@@ -33,6 +33,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             setAdminFlash('success', (int) $raw === 0
                 ? 'Drip paused. Nothing publishes until the number is above 0.'
                 : 'The drip will publish ' . (int) $raw . ' page' . ((int) $raw === 1 ? '' : 's') . ' a day.');
+        } elseif ($action === 'set_glossary_rate') {
+            // The glossary drip releases term pages slowly (migration 049, includes/job-handlers/drip-glossary.php).
+            $raw = trim((string) ($_POST['per_day'] ?? ''));
+            if ($raw === '' || !ctype_digit($raw) || (int) $raw > GLOSSARY_MAX_PER_DAY) {
+                throw new RuntimeException('Enter a whole number from 0 to ' . GLOSSARY_MAX_PER_DAY . '.');
+            }
+            setGlossaryPerDay($pdo, (int) $raw);
+            setAdminFlash('success', (int) $raw === 0
+                ? 'Glossary page release paused.'
+                : 'The glossary drip will release ' . (int) $raw . ' term page' . ((int) $raw === 1 ? '' : 's') . ' a day.');
         } elseif ($action === 'save_priority') {
             $id = (int) ($_POST['subject_id'] ?? 0);
             if ($id < 1) {
@@ -58,6 +68,22 @@ $perDay = $plan['per_day'];
 // The drip job's last decision, so the page shows whether the worker is alive.
 $job = $pdo->query("SELECT status, run_after, result_note FROM jobs WHERE unique_key = 'drip_global' LIMIT 1")->fetch();
 $oldJobs = (int) $pdo->query("SELECT COUNT(*) FROM jobs WHERE unique_key LIKE 'drip\\_country:%'")->fetchColumn();
+
+// Glossary term pages: the queue (qualify, not yet released), the pace and the job's last decision.
+$glossaryPerDay = getGlossaryPerDay($pdo);
+$glossaryQueue = glossaryReleaseQueue($pdo);
+$glossaryJob = $pdo->query("SELECT status, run_after, result_note FROM jobs WHERE unique_key = 'drip_glossary' LIMIT 1")->fetch();
+try {
+    // Held back because they do not meet the quality bar yet (no body, or fewer than two related pages or terms).
+    $glossaryNotReady = (int) $pdo->query("SELECT COUNT(*) FROM glossary_terms WHERE status = 'published' AND page_released_at IS NULL")->fetchColumn() - count($glossaryQueue);
+    $glossaryRecent = $pdo->query(
+        "SELECT t.term, t.page_released_at, j.code FROM glossary_terms t JOIN jurisdictions j ON j.id = t.jurisdiction_id
+         WHERE t.page_released_at >= DATE_SUB(NOW(), INTERVAL 14 DAY) ORDER BY t.page_released_at DESC LIMIT 40"
+    )->fetchAll();
+} catch (Throwable $e) {
+    $glossaryNotReady = 0; // migration 049 not applied yet
+    $glossaryRecent = [];
+}
 
 // Recent releases (last 14 days), newest first.
 $recent = $pdo->query(
@@ -262,6 +288,48 @@ include __DIR__ . '/../../includes/admin-nav.php';
             </tbody>
         </table>
     </div>
+    <?php endif; ?>
+</section>
+
+<?php // ---------- Glossary term pages ---------- ?>
+<section class="mb-12">
+    <h2 class="font-display text-2xl font-semibold mb-2">Glossary term pages</h2>
+    <p class="text-sm opacity-80 mb-4 max-w-2xl">
+        A glossary term shows on the A-Z page as soon as it is imported. Its own page, sitemap entry and auto-link wait here and are
+        released slowly, in the order below (most published fact pages first). Only terms that meet the quality bar are queued.
+        <?= $glossaryNotReady > 0 ? $glossaryNotReady . ' published term' . ($glossaryNotReady === 1 ? '' : 's') . ' not queued: no body, or fewer than two related pages or terms.' : '' ?>
+    </p>
+    <?php if (!$glossaryJob): ?>
+    <div class="alert alert-info mb-4"><?= icon('info', 'size-5') ?><span>The glossary drip job is not queued on this machine yet, so nothing is released. Start it with <code class="font-mono text-sm">php scripts/run-jobs.php --enqueue=drip_glossary --payload='{}' --unique=drip_glossary</code>.</span></div>
+    <?php elseif (!empty($glossaryJob['result_note'])): ?>
+    <p class="text-sm opacity-80 mb-4">Last decision: <?= e($glossaryJob['result_note']) ?></p>
+    <?php endif; ?>
+    <form method="post" class="flex flex-wrap items-end gap-3 mb-4">
+        <?= adminCsrfField() ?>
+        <input type="hidden" name="action" value="set_glossary_rate">
+        <label class="block">
+            <span class="block text-sm mb-1">Term pages a day (0 to <?= GLOSSARY_MAX_PER_DAY ?>; 0 pauses)</span>
+            <input type="number" name="per_day" min="0" max="<?= GLOSSARY_MAX_PER_DAY ?>" step="1" value="<?= $glossaryPerDay ?>" class="input w-32" required>
+        </label>
+        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+    </form>
+    <?php if (!$glossaryQueue): ?>
+    <p class="opacity-80 text-sm">No term page is waiting.</p>
+    <?php else: ?>
+    <p class="text-sm mb-2"><?= count($glossaryQueue) ?> waiting<?= $glossaryPerDay > 0 ? ', about ' . (int) ceil(count($glossaryQueue) / $glossaryPerDay) . ' day(s) at ' . $glossaryPerDay . ' a day' : '' ?>. Next 20:</p>
+    <ol class="text-sm space-y-1 list-decimal list-inside mb-6">
+        <?php foreach (array_slice($glossaryQueue, 0, 20) as $q): ?>
+        <li><?= $badge($q['code']) ?> <?= e($q['term']) ?> <span class="opacity-70">(<?= (int) $q['page_count'] ?> fact pages, <?= (int) $q['related_count'] ?> related terms)</span></li>
+        <?php endforeach; ?>
+    </ol>
+    <?php endif; ?>
+    <?php if ($glossaryRecent): ?>
+    <h3 class="font-semibold mb-1">Released in the last 14 days</h3>
+    <ul class="text-sm space-y-1">
+        <?php foreach ($glossaryRecent as $r): ?>
+        <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['page_released_at']))) ?></span> <?= $badge($r['code']) ?> <?= e($r['term']) ?></li>
+        <?php endforeach; ?>
+    </ul>
     <?php endif; ?>
 </section>
 
