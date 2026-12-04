@@ -1,0 +1,15 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,pensions-and-retirement,retirement-savings,retirement-fund-deduction-south-africa,Retirement Fund Contributions: the Tax Deduction,"How much of your income you can put into a pension, provident or retirement annuity fund and deduct from tax in South Africa, and what happens to the excess.","## You can deduct what you pay into a retirement fund, up to a limit
+
+Money you pay into a pension fund, a provident fund or a retirement annuity is a deduction from your taxable income in South Africa. It lowers the income that is taxed, instead of reducing the tax itself, as a credit would. For the {tax_year} tax year, which runs from 1 March 2026 to 28 February 2027, the deduction is limited to {fact:za_rf_pct} of the greater of your remuneration or your taxable income, and to a yearly cap of {fact:za_rf_cap}.
+
+## The cap and the carry-forward
+
+SARS's Budget 2026 FAQ says the cap was raised from R350,000, the first change since 2016. A contribution above the limit is not lost: the excess carries forward to the next year of assessment, where it can be deducted within that year's limit.
+
+## What the deduction is for
+
+Because retirement fund contributions are tax-deductible, a withdrawal or lump sum is taxed when it comes out. The tax on lump sums is covered on the retirement lump sum tax page, and the tax on withdrawals from the savings pot under the two-pot system on its own page.
+
+Income tax rates and the medical tax credits are separate pages.
+",South Africa Retirement Fund Tax Deduction,"Contributions to a retirement fund in South Africa are deductible up to {fact:za_rf_pct} of income, capped at {fact:za_rf_cap} a year. See how the cap and any excess work.",,
