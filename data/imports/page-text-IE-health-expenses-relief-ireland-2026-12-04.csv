@@ -1,0 +1,31 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,tax-reliefs,health-expenses-relief-ireland,Health Expenses Relief,"How Health Expenses Relief works in Ireland, which costs qualify and which are excluded, how nursing home costs are treated and how to claim a refund.","## Relief on health costs comes back as a tax refund
+
+Health costs you have paid for can be claimed, whether they were your own, a family member's or anyone else's. You cannot claim amounts that insurance, a public body such as the Health Service Executive (HSE) or another source, for example a compensation payment, has paid or will pay. The usual rate of relief is {fact:ie_he_rate}, which is your standard rate of tax. For nursing home costs it is worked out at your highest rate, which can be up to {fact:ie_he_nursing}. A refund can only be paid if you paid tax in that year.
+
+## What counts
+
+A registered practitioner, for instance a doctor or dentist, must have provided or recommended the care. Costs that qualify include:
+
+- fees for doctors and consultants, and care during pregnancy
+- diagnostic procedures that a practitioner recommends
+- treatment at hospitals and clinics, and ambulance transport
+- in-vitro fertilisation (IVF)
+- acupuncture, where a practitioner carries it out
+- dental treatment that is not routine
+- a psychologist's or psychotherapist's treatment, where they are a practitioner or a practitioner referred you
+
+Other costs need a prescription, referral or recommendation from a practitioner. They are medicines, physiotherapy and similar treatments, podiatry, orthoptic treatment, special diets for coeliacs and diabetics, and medical or dental appliances such as hearing aids. Additional costs are claimable for kidney patients, and for children whose needs include a life-threatening illness, a permanent disability, speech and language therapy or an educational psychological assessment.
+
+## What is excluded
+
+Fillings, scaling or cleaning, extractions and dentures fall under routine dental care, which is excluded. So are routine eye tests, the cost of guide and assistance dogs, and cosmetic surgery and procedures. Surgery that looks cosmetic but corrects a health problem, such as breathing difficulties, may still be relievable, and Revenue suggests contacting your Revenue office about it. Treatment abroad can be claimed when the practitioner is registered to practise there. If you go abroad for care you cannot get in Ireland, reasonable accommodation and travel costs can also be claimed, including those of anyone your condition requires to travel with you.
+
+## Nursing homes
+
+The home must provide nursing care around the clock on site. The fees are taken off your total income, so the slice of your income taxed at the highest rate falls. Where the HSE contributes under the Nursing Homes Support (Fair Deal) Scheme, relief covers only the part you pay yourself.
+
+## How to claim
+
+Claims go through your Income Tax Return: in myAccount for PAYE taxpayers, who can also claim in real time during the year, and on the Revenue Online Service (ROS) for the self-assessed. Keep receipts, since you can claim only for costs you can show. Claims can go back {fact:ie_he_years}, with each year claimed separately. Most online claimants who are due a refund receive it within {fact:ie_he_days}. Where several people paid, each claims their own share. Care received in one year and paid for in another can be claimed in either year. Where you hold private health insurance, the claim is for whatever the insurer left unpaid.
+",Ireland Health Expenses Relief: {fact:ie_he_rate} Back,"Health Expenses Relief in Ireland gives you tax back at {fact:ie_he_rate} on qualifying health costs. See what counts, what is excluded and how to claim the refund.",,
