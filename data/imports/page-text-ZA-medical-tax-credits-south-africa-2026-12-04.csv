@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,medical-tax-credits-south-africa,Medical Tax Credits,"The monthly medical scheme fees tax credit in South Africa, the extra credit for out-of-pocket medical costs and who gets which rate.","## Two credits cut the tax bill for medical costs
+
+South Africa has two tax credits for medical costs. Both are credits, which means they reduce the income tax you owe, not the income that is taxed. One is a monthly credit tied to your medical scheme fees, the medical scheme fees tax credit. The other, the additional medical expenses tax credit, covers part of the medical costs you pay yourself.
+
+## The medical scheme fees tax credit
+
+The medical scheme fees tax credit has applied since 1 March 2012, the 2013 tax year, to people under 65, and since 1 March 2014 to people aged 65 and older. For the {tax_year} tax year, which runs from 1 March 2026 to 28 February 2027, SARS lists these amounts a month:
+
+A taxpayer who is a member gets {fact:za_mtc_self}. With one dependant the credit is {fact:za_mtc_self_one}, and every dependant after that adds {fact:za_mtc_extra}. If the taxpayer is not a member but a dependant is, the dependant earns the first amount, and two dependants earn the second.
+
+## The additional medical expenses tax credit
+
+For costs you pay out of your own pocket, the credit is {fact:za_amtc_senior} of the qualifying expenses if you are aged 65 or older or have a disability, and {fact:za_amtc_other} for everyone else. Only the expenses above {fact:za_amtc_floor} of your taxable income count.
+
+## What changed
+
+The monthly amounts are higher for the 2027 tax year than for 2026. SARS's page shows the earlier years too, and the amounts were the same for the 2024, 2025 and 2026 tax years. SARS published the figures on 25 February 2026.
+",South Africa Medical Tax Credits {tax_year},"The medical tax credit in South Africa is {fact:za_mtc_self} a month for you, or {fact:za_mtc_self_one} with one dependant. See the credit for extra dependants and medical costs.",,
