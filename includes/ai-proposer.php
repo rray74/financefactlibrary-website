@@ -635,7 +635,7 @@ Rules:
 Reply with JSON only, no other text, in this shape:
 {"results": [{"fact_key": "...", "found": true, "value": "12570", "evidence": "...", "effective_from": "[[DATE]]", "tax_year": "[[TAXYEAR]]", "note": "..."}]}
 
-"value" is the bare number: digits and at most one decimal point, no currency symbol, % or commas. "effective_from" (YYYY-MM-DD) and "tax_year" (e.g. [[TAXYEAR]]) are null unless the page states them for this figure.
+"value" is the bare number as the page writes it: digits and at most one decimal point, no currency symbol, % or commas. If the page writes a rate as a decimal fraction (.0540), copy it as written; do not convert it to a percentage. "effective_from" (YYYY-MM-DD) and "tax_year" (e.g. [[TAXYEAR]]) are null unless the page states them for this figure.
 TXT;
 
     return strtr($template, [
@@ -740,6 +740,23 @@ function handleAiAnswer(PDO $pdo, array $source, string $pageText, array $fact, 
     // --- The gates. ---
     $gateAllowlist = (int) $source['is_allowlisted'] === 1;
     $gateVerbatim = evidenceIsOnPage($evidence, $pageText) && valueIsInEvidence($value, $evidence);
+
+    // A rate written as a decimal fraction. The CRA's RRIF chart gives age 72 as ".0540", which is
+    // 5.40%, and the AI copied "0.054" as the value (4 Dec 2026: four proposals of "5.4% to 0.054%",
+    // held only because the size gate caught a 99% change). If the figure is a percentage and the
+    // AI's number is exactly the shown number divided by 100, it is the same figure in another
+    // notation: compare as the shown number, with the verbatim check already done on what the page
+    // actually says. A real change of rate is still caught: it won't be exactly one hundredth.
+    if (($fact['unit'] ?? null) === '%' && $oldNumber !== null && $oldNumber != 0.0
+        && abs($newNumber * 100 - $oldNumber) < 0.00001 && abs($newNumber - $oldNumber) >= 0.00001) {
+        // The page may write it without the leading zero or with a trailing one (".0540"), which the
+        // ordinary check doesn't match, so look for the decimal in the quoted row here.
+        $fraction = rtrim(ltrim(number_format($oldNumber / 100, 8, '.', ''), '0'), '0'); // 5.4 -> ".054"
+        $gateVerbatim = evidenceIsOnPage($evidence, $pageText)
+            && preg_match('/(?<![\d.])0?' . preg_quote($fraction, '/') . '0*(?!\d)/', normaliseForMatch($evidence)) === 1;
+        $newNumber = $oldNumber;
+        $value = rtrim(rtrim(number_format($oldNumber, 6, '.', ''), '0'), '.');
+    }
     $gateInEffect = $effectiveFrom === null || $effectiveFrom <= date('Y-m-d');
 
     if ($oldNumber !== null && abs($newNumber - $oldNumber) < 0.00001) {
