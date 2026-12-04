@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,household-supports,fuel-allowance-ireland,Fuel Allowance,"What Fuel Allowance is in Ireland, the weekly rate and the length of the season, who qualifies by age or through another social welfare payment, and how to apply.","## Fuel Allowance contributes to winter heating bills
+
+The allowance is paid weekly during the heating season. The weekly amount is {fact:ie_fa_rate}, for {fact:ie_fa_weeks}, and the season usually runs from late September to April. A household receives a single Fuel Allowance. It is open to people aged {fact:ie_fa_age} or over and to people on a long-term social welfare payment.
+
+## If you are {fact:ie_fa_age} or over
+
+No other social welfare payment is needed. You must be legally resident, satisfy a means test, and either live alone or share your home only with other people who qualify. If you are the partner of someone aged {fact:ie_fa_age} or over, whether a spouse, civil partner or cohabitant, your own weekly means, if you have any, simply join the assessment.
+
+## If you are younger
+
+Below that age, you must receive a qualifying social welfare payment. The list includes Carer's Allowance, Disability Allowance, Invalidity Pension, Blind Pension, One-Parent Family Payment, Working Family Payment, Farm Assist, and Jobseeker's Allowance or Basic Supplementary Welfare Allowance for those who qualify. If you share your home, the others living there can only be: someone aged {fact:ie_fa_age} or over, a dependent adult or child, a person on a qualifying payment who is not getting Fuel Allowance, a Carer's Benefit recipient who cares for you or your dependants, or someone on short-term Jobseeker's Allowance or Basic Supplementary Welfare Allowance. The means test does not take account of half-rate Carer's Allowance or Disablement Benefit.
+
+Someone leaving Disability Allowance or Blind Pension for work can hold on to Fuel Allowance for as long as {fact:ie_fa_ext}, provided they were entitled to it just before they left.
+
+## Paying in two instalments
+
+Certain recipients can choose to have the season's allowance paid in two instalments, one at the start of the season and one in January. You ask for this with form FA CPF1, at least one month before the season begins. Not every scheme offers the option, and a form submitted mid-season leaves weekly payments running until the next instalment falls due.
+
+## Applying
+
+Apply before the season starts in late September, because the allowance cannot be backdated. You do not have to reapply each year while your circumstances and your social welfare payment stay the same. MyWelfare.ie is the quickest route, and paper forms exist for people under and over {fact:ie_fa_age}. People getting Working Family Payment do not apply, because they are assessed automatically and paid weekly.
+",Ireland Fuel Allowance: {fact:ie_fa_rate} a Week,"Fuel Allowance in Ireland pays {fact:ie_fa_rate} a week for {fact:ie_fa_weeks} to help with winter heating costs. See who qualifies, the two-instalment option and how to apply.",,
