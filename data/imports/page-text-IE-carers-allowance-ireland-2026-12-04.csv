@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,disability-and-caring,carers-allowance-ireland,Carer's Allowance,"What Carer's Allowance is in Ireland, the weekly rates, who qualifies as a carer and as the person being cared for, the half rate, and how to apply.","## Carer's Allowance supports full-time carers on low incomes
+
+The payment goes to people who look after someone who needs full-time care and attention. The person may need it because of their age, a disability or an illness, mental illness included. A means test, covering your own income and that of a spouse or partner, sets the amount. The maximum weekly rates apply with no income at all. For carers under 66 they are {fact:ie_ca_full_u66} at the full rate and {fact:ie_ca_half_u66} at the half rate, rising to {fact:ie_ca_full_66} and {fact:ie_ca_half_66} from age 66. Carers can also receive a Child Support Payment, with a full rate of {fact:ie_ca_csp_u12} a week for a child under 12 and {fact:ie_ca_csp_o12} for an older child. Carer's Allowance counts as taxable income.
+
+## What you have to meet as a carer
+
+A carer has to be at least {fact:ie_ca_age}, be habitually resident in Ireland and satisfy the means test. The person you care for must not normally live in an institution, and you must either live with them or be able to give them full-time care. A stay in hospital or another institution for treatment does not break that, as long as it lasts no more than {fact:ie_ca_hospital}. You cannot be living in an institution yourself. Time in paid or self-employed work, voluntary work, training or education is allowed up to {fact:ie_ca_hours} a week in total, and you have to show that the person is properly looked after while you are away.
+
+## What counts as needing full-time care
+
+The person being cared for must be over {fact:ie_ca_care_age} and need full-time care because of an incapacity, or be under {fact:ie_ca_care_age} and receive Domiciliary Care Allowance. The department treats someone as needing full-time care if they need constant supervision to stay safe, or constant supervision plus frequent help during the day with everyday bodily functions, and the need is likely to last 12 months or more. If the person moves into a nursing home permanently, Carer's Allowance may carry on for {fact:ie_ca_nursing}, and the department needs a letter from the home confirming the admission date.
+
+## Combining it with other payments
+
+Some social welfare payments can be kept alongside Carer's Allowance at the half rate. A carer who also qualifies for something like a State Pension or Illness Benefit can put in a claim for it as well. Where it is a qualifying payment for the half rate, it is paid in full and you receive half of your Carer's Allowance on top.
+
+## Applying and reporting changes
+
+MyWelfare is the quickest route, using a verified MyGovID, and a paper CR1 form is the alternative. Carers looking after a child on Domiciliary Care Allowance need no medical report. Once you are paid, you are legally obliged to tell the department about any change in your circumstances.
+",Carer's Allowance Ireland: Up to {fact:ie_ca_full_u66},"Carer's Allowance in Ireland pays up to {fact:ie_ca_full_u66} a week to carers under 66 on a low income. See who qualifies, how the half rate works and how to apply.",,
