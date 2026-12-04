@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,gifts-and-inheritance,capital-acquisitions-tax-ireland,Capital Acquisitions Tax (CAT),"How Capital Acquisitions Tax (CAT) works in Ireland for gifts and inheritances, the three group thresholds, the Small Gift Exemption and the dates for filing and paying.","## CAT applies to gifts and inheritances above a tax-free threshold
+
+Capital Acquisitions Tax (CAT) applies when you receive a gift or an inheritance. In CAT terms, the giver is called the disponer and the receiver the beneficiary. A gift counts as an inheritance when the person who gave it dies within the following two years. Tax at {fact:ie_cat_rate} is charged only on the amount above the tax-free threshold for your group. Gifts and inheritances between spouses or civil partners are exempt.
+
+Everything you have taken in the same group since 5 December 1991 counts, so earlier taxable gifts and inheritances use up part of the threshold. The threshold set for the day of the gift or inheritance is the one used. A gift is dated, as a rule, from the day it is received, and an inheritance from the death.
+
+## Your group depends on your relationship to the giver
+
+- **Group A**, with a threshold of {fact:ie_cat_group_a}: a child of the disponer or their civil partner, including an adopted child or stepchild. In certain cases it also covers a minor child of a deceased child, a foster child, or a parent who inherits an absolute interest on the death of their child.
+- **Group B**, with a threshold of {fact:ie_cat_group_b}: a parent taking a gift or a limited interest, a brother or sister, a child of a brother or sister, a grandparent or other lineal ancestor, and a grandchild or other lineal descendant not in Group A.
+- **Group C**, with a threshold of {fact:ie_cat_group_c}: everyone else, including uncles, aunts, cousins, in-laws and friends.
+
+Group B also covers a nephew or niece who benefits from an uncle or aunt, yet the same benefit going the other way, from nephew or niece to uncle or aunt, falls in Group C. An inheritance is absolute if the person leaving it attached no conditions, so one person can use two thresholds on the same estate, for example Group A for an absolute interest and Group B for a limited interest.
+
+## Small gifts are exempt each year
+
+The first {fact:ie_cat_small_gift} of gifts from each giver in a calendar year is exempt from CAT. It does not apply to inheritances, and exempt amounts are not counted towards your group threshold. You do not need to file a CAT return to claim it for annual gifts up to that amount.
+
+## When you must file and pay
+
+You file a return, Form IT38, when the taxable value of a gift or inheritance goes above {fact:ie_cat_filing_pct} of the group threshold, after counting earlier benefits in the same group. Revenue's guidance on gifts treated as taken through certain loans has its own filing rule.
+
+The valuation date, which is when the value of the benefit is fixed, decides the deadline. A valuation date in the first eight months of the year, up to 31 August, means paying and filing by 31 October of that year. A valuation date from 1 September onwards means the same deadline in the following year.
+",Ireland CAT: Gift and Inheritance Tax,"Ireland's CAT is {fact:ie_cat_rate} on gifts and inheritances above a tax-free threshold set by your group. See the groups, the small gift exemption and filing dates.",,
