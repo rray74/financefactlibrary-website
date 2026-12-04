@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,tax-rebates-and-thresholds-south-africa,Tax Rebates and Thresholds,"The income tax rebates for people under 65, 65 and over and 75 and over in South Africa, and the tax-free thresholds that go with them.","## Rebates take a fixed amount off your income tax
+
+A rebate reduces the income tax you owe, after the tax has been worked out from the brackets. It does not reduce the income that is taxed. For the {tax_year} tax year, which runs from 1 March 2026 to 28 February 2027, SARS lists three rebates:
+
+- the primary rebate, {fact:za_reb_primary}, for everyone
+- the secondary rebate, {fact:za_reb_secondary}, for people aged 65 and older
+- the tertiary rebate, {fact:za_reb_tertiary}, for people aged 75 and older
+
+The rebates are added together for older taxpayers. The thresholds on SARS's page show this: a person aged 65 and older has the primary and secondary rebates, and a person aged 75 and older has all three.
+
+## Tax thresholds
+
+The tax threshold is the amount of taxable income up to which no income tax is due, once the rebates are taken off. SARS gives one for each age group:
+
+- under 65: {fact:za_thr_under65}
+- aged 65 and older: {fact:za_thr_65}
+- aged 75 and older: {fact:za_thr_75}
+
+The first bracket's rate of tax on the threshold comes to the same amount as the rebates for that age group, which is why the threshold is where tax starts.
+
+## What changed
+
+The rebates and thresholds are higher for the 2027 tax year than for 2026. SARS's page shows the amounts for earlier years too: they stayed the same for the 2024, 2025 and 2026 tax years, and rose again for 2027. SARS published the amounts on 25 February 2026, with the Budget.
+
+Income tax, the Unemployment Insurance Fund contribution and Value-Added Tax are separate charges.
+",South Africa Tax Rebates {tax_year},"The primary tax rebate in South Africa is {fact:za_reb_primary} for {tax_year}, and an under-65 pays no tax below {fact:za_thr_under65}. See the rebates and thresholds for older people.",,
