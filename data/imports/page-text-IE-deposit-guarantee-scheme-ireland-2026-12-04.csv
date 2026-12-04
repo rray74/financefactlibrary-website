@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,savings-and-investments,savings-and-interest-rates,deposit-guarantee-scheme-ireland,Deposit Guarantee Scheme,"What the Deposit Guarantee Scheme protects in Ireland, which institutions and accounts are covered, how the limit applies to each person, and what is left out.","## The scheme protects savers if a bank, building society or credit union cannot pay
+
+If a bank, building society or credit union cannot repay its depositors, the Deposit Guarantee Scheme (DGS) is there to cover them. Current accounts, deposit accounts and share accounts are all within it. The Central Bank of Ireland administers the scheme, and the money comes from the credit institutions that fall under it.
+
+## The limit is per person and per institution
+
+Each person is protected up to {fact:ie_dgs_limit} in each institution. The limit is applied to each institution separately, so deposits held with different institutions are protected up to the limit at each one. Only eligible depositors are protected.
+
+## Only firms authorised by the Central Bank are covered
+
+Savers are protected only where the firm holding their money is authorised by the Central Bank of Ireland. Money in an institution authorised elsewhere in the EU falls under the deposit guarantee scheme of that country instead.
+
+## Other compensation schemes
+
+The DGS is one of several compensation schemes the Central Bank oversees. It also oversees the Investor Compensation Scheme, which compensates clients of investment firms that fail. That scheme deals with investments, not deposits.
+",Ireland Deposit Guarantee Scheme: {fact:ie_dgs_limit},"Ireland's Deposit Guarantee Scheme protects up to {fact:ie_dgs_limit} per person, per institution. See which accounts and firms are covered and what is not.",,
