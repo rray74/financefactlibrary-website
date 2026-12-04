@@ -1,0 +1,213 @@
+# South Africa content map
+
+Status: **plan only, first written 4 December 2026 (source tests run from the Mac and the server the same day). Nothing is built, nothing is decided, nothing in code or the database has changed.**
+The plan lists **19 pages** (17 can be built from the sources read so far and are proposed as the launch set; 2 are held back, see their rows) and a second wave, in the shape of
+`ie-content-map.md` (the template). The tables hold **no figure values**: a value goes into a CSV only after it has been read off its
+official source page on the day the CSV is built (`core.md`, `scripts/read-source.php`). Where a page's *kind* of figure is named, it is a label.
+
+Why South Africa: it was chosen on 4 December 2026 as the next country after Ireland. It has English as an official language and the
+language of government and business, a large population, steady demand for tax tables, minimum wage and grant figures, and a yearly
+cycle (the Budget in February, tax year from 1 March, grants and transfer duty from 1 April) that suits a site built on dated figures.
+Singapore was the other candidate (easier to build, smaller audience) and stays a later option. The traffic and ranking reasons are
+judgements, not search-volume data. Check Search Console for the existing pages first if the choice is still open.
+
+How the sources were found: addresses came from web search results and were then **tested with `scripts/check-source-access.php`
+from the Mac and from the server on 4 December 2026**. "Read" below means the fetcher got a real page back and that the page was read
+with `read-source.php` for the kinds of figure it states. It does not mean a figure was checked. Search summaries also quoted figures.
+They are **not recorded here**, and several are **unverified until the page itself is read**.
+
+## What already exists in code for South Africa
+
+| Where | What is there |
+|---|---|
+| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | **Nothing for `ZA`.** The tax year starts on 1 March (month 3, day 1). SARS names the year by the year it ends in ("the 2027 tax year, 1 March 2026 to 28 February 2027"). Needs a style decision, see below |
+| `includes/functions.php`, `COUNTRY_WORDING` | **Nothing for `ZA`.** Needs short "South Africa", adjective "South African", sources "SARS, the Department of Employment and Labour and SASSA" (to confirm) |
+| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | No `ZA` rules yet |
+| `jurisdictions` row, sources, `FACT_SOURCE_ALLOWLIST` | **Nothing yet** |
+| Flag | `public/assets/img/flags/za.svg` is not in the folder yet (copy it from circle-flags, MIT, and note it in `public/assets/fonts/LICENSES.txt` and `docs/design-style.md`) |
+| Slugs | Generic slugs are taken by other countries (`minimum-wage`, `capital-gains-tax`, `annual-leave` and others appear in earlier CSVs), so South Africa needs a `-south-africa` suffix on generic subjects |
+
+## To do
+
+`[x]` done, `[ ]` still to do. Last updated 4 December 2026.
+
+- [x] Test the main official sites from the Mac and the server (4 December): SARS, the South African government portal (`gov.za`, with
+      `sanews.gov.za`), the Department of Social Development and the National Housing Finance Corporation all read, from both machines.
+- [x] Read the key pages with `read-source.php` (4 December): see "What the source pages state" below.
+- [ ] **Richard approves or edits this plan** (page list, the decisions below).
+- [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
+- [ ] Migration for the `ZA` jurisdiction row (check `sql/migrations` for the next free number), then source rows, then the launch migration.
+- [ ] `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, `docs/house-style/za.md` modelled on `ie.md` and `uk.md`, the `za.svg` flag, and the line in `core.md`'s style list.
+- [ ] Run the slug collision query (below) on MAMP.
+- [ ] Build the reference page first (page 15, minimum wage), then the rest in the order under "Order of work".
+
+## Decisions waiting
+
+1. **Is South Africa the next country, and how many pages at launch?** The plan proposes 17, the buildable ones. The drip now runs 3 a day across all countries, so a new country joins the same queue (`docs/drip-rules.md`).
+2. **Domains on the allowlist.** `sars.gov.za` is needed for every tax page. `gov.za` admits every South African government department (and `labour.gov.za`, `dsd.gov.za` and `sanews.gov.za` are subdomains of it), as `gov.ie` and `govt.nz` do. `nhfc.co.za` (the National Housing Finance Corporation, a state body) is needed only for the housing subsidy page. `resbank.co.za` is needed only for the held-back rate page. **Recommend `sars.gov.za` and `gov.za` now, and the other two only when their pages are built.**
+3. **Tax year style.** Options: the slash style used for the UK (2026/27), or SARS's own end-year label (2027). The slash style is less ambiguous for readers. Either way, the first mention on a page says the dates ("the 2026/27 tax year, from 1 March 2026 to 28 February 2027"). **Recommend the slash style.** Some figures follow the government's financial year from 1 April (grants, transfer duty), so each page says which period its figures cover.
+4. **Writing amounts.** SARS writes "R245 100" with a space between thousands. House style across the site is a comma ("R245,100"). **Recommend the comma, the rand sign straight in front, no cents on whole rand.** Spelling follows British English, as the UK and Ireland.
+5. **Names.** Use the official name for each thing: South African Revenue Service (SARS), the Unemployment Insurance Fund (UIF), the South African Social Security Agency (SASSA), the Older Persons Grant (the government's page still calls it the old age pension), the National Minimum Wage, Transfer Duty, the Tax-Free Savings Account (TFSA). Afrikaans or other language names only where an official page uses them for the thing described.
+6. **Category names.** Proposed: Tax; Savings & Investments; Pensions & Retirement; Mortgages & Property; Work & Benefits.
+7. **Rate page.** The South African Reserve Bank policy rate (page 14) is held back. SARB's page does not state the current rate, and the prime lending rate is set by the banks, not the SARB. See its row.
+8. **Provinces.** South African tax and benefits are national, so no sub-region rows are needed. Municipal rates on property are set by each municipality and are out of scope.
+9. **Drip pace.** Start the South African drip alongside the others, or hold until the second waves finish.
+
+## The 19 pages listed (17 buildable, 2 held back)
+
+Each row: the page, why it is in, the kinds of figure planned, the source address, whether it read, and when it changes.
+Prefer the SARS or government page over a news article. Where a news statement is the only source, say so in the card note.
+
+### Tax (7 pages)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 1 | **Income tax rates** `income-tax-rates-south-africa` | Anchor tax page | The seven bracket thresholds and rates for the year | `https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/` | OK | Each Budget, from 1 March. **Dated wording** |
+| 2 | **Tax rebates and thresholds** `tax-rebates-and-thresholds-south-africa` | The rebates (by age) decide when tax starts | Primary, secondary and tertiary rebates, the tax-free thresholds by age | the same SARS page | OK | Each Budget. **Dated wording** |
+| 3 | **Medical tax credits** `medical-tax-credits-south-africa` | The yearly credit for medical scheme members, a high-interest topic | Monthly credit for the first two members and for each extra dependant, the additional medical expenses credit rates | `https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/` (the SARS medical credit rates page address is **to find**) | FAQ OK | Each Budget. **Dated wording** |
+| 4 | **Capital gains tax** `capital-gains-tax-south-africa` | The rate people actually pay depends on an inclusion rate | Annual exclusion, the inclusion rates, the primary residence exclusion, the death-year exclusion | `https://www.sars.gov.za/types-of-tax/capital-gains-tax/` and the Budget 2026 FAQ page above | OK. **The figures may sit on sub-pages (Annual Exclusion, Inclusion rate, Primary Residence): find their addresses** | Each Budget |
+| 5 | **Value-added tax (VAT)** `vat-south-africa` | The standard rate and the registration thresholds | Standard rate, compulsory and voluntary registration thresholds | `https://www.sars.gov.za/tax-rates/value-added-tax/` | OK. **The page carries older news about a proposed rate rise that was reversed: read its dates carefully** | Each Budget |
+| 6 | **Estate duty and donations tax** `estate-duty-and-donations-tax-south-africa` | Two linked capital taxes, one page | Estate duty rates and the basic deduction, donations tax rates and the yearly exemption | `https://www.sars.gov.za/tax-rates/other-taxes/` (donations tax may be on its own page: **find it**) | OK for estate duty. **Donations figures not yet read** | Each Budget |
+| 7 | **Interest exemption** `interest-exemption-south-africa` | Savers ask how much interest is tax-free | Yearly exempt interest for people under 65 and for those 65 and over | the Budget 2026 FAQ page above (SARS's Interest and Dividends rates page address is **to find**) | FAQ OK | Each Budget |
+
+Subcategories: Income tax (1, 2, 3, 7), Capital and estate taxes (4, 6), Consumption taxes (5).
+
+### Savings and investments (1 page)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 8 | **Tax-Free Savings Account** `tax-free-savings-account-south-africa` | The main tax-free savings product | Yearly and lifetime contribution limits, the penalty rate on excess | `https://www.sars.gov.za/types-of-tax/personal-income-tax/tax-free-investments/` | OK | Each Budget. **Dated wording** |
+
+### Pensions and retirement (3 pages)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 9 | **Two-pot retirement system** `two-pot-retirement-system-south-africa` | The biggest recent change to retirement savings, with many people searching | How contributions split into the pots, the share that goes to savings, how withdrawals are taxed | `https://www.sars.gov.za/two-pot-retirement-system/` | OK. Long page with many questions, so check which figures it states | Legislation. **Dated wording** |
+| 10 | **Retirement fund contributions: the tax deduction** `retirement-fund-deduction-south-africa` | How much of pay can go into a pension, provident or retirement annuity fund tax-free | The percentage of income, the yearly cap, the carry-forward rule | the Budget 2026 FAQ page above (a SARS guide address is **to find**) | FAQ OK | Each Budget |
+| 11 | **Older Persons Grant** `older-persons-grant-south-africa` | The State old age grant, as for UK State Pension and AU Age Pension | Monthly amount (and the higher amount for those over 75), the income and asset limits, the qualifying age | `https://www.gov.za/services/services-residents/social-benefits/old-age-pension` and the Department of Social Development news statement on the 2026/27 increases | Both OK. **Amounts change each April; the service page and the news statement should agree: read both** | 1 April. **Dated wording** |
+
+Subcategories: Retirement savings (9, 10), State grants (11).
+
+### Mortgages and property (2 buildable, 1 held)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 12 | **Transfer duty** `transfer-duty-south-africa` | The tax every property buyer pays | The bands and rates, the amount below which no duty is paid | `https://www.sars.gov.za/tax-rates/transfer-duty/` | OK. **The page keeps old introductory text (it still says a Budget guide "will be published" on a past date) and a table for each year: use the current year's table only** | Each Budget, from 1 April |
+| 13 | **First-home subsidy (FLISP)** `flisp-housing-subsidy-south-africa` | A State subsidy for first-time buyers | The lowest and highest subsidy, the income range it covers | `https://www.nhfc.co.za/frequently-asked-questions/` | OK. **The NHFC FAQ states a range, with the full table elsewhere. Some government pages show an older, lower range: use only the current NHFC figures and say which date they were read** | Whenever the programme is revised. **Needs the `nhfc.co.za` decision** |
+| 14 | **SARB policy rate** `sarb-policy-rate` (**held back**) | The rate behind home loans | The policy rate and the date it last changed | `https://www.resbank.co.za/en/home/what-we-do/monetary-policy` | OK to read, **but the page does not state the current rate and describes the instrument only**. The Monetary Policy Committee statements, which do state it, were not tested | Six decisions a year. **Rate page: never type or placeholder the value, no rising or falling wording, 42-day check** |
+
+Subcategories: Buying a home (12, 13), Interest rates (14).
+
+### Work and benefits (4 buildable, 1 held)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 15 | **National minimum wage** `minimum-wage-south-africa` (**the reference page**) | Fixed hourly rate, one source, no regional layer: settles `za.md` first | The hourly rate, the date it took effect, the separate rate for the public works programme | `https://www.gov.za/news/media-statements/minister-nomakhosazana-meth-increases-statutory-national-minimum-wage-r3023` | OK. **A press statement, not an evergreen page. The Department's own flyer is a PDF the fetcher could not read from the Mac.** Use the statement as the source and say so in the card note | 1 March. **Dated wording** |
+| 16 | **UIF contributions** `uif-contributions-south-africa` | A payroll deduction every employee sees | The employee and employer contribution rates, the monthly earnings ceiling, the highest contribution | `https://www.sars.gov.za/types-of-tax/unemployment-insurance-fund/` and `https://www.sars.gov.za/latest-news/unemployment-insurance-fund-ceiling-earnings/` | OK. **The ceiling news item is dated August 2021: read whether a newer ceiling exists before using it** | When the Minister changes the ceiling |
+| 17 | **Social grants: Child Support Grant and others** `child-support-grant-south-africa` | The largest grant by recipients | Monthly amounts for each grant for the year | the Department of Social Development news statement (`https://www.dsd.gov.za/index.php/latest-news/21-latest-news/680-SASSA-confirms-2026-2027-social-grant-payment-schedule-and-increases`) and a gov.za service page for the grant (**to find**) | Statement OK. **Service page not yet found** | 1 April, and sometimes again in October. **Dated wording** |
+| 18 | **UIF benefits: maternity and unemployment** `uif-benefits-south-africa` | What the fund pays, by contributions | Share of earnings paid, the longest payment period, the earnings ceiling | the SARS UIF page above (the Department of Employment and Labour's own pages are **to find**) | SARS page OK. **Benefits detail may be only in Labour Department PDFs, which came back empty from the Mac** | When the rules change |
+| 19 | **Annual leave, sick leave and family leave** `annual-leave-south-africa` (**held back**) | Fixed in law (the Basic Conditions of Employment Act) | Days of annual leave, sick leave cycle, family responsibility leave, overtime limits | The Labour Department's guide page for annual leave is a **stub that links to a PDF**, and the Act itself is a PDF on `labour.gov.za` | **Not readable as a card source yet.** Find a readable page (a gov.za service page, for instance) before building | Fixed in law |
+
+Subcategories: Pay and leave (15, 19), Government payments (16, 17, 18).
+
+## What the source pages state (read 4 December 2026)
+
+Kinds of figure only. The date is the page's own date label, which is not always right. "Date" below means what the page itself says.
+
+| Page (publisher) | Kinds of figure it states | Date label |
+|---|---|---|
+| SARS, rates of tax for individuals | The seven brackets, the three rebates by age, the thresholds by age. Labelled "the 2027 tax year" with the dates | 25 February 2026 |
+| SARS, transfer duty | A table of bands and rates for each year back to 2014 or so | Several, one per table. The intro text is out of date |
+| SARS, VAT | The standard rate, the registration thresholds, and news items about a proposed rate rise that was reversed | News items dated 2025 and 2026 |
+| SARS, tax-free investments | The yearly and lifetime limits and the penalty. Also what counts as a tax-free investment | 20 March 2026 news item |
+| SARS, other taxes | Estate duty (rates and the basic deduction), securities transfer tax, the skills development levy, and the UIF rate, each with its own "no changes from last year" note | 25 February 2026 |
+| SARS, capital gains tax | The overview and a list of sub-pages. The figures sit on the sub-pages | none |
+| SARS, UIF | What the fund is and who pays | none |
+| SARS, UIF ceiling earnings (news) | The monthly and yearly earnings ceiling and the highest contribution, **as at 2021** | 3 August 2021 |
+| SARS, Budget 2026 FAQ | Medical credits, the interest exemption, the retirement deduction cap, the TFSA limits, the capital gains annual exclusion, VAT thresholds, among many others | 20 March 2026 |
+| SARS, two-pot retirement system | How the system works and tax questions for individuals and funds | none |
+| gov.za, minimum wage statement | The new hourly rate and the previous one, the date it is binding | 3 February 2026 |
+| Department of Social Development, grant increases | The new amount for each grant from April and the payment dates | 2026 |
+| gov.za, Older Persons Grant | The monthly amounts, the means test limits, the age, how it is paid | none |
+| NHFC, FAQ | The housing subsidy range and the income band | none |
+| SARB, monetary policy | How the policy rate is set and who sets it. **No current rate on the page** | none |
+
+### What this means for the plan
+
+1. **SARS pages carry stale notes.** The transfer duty page still has text promising a Budget guide on a past date, and one news item on the UIF ceiling is from 2021. Check a page's content, never its label, and record the date the page was read in the card note.
+2. **Some figures live only in PDFs or on sub-pages.** The SARS Budget guide and the Labour Department's minimum wage flyer are PDFs the fetcher could not read from the Mac. The SARS Budget 2026 FAQ page reads and states many of the same figures, so it is the main source for the Budget figures.
+3. **The next Budget lands in about three months.** The 2027 Budget is expected in February 2027, with most changes from 1 March (tax) and 1 April (grants, transfer duty). Pages launched now will need a full refresh. Add the dated wording to the key dates in `docs/TODO.md` when each page is built.
+4. **Search summaries conflicted with the pages in places.** The pages themselves are the source. Examples to check when each page is built: the capital gains annual exclusion year labels, the donations tax exemption, and the housing subsidy range.
+5. **Rate page:** the SARB page names who sets the rate but not the rate. Page 14 stays held back until a readable page that states it is found, and it must not type the value (core.md, section 2).
+
+## Things that differ from the UK and the other countries
+
+- **The tax year starts on 1 March** and SARS names it by the year it ends in. The grants and transfer duty follow 1 April.
+- **Rebates, not allowances or credits.** South African income tax is worked out on the brackets, then reduced by rebates (which depend on age). Medical costs earn a separate credit.
+- **Several flat payroll charges beyond income tax.** The UIF (shared by employee and employer) and the skills development levy (employer only) are separate from income tax. Never call them "income tax".
+- **Capital gains tax works through an inclusion rate**, not a flat rate: only part of a gain is added to income. The page must explain that before quoting a rate.
+- **Currency is the rand**, written R in front of the number. SARS uses a space as the thousands separator, our style a comma.
+- **Eleven official languages**, but the sources used here are in English.
+
+## Slugs
+
+Subject slugs are unique across all countries. Rule used: a plain descriptive slug, with `-south-africa` added where the subject is generic.
+Run this on the local database before importing anything. Any row it returns needs a different South African slug:
+
+```
+SELECT slug, status FROM subjects WHERE slug IN (
+  'income-tax-rates-south-africa','tax-rebates-and-thresholds-south-africa','medical-tax-credits-south-africa',
+  'capital-gains-tax-south-africa','vat-south-africa','estate-duty-and-donations-tax-south-africa',
+  'interest-exemption-south-africa','tax-free-savings-account-south-africa','two-pot-retirement-system-south-africa',
+  'retirement-fund-deduction-south-africa','older-persons-grant-south-africa','transfer-duty-south-africa',
+  'flisp-housing-subsidy-south-africa','sarb-policy-rate','minimum-wage-south-africa',
+  'uif-contributions-south-africa','child-support-grant-south-africa','uif-benefits-south-africa',
+  'annual-leave-south-africa');
+```
+
+Public addresses would be `/za/<category>/<subcategory>/<slug>/`. Take the real address from the sitemap, never from the slug.
+
+## The jurisdiction row
+
+A migration (next free number, check the folder first), modelled on `045_ireland_jurisdiction.sql` and `048_ireland_launch.sql`. No semicolons in comments or text.
+
+| Column | Value |
+|---|---|
+| `code` | `ZA` |
+| `name` | South Africa |
+| `url_prefix` | `za` |
+| `currency_code`, `locale` | `ZAR`, `en-ZA` |
+| `tax_year_start_month`, `tax_year_start_day` | 3, 1 (must agree with `COUNTRY_TAX_YEARS`) |
+| `is_active` | **0** until launch |
+| Sub-regions | None |
+
+## The source allowlist
+
+| Domain | Used by | Status |
+|---|---|---|
+| `sars.gov.za` | Pages 1 to 10, 12, 16, 18 | **Needs approval** (code change in `includes/fact-writer.php`). Read from the Mac and the server |
+| `gov.za` | Pages 11, 15, 17 (and, with its subdomains, `dsd.gov.za`, `labour.gov.za` and `sanews.gov.za`) | **Needs approval.** Admits every department, like `gov.ie` and `govt.nz` |
+| `nhfc.co.za` | Page 13 | **Ask only when page 13 is built** |
+| `resbank.co.za` | Page 14 (held back) | **Ask only if the rate page goes ahead** |
+
+Source rows for the `sources` table would go in a migration, as for Ireland (046 and 047): one row per page used, `is_allowlisted` 1, `source_type` primary for government pages.
+
+## Second wave (not in the launch set)
+
+Retirement lump sum benefits tax tables, the travelling allowance rate per kilometre, provisional tax, turnover tax for small businesses,
+the skills development levy, securities transfer tax, the home office expenses rules, the tax-free threshold for rental income,
+the War Veterans Grant and other grants (Disability, Foster Child, Care Dependency), public holidays, the Compensation Fund,
+the National Credit Regulator's rules on home loan deposits (**the NCR page was not found: search again**), Section 12T and the
+company and trust tax rates. All need their source pages found and tested first.
+
+## Order of work
+
+1. Richard approves the plan and the decisions above.
+2. Allowlist change (`sars.gov.za`, `gov.za`), the `ZA` jurisdiction migration (hidden), source rows, then the `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the flag and `za.md`.
+3. Build page 15 (minimum wage) first as the reference page, then the tax pages (1, 2, 3), then the rest. One commit per page, as the other countries.
+4. Import as hidden drafts on MAMP, triage (with `--include-hidden`), review in the admin preview, then the server. Do not switch the country on until Richard says: the launch is `is_active = 1` on the `ZA` row (a migration) and the global drip does the rest. Ireland launched with one page; the other countries launched with 15 to 20.
+5. Put the February 2027 Budget refresh in the key dates in `docs/TODO.md` as soon as the first tax page is written.
+
+## Build log
+
+Nothing built yet.
