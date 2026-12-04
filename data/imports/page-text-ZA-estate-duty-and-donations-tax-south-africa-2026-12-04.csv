@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,capital-and-estate-taxes,estate-duty-and-donations-tax-south-africa,Estate Duty and Donations Tax,"How estate duty and donations tax work in South Africa, the rates, the basic deduction for estates and the yearly donations tax exemptions.","## Two taxes on what you pass on, at the same rates
+
+South Africa charges estate duty on property when someone dies, and donations tax on gifts made while they are alive. SARS gives both the same two rates: {fact:za_ed_rate_low} on the first {fact:za_ed_limit} and {fact:za_ed_rate_high} on anything above it.
+
+## Estate duty
+
+Estate duty is charged on the dutiable value of an estate, which is the property of a resident, plus South African property of a non-resident, less the deductions the law allows. A basic deduction of {fact:za_ed_basic} comes off first. Deductions are also allowed for liabilities, for bequests to public benefit organisations and for property that passes to a surviving spouse. SARS shows no change from the previous year.
+
+## Donations tax
+
+Donations tax is charged on the cumulative value of donations, at the same two rates. Each tax year some donations are exempt: up to {fact:za_dt_person} for a natural person and up to {fact:za_dt_entity} for an entity that is not a natural person. SARS's Budget 2026 FAQ says these were raised from R100,000 and R10,000. Gifts between spouses where the recipient is resident, within a South African company group, or to approved public benefit organisations carry no donations tax.
+
+## Where the figures come from
+
+The rates and the estate duty deduction are on SARS's other taxes page, and the donations exemptions are in its Budget 2026 FAQ. SARS's other pages on donations tax were not available to cross-check.
+",South Africa Estate Duty and Donations Tax,"Estate duty and donations tax in South Africa are {fact:za_ed_rate_low} up to {fact:za_ed_limit} and {fact:za_ed_rate_high} above. See the estate deduction, donations exemptions and what is exempt.",,
