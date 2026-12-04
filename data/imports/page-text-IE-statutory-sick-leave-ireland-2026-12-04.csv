@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,pay-and-leave,statutory-sick-leave-ireland,Statutory Sick Leave,"How Statutory Sick Leave works in Ireland: the paid days, the daily rate, who qualifies and the conditions, when it does not apply and how to complain.","## The law gives employees paid sick days
+
+Under the Sick Leave Act 2022, employees get {fact:ie_ssl_days} of paid sick leave a year. Your employer pays {fact:ie_ssl_pct} of your usual daily earnings for each one, with a ceiling of {fact:ie_ssl_cap} a day, and the payment is only for leave backed by a medical certificate. Only days you would normally be working count, and the illness or injury must stop you doing so. You can use the days in a row or spread them out, and at the end of the calendar year whatever is left lapses.
+
+## Who qualifies
+
+Before taking statutory sick leave, you need to have worked for the employer without a break for {fact:ie_ssl_service}. A certificate from a registered medical practitioner must say you are unfit for work because of illness or injury. The scheme makes no distinction between part-time and full-time employees, and if you work for two employers you are entitled to the days from each, once you have served the qualifying period with that employer. Probationers, trainees and apprentices are covered, though an employer can pause the probation, training or apprenticeship during the leave where the absence does not fit with it continuing.
+
+## One calendar year at a time
+
+Statutory sick leave stops at the year end rather than running on. A person being paid at the end of a year cannot start a fresh entitlement in January for the same illness unless they have been back at work in between.
+
+## Exceptions
+
+A contract of employment, or an employer's own sick leave scheme, can take the place of the statutory scheme where it is more favourable. An employer in severe financial difficulty may apply to the Labour Court for an exemption, which, if granted, runs for at least three months and no more than a year.
+
+## Protection and complaints
+
+Asking for sick leave must not lead to bad treatment. You are to be treated as if you had not been absent, and your other employment rights are unaffected. If an employer fails to meet the entitlement, the Workplace Relations Commission can hear a complaint, first through an Adjudication Officer. Compensation of up to {fact:ie_ssl_comp} of remuneration can be awarded.
+",Ireland Statutory Sick Leave: {fact:ie_ssl_days},"Statutory Sick Leave in Ireland gives employees {fact:ie_ssl_days} of paid leave a year, at {fact:ie_ssl_pct} of daily earnings up to {fact:ie_ssl_cap} a day. See who qualifies and the rules.",,
