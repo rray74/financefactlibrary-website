@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,ending-a-job,redundancy-payments-ireland,Redundancy Payments,"How statutory redundancy payments work in Ireland: who qualifies, how the lump sum is worked out, what counts as service, and what to do if the employer cannot or will not pay.","## Statutory redundancy is a lump sum based on your service and pay
+
+To qualify, your job must no longer exist and you must have {fact:ie_red_service} of unbroken employment with the same employer. You must be over {fact:ie_red_age}, and the job must be fully insurable under the Social Welfare Acts, which generally means paying Class A Pay Related Social Insurance (PRSI).
+
+Paying it is the employer's job. The lump sum is {fact:ie_red_per_year} of pay for each year of service you complete over {fact:ie_red_age}, with {fact:ie_red_bonus} of pay added on top. Pay above {fact:ie_red_cap} a week is ignored. The calculation takes your normal gross weekly wage. If you have no regular weekly wage, an average stands in. MyWelfare.ie has a calculator that gives an estimate before you claim.
+
+## What counts as service
+
+Time away from work in the last three years is often counted. These absences are counted: career breaks, carer's leave up to two years, sick leave (up to six months per absence for ordinary illness, or up to a year for occupational sickness), maternity leave both basic and additional, and the basic periods of paternity, parental, adoptive, parent's, force majeure and domestic violence leave. Absences that are not counted include temporary lay-offs and strikes, occupational sick leave over 52 weeks, and illness of more than 26 weeks.
+
+## When the employer cannot or will not pay
+
+The Redundancy Payment Scheme, run by the Department of Social Protection, pays from the Social Insurance Fund when an employer is unable to pay, and the employer applies on your behalf. If the employer refuses or disputes your entitlement, a complaint can be made to the Workplace Relations Commission (WRC) through its online e-complaint form. The usual limit is one year from the end of the job, which the WRC can stretch to {fact:ie_red_wrc_ext} in exceptional cases. After a WRC award in your favour that the employer still does not honour, you can apply to the department yourself.
+
+## Deadlines and notice
+
+A request to your employer for the payment must be made within {fact:ie_red_claim_year} of the termination, preferably in writing. For a company in liquidation, the liquidator replies. Apart from redundancy pay, an employee with {fact:ie_red_notice_weeks} of continuous service or more has a right to a minimum period of notice before being dismissed, although an employer may pay in place of notice.
+",Ireland Redundancy Pay: {fact:ie_red_cap} Weekly Cap,"Statutory redundancy in Ireland is {fact:ie_red_per_year} of pay a year of service plus {fact:ie_red_bonus}, with weekly pay capped at {fact:ie_red_cap}. See who qualifies and how to claim.",,
