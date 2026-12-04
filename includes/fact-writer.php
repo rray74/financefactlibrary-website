@@ -183,7 +183,8 @@ function parseFactValue(string $value, ?string $unit): array
 
     if ($unit === '%') {
         $type = 'percent';
-    } elseif (in_array($unit, ['£', '$', '€'], true)) {
+    } elseif (in_array($unit, ['£', '$', '€', 'R'], true)) {
+        // 'R' is the South African rand (added 4 Dec 2026): a currency, shown before the number like the others.
         $type = 'currency';
     } elseif (strpos($plain, '.') === false) {
         $type = 'integer';

@@ -66,7 +66,7 @@ function getFactByKey(string $key): ?array
  * value_display always wins if set. Otherwise numbers are formatted from
  * value_numeric with thousands separators and no trailing zeros, and the
  * unit is placed by type:
- *   £ $ €   before the number, e.g. £125,000
+ *   £ $ € R before the number, e.g. £125,000 (R is the South African rand, added 4 Dec 2026)
  *   %       straight after, e.g. 4.25%
  *   others  after a space, e.g. 5 years
  * Text values are shown as entered. Returns plain text, so escape it.
@@ -95,7 +95,7 @@ function formatFactValue(array $fact): string
     $fraction = strpos($numeric, '.') !== false ? rtrim(substr($numeric, strpos($numeric, '.') + 1), '0') : '';
     $number = number_format((float) $numeric, strlen($fraction));
 
-    if (in_array($unit, ['£', '$', '€'], true)) {
+    if (in_array($unit, ['£', '$', '€', 'R'], true)) {
         // Money with pence always shows two decimal places, so £241.30
         // doesn't display as £241.3. Whole amounts stay as £12,570,
         // unless the figure was entered with pence (e.g. '8.00' next to
