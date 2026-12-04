@@ -1,0 +1,24 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,pensions-and-retirement,workplace-pensions,myfuturefund-auto-enrolment,MyFutureFund Auto-Enrolment,"How MyFutureFund auto-enrolment works in Ireland: who is enrolled, how much you, your employer and the State pay, and how opting out and pausing work.","## MyFutureFund enrols some employees in a workplace pension automatically
+
+MyFutureFund is Ireland's auto-enrolment pension, introduced on 1 January 2026. Contributions come from three sources: you, your employer and the Government. Its purpose is to top up the State Pension rather than stand in for it.
+
+## Who is enrolled
+
+You are enrolled for a job if you are an employee, are not paying into a pension through payroll for that job, are aged between {fact:ie_ae_age_min} and {fact:ie_ae_age_max}, and have earnings of {fact:ie_ae_earn} a year across all your jobs. If you do not meet the age or earnings test, you can opt in if you are an employee over 18 and below pension age, which is 66. A job where you already pay into a workplace pension through payroll does not lead to enrolment. If you change jobs, you stay in MyFutureFund.
+
+## How much is paid
+
+The contribution is a set share of your salary, and you cannot pay more or less than it. Your employer matches your contribution, and the Government adds a top-up. The rates rise in stages:
+
+- years 1 to 3: you pay {fact:ie_ae_emp1}, and the State adds {fact:ie_ae_gov1}
+- years 4 to 6: you pay {fact:ie_ae_emp2}, and the State adds {fact:ie_ae_gov2}
+- years 7 to 9: you pay {fact:ie_ae_emp3}, and the State adds {fact:ie_ae_gov3}
+- year 10 and after: you pay {fact:ie_ae_emp4}, and the State adds {fact:ie_ae_gov4}
+
+Contributions stop after the pay period in which your gross pay for the calendar year passes {fact:ie_ae_cap}. MyFutureFund contributions get no tax relief. The State top-up of €1 for each €3 you pay in is the substitute.
+
+## Opting out and pausing
+
+You must stay in for {fact:ie_ae_optout}. After that comes a window, closing at {fact:ie_ae_window} of membership, in which you can opt out and have your own contributions refunded. What your employer and the State have put in is kept in your fund. Once the opt-out window has closed, pausing is your only option, and it is open to you at any point after the first {fact:ie_ae_optout}. All contributions, including those of your employer and the Government, stop while paused, and you must wait {fact:ie_ae_pause} before you can restart. Unless you are paying into another pension through payroll, leaving or pausing leads to automatic re-enrolment after {fact:ie_ae_reenrol}, provided you are still eligible.
+",Ireland MyFutureFund Auto-Enrolment {tax_year},"MyFutureFund is Ireland's auto-enrolment pension: you, your employer and the State pay in. See who is enrolled, how contributions rise and how to opt out.",,
