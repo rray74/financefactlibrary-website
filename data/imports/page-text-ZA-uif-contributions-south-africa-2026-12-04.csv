@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,payroll-contributions,uif-contributions-south-africa,UIF Contributions,"The Unemployment Insurance Fund contribution in South Africa, who pays and who is excluded, the monthly earnings ceiling and the employer's Skills Development Levy.","## The Unemployment Insurance Fund is paid by both employee and employer
+
+The Unemployment Insurance Fund (UIF) pays short-term benefits to workers who become unemployed or who cannot work during maternity, adoption or parental leave or illness. Dependants of a contributor who dies can claim as well. Employees and employers both contribute. The employee's share is {fact:za_uif_emp} of the pay they receive, and the employer adds {fact:za_uif_er}, so the employer sends in 2% in total.
+
+## The earnings ceiling
+
+A contribution is not charged on pay above a monthly ceiling. SARS gives the ceiling as {fact:za_uif_ceiling} a month, in force from 1 June 2021. Someone who earns more than that pays on the ceiling amount only. SARS's page shows no later ceiling.
+
+## Who is excluded
+
+An employee does not contribute if they work for an employer for less than 24 hours a month, or if they are employed in the national or provincial government. Elected office holders, including the President, Ministers and members of the National Assembly, municipal councillors and traditional leaders are also excluded.
+
+## Registering
+
+Employers already registered with SARS for employees' tax add the UIF to that registration. Employers who are not registered for employees' tax and do not pay the Skills Development Levy must register with the Unemployment Insurance Commissioner instead.
+
+## The Skills Development Levy
+
+The Skills Development Levy is another payroll charge, but only employers pay it: {fact:za_sdl_rate} of their total pay to staff. An employer paying less than {fact:za_sdl_exempt} a year in remuneration does not pay it.
+",South Africa UIF Contributions: {fact:za_uif_emp} Each,"Employees and employers in South Africa each pay {fact:za_uif_emp} of pay to the UIF, up to {fact:za_uif_ceiling} a month. See who is excluded and what the Skills Development Levy is.",,
