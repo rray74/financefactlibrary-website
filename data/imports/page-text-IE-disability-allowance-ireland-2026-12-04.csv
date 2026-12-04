@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,disability-and-caring,disability-allowance-ireland,Disability Allowance,"What Disability Allowance is in Ireland, the weekly rates, who qualifies, how working affects the means test, and how to apply with a medical report.","## A weekly allowance for people with a disability
+
+People with a disability can receive Disability Allowance each week starting at age {fact:ie_da_age_min}. A person still at school at that age can carry on attending while receiving it. The personal rate is up to {fact:ie_da_rate} a week, depending on the means test. A qualified adult can add up to {fact:ie_da_adult}, and each qualifying child up to {fact:ie_da_child_u12} if under 12 or {fact:ie_da_child_o12} if over 12, although some children get half.
+
+## The conditions
+
+The disability must have lasted, or be likely to last, a year or longer. It must substantially limit the work you could do, given your age, experience and qualifications. You also have to be between {fact:ie_da_age_min} and {fact:ie_da_age_max}. A means test applies, and it includes your spouse's or partner's income, along with the habitual residence conditions. Reaching {fact:ie_da_age_max} ends eligibility, and your State Pension is assessed instead.
+
+Where both partners qualify, each receives the personal rate. Where one partner has a different social welfare payment, each gets the personal rate that goes with their own payment.
+
+## Earning from work
+
+Recipients may work or be self-employed. When the means test looks at job earnings, it ignores the first {fact:ie_da_disregard} a week, after PRSI, pension contributions and union dues have come off. For earnings from that figure up to {fact:ie_da_upper} a week, {fact:ie_da_pct} is left out, and earnings beyond {fact:ie_da_upper} count in full. The allowance drops to the matching reduced rate according to your earnings and other income.
+
+## Tax, hospital and extras
+
+None of the payment is taxed. Income tax, PRSI and Universal Social Charge do not apply to Disability Allowance, to the increases for dependants or to other allowances paid with it. A stay in hospital or residential care does not stop it while you still meet the conditions. Extra social welfare benefits and supplementary payments may come with it.
+
+## Applying
+
+Applications go through MyWelfare, with a verified MyGovID, or on the paper DA1 form. In both cases the DAMed1 Medical Report, completed by your doctor or GP, must be included, since the department cannot fully assess an application without it.
+",Ireland Disability Allowance: {fact:ie_da_rate} a Week,Disability Allowance in Ireland pays up to {fact:ie_da_rate} a week to people aged 16 to 66 with a disability. See who qualifies and how work affects the means test.,,
