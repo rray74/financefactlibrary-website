@@ -120,6 +120,15 @@ const FACT_SOURCE_ALLOWLIST = [
     // and the server on 3 Dec 2026. Licence is NULL (not verified). citizensinformation.ie, centralbank.ie,
     // ecb.europa.eu and firsthomescheme.ie are still NOT here.
     'gov.ie'                  => null,
+    // The remaining Irish domains from the content map, added 4 Dec 2026 on Richard's instruction: the Central
+    // Bank of Ireland (Deposit Guarantee Scheme), the European Central Bank (key interest rates, the euro area
+    // rate that Irish pages rest on), the First Home Scheme's own site (shared equity and price ceilings) and
+    // Citizens Information (the statutory information body, a cross-check where Revenue or gov.ie cannot be
+    // read, per the content map's proposed rule). Licence is NULL (not verified).
+    'centralbank.ie'          => null,
+    'ecb.europa.eu'           => null,
+    'firsthomescheme.ie'      => null,
+    'citizensinformation.ie'  => null,
 ];
 
 /**
