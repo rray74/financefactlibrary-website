@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,government-payments,illness-benefit-ireland,Illness Benefit,"What Illness Benefit is in Ireland, the four weekly rates, the PRSI and age conditions, the waiting days and how to claim with medical evidence.","## Illness Benefit pays a weekly amount if a doctor certifies you cannot work
+
+Illness Benefit is for short-term periods when sickness stops you working. A doctor must certify your illness. It does not depend on your employer's sick pay policy. Payment is weekly, and the first one can cover less than a full week. It is taxable, but the department pays it without deducting tax and tells Revenue the amount, so the correct tax is deducted if you owe any. No Pay Related Social Insurance (PRSI) or Universal Social Charge (USC) comes off it, and increases for dependent children are free of tax.
+
+## Four rates, set by your average earnings
+
+The department pays one of four personal rates, from {fact:ie_ib_rate_low} up to {fact:ie_ib_rate_top} a week, based on your average weekly earnings in the relevant tax year. To find your average weekly earnings, the department takes earnings for that year before tax and some other deductions, and divides them by weeks worked. A dependent adult adds {fact:ie_ib_adult_top} at the highest band and {fact:ie_ib_adult_other} at the other three. 
+
+## Waiting days and when to claim
+
+No payment is made for the opening {fact:ie_ib_waiting} of an illness, and Sundays are not included among them. Claims are expected within {fact:ie_ib_claim_weeks} of becoming ill, whether or not your employer pays you while you are off, with a doctor's certificate covering you from the first day.
+
+Statutory Sick Leave is available to employees once they have {fact:ie_ib_ssl_weeks} with their current employer. If an illness stays within your Statutory Sick Leave days, there is no need to claim Illness Benefit for it.
+
+## Who qualifies
+
+The age limit is pensionable age of {fact:ie_ib_age_max}, extended to {fact:ie_ib_age_upper} for people who are not receiving a State pension. Your PRSI record must show {fact:ie_ib_prsi_total} of paid Class A, E, H or P contributions in total since you started work. You must also meet one of two conditions. Under Condition 1, the relevant tax year needs {fact:ie_ib_prsi_c1_total} of paid or credited contributions, with {fact:ie_ib_prsi_c1_paid} of them paid. Under Condition 2 you need {fact:ie_ib_prsi_c2} of contributions that were actually paid, in each of two consecutive years: the relevant one and the one before. To find the relevant tax year, count two years back from the year the claim starts.
+
+## Medical evidence and how to apply
+
+Medical evidence of your inability to work is required. A Certificate of Incapacity for Work from your doctor, sent electronically or on paper, is accepted for the whole claim. Certain other documents, among them outpatient hospital certificates, Urgent Care Clinic certificates and online doctor certificates, count as evidence for only the first {fact:ie_ib_evidence_weeks}. You can apply on MyWelfare with a verified MyGovID, or on an IB1 form. Anyone in the {fact:ie_ib_age_max} to {fact:ie_ib_age_upper} range who has deferred the State Pension (Contributory) has to claim on paper, using IB1. The claim ends once you let the department know you are well enough to go back to work.
+",Ireland Illness Benefit: Up to {fact:ie_ib_rate_top} a Week,"Illness Benefit in Ireland pays {fact:ie_ib_rate_low} to {fact:ie_ib_rate_top} a week if a doctor certifies you cannot work. See the rates, who qualifies and the waiting days.",,
