@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,employment-tax,travel-and-subsistence-allowances-south-africa,Travel and Subsistence Allowances,"The tax rules for business travel in South Africa: the reimbursement per kilometre, fixed travel allowances, subsistence allowances and the company car fringe benefit.","## Business travel can be reimbursed or paid as a fixed allowance
+
+South African employers can cover an employee's business travel in two ways, and SARS taxes them differently. The figures here are from SARS's Budget 2026 FAQ for the {tax_year} tax year, which runs from 1 March 2026 to 28 February 2027.
+
+## Reimbursing actual kilometres
+
+Where the employer repays the kilometres actually driven on business, up to {fact:za_tr_km} a kilometre is free of PAYE, and the employee must keep a logbook.
+
+## A fixed travel allowance
+
+If the employer instead pays a fixed travel allowance, {fact:za_tr_fixed} of it is counted as remuneration for PAYE. Where the vehicle is used for business at least 80% of the time, the counted share falls to {fact:za_tr_fixed_biz}. SARS's tax guide sets out the vehicle cost tables used for the calculation.
+
+## Subsistence allowances
+
+Overnight trips within South Africa are valued at {fact:za_ss_meals} a day for meals and incidentals together, or {fact:za_ss_inc} a day if only incidentals are covered. On a single-day trip where meals and incidentals really cost the employee money, reimbursement up to {fact:za_ss_inc} is exempt. SARS publishes the rates for foreign travel by country in income tax notices.
+
+## A vehicle provided by the employer
+
+For a vehicle the employer owns and the employee also uses privately, the taxable benefit each month is {fact:za_fb_vehicle} of its cash cost including VAT, or {fact:za_fb_vehicle_mp} where a maintenance plan came with it. SARS counts 80% of that benefit as remuneration for PAYE. The rate is unchanged for the year.
+",South Africa Travel Allowance Tax {tax_year},"Business travel in South Africa can be reimbursed with no PAYE up to {fact:za_tr_km} a kilometre. See fixed allowances, subsistence rates and company car tax.",,
