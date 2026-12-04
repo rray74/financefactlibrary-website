@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,families-and-children,parents-benefit-ireland,Parent's Benefit,"What Parent's Benefit is in Ireland, how much is paid for how long, the PRSI conditions for employed and self-employed parents, and how to apply.","## Parent's Benefit is paid while you are on Parent's Leave
+
+If you are an employed or self-employed parent with Pay Related Social Insurance (PRSI) cover, taking Parent's Leave allows you to claim Parent's Benefit. Each parent gets {fact:ie_pb_weeks} for a child under {fact:ie_pb_child_age}, or within {fact:ie_pb_child_age} of an adoption placement, for children born or placed from 1 November 2019. The weeks can be taken in one go or separately. The weekly rate is {fact:ie_pb_rate}, paid into a current or deposit account, since a mortgage account will not do. An employer is free to keep paying you in full, and may ask that the benefit go to them.
+
+## Higher and half rates, and tax
+
+With dependants, the flat rate is set against the Illness Benefit rate that you would be paid if absent through illness, increases for dependants included, and you receive the higher figure. Half-rate Parent's Benefit can be paid to parents who already receive certain social welfare payments. A taxpayer pays tax on the benefit, but Universal Social Charge (USC) and PRSI are not charged.
+
+## The PRSI test
+
+You must be in insurable employment or self-employment at the time you claim, and your child needs a Personal Public Service Number (PPSN). Contribution classes eligible for this benefit run from A to E, plus H and S. Having qualified for Maternity Benefit, Adoptive Benefit or Paternity Benefit for the same child means the PRSI test is met without further checks.
+
+An employee otherwise needs one of the following:
+
+- {fact:ie_pb_emp_a} of PRSI paid during the 12 months before the benefit starts
+- a lifetime total of {fact:ie_pb_emp_a} paid, together with {fact:ie_pb_emp_a} paid or credited in the relevant tax year or the one following
+- {fact:ie_pb_emp_b} paid in each of two consecutive years, the relevant tax year and the one before it
+
+Self-employed parents need {fact:ie_pb_self} of Class S contributions in the relevant tax year, or the year before or after it. Someone who falls short as an employee can draw on earlier self-employment, and the reverse holds too. PRSI paid in another EU country can be combined with Irish contributions. Employees are given credits for the weeks they receive the benefit, which self-employed people are not.
+
+## Applying
+
+The application must be made within {fact:ie_pb_apply} of taking Parent's Leave. MyWelfare.ie is quickest, needing a verified MyGovID and your child's PPSN. If you cannot apply online, you can ask for a paper form by email. The benefit comes only after Maternity Benefit ends.
+",Ireland Parent's Benefit: {fact:ie_pb_rate} a Week,"Parent's Benefit in Ireland pays {fact:ie_pb_rate} a week for {fact:ie_pb_weeks} to each parent on Parent's Leave. See the PRSI conditions, the half rate and how to apply.",,
