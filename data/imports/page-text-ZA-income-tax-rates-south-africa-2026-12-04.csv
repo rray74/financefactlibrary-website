@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,income-tax-rates-south-africa,Income Tax Rates,"The seven income tax brackets and rates for individuals in South Africa, how tax is worked out in each bracket and when the year runs.","## South Africa charges income tax in seven brackets
+
+Individuals in South Africa pay income tax at rates that rise from {fact:za_it_r1} to {fact:za_it_r7} in seven brackets. The figures here are the SARS rates for the {tax_year} tax year, which runs from 1 March 2026 to 28 February 2027. SARS calls it the 2027 tax year, after the year it ends in. SARS published them on 25 February 2026, with the Budget.
+
+Each rate applies only to the slice of taxable income that falls in its bracket. For taxable income above the first bracket, SARS gives a fixed amount of tax for the brackets below, then adds the rate for the bracket on the income above where it starts.
+
+## The brackets for {tax_year}
+
+- Taxable income up to {fact:za_it_b1_top}: {fact:za_it_r1}
+- Above that and up to {fact:za_it_b2_top}: {fact:za_it_r2}
+- Above that and up to {fact:za_it_b3_top}: {fact:za_it_r3}
+- Above that and up to {fact:za_it_b4_top}: {fact:za_it_r4}
+- Above that and up to {fact:za_it_b5_top}: {fact:za_it_r5}
+- Above that and up to {fact:za_it_b6_top}: {fact:za_it_r6}
+- Above {fact:za_it_b6_top}: {fact:za_it_r7}
+
+## What changed
+
+SARS's page shows the brackets for earlier years. The limits stayed the same for the 2024, 2025 and 2026 tax years, and rose for the 2027 tax year. The rates stayed the same.
+
+## Rebates reduce the tax
+
+The tax worked out from the brackets is reduced by rebates, which depend on age, and by credits such as the medical tax credit. The Unemployment Insurance Fund contribution and Value-Added Tax are separate and are not part of income tax.
+",South Africa Income Tax Rates {tax_year},Income tax in South Africa runs from {fact:za_it_r1} to {fact:za_it_r7} in seven brackets for the {tax_year} tax year. See each bracket's limit and how the tax is worked out.,,
