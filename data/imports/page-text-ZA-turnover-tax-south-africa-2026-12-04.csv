@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,business-taxes,turnover-tax-south-africa,Turnover Tax,"How turnover tax works for small businesses in South Africa, the turnover bands and rates and the yearly turnover limit for using the regime.","## Turnover tax replaces several taxes with one for micro-businesses
+
+Small businesses with a low turnover and simple records can opt for a separate regime, turnover tax. A business that uses it pays a single tax calculated on its turnover, which is its total sales, and not on its profit. SARS describes it as replacing income tax, VAT, provisional tax, capital gains tax and dividends tax for the business.
+
+## The turnover bands
+
+SARS's Budget 2026 FAQ gives the bands for the {tax_year} tax year, which runs from 1 March 2026 to 28 February 2027:
+
+- turnover up to {fact:za_tt_b1_top}: no tax
+- from there up to {fact:za_tt_b2_top}: {fact:za_tt_r1} of the turnover above {fact:za_tt_b1_top}
+- from there up to {fact:za_tt_b3_top}: a fixed amount plus {fact:za_tt_r2} of the turnover above {fact:za_tt_b2_top}
+- above {fact:za_tt_b3_top}: a fixed amount plus {fact:za_tt_r3} of the turnover above {fact:za_tt_b3_top}
+
+## Who can use it
+
+A business can use turnover tax if its yearly turnover is no more than {fact:za_tt_limit}. SARS raised that limit and the bands in the Budget, the first change to the bands since 2009, and it removed the restriction on tax year-end dates so that more businesses can use the regime.
+
+Turnover tax is aimed at businesses that want less paperwork.
+",South Africa Turnover Tax {tax_year},Turnover tax in South Africa is nil on turnover up to {fact:za_tt_b1_top}. Businesses with turnover up to {fact:za_tt_limit} can use it. See the bands and who qualifies.,,
