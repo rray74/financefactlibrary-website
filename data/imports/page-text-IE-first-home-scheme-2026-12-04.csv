@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,mortgages-and-property,first-home-buyers,first-home-scheme,First Home Scheme,"How the First Home Scheme works in Ireland: how much of the price it can fund, who qualifies, which homes count, the price ceilings by area and the charges.","## The First Home Scheme is shared equity, not a loan
+
+The First Home Scheme (FHS) bridges the gap between the deposit and mortgage that first-time buyers and other eligible buyers have, and the price of the home. It works as shared equity: you receive funds, and the FHS takes a percentage ownership of the property in return. It is not a loan.
+
+## How much it can fund
+
+The most the FHS will fund is {fact:ie_fhs_max} of the price, or of the cost of building for a self-build. If you are also using the Help to Buy scheme, the most falls to {fact:ie_fhs_max_htb}. Equity shares cannot be smaller than the higher of {fact:ie_fhs_min_pct} of the price or build cost and {fact:ie_fhs_min_eur}.
+
+## Who qualifies
+
+Applicants have to be older than {fact:ie_fhs_age}. They also have to be first-time buyers or fall into another eligible group. You need mortgage approval from a participating lender, and you must borrow the most that a participating lender will give you, up to {fact:ie_fhs_multiple}. If you have a Macro Prudential Exception from a participating lender, the scheme is not open to you. You need a deposit of at least {fact:ie_fhs_deposit}, and for a self-build, equity in your site can count towards it. There are no household income limits. The scheme runs extra screening checks, and it can reject an application at its sole discretion.
+
+## Which homes count
+
+It has to be the home you live in as your main residence, priced within the ceiling for its area. Three kinds of home qualify. Houses and apartments in private developments are eligible, and so are homes you build yourself on a site in private ownership. The third kind is the home you rent and live in, if your landlord is selling it and has served a notice of termination on you.
+
+## Price ceilings depend on the local authority
+
+What you pay for the home, or what a self-build costs, may not go above the ceiling for the local authority area. The highest ceiling, {fact:ie_fhs_c500}, covers the Dublin local authorities, Cork City and Wicklow County. The lowest, {fact:ie_fhs_c375}, covers Carlow, Cavan, Longford, Monaghan, Offaly and Tipperary. Waterford City and County has a higher ceiling for apartments, {fact:ie_fhs_waterford_apt}, than for houses and self-builds, {fact:ie_fhs_waterford}. The scheme says it reviews the ceilings from time to time, so they can move. Every ceiling has its own card on this page.
+
+## Charges and what you owe later
+
+The scheme makes no charge on the equity facility for the first {fact:ie_fhs_free_years}, and a service charge applies from year six. The equity share stays the same percentage of your home. The euro amount to buy it back therefore rises or falls with the value of the home. You may also face costs outside the scheme, such as legal fees, financial advice, taxes, estate agent fees and valuation fees.
+",Ireland First Home Scheme: Up to {fact:ie_fhs_max},"Ireland's First Home Scheme can fund up to {fact:ie_fhs_max} of a home's price in return for a share of ownership. See who qualifies, price ceilings and charges.",,
