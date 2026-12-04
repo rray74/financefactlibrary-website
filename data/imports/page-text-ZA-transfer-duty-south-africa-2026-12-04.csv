@@ -1,0 +1,22 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,mortgages-and-property,buying-a-home,transfer-duty-south-africa,Transfer Duty,"How transfer duty on buying property in South Africa is worked out, the value below which no duty is paid and the bands and rates above it.","## Transfer duty is paid on the value of a property you acquire
+
+Transfer duty is a tax paid when property changes hands in South Africa. It is worked out on a sliding scale, so the rate rises with the value of the property. The first {fact:za_td_b0_top} of value carries no duty, which means a buyer of a cheaper property pays nothing.
+
+## The bands
+
+SARS sets out the scale in bands. Above each band's lower limit, the rate applies only to the part of the value above that limit, and a fixed amount covers the bands below. The limits and rates are:
+
+- Property worth {fact:za_td_b0_top} or less pays nothing.
+- For a value over that and up to {fact:za_td_b1_top}, the duty is {fact:za_td_r1} of the excess over {fact:za_td_b0_top}.
+- Over {fact:za_td_b1_top} and up to {fact:za_td_b2_top}, it is a fixed amount plus {fact:za_td_r2} of the excess over {fact:za_td_b1_top}.
+- Over {fact:za_td_b2_top} and up to {fact:za_td_b3_top}, a fixed amount plus {fact:za_td_r3} of the excess over {fact:za_td_b2_top}.
+- Over {fact:za_td_b3_top} and up to {fact:za_td_b4_top}, a fixed amount plus {fact:za_td_r4} of the excess over {fact:za_td_b3_top}.
+- Over {fact:za_td_b4_top}, a fixed amount plus {fact:za_td_r5} of the excess over {fact:za_td_b4_top}.
+
+SARS's page gives the fixed amount for each band.
+
+## When the bands change
+
+The bands apply from 1 April 2025. The limits were raised from the earlier table, which had a no-duty limit of R1.1 million, and SARS shows no changes for the year that began on 1 April 2026. SARS keeps a table for each earlier year on the same page, and an old line on that page still promises a Budget guide for February 2026, so check the table for the right year.
+",South Africa Transfer Duty Bands and Rates,"Transfer duty in South Africa is nil on property up to {fact:za_td_b0_top}, then {fact:za_td_r1} to {fact:za_td_r5} in five bands. See each band's limit and how the duty is worked out.",,
