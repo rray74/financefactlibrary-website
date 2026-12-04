@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,consumption-taxes,vat-south-africa,Value-Added Tax (VAT),"The VAT rate in South Africa, who must register for VAT and the thresholds for compulsory and voluntary registration.","## VAT is a tax on spending, charged by registered businesses
+
+VAT is charged on consumption, which makes it an indirect tax: it sits inside the prices of goods and services. In South Africa the standard rate is {fact:za_vat_rate}. A business that is registered for VAT, called a vendor, adds it to the price of its taxable supplies. A few goods and services carry a zero rate or are exempt.
+
+## How it works for a vendor
+
+A vendor charges VAT on what it sells, which SARS calls output tax, and can deduct the VAT it paid on what it bought to make those supplies, called input tax. It pays SARS the difference, or claims a refund when the input tax is more. Because credit is given for VAT paid earlier in the chain, VAT is charged at each stage of production and distribution and ends up in proportion to the final price. Imports of goods and of services attract VAT as well.
+
+## Who must register
+
+A business must register for VAT when its taxable supplies in a year are above {fact:za_vat_reg}. A business with supplies above {fact:za_vat_vol}, but not above the compulsory threshold, may apply to register voluntarily. SARS raised both thresholds from 1 April 2026, as announced in the Budget on 25 February 2026. One paragraph further down SARS's VAT page still shows the older thresholds, so the figures here follow SARS's 2026 news item and its Budget 2026 FAQ.
+
+## A rate rise that did not happen
+
+The Budget of March 2025 proposed raising the rate in two steps, from 1 May 2025 and 1 April 2026. The Minister of Finance reversed this in April 2025, and the standard rate stayed at {fact:za_vat_rate}.
+",South Africa VAT Rate: {fact:za_vat_rate},VAT in South Africa is {fact:za_vat_rate}. Businesses must register above {fact:za_vat_reg} of taxable supplies and may register above {fact:za_vat_vol}. See how VAT works.,,
