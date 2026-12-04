@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,families-and-children,working-family-payment-ireland,Working Family Payment,"What the Working Family Payment is in Ireland, how it is worked out from your family income, the hours and job conditions, and how it is paid and reassessed.","## A weekly payment for employees with children
+
+Formerly called Family Income Supplement, the Working Family Payment is a weekly payment, free of tax, for employees who have children. How much you get depends on your family's income and how many children you have.
+
+## How the payment is worked out
+
+You are paid {fact:ie_wfp_pct} of the amount by which your average weekly family income is below the limit set for your family size. Family income, for this purpose, is what the family earns after deductions for tax, employee Pay Related Social Insurance (PRSI), Universal Social Charge (USC) and pension contributions, plus any other money the family has coming in. The limits rise with each child, starting at {fact:ie_wfp_lim_1} a week for one child and reaching {fact:ie_wfp_lim_8} for eight or more. Each limit has its own card on this page, with its yearly equivalent.
+
+## The conditions
+
+- Your job is in Ireland and you pay both tax and PRSI in the country.
+- Your hours reach {fact:ie_wfp_hours} a fortnight. Hours from several jobs can be added together, and so can the hours of a spouse, civil partner or cohabitant. Hours worked through Community Employment, Gateway, TÚS, JobBridge or the Rural Social Scheme are not counted, and nor is any time in self-employment.
+- The job is expected to run for {fact:ie_wfp_job} or longer.
+- Your household includes a child, normally living with you, who is under {fact:ie_wfp_child_age}. A child from {fact:ie_wfp_child_age} up to {fact:ie_wfp_child_edu} also counts when in full-time education.
+- Your family income is below the limit for your family size.
+
+Under EU rules, children living abroad who depend on you may still make you eligible.
+
+## Payment and reassessment
+
+The payment starts from the first Thursday after the department has your application, and goes into a current or deposit account. A mortgage account will not do. It is reassessed once a year, and in between it is fixed for 52 weeks whatever happens to your income. You can ask for an earlier reassessment if you take on the care of another child or your One-Parent Family Payment ends. The Working Family Payment is taken into account in assessments for rent or mortgage supplement and for local authority housing.
+
+## Fuel Allowance
+
+People getting the Working Family Payment do not make a separate Fuel Allowance application. If they meet the conditions during the season, the department assesses them automatically and pays any amount due. It is paid weekly only, with no lump sum option.
+",Ireland Working Family Payment: Limits,"Ireland's Working Family Payment tops up pay for employees with children, with income limits from {fact:ie_wfp_lim_1} a week. See the hours rule and how it is paid.",,
