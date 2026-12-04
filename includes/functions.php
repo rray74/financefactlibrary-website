@@ -294,6 +294,14 @@ const COUNTRY_WORDING = [
         'adjective' => 'Irish',
         'sources'   => 'Revenue, the Department of Social Protection and the European Central Bank',
     ],
+    // South Africa. Planned, not live: there is no ZA jurisdiction row until migration 050 (plan:
+    // docs/content-maps/za-content-map.md, style: docs/house-style/za.md). SARS is the South African Revenue Service.
+    // Interest rates are set by the South African Reserve Bank, but the planned sources name the three bodies most pages use.
+    'ZA' => [
+        'short'     => 'South Africa',
+        'adjective' => 'South African',
+        'sources'   => 'SARS, the Department of Employment and Labour and SASSA',
+    ],
 ];
 
 /**

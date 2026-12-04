@@ -614,6 +614,56 @@ const COUNTRY_TEXT_RULES = [
             'fix'     => 'Write the euro sign straight in front of the numerals, as in €1,000.',
         ],
     ],
+    // South Africa (added 4 Dec 2026, planned and not live: there is no ZA jurisdiction row until migration 050).
+    // The rules in docs/house-style/za.md that a program can check exactly. They are the Irish ones (day-first dates
+    // with no ordinal and no comma, no em dashes, single quotation marks) with a rand rule in place of the euro rule,
+    // plus a rule against a space as the thousands separator, which SARS uses but the site does not. The single-quote
+    // and em-dash rules are marked provisional in za.md, so if Richard decides otherwise remove them here in the same
+    // commit. Left out because they would give false alarms: "programme", ranges written with a dash, and the
+    // spellings of official names.
+    'ZA' => [
+        // za.md (provisional): "don't use em dashes." The en dash is U+2013 and is not matched.
+        [
+            'pattern' => '/\x{2014}/u',
+            'label'   => 'an em dash',
+            'fix'     => 'South African house style does not use em dashes. Use a comma, a colon or a full stop instead.',
+        ],
+        // za.md: dates are written 1 March 2027, with no ordinal and no comma before the year.
+        [
+            'pattern' => '/\b\d{1,2}(?:st|nd|rd|th)\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/',
+            'label'   => 'a date with an ordinal',
+            'fix'     => 'Write dates as in 1 March 2027, with no "st", "nd", "rd" or "th".',
+        ],
+        [
+            'pattern' => '/\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December),\s+\d{4}\b/',
+            'label'   => 'a comma between the month and the year',
+            'fix'     => 'Write dates as in 1 March 2027, with no comma between the month and the year.',
+        ],
+        // za.md (provisional): "use single quotation marks."
+        [
+            'pattern' => '/["\x{201C}\x{201D}]/u',
+            'label'   => 'double quotation marks',
+            'fix'     => 'South African house style uses single quotation marks.',
+        ],
+        // za.md: "no '.00' on whole rand" (R1,000, not R1,000.00).
+        [
+            'pattern' => '/\bR\d[\d,]*\.00(?!\d)/',
+            'label'   => 'a whole-rand amount with ".00"',
+            'fix'     => 'Write whole rand without cents, as in R1,000.',
+        ],
+        // za.md: "do not write 'ZAR' or 'rand' before a figure": the R goes straight in front of the numerals.
+        [
+            'pattern' => '/\b(?:ZAR|rand)\s?\d/',
+            'label'   => 'ZAR or "rand" written before a figure',
+            'fix'     => 'Write the R straight in front of the numerals, as in R1,000.',
+        ],
+        // za.md: use a comma, never a space, as the thousands separator (SARS writes "R245 100"). A no-break space counts too.
+        [
+            'pattern' => '/\bR\d{1,3}(?:[ \x{00A0}]\d{3})+\b/u',
+            'label'   => 'a space as the thousands separator',
+            'fix'     => 'Write amounts with a comma, as in R245,100, not a space as SARS does.',
+        ],
+    ],
 ];
 
 /**

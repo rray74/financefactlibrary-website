@@ -31,7 +31,7 @@
 
 /**
  * When each country's tax year starts, and how it's written:
- *   slash   2026/27  (UK)
+ *   slash   2026/27  (UK, South Africa)
  *   dash    2026–27  (Australia and New Zealand, with an en dash)
  *   single  2026     (US, Canada, Ireland: the tax year is the calendar year)
  * Keyed by jurisdiction code, like COUNTRY_WORDING. A country missing from
@@ -48,6 +48,11 @@ const COUNTRY_TAX_YEARS = [
     // Ireland: the tax year is the calendar year, written as a single year (2027), as the US and Canada.
     // Must agree with the IE jurisdiction row when it is added (month 1, day 1). Planned, not live yet.
     'IE' => ['month' => 1, 'day' => 1, 'style' => 'single'],
+    // South Africa (added 4 Dec 2026, plan: docs/content-maps/za-content-map.md): the tax year runs from 1 March to the
+    // last day of February. It is written 2026/27 (slash), as the UK, although SARS names it by the year it ends in
+    // (the "2027 tax year"). Richard approved the slash style on 4 Dec 2026. Must agree with the ZA jurisdiction row
+    // (month 3, day 1).
+    'ZA' => ['month' => 3, 'day' => 1, 'style' => 'slash'],
 ];
 
 /**
