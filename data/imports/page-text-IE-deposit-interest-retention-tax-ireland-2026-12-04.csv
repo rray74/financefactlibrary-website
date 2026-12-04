@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,savings-tax,deposit-interest-retention-tax-ireland,Deposit Interest Retention Tax (DIRT),"How Deposit Interest Retention Tax (DIRT) works in Ireland, how deposit interest is declared, who can be exempt, and how interest from accounts abroad is taxed.","## DIRT is taken from your interest before you receive it
+
+When an Irish financial institution pays or credits interest to an Irish resident, it takes Deposit Interest Retention Tax (DIRT) off first. Revenue lists licensed banks and building societies in the European Union, trustee savings banks, the Post Office Savings Bank and credit unions. DIRT of {fact:ie_dirt_rate} comes off the whole of the interest on every deposit account an Irish-resident individual holds.
+
+Because DIRT is a final liability tax, the interest you receive is already net of it. You can ask your provider for a statement of the DIRT it deducted. Universal Social Charge (USC) is not charged on deposit interest at all, while Pay Related Social Insurance (PRSI) may apply to it in some circumstances.
+
+## You still declare the interest on your return
+
+Your Income Tax Return has to show the deposit interest, and the figure to enter is what you earned before DIRT came off. Self-assessed taxpayers report it in the 'Irish Other Income' part of Form 11, using the Revenue Online Service (ROS). PAYE taxpayers can use Form 12 in myAccount if their taxable non-PAYE income, including income subject to DIRT, is below {fact:ie_dirt_selfassess}. Registration for self-assessment, with a Form 11, is required from {fact:ie_dirt_selfassess} of non-PAYE income upwards.
+
+## Some people are exempt
+
+You can receive interest without DIRT if you complete a declaration and you, or your spouse or civil partner, are {fact:ie_dirt_exempt_age} or over, or are permanently incapacitated by a physical or mental disability. Under the age exemption, the year's income, interest included, has to stay under an annual exemption limit. Payments under the Mother and Baby Institutions Payment Scheme and CervicalCheck relevant payments also qualify for an exemption.
+
+DIRT is not charged on interest from the accounts of companies that pay Corporation Tax, Revenue-approved pension schemes or charities. Accounts held by non-residents are also outside DIRT, provided the holder has made a non-resident declaration, pays no tax in Ireland and does not share the account with an Irish resident. If your circumstances change, it is your responsibility to tell your financial institution or Revenue, depending on the exemption. If DIRT was deducted when it should not have been, you may claim a refund using Form 54.
+
+## Interest from accounts abroad is taxed differently
+
+You report interest from accounts abroad yourself. Interest on savings with a bank elsewhere in the EU is generally taxed at the DIRT rate if you are Irish resident and domiciled. It goes in the 'Foreign Income' section of your return, and it is taxed at {fact:ie_dirt_late_rate} if it is not returned on time. Interest from outside the EU, which includes UK accounts, is charged at the DIRT rate or at your marginal rate, whichever is the greater. A standard rate taxpayer pays the DIRT rate on it, and a higher rate taxpayer pays income tax at the higher rate.
+",Ireland DIRT {tax_year}: {fact:ie_dirt_rate} on Interest,"Ireland's DIRT is {fact:ie_dirt_rate} on deposit interest, deducted before you are paid. See who is exempt, how to declare it and how interest from abroad is taxed.",,
