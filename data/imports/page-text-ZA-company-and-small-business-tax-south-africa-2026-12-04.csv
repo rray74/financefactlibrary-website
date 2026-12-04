@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,business-taxes,company-and-small-business-tax-south-africa,Company and Small Business Corporation Tax,"The company income tax rate in South Africa, the rates for small business corporations and the conditions a company must meet to use them.","## Companies pay a standard rate of income tax
+
+Income tax on a company is {fact:za_cit_rate}, for years of assessment that end between 1 April 2026 and 31 March 2027. Budget 2026 left it as it was. The rate was lowered from 28%. A company in an approved Special Economic Zone may be eligible for {fact:za_cit_sez}, provided the conditions are met.
+
+## Small business corporations pay by bands
+
+A company that qualifies as a small business corporation pays tax in bands instead of the flat rate, as SARS's Budget 2026 FAQ sets out for the same period:
+
+- taxable income up to {fact:za_sbc_b1_top}: no tax
+- above that up to {fact:za_sbc_b2_top}: {fact:za_sbc_r1} of the income above {fact:za_sbc_b1_top}
+- above that up to {fact:za_sbc_b3_top}: a fixed amount plus {fact:za_sbc_r2} of the income above {fact:za_sbc_b2_top}
+- above {fact:za_sbc_b3_top}: a fixed amount plus {fact:za_sbc_r3} of the income above {fact:za_sbc_b3_top}
+
+## Who qualifies as a small business corporation
+
+The bands apply only if the company meets the conditions. Every shareholder or member must be a natural person, gross income must stay within {fact:za_sbc_gross}, and the company cannot be a personal-services company or a holding company.
+
+Small businesses with a very low turnover can also choose turnover tax, which has its own page.
+",South Africa Company Tax Rate: {fact:za_cit_rate},Company income tax in South Africa is {fact:za_cit_rate}. A qualifying small business corporation pays {fact:za_sbc_r1} to {fact:za_sbc_r3} in bands. See the conditions for the lower rates.,,
