@@ -1,0 +1,22 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,families-and-children,paternity-benefit-ireland,Paternity Benefit,"What Paternity Benefit is in Ireland, how much is paid and for how long, who qualifies, the certificates needed and how to apply.","## Paternity Benefit supports two weeks of leave after a birth or adoption
+
+People who take paternity leave, whether employed or self-employed, and who have Pay Related Social Insurance (PRSI) cover can receive the payment. It is {fact:ie_pat_rate} a week for {fact:ie_pat_weeks}, taken back to back. Payment cannot begin before the child's birth date or estimated due date, and the leave has to start inside {fact:ie_pat_start} of the birth or adoption. Same-sex couples are covered. A person on some other social welfare payments may be paid at half the rate.
+
+## Who qualifies
+
+Class A, E, H or S contributions qualify, Class S being the self-employed one. A member of the Defence Forces paying Class H is insured, yet nothing is paid while they serve.
+
+## Higher rate, tax and how it is paid
+
+Where you have dependants, the department sets the flat rate against the Illness Benefit rate, with increases for dependants, that you would be paid if off sick, and pays the higher one. If you pay tax, Paternity Benefit is taxable, while Universal Social Charge (USC) and PRSI do not apply to it. Payment goes to a current or deposit account, and a mortgage account cannot be used. An employer may pay you in full during the leave and ask for the benefit to be sent to them.
+
+## Applying
+
+Apply on MyWelfare with a verified MyGovID, or send form PB1. An online application that qualifies can be awarded automatically within seconds. A certificate showing the baby's due date or birth date is part of the application:
+
+- Employees: a certificate from your spouse's or partner's doctor goes to your employer, who completes the PB2. The PB2 is not accepted on its own.
+- Self-employed people: your spouse's or partner's doctor fills in the PB3, which also cannot stand alone.
+
+Employees should apply at least {fact:ie_pat_emp} ahead of the leave and self-employed people at least {fact:ie_pat_self} ahead. The department warns that a late application may cost you the benefit.
+",Ireland Paternity Benefit: {fact:ie_pat_rate} a Week,"Paternity Benefit in Ireland pays {fact:ie_pat_rate} a week for {fact:ie_pat_weeks} to employed and self-employed people. See who qualifies, the certificates and how to apply.",,
