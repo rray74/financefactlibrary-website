@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,pensions-and-retirement,retirement-savings,two-pot-retirement-system-south-africa,Two-Pot Retirement System,"How the two-pot retirement system works in South Africa, how savings withdrawals are taxed and what you need before you withdraw.","## The two-pot system lets you take some savings out early
+
+Under the two-pot retirement system, members of a retirement fund can reach a portion of their savings without cashing out or resigning from the whole fund. It was created by the Revenue Laws Amendment Bill, which President Cyril Ramaphosa signed into law, and it took effect on {fact:za_tp_start}.
+
+## How a withdrawal is taxed
+
+Contributions to a retirement fund are not taxed when they go in, so tax is taken from whatever you withdraw. SARS says it is calculated at the rate that applies to you. Its Budget 2026 FAQ adds that a withdrawal from the savings component is taxed at your marginal income tax rate and not under the retirement lump sum tax tables.
+
+The fund asks SARS for a tax directive, which sets how much tax to deduct, based on an estimated marginal rate. If you have other income and the directive deducted too little, the shortfall shows up in your annual tax assessment, and interest is charged if you pay it late.
+
+## What you need before you withdraw
+
+- You must be registered for tax. If you are not, the fund's request for a tax directive is rejected, so you register before applying to the fund.
+- Your returns must be up to date and you must not owe SARS money. Any debt to SARS is taken out of the amount you withdraw.
+- You do not have to visit a SARS office, because most applications go through SARS's digital and mobile channels.
+
+## Where the other retirement tax rules are
+
+A lump sum on retirement or resignation is taxed under the retirement lump sum tables, which have their own page. The tax deduction for paying into a fund is covered on the retirement fund deduction page.
+",South Africa Two-Pot Retirement System,The two-pot system lets you withdraw part of your retirement savings from {fact:za_tp_start}. See how SARS taxes a withdrawal and what you need first.,,
