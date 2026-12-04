@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,pensions-and-retirement,state-grants,social-grants-south-africa,Social Grants,"What each South African social grant pays a month for the {tax_year} year, and how SASSA schedules payments through the month.","## What each social grant pays a month
+
+Every month the South African Social Security Agency (SASSA) pays out the State's social grants. The Department of Social Development reported the amounts for the financial year that began in April 2026, after the Budget:
+
+- Older Persons Grant: {fact:za_sg_older}
+- Disability Grant: {fact:za_sg_disability}
+- Care Dependency Grant: {fact:za_sg_care}
+- War Veterans Grant: {fact:za_sg_war}
+- Foster Child Grant: {fact:za_sg_foster}
+- Child Support Grant: {fact:za_sg_child}
+- Grant-in-Aid: {fact:za_sg_aid}
+
+The Older Persons, Disability and Care Dependency grants each rose by R80, to the same amount. The Child Support Grant and the Grant-in-Aid are paid at the same rate.
+
+## How payments are scheduled
+
+SASSA keeps its usual approach, paying early in the month and spreading payments over three days. The usual order is older persons, then people with disabilities, then the grants for children. National Treasury approved the schedule on 20 March 2026. When SASSA chooses the dates, it avoids paying on the day after a holiday, on the 1st of the month, on a Monday or over a weekend.
+
+## Who qualifies
+
+Each grant has its own conditions, which SASSA checks when you apply. The Older Persons Grant has its own page with its age, income and asset limits.
+
+Anyone who has a problem getting their payment can go to their nearest SASSA office for help.
+",South Africa Social Grant Amounts {tax_year},From April 2026 the Child Support Grant is {fact:za_sg_child} a month and the Older Persons Grant is {fact:za_sg_older}. See every grant's amount and how SASSA pays them.,,
