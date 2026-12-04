@@ -129,6 +129,14 @@ const FACT_SOURCE_ALLOWLIST = [
     'ecb.europa.eu'           => null,
     'firsthomescheme.ie'      => null,
     'citizensinformation.ie'  => null,
+    // South Africa, added 4 Dec 2026 on Richard's instruction (he approved the plan's recommendations in
+    // docs/content-maps/za-content-map.md). TWO domains only. sars.gov.za is the South African Revenue Service, for
+    // the tax pages. gov.za is the single portal for the South African government, so this admits every department
+    // and its subdomains (labour.gov.za, dsd.gov.za, sanews.gov.za), as gov.ie and govt.nz do. Read from the Mac and
+    // the server on 4 Dec 2026. Licence is NULL (not verified). nhfc.co.za and resbank.co.za are NOT here: they are
+    // asked for only when the pages that need them are built.
+    'sars.gov.za'             => null,
+    'gov.za'                  => null,
 ];
 
 /**
