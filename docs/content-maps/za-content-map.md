@@ -1,6 +1,6 @@
 # South Africa content map
 
-Status: **plan only, first written 4 December 2026 (source tests run from the Mac and the server the same day). Nothing is built, nothing is decided, nothing in code or the database has changed.**
+Status: **plan approved by Richard on 4 December 2026 (all of its recommendations). The foundation is built and hidden: house style, code settings, flag, allowlist, and migrations 050 (the `ZA` country row, `is_active` 0) and 051 (13 source rows). No page is written yet.**
 The plan lists **19 pages** (17 can be built from the sources read so far and are proposed as the launch set; 2 are held back, see their rows) and a second wave, in the shape of
 `ie-content-map.md` (the template). The tables hold **no figure values**: a value goes into a CSV only after it has been read off its
 official source page on the day the CSV is built (`core.md`, `scripts/read-source.php`). Where a page's *kind* of figure is named, it is a label.
@@ -20,33 +20,35 @@ They are **not recorded here**, and several are **unverified until the page itse
 
 | Where | What is there |
 |---|---|
-| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | **Nothing for `ZA`.** The tax year starts on 1 March (month 3, day 1). SARS names the year by the year it ends in ("the 2027 tax year, 1 March 2026 to 28 February 2027"). Needs a style decision, see below |
-| `includes/functions.php`, `COUNTRY_WORDING` | **Nothing for `ZA`.** Needs short "South Africa", adjective "South African", sources "SARS, the Department of Employment and Labour and SASSA" (to confirm) |
-| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | No `ZA` rules yet |
-| `jurisdictions` row, sources, `FACT_SOURCE_ALLOWLIST` | **Nothing yet** |
-| Flag | `public/assets/img/flags/za.svg` is not in the folder yet (copy it from circle-flags, MIT, and note it in `public/assets/fonts/LICENSES.txt` and `docs/design-style.md`) |
-| Slugs | Generic slugs are taken by other countries (`minimum-wage`, `capital-gains-tax`, `annual-leave` and others appear in earlier CSVs), so South Africa needs a `-south-africa` suffix on generic subjects |
+| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | `ZA`: month 3, day 1, style `slash` (2026/27). Added 4 December 2026. SARS names the year by the year it ends in, so a page says both the first time |
+| `includes/functions.php`, `COUNTRY_WORDING` | `ZA`: short "South Africa", adjective "South African", sources "SARS, the Department of Employment and Labour and SASSA" |
+| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | `ZA`: seven provisional rules (em dash, ordinal dates, comma between month and year, double quotes, whole rand with ".00", "ZAR" or "rand" before a figure, a space as the thousands separator). Tested on twelve cases |
+| `jurisdictions` row and sources | Migration 050 (the row, hidden) and 051 (13 source rows), applied on MAMP |
+| `FACT_SOURCE_ALLOWLIST` | `sars.gov.za` and `gov.za` (which admits `labour.gov.za`, `dsd.gov.za` and `sanews.gov.za`). `nhfc.co.za` and `resbank.co.za` are not on it |
+| Flag | `public/assets/img/flags/za.svg` (circle-flags, MIT), noted in `public/assets/fonts/LICENSES.txt` and `docs/design-style.md` |
+| House style | `docs/house-style/za.md` (draft, listed in `core.md`) |
+| Slugs | Generic slugs are taken by other countries, so South Africa needs a `-south-africa` suffix on generic subjects |
 
 ## To do
 
-`[x]` done, `[ ]` still to do. Last updated 4 December 2026.
+`[x]` done, `[ ]` still to do. Last updated 4 December 2026 (after approval).
 
 - [x] Test the main official sites from the Mac and the server (4 December): SARS, the South African government portal (`gov.za`, with
       `sanews.gov.za`), the Department of Social Development and the National Housing Finance Corporation all read, from both machines.
 - [x] Read the key pages with `read-source.php` (4 December): see "What the source pages state" below.
-- [ ] **Richard approves or edits this plan** (page list, the decisions below).
-- [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
-- [ ] Migration for the `ZA` jurisdiction row (check `sql/migrations` for the next free number), then source rows, then the launch migration.
-- [ ] `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, `docs/house-style/za.md` modelled on `ie.md` and `uk.md`, the `za.svg` flag, and the line in `core.md`'s style list.
-- [ ] Run the slug collision query (below) on MAMP.
+- [x] **Richard approved the plan and all its recommendations (4 December).**
+- [x] Allowlist change: `sars.gov.za` and `gov.za` only (4 December).
+- [x] Migrations 050 (jurisdiction row, hidden) and 051 (13 source rows), applied on MAMP. **Not yet on the server (waits for the push).** The launch migration comes later.
+- [x] `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, `docs/house-style/za.md`, the `za.svg` flag and the line in `core.md`'s style list.
+- [ ] Run the slug collision query (below) on MAMP, before the first CSV.
 - [ ] Build the reference page first (page 15, minimum wage), then the rest in the order under "Order of work".
 
-## Decisions waiting
+## Decisions (all approved by Richard on 4 December 2026, following the recommendations)
 
-1. **Is South Africa the next country, and how many pages at launch?** The plan proposes 17, the buildable ones. The drip now runs 3 a day across all countries, so a new country joins the same queue (`docs/drip-rules.md`).
-2. **Domains on the allowlist.** `sars.gov.za` is needed for every tax page. `gov.za` admits every South African government department (and `labour.gov.za`, `dsd.gov.za` and `sanews.gov.za` are subdomains of it), as `gov.ie` and `govt.nz` do. `nhfc.co.za` (the National Housing Finance Corporation, a state body) is needed only for the housing subsidy page. `resbank.co.za` is needed only for the held-back rate page. **Recommend `sars.gov.za` and `gov.za` now, and the other two only when their pages are built.**
-3. **Tax year style.** Options: the slash style used for the UK (2026/27), or SARS's own end-year label (2027). The slash style is less ambiguous for readers. Either way, the first mention on a page says the dates ("the 2026/27 tax year, from 1 March 2026 to 28 February 2027"). **Recommend the slash style.** Some figures follow the government's financial year from 1 April (grants, transfer duty), so each page says which period its figures cover.
-4. **Writing amounts.** SARS writes "R245 100" with a space between thousands. House style across the site is a comma ("R245,100"). **Recommend the comma, the rand sign straight in front, no cents on whole rand.** Spelling follows British English, as the UK and Ireland.
+1. **Decided: South Africa is the next country, with the 17 buildable pages as the launch set.** The drip now runs 3 a day across all countries, so a new country joins the same queue (`docs/drip-rules.md`). Launch (`is_active = 1`) waits for Richard's say. The drip now runs 3 a day across all countries, so a new country joins the same queue (`docs/drip-rules.md`).
+2. **Decided: `sars.gov.za` and `gov.za` now (done), the other two later.** **Domains on the allowlist.** `sars.gov.za` is needed for every tax page. `gov.za` admits every South African government department (and `labour.gov.za`, `dsd.gov.za` and `sanews.gov.za` are subdomains of it), as `gov.ie` and `govt.nz` do. `nhfc.co.za` (the National Housing Finance Corporation, a state body) is needed only for the housing subsidy page. `resbank.co.za` is needed only for the held-back rate page. **Recommend `sars.gov.za` and `gov.za` now, and the other two only when their pages are built.**
+3. **Decided: the slash style (2026/27).** **Tax year style.** Options: the slash style used for the UK (2026/27), or SARS's own end-year label (2027). The slash style is less ambiguous for readers. Either way, the first mention on a page says the dates ("the 2026/27 tax year, from 1 March 2026 to 28 February 2027"). **Recommend the slash style.** Some figures follow the government's financial year from 1 April (grants, transfer duty), so each page says which period its figures cover.
+4. **Decided: comma, rand sign in front, no cents on whole rand, British spelling.** **Writing amounts.** SARS writes "R245 100" with a space between thousands. House style across the site is a comma ("R245,100"). **Recommend the comma, the rand sign straight in front, no cents on whole rand.** Spelling follows British English, as the UK and Ireland.
 5. **Names.** Use the official name for each thing: South African Revenue Service (SARS), the Unemployment Insurance Fund (UIF), the South African Social Security Agency (SASSA), the Older Persons Grant (the government's page still calls it the old age pension), the National Minimum Wage, Transfer Duty, the Tax-Free Savings Account (TFSA). Afrikaans or other language names only where an official page uses them for the thing described.
 6. **Category names.** Proposed: Tax; Savings & Investments; Pensions & Retirement; Mortgages & Property; Work & Benefits.
 7. **Rate page.** The South African Reserve Bank policy rate (page 14) is held back. SARB's page does not state the current rate, and the prime lending rate is set by the banks, not the SARB. See its row.
@@ -185,8 +187,8 @@ A migration (next free number, check the folder first), modelled on `045_ireland
 
 | Domain | Used by | Status |
 |---|---|---|
-| `sars.gov.za` | Pages 1 to 10, 12, 16, 18 | **Needs approval** (code change in `includes/fact-writer.php`). Read from the Mac and the server |
-| `gov.za` | Pages 11, 15, 17 (and, with its subdomains, `dsd.gov.za`, `labour.gov.za` and `sanews.gov.za`) | **Needs approval.** Admits every department, like `gov.ie` and `govt.nz` |
+| `sars.gov.za` | Pages 1 to 10, 12, 16, 18 | **Approved and added 4 December 2026.** Read from the Mac and the server |
+| `gov.za` | Pages 11, 15, 17 (and, with its subdomains, `dsd.gov.za`, `labour.gov.za` and `sanews.gov.za`) | **Approved and added 4 December 2026.** Admits every department, like `gov.ie` and `govt.nz` |
 | `nhfc.co.za` | Page 13 | **Ask only when page 13 is built** |
 | `resbank.co.za` | Page 14 (held back) | **Ask only if the rate page goes ahead** |
 
@@ -202,12 +204,16 @@ company and trust tax rates. All need their source pages found and tested first.
 
 ## Order of work
 
-1. Richard approves the plan and the decisions above.
-2. Allowlist change (`sars.gov.za`, `gov.za`), the `ZA` jurisdiction migration (hidden), source rows, then the `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the flag and `za.md`.
+1. ~~Richard approves the plan and the decisions above~~ (done 4 December).
+2. ~~Allowlist change (`sars.gov.za`, `gov.za`), the `ZA` jurisdiction migration (hidden), source rows, then the `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the flag and `za.md`~~ (done 4 December, on MAMP and in commits, not yet pushed).
 3. Build page 15 (minimum wage) first as the reference page, then the tax pages (1, 2, 3), then the rest. One commit per page, as the other countries.
 4. Import as hidden drafts on MAMP, triage (with `--include-hidden`), review in the admin preview, then the server. Do not switch the country on until Richard says: the launch is `is_active = 1` on the `ZA` row (a migration) and the global drip does the rest. Ireland launched with one page; the other countries launched with 15 to 20.
 5. Put the February 2027 Budget refresh in the key dates in `docs/TODO.md` as soon as the first tax page is written.
 
 ## Build log
 
-Nothing built yet.
+**4 December 2026**
+- Plan approved by Richard, with all recommendations (South Africa next, 17 buildable pages as the launch set, `sars.gov.za` and `gov.za` on the allowlist, slash tax year, comma amounts, British spelling).
+- `docs/house-style/za.md` drafted and listed in `core.md`. `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries for `ZA` added (the seven text rules tested on twelve sentences). `za.svg` flag added. `sars.gov.za` and `gov.za` added to `FACT_SOURCE_ALLOWLIST`, with a test that `nhfc.co.za`, `resbank.co.za` and look-alike domains are refused (a domain under `gov.za`, such as `labour.gov.za`, is admitted by design).
+- Migrations 050 (the `ZA` row, hidden, `is_active` 0) and 051 (13 source rows) written and applied on MAMP. `/za/` answers 404, as it should while hidden.
+- Not done: any page. First is page 15, the minimum wage reference page, then the tax pages. Also the slug collision query, the push and the server migration, and the launch migration.
