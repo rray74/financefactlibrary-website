@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,pay-and-leave,minimum-wage-south-africa,National Minimum Wage,"The National Minimum Wage in South Africa, who it covers, the separate rate for public works workers and what the rate leaves out.","## The National Minimum Wage is a legal floor for hourly pay
+
+For each ordinary hour worked, employers in South Africa must pay at least {fact:za_mw_hourly}, the National Minimum Wage. The Minister of Employment and Labour announced the rate on 3 February 2026, and it became binding on 1 March 2026. The National Minimum Wage Act dates from 2019, and each year the rate comes up for review. Breaking the rule can bring fines from the inspectorate. Enforcement is shared between the department and the CCMA, the Commission for Conciliation, Mediation and Arbitration.
+
+## Who it covers
+
+The Act reaches all workers and employers. The exceptions are the South African National Defence Force, the National Intelligence Agency and the South African Secret Service, whose members are not covered. Volunteers who are not paid, and have no right to be paid, are also outside the Act.
+
+Some workers have different rates:
+
+- Workers on the Expanded Public Works Programme are on a special dispensation, with a minimum of {fact:za_mw_epwp} an hour.
+- People on learnerships under the Skills Development Act get the allowances set in Schedule 2 of the Act, and the department publishes those rates on its website.
+- The contract cleaning and the wholesale and retail sectors have their own sectoral rates, which are on the department's website too.
+
+## What the rate leaves out
+
+Under the Minister's statement, extras fall outside the rate: allowances for transport, tools, food or accommodation, board and lodging provided in kind, tips, bonuses, gifts and similar items.
+
+## It cannot be lowered
+
+No contract, collective agreement or law can set pay below the National Minimum Wage. An employer who changes working hours or other conditions on their own to put the rate into effect commits an unfair labour practice.
+",South Africa Minimum Wage: {fact:za_mw_hourly} an Hour,The National Minimum Wage in South Africa is {fact:za_mw_hourly} for each ordinary hour worked from 1 March 2026. See who is covered and what the rate leaves out.,,
