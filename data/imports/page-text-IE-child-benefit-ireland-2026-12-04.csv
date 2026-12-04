@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,families-and-children,child-benefit-ireland,Child Benefit,"What Child Benefit is in Ireland, how much is paid for each child and for multiple births, who qualifies and who receives it, and how to claim.","## Child Benefit is a monthly payment for each qualifying child
+
+Child Benefit helps parents and guardians with the cost of children through a payment each month, which is {fact:ie_cb_rate} for one child. A child qualifies if they normally live with you, you support them fully, and they are under {fact:ie_cb_age_under}, or under {fact:ie_cb_age_edu} when in full-time education, in full-time training, or disabled and unable to support themselves. Once a child reaches {fact:ie_cb_age_edu}, Child Benefit stops, even if they carry on in education or training. The payment date is the first Tuesday of each month.
+
+## Twins, multiple births and the Newborn Baby Grant
+
+Where there are twins, the payment is {fact:ie_cb_twins} for each child. Other multiple births are paid at {fact:ie_cb_multiples} per child. For children born on or after 1 December 2024, a Newborn Baby Grant of {fact:ie_cb_newborn} comes on top of the first month's payment. The first payment usually follows in the month after the birth.
+
+## Who qualifies and who receives it
+
+Every applicant must meet the Habitual Residence Condition, whatever their nationality. In the normal case, the child's mother or step-mother is paid. A father or step-father can receive it where the child lives with them and not with the mother or step-mother. Where a child neither lives with nor is maintained by a parent, whoever cares for the child may be paid.
+
+## How to claim
+
+For a baby born in Ireland to someone with no existing Child Benefit claim, the Child Benefit Section posts a claim form once the birth is registered. Where you already claim, registering your baby's birth adds them to the claim, and payment starts by itself the following month.
+
+Where the child was born abroad, or the birth was not registered inside 3 months, form CB1 goes to the Child Benefit Section. A CB2 application form is also needed for each child who is {fact:ie_cb_age_under} old or older. You can apply through MyWelfare.ie only if the department has invited you to, and you need a verified MyGovID and a Personal Public Service Number (PPSN).
+",Ireland Child Benefit: {fact:ie_cb_rate} a Month,"Child Benefit in Ireland pays {fact:ie_cb_rate} a month for each qualifying child. See the rates for twins and multiple births, the age limits and how to claim.",,
