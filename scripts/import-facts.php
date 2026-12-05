@@ -60,6 +60,9 @@
  *   previous_value           the value before the current one (e.g. last
  *                            tax year's rate), recorded in the fact's
  *                            history and dated by effective_from
+ *   review_note              why the checks flag this figure, shown on the admin Review page (up to 500
+ *                            characters; migration 053). Blank leaves it alone, the word none clears it.
+ *   review_note_date         YYYY-MM-DD to check again from (the Review page says when it is due). Same rules.
  *   source_match_text        words the daily source check looks for on the
  *                            fact's source page INSTEAD of its number, for a
  *                            figure the page writes in words ("an additional
@@ -352,6 +355,17 @@ while (($row = fgetcsv($handle, 0, ',', '"', '\\')) !== false) {
                 throw new RuntimeException('source_match_text is longer than 255 characters');
             }
 
+            // Review note and the day to check again (migration 053): blank = leave alone (false),
+            // the word 'none' = clear (null), anything else = set. Shown on the Review page.
+            $reviewNote = trim($get('review_note'));
+            if (mb_strlen($reviewNote) > 500) {
+                throw new RuntimeException('review_note is longer than 500 characters');
+            }
+            $reviewNote = $reviewNote === '' ? false : (strtolower($reviewNote) === 'none' ? null : $reviewNote);
+            $reviewNoteDate = trim($get('review_note_date'));
+            $reviewNoteDate = $reviewNoteDate === '' ? false
+                : (strtolower($reviewNoteDate) === 'none' ? null : validDateOrNull($reviewNoteDate, 'review_note_date'));
+
             $lastUpdated = validDateOrNull($get('last_updated'), 'last_updated');
             $effectiveFrom = validDateOrNull($get('effective_from'), 'effective_from');
 
@@ -412,6 +426,12 @@ while (($row = fgetcsv($handle, 0, ',', '"', '\\')) !== false) {
                 if ($matchText !== '') {
                     $pdo->prepare('UPDATE facts SET source_match_text = :t WHERE id = :id')->execute(['t' => $matchText, 'id' => $factId]);
                 }
+                if ($reviewNote !== false) {
+                    $pdo->prepare('UPDATE facts SET review_note = :n WHERE id = :id')->execute(['n' => $reviewNote, 'id' => $factId]);
+                }
+                if ($reviewNoteDate !== false) {
+                    $pdo->prepare('UPDATE facts SET review_note_date = :d WHERE id = :id')->execute(['d' => $reviewNoteDate, 'id' => $factId]);
+                }
                 return "created fact '$factKey'";
             }
 
@@ -440,6 +460,12 @@ while (($row = fgetcsv($handle, 0, ',', '"', '\\')) !== false) {
             // updateFactValue() only rewrites it when the value itself changes.
             if ($get('tax_year') !== '') {
                 $fields['tax_year'] = strtolower($get('tax_year')) === 'none' ? null : $get('tax_year');
+            }
+            if ($reviewNote !== false) {
+                $fields['review_note'] = $reviewNote;
+            }
+            if ($reviewNoteDate !== false) {
+                $fields['review_note_date'] = $reviewNoteDate;
             }
             if ($sourceId !== null) {
                 $fields['source_id'] = $sourceId;

@@ -353,6 +353,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 'source_url'            => $_POST['source_url'] ?? null,
                 'source_publisher'      => $_POST['source_publisher'] ?? null,
                 'source_match_text'     => $_POST['source_match_text'] ?? null,
+                // Why the checks flag this figure and when to look again (migration 053).
+                'review_note'           => $_POST['review_note'] ?? null,
+                'review_note_date'      => $_POST['review_note_date'] ?? null,
             ]);
             setAdminFlash('success', 'Fact saved.');
 
@@ -1067,6 +1070,33 @@ include __DIR__ . '/../../includes/admin-nav.php';
                                 Leave blank to look for the figure itself. Fill in for figures the source writes in
                                 words, copying its exact wording, e.g. "one week's pay for each full year".
                             </p>
+                        </div>
+                    </div>
+                </details>
+
+                <?php // Shown on the Review page's "Needs a look" row (migration 053). ?>
+                <details class="text-sm" <?= $oldFactId === $factId ? 'open' : '' ?>>
+                    <summary class="cursor-pointer link">Review note</summary>
+                    <div class="space-y-3 mt-3">
+                        <div>
+                            <label for="note-<?= $factId ?>" class="block text-sm font-semibold mb-1">
+                                Why the checks flag this <span class="font-normal opacity-70">(optional)</span>
+                            </label>
+                            <input type="text" id="note-<?= $factId ?>" name="review_note" maxlength="500"
+                                class="input input-sm w-full"
+                                value="<?= e((string) ($factForm['review_note'] ?? '')) ?>">
+                            <p class="text-xs opacity-70 mt-1">
+                                For a figure that is correct but keeps being flagged, e.g. its source has not published
+                                the new year yet. Shown on the Review page.
+                            </p>
+                        </div>
+                        <div>
+                            <label for="notedate-<?= $factId ?>" class="block text-sm font-semibold mb-1">
+                                Check again from <span class="font-normal opacity-70">(optional)</span>
+                            </label>
+                            <input type="date" id="notedate-<?= $factId ?>" name="review_note_date"
+                                class="input input-sm"
+                                value="<?= e((string) ($factForm['review_note_date'] ?? '')) ?>">
                         </div>
                     </div>
                 </details>

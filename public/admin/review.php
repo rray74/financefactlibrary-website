@@ -248,6 +248,21 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                         Not found on the source page
                         <?php endif; ?>
                         <span class="block opacity-70"><?= date('j M Y', strtotime($fact['checked_at'])) ?></span>
+                        <?php // Note set on the figure (migration 053): why it stays flagged and when to look again. ?>
+                        <?php if (!empty($fact['review_note']) || !empty($fact['review_note_date'])): ?>
+                        <?php $noteDue = !empty($fact['review_note_date']) && $fact['review_note_date'] <= date('Y-m-d'); ?>
+                        <div class="mt-2 rounded-box border p-2 <?= $noteDue ? 'border-warning bg-warning/10' : 'border-base-content/20 bg-base-200' ?>">
+                            <?php if (!empty($fact['review_note'])): ?>
+                            <p><?= e($fact['review_note']) ?></p>
+                            <?php endif; ?>
+                            <?php if (!empty($fact['review_note_date'])): ?>
+                            <p class="font-semibold <?= empty($fact['review_note']) ? '' : 'mt-1' ?>">
+                                <?= $noteDue ? 'Check due since' : 'Check again from' ?>
+                                <?= e(date('j M Y', strtotime($fact['review_note_date']))) ?>
+                            </p>
+                            <?php endif; ?>
+                        </div>
+                        <?php endif; ?>
                     </td>
                     <td>
                         <form method="post" class="mb-2">

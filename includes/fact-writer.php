@@ -756,7 +756,9 @@ function deleteSubjectDraft(PDO $pdo, int $subjectId): void
  * source_url and source_publisher (a blank URL keeps the current source;
  * a new URL is found or created through getOrCreateSource(), like the
  * importer) and source_match_text (migration 015; blank means check the
- * figure itself).
+ * figure itself), plus review_note and review_note_date (migration 053; blank
+ * clears them): why the checks flag this figure and when to look again,
+ * shown on the Review page.
  */
 function updateFactDetails(PDO $pdo, int $factId, array $fields): void
 {
@@ -781,6 +783,19 @@ function updateFactDetails(PDO $pdo, int $factId, array $fields): void
         throw new RuntimeException('Text to look for is too long (255 characters at most).');
     }
 
+    // Review note (migration 053): a short explanation and an optional day to check again.
+    $reviewNote = cleanEditorText($fields['review_note'] ?? null, true);
+    if ($reviewNote !== null && textLength($reviewNote) > 500) {
+        throw new RuntimeException('Review note is too long (500 characters at most).');
+    }
+    $reviewNoteDate = cleanEditorText($fields['review_note_date'] ?? null, true);
+    if ($reviewNoteDate !== null) {
+        $parsed = DateTime::createFromFormat('!Y-m-d', $reviewNoteDate);
+        if (!$parsed || $parsed->format('Y-m-d') !== $reviewNoteDate) {
+            throw new RuntimeException('Check again from must be a date.');
+        }
+    }
+
     $stmt = $pdo->prepare('SELECT id, source_id, jurisdiction_id FROM facts WHERE id = :id');
     $stmt->execute(['id' => $factId]);
     $current = $stmt->fetch();
@@ -803,7 +818,8 @@ function updateFactDetails(PDO $pdo, int $factId, array $fields): void
 
     $stmt = $pdo->prepare(
         'UPDATE facts SET label = :label, context = :context, review_frequency_days = :review,
-                source_id = :source, source_match_text = :match
+                source_id = :source, source_match_text = :match,
+                review_note = :note, review_note_date = :note_date
          WHERE id = :id'
     );
     $stmt->execute([
@@ -812,6 +828,8 @@ function updateFactDetails(PDO $pdo, int $factId, array $fields): void
         'review'  => $reviewDays,
         'source'  => $sourceId,
         'match'   => $matchText,
+        'note'    => $reviewNote,
+        'note_date' => $reviewNoteDate,
         'id'      => $factId,
     ]);
 }

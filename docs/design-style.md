@@ -282,6 +282,7 @@ job and AI flows are unchanged: classes and markup only.
   Wide tables scroll inside their box on a phone; the page itself never widens.
 - **Status badges:** daisyUI `badge badge-sm whitespace-nowrap`: `badge-outline` for normal and live states, solid `badge-error`
   for a problem. Soft badges and plain red text are too faint on the page surface, so use the solid badge.
+- **Review note (admin Review page, 5 December 2026):** under the problem text on a "Needs a look" row, a box `mt-2 rounded-box border p-2 border-base-content/20 bg-base-200` holding the note (`facts.review_note`) and, if set, a bold "Check again from <date>" line. Once the date has passed the box changes to `border-warning bg-warning/10` and the line reads "Check due since <date>". It only explains the flag; it never hides the row. Set in the importer (`review_note`, `review_note_date` columns) or the figure form's "Review note" section.
 - **Country tag (dashboard, 28 November 2026):** `badge badge-outline badge-sm font-mono ml-1` with the country code (GB, AU, CA,
   NZ, US) after a page name in the dashboard's Needs reviewing, Writing queue and Google search tables
   (`printCountryBadge()` in `public/admin/index.php`). Category and subcategory pages in the search table show their name in
