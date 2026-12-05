@@ -15,8 +15,7 @@ requireAdmin();
  *   - headline counts, including content gaps (short intros, pages
  *     without an explanation)
  *   - pages needing a review, and why (includes/review-flags.php)
- *   - the writing queue: pages without an explanation, most-searched
- *     first, and whether an AI draft is waiting (scripts/draft-pages.php)
+ *   - pages without an explanation, most-searched first (shown only when there are some)
  *   - Google search performance for the last 28 days (Search Console)
  *   - the latest figure changes across the site
  *
@@ -37,31 +36,11 @@ $counts = getDashboardCounts();
 // Written pages that need another look, most important first.
 $reviewFlagged = getReviewFlags();
 
-// Pages still to be written, in the order the nightly drafts follow.
-// Only the top of the list is shown; the count covers all of it.
+// Pages without an explanation, most-searched first. Pages are written in Claude Code and
+// imported from CSVs, so this is normally empty; it is a safety net for a page that slipped through.
 $writingQueue = getWritingQueue();
 
-// True while nightly drafting is switched off (DRAFTS_PAUSED in config/database.local.php,
-// see scripts/draft-pages.php). The queue wording below must not promise an overnight
-// draft that isn't coming. Pages can still be drafted by hand while it's paused.
-$draftsPaused = defined('DRAFTS_PAUSED') && DRAFTS_PAUSED;
-
-// Two groups, so everything with an AI draft ready is together at the top:
-// the pages to work on now. The waiting pages follow. Each keeps the order
-// getWritingQueue() gives (most-searched first, which is also the order the
-// nightly drafts take them in).
-$writingQueueReady = array_values(array_filter($writingQueue, fn($page) => $page['has_draft']));
-$writingQueueWaiting = array_values(array_filter($writingQueue, fn($page) => !$page['has_draft']));
-
-// The waiting group is only cut off as a guard against a very long page,
-// once many countries are live. Every page with a draft ready is always shown.
-const WRITING_QUEUE_WAITING_SHOWN = 100;
-
-/**
- * Print one group of the writing queue as a table. Both groups use the
- * same columns, so the draft column says "Ready" (with the date) or why a
- * page is still waiting.
- */
+/** Print the pages without an explanation as a table. */
 function printWritingQueueTable(array $pages): void
 {
     global $countryBySubjectId;
@@ -73,7 +52,7 @@ function printWritingQueueTable(array $pages): void
                     <th>Page</th>
                     <th>Status</th>
                     <th class="text-right">Impressions</th>
-                    <th>AI draft</th>
+                    <th>Figures</th>
                 </tr>
             </thead>
             <tbody>
@@ -88,15 +67,10 @@ function printWritingQueueTable(array $pages): void
                     <td class="font-mono text-xs"><?= e($page['status']) ?></td>
                     <td class="text-right"><?= number_format((int) $page['impressions']) ?></td>
                     <td class="text-xs">
-                        <?php if ($page['has_draft']): ?>
-                        <span class="font-mono badge badge-sm badge-outline whitespace-nowrap">
-                            Ready <?= e(date('j M', strtotime($page['draft_created_at']))) ?>
-                        </span>
-                        <?php elseif ((int) $page['published_facts'] === 0): ?>
-                        <?php // Drafts are written from the page's figures, so it needs some first. ?>
-                        <span class="opacity-70">Needs published figures first</span>
+                        <?php if ((int) $page['published_facts'] === 0): ?>
+                        <span class="opacity-70">No published figures yet</span>
                         <?php else: ?>
-                        <span class="opacity-70">Waiting</span>
+                        <span class="opacity-70"><?= (int) $page['published_facts'] ?> published</span>
                         <?php endif; ?>
                     </td>
                 </tr>
@@ -139,7 +113,11 @@ function printCountryBadge(?string $code): void
 // logged runs, so a new cron job shows up even before it's added to
 // ADMIN_EXPECTED_CRON_SCRIPTS.
 $latestRuns = getLatestCronRuns();
-$cronScripts = array_unique(array_merge(array_keys(ADMIN_EXPECTED_CRON_SCRIPTS), array_keys($latestRuns)));
+// Scripts that no longer exist (ADMIN_RETIRED_CRON_SCRIPTS) are left out, so their old runs don't show as stale.
+$cronScripts = array_values(array_diff(
+    array_unique(array_merge(array_keys(ADMIN_EXPECTED_CRON_SCRIPTS), array_keys($latestRuns))),
+    ADMIN_RETIRED_CRON_SCRIPTS
+));
 
 // describeCronRun() is in includes/admin-queries.php, shared with the email alerts.
 
@@ -240,15 +218,15 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <p class="font-display text-3xl font-semibold my-1"><?= (int) $counts['published_facts'] ?></p>
             <p class="text-xs opacity-70"><?= (int) $counts['draft_facts'] ?> draft &middot; <?= (int) $counts['sources_used'] ?> source pages</p>
         </div>
-        <?php // Jumps to the writing queue below. ?>
-        <a href="#writing-queue" class="card card-border border-base-content/20 bg-base-100 p-5 block hover:bg-base-200 transition-colors">
-            <p class="text-sm opacity-70">Pages needing writing</p>
+        <?php // Jumps to the list below when there is one. ?>
+        <<?= $writingQueue ? 'a href="#writing-queue"' : 'div' ?> class="card card-border border-base-content/20 bg-base-100 p-5 block<?= $writingQueue ? ' hover:bg-base-200 transition-colors' : '' ?>">
+            <p class="text-sm opacity-70">Pages without an explanation</p>
             <?php // Content gaps on published pages: the plan is to expand intros and add explanations. ?>
             <p class="font-display text-3xl font-semibold my-1"><?= (int) $counts['no_explanation'] ?></p>
             <p class="text-xs opacity-70">
                 without an explanation &middot; <?= (int) $counts['short_intros'] ?> with a short intro
             </p>
-        </a>
+        </<?= $writingQueue ? 'a' : 'div' ?>>
     </div>
 </section>
 
@@ -295,61 +273,17 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <?php endif; ?>
 </section>
 
-<?php // ---------- Writing queue ---------- ?>
+<?php // ---------- Pages without an explanation ---------- ?>
+<?php if ($writingQueue): ?>
 <section id="writing-queue" class="mb-12 scroll-mt-6">
-    <h2 class="font-display text-2xl font-semibold mb-2">Writing queue</h2>
+    <h2 class="font-display text-2xl font-semibold mb-2">Pages without an explanation</h2>
     <p class="opacity-80 max-w-xl mb-6 text-sm">
-        <?php if (!$writingQueue): ?>
-        Every page has an explanation.
-        <?php else: ?>
-        <?= count($writingQueue) ?> page<?= count($writingQueue) === 1 ? '' : 's' ?> without an explanation:
-        <?= count($writingQueueReady) ?> with an AI draft ready, listed first, and
-        <?= count($writingQueueWaiting) ?> still waiting for theirs. Within each group, the most-searched
-        come first.
-        <?php endif; ?>
+        <?= count($writingQueue) ?> page<?= count($writingQueue) === 1 ? '' : 's' ?> with no explanation text, most-searched
+        first. Write them in Claude Code and import the CSV.
     </p>
-
-    <?php if ($writingQueue): ?>
-    <?php // Pages with a draft ready: the ones to work on now. ?>
-    <h3 class="font-mono text-xs uppercase tracking-wide opacity-70 mb-2">
-        Ready to write (<?= count($writingQueueReady) ?>)
-    </h3>
-    <?php if ($writingQueueReady): ?>
-    <p class="opacity-70 text-xs mb-2">Open one, use the draft under each field, and rewrite it in your own words.</p>
-    <?php printWritingQueueTable($writingQueueReady); ?>
-    <?php else: ?>
-    <p class="opacity-70 text-sm">
-        <?php if ($draftsPaused): ?>
-        No drafts are ready. Nightly drafting is paused, so none will appear overnight. Open a page and click
-        Draft and polish in the background to make one.
-        <?php else: ?>
-        No drafts are ready. The nightly job makes the next batch at 05:00.
-        <?php endif; ?>
-    </p>
-    <?php endif; ?>
-
-    <?php // Pages still waiting for a draft, in the order the nightly job takes them. ?>
-    <?php if ($writingQueueWaiting): ?>
-    <h3 class="font-mono text-xs uppercase tracking-wide opacity-70 mt-10 mb-2">
-        Waiting for a draft (<?= count($writingQueueWaiting) ?>)
-    </h3>
-    <p class="opacity-70 text-xs mb-2">
-        <?php if ($draftsPaused): ?>
-        Nightly drafting is paused. This is the order it will take them in when it is switched on again.
-        You can open any page now and click Draft and polish in the background.
-        <?php else: ?>
-        Drafted overnight, in this order. You can also open any page and click Draft this page.
-        <?php endif; ?>
-    </p>
-    <?php printWritingQueueTable(array_slice($writingQueueWaiting, 0, WRITING_QUEUE_WAITING_SHOWN)); ?>
-    <?php if (count($writingQueueWaiting) > WRITING_QUEUE_WAITING_SHOWN): ?>
-    <p class="text-xs opacity-70 mt-2">
-        And <?= count($writingQueueWaiting) - WRITING_QUEUE_WAITING_SHOWN ?> more, further down the same order.
-    </p>
-    <?php endif; ?>
-    <?php endif; ?>
-    <?php endif; ?>
+    <?php printWritingQueueTable($writingQueue); ?>
 </section>
+<?php endif; ?>
 
 <?php // ---------- Search (Google Search Console) ---------- ?>
 <section class="mb-12">

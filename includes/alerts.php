@@ -167,7 +167,11 @@ function collectAdminAlertItems(): array
     // --- Scheduled jobs with a problem. One alert per script and kind of
     // problem, so a job that stays broken isn't emailed every day. ---
     $latestRuns = getLatestCronRuns();
-    $scripts = array_unique(array_merge(array_keys(ADMIN_EXPECTED_CRON_SCRIPTS), array_keys($latestRuns)));
+    // Deleted scripts (ADMIN_RETIRED_CRON_SCRIPTS) are left out, or their old runs would be reported as stopped.
+    $scripts = array_values(array_diff(
+        array_unique(array_merge(array_keys(ADMIN_EXPECTED_CRON_SCRIPTS), array_keys($latestRuns))),
+        ADMIN_RETIRED_CRON_SCRIPTS
+    ));
     foreach ($scripts as $script) {
         $run = $latestRuns[$script] ?? null;
         $state = describeCronRun($run, $script);

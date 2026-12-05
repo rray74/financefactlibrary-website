@@ -3,8 +3,8 @@
  * Review flags (page-writing procedure, step 5): which written pages need
  * another look, and why.
  *
- * Only pages with an explanation are flagged; pages without one are in
- * the writing queue instead. Worked out live from the database each time,
+ * Only pages with an explanation are flagged; pages without one are listed on
+ * the dashboard as pages without an explanation instead. Worked out live from the database each time,
  * so a flag disappears as soon as its cause is dealt with. The reasons:
  *
  *   figure_changed  a figure on the page changed after the text was last
@@ -13,13 +13,17 @@
  *                   around them may not still be right. Rates (checked
  *                   every 42 days or less) are left out: they change all
  *                   the time and the house style keeps them out of the text.
+ *                   Only for a page that has been reviewed: a never-reviewed page has
+ *                   no "last review" to compare with.
  *   ai_findings     the latest AI check of the saved text found problems
  *                   (only when that check was of the text as saved)
  *   placeholder     a placeholder in the saved text no longer works, e.g.
  *                   its fact was retired, so readers see nothing there
  *   search_listing  shown in search often, near the top, but hardly ever
  *                   clicked: the meta title and description need work
- *   yearly          a year since the text was last reviewed
+ *   yearly          a year since the text was last reviewed, or a published page
+ *                   never reviewed. A hidden draft never reviewed is not flagged:
+ *                   it is read before it goes live.
  *
  * Saving the page details in the editor marks the text as reviewed, which
  * clears figure_changed and yearly, and holds off search_listing for
@@ -157,7 +161,10 @@ function reviewFlagReasons(PDO $pdo, array $page): array
         'reviewed'  => $reviewedAt ? date('Y-m-d H:i:s', $reviewedAt) : '1970-01-01',
         'rate_days' => RATE_REVIEW_DAYS,
     ]);
-    foreach ($stmt->fetchAll() as $change) {
+    // A page that has never been reviewed has no "last review" to compare with, and the history rows of a
+    // new page are mostly the earlier figures recorded when it was imported (dated by when each took
+    // effect), not changes made since anyone read the text. So only a reviewed page can be flagged here.
+    foreach ($reviewedAt ? $stmt->fetchAll() : [] as $change) {
         $reasons[] = ['kind' => 'figure_changed', 'detail' => $change['label'] . ' changed from '
             . formatHistoryValue($change, 'old') . ' to ' . formatHistoryValue($change, 'new')
             . ' on ' . date('j M Y', strtotime($change['changed_at'])) . '. Check the sentences around it.'];
@@ -178,7 +185,10 @@ function reviewFlagReasons(PDO $pdo, array $page): array
     }
 
     // --- yearly: a year since the last review. ---
-    if (!$reviewedAt || $reviewedAt < time() - YEARLY_REVIEW_DAYS * 86400) {
+    // A hidden draft that has never been reviewed is not flagged: it is not public yet, and it is read
+    // before it goes live. Once it is published without a review it is flagged here as "never reviewed".
+    $neverReviewedDraft = !$reviewedAt && ($page['status'] ?? '') === 'draft';
+    if (!$neverReviewedDraft && (!$reviewedAt || $reviewedAt < time() - YEARLY_REVIEW_DAYS * 86400)) {
         $reasons[] = ['kind' => 'yearly', 'detail' => $reviewedAt
             ? 'Last reviewed ' . date('j M Y', $reviewedAt) . '.'
             : 'Not reviewed since the review date was introduced.'];

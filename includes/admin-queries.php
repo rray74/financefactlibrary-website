@@ -149,11 +149,16 @@ function getJurisdictionOptions(int $countryId): array
  * job has stopped (the weekly ones would be a day late by then). Add new
  * cron scripts here.
  */
+/**
+ * Cron scripts that have been deleted. Their old runs stay in cron_runs, but the dashboard leaves them out.
+ * draft-pages.php went when AI drafting was retired (5 December 2026).
+ */
+const ADMIN_RETIRED_CRON_SCRIPTS = ['draft-pages.php', 'run-polish-jobs.php'];
+
 const ADMIN_EXPECTED_CRON_SCRIPTS = [
     'fetch-boe-rates.php'      => 'Daily 07:00',
     'check-sources.php'        => 'Daily 07:30',
     'fetch-search-console.php' => 'Daily 06:00',
-    'draft-pages.php'          => 'Daily 05:00',
     'check-page-text.php'      => 'Daily 05:30',
     'send-alerts.php'          => 'Daily 08:00',
     // Bank Rate watch: runs 13:00, 15:00 and 17:00 daily; acts only on MPC decision days.
@@ -171,7 +176,6 @@ const ADMIN_CRON_STALE_DAYS_BY_SCRIPT = [
     'fetch-boe-rates.php'      => 2,
     'check-sources.php'        => 2,
     'fetch-search-console.php' => 2,
-    'draft-pages.php'          => 2,
     'check-page-text.php'      => 2,
     'send-alerts.php'          => 2,
     'check-bank-rate.php'      => 2,
@@ -375,25 +379,20 @@ function getAdminListingNamesByPath(): array
 }
 
 /**
- * Pages still to be written: published and draft subjects with no
- * explanation, most-searched first (Google impressions in the last 28
- * days), then published before draft, then by name. Each row has
- * impressions, has_draft and draft_created_at. Used by the dashboard's
- * writing queue and by scripts/draft-pages.php, so both work in the same
- * order.
+ * Pages without an explanation: published and draft subjects with no explanation text,
+ * most-searched first (Google impressions in the last 28 days), then published before draft,
+ * then by name. Each row has impressions and published_facts. Used by the dashboard's list of
+ * pages without an explanation.
  */
 function getWritingQueue(): array
 {
     $pdo = getDbConnection();
     $rows = $pdo->query(
         "SELECT s.id, s.name, s.status,
-                (d.subject_id IS NOT NULL) AS has_draft, d.created_at AS draft_created_at,
-                -- Only pages with at least one published figure can be drafted.
                 (SELECT COUNT(*) FROM subject_facts sf
                  JOIN facts f ON f.id = sf.fact_id AND f.status = 'published'
                  WHERE sf.subject_id = s.id) AS published_facts
          FROM subjects s
-         LEFT JOIN subject_drafts d ON d.subject_id = s.id
          WHERE s.status IN ('published', 'draft') AND COALESCE(s.explanation, '') = ''"
     )->fetchAll();
 
