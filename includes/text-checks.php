@@ -25,7 +25,6 @@ require_once __DIR__ . '/placeholders.php';  // PLACEHOLDER_PATTERN, parsePlaceh
 require_once __DIR__ . '/functions.php';     // formatFactValue()
 require_once __DIR__ . '/ai-proposer.php';  // callClaude()
 require_once __DIR__ . '/source-pages.php'; // fetchPageText(), SKIP_SOURCE_URLS, readSourcePagesForFacts()
-require_once __DIR__ . '/lessons.php';       // writingGuidanceText(): house style and lessons
 
 /** The four text fields, with the names the editor shows. */
 const TEXT_FIELD_LABELS = [
@@ -1251,10 +1250,35 @@ function salvageCheckFindings(string $reply): array
 }
 
 /**
+ * The house style the AI check judges the text by: docs/house-style/core.md, then the
+ * country's own file (uk.md for /uk/ pages), then lessons.md, the numbered lessons learned
+ * from past edits (moved there from the retired admin Lessons page on 5 December 2026).
+ * A country file is optional, so a new country works with the core rules until its file is
+ * written; core.md is required.
+ */
+function houseStyleText(string $countryPrefix): string
+{
+    $folder = __DIR__ . '/../docs/house-style/';
+    if (!is_readable($folder . 'core.md')) {
+        throw new RuntimeException('docs/house-style/core.md is missing, so there is no house style to work from.');
+    }
+
+    $text = file_get_contents($folder . 'core.md');
+    $countryFile = $folder . preg_replace('/[^a-z]/', '', strtolower($countryPrefix)) . '.md';
+    if (is_readable($countryFile)) {
+        $text .= "\n\n" . file_get_contents($countryFile);
+    }
+    if (is_readable($folder . 'lessons.md')) {
+        $text .= "\n\n" . file_get_contents($folder . 'lessons.md');
+    }
+    return $text;
+}
+
+/**
  * The standing instructions for the AI check: the job, the kinds of
- * finding, the reply format, then the house style and the lessons learned
- * from past edits, so the check judges the text by the same rules the
- * writer was given.
+ * finding, the reply format, then the house style (core.md, the country's
+ * file and lessons.md, the lessons learned from past edits), so the check
+ * judges the text by the same rules the writer was given.
  */
 function textCheckInstructions(string $countryPrefix = '', string $countryCode = ''): string
 {
@@ -1277,7 +1301,7 @@ Report only real problems, most serious first, at most 12 in all. Report problem
 - heading_mismatch: a heading that is false, or overstated, given the text under it or the sources.
 - duplicated: a rule or point already made in another section. Quote the second place it appears.
 - unneeded_section: a section the house style says to leave out (a generic closing section, one only saying a rule is the same everywhere, or one that only restates what the figure cards already show), or one that adds nothing.
-- house_style: a clear breach of the house style or the lessons that none of the kinds above covers.
+- house_style: a clear breach of the house style (including its numbered lessons) that none of the kinds above covers.
 - advice: text telling the reader what to do, or recommending products or providers.
 
 Every {fact:...} and {tax_year} placeholder in the text has been replaced by its current value before you read it, so you CANNOT tell a typed figure from a placeholder. Never report that a figure, rate or year is typed, hard-coded or "should be a placeholder", and ignore that rule of the house style: a program checks it on the original text.
@@ -1290,11 +1314,11 @@ Reply with JSON only, no other text:
 {"findings": [{"field": "explanation", "kind": "likely_wrong", "quote": "...", "problem": "..."}]}
 or {"findings": []} if there are no problems.
 
-The house style follows, then the lessons learned from past edits. Judge the text against them.
+The house style follows, ending with the lessons learned from past edits, which are numbered (L1, L2 and so on). Judge the text against them, and when a text breaks a lesson, give its number.
 
 TXT;
 
-    return $job . writingGuidanceText($countryPrefix, $countryCode);
+    return $job . houseStyleText($countryPrefix);
 }
 
 /** The request for one page: what it is, today's date, its figures, its text and its sources. */

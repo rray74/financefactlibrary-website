@@ -4,7 +4,7 @@
  * after header.php on any admin page.
  *
  * Variables a page can set before including this file:
- *   $adminSection   'dashboard', 'subjects', 'review', 'lessons', 'checks', 'drip' or 'costs', to highlight that link
+ *   $adminSection   'dashboard', 'subjects', 'review', 'checks', 'drip' or 'costs', to highlight that link
  *
  * Shows the message saved with setAdminFlash() (if any) under the bar,
  * so pages don't each need their own flash markup.
@@ -17,8 +17,6 @@ $adminLinks = [
     'dashboard' => ['/admin/', 'Dashboard', 'layout-dashboard'],
     'subjects'  => ['/admin/subjects.php', 'Subjects', 'files'],
     'review'    => ['/admin/review.php', 'Review', 'clipboard-check'],
-    // Rules for the AI learned from your edits (includes/lessons.php).
-    'lessons'   => ['/admin/lessons.php', 'Lessons', 'lightbulb'],
     // The nightly AI check queue and the nightly number (includes/check-queue.php).
     'checks'    => ['/admin/checks.php', 'Checks', 'clock'],
     // The global drip: timeline, pages a day, pins (includes/drip-plan.php).

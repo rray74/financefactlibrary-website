@@ -35,8 +35,8 @@
  * Edit text in the admin, not in this file. A spreadsheet program can silently change
  * quotation marks and line breaks when it saves a CSV.
  *
- * NOT CARRIED: the AI check results, the AI drafts, and the lessons learned from your
- * edits (writing_lessons). Lessons belong to the machine where they were approved.
+ * NOT CARRIED: the AI check results and the AI drafts. (The admin Lessons page was retired on
+ * 5 December 2026: the approved lessons now live in docs/house-style/lessons.md.)
  */
 
 if (PHP_SAPI !== 'cli') {

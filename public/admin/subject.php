@@ -453,8 +453,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
             </div>
             <p class="text-xs opacity-70 mt-1">
                 Reads the text in the boxes, with figures filled in, against this page's figures, their
-                source pages, the house style and the <a href="/admin/lessons.php" class="link">lessons
-                learned so far</a>. Saved or not, nothing is changed. Up to two minutes.
+                source pages and the house style (docs/house-style/, including its numbered lessons).
+                Saved or not, nothing is changed. Up to two minutes.
             </p>
             <?php // Reference sources (migration 030): official pages the text rests on that no figure cites. They are read too. ?>
             <?php $referenceSources = getReferenceSourcesForSubject((int) $subject['id']); ?>
