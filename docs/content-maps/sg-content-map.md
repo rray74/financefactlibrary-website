@@ -24,7 +24,7 @@ below means the fetcher got a real page back. It does not mean a figure was chec
 | `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | `SG`: eight provisional rules (em dash, ordinal dates, comma between month and year, double quotes, whole dollars with ".00", "SGD" or "Singapore dollars" before a figure, a bare `$` before a figure, a space as the thousands separator). Tested on fourteen cases |
 | Currency unit | `S$` added to the money units in `formatFactValue()` and the fact type detector (values show as S$20,000) |
 | `jurisdictions` row and sources | Migration 054 (the row, hidden) and 055 (20 source rows), applied on MAMP |
-| `FACT_SOURCE_ALLOWLIST` | `gov.sg` (which admits `iras.gov.sg`, `cpf.gov.sg`, `mom.gov.sg`, `mof.gov.sg`, `hdb.gov.sg` and `govbenefits.gov.sg`). `sdic.org.sg` is not on it |
+| `FACT_SOURCE_ALLOWLIST` | `gov.sg` (which admits `iras.gov.sg`, `cpf.gov.sg`, `mom.gov.sg`, `mof.gov.sg`, `hdb.gov.sg` and `govbenefits.gov.sg`). `sdic.org.sg` was added on 5 December 2026 |
 | Flag | `public/assets/img/flags/sg.svg` (circle-flags, MIT), noted in `public/assets/fonts/LICENSES.txt` and `docs/design-style.md` |
 | House style | `docs/house-style/sg.md` (draft, listed in `core.md`) |
 | Slugs | Generic slugs are taken by other countries, so Singapore needs a `-singapore` suffix on generic subjects |
@@ -250,4 +250,6 @@ corporate tax rates. All need their source pages found and tested first.
   - **Maternity and childcare leave:** MOM's pages say enhancements announced at the 2026 National Day Rally are coming, with details later. The text says so and gives no figures.
   - **Property tax:** the page gives the owner-occupier scale from 1 January 2025. The non-owner-occupier rates are on the same page and were left out.
   - **Annual leave:** MOM's worked examples use dates from 2013 to 2016, and the text says they illustrate the rule.
-- Not done: deposit insurance (needs `sdic.org.sg`), CPF interest rates (rate page), HDB housing grants (page unreadable), the AI check on the 17 pages (costs money), the nightly check for Singapore, and the launch (`is_active = 1`, a migration, next free number 056).
+- **Deposit insurance page added (5 December, later).** Richard approved `sdic.org.sg` for the code allowlist and gave the launch go-ahead. The page (`deposit-insurance-singapore`, subject 324, 3 cards) rests on the SDIC's calculation of compensation page, read from the Mac and the server. That makes **18 pages**.
+- **Launched 5 December 2026**: migration 056 set `is_active = 1` on `SG`. No page is pinned. Check `/sg/` and the drip, and run the first-pages live check.
+- Not done: CPF interest rates (rate page), HDB housing grants (page unreadable), the AI check on the 18 pages (costs money) and the nightly check for Singapore.
