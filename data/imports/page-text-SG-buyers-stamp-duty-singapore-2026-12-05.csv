@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,property-taxes,buyers-stamp-duty-singapore,Buyer's Stamp Duty (BSD),"How Buyer's Stamp Duty on property purchases in Singapore is worked out, the bands and rates for residential property and the top rate.","## Buyer's Stamp Duty is paid on every property purchase
+
+Every property purchase in Singapore, private or HDB, attracts Buyer's Stamp Duty (BSD). It is worked out on the higher of the purchase price and the market value, with the rate rising in bands. The duty is rounded down to the whole dollar, subject to a S$1 minimum.
+
+## The rates for residential property
+
+The rates on or after 15 February 2023, for residential property, are:
+
+- the first {fact:sg_bsd_t1}: {fact:sg_bsd_r1}
+- up to {fact:sg_bsd_t2}: {fact:sg_bsd_r2}
+- up to {fact:sg_bsd_t3}: {fact:sg_bsd_r3}
+- up to {fact:sg_bsd_t4}: {fact:sg_bsd_r4}
+- up to {fact:sg_bsd_t5}: {fact:sg_bsd_r5}
+- above {fact:sg_bsd_t5}: {fact:sg_bsd_r6}
+
+Non-residential property pays the same rates up to {fact:sg_bsd_t5}, and {fact:sg_bsd_r5} above that, so its top rate is lower.
+
+## How the rate has changed
+
+Before 20 February 2018 BSD had fewer bands. From that date residential and non-residential property had different rates, and the top rate for homes, {fact:sg_bsd_r6}, has applied since 15 February 2023.
+
+## Other duties on a purchase
+
+Buyers may also pay the Additional Buyer's Stamp Duty, which depends on who is buying and how many homes they own, and sellers may pay Seller's Stamp Duty. Each has its own page.
+",Singapore Buyer's Stamp Duty Rates,"Buyer's Stamp Duty in Singapore is {fact:sg_bsd_r1} on the first {fact:sg_bsd_t1} of a home's price, rising to {fact:sg_bsd_r6}. See each band for residential and other property.",,
