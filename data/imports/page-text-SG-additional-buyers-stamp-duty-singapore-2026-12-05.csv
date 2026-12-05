@@ -1,0 +1,22 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,property-taxes,additional-buyers-stamp-duty-singapore,Additional Buyer's Stamp Duty (ABSD),"The Additional Buyer's Stamp Duty rates in Singapore for citizens, permanent residents, foreigners and entities, and how the number of properties owned changes the rate.","## ABSD depends on who buys and how many homes they own
+
+On top of Buyer's Stamp Duty, residential property in Singapore carries the Additional Buyer's Stamp Duty (ABSD). It is worked out on the higher of the purchase price and the market value, and it depends on the buyer's profile and on how many residential properties they already own, counting homes owned wholly, partly or jointly. Properties outside Singapore and those gazetted for compulsory acquisition do not count.
+
+## The rates from 27 April 2023
+
+- A Singapore Citizen buying a first home pays no ABSD, a second home {fact:sg_absd_sc2} and a third or later home {fact:sg_absd_sc3}.
+- A Singapore Permanent Resident pays {fact:sg_absd_spr1} on a first home, {fact:sg_absd_spr2} on a second and {fact:sg_absd_spr3} on a third or later.
+- A foreigner buying any residential property pays {fact:sg_absd_fr}.
+- An entity buying any residential property pays {fact:sg_absd_ent}. Anyone who is not an individual counts as an entity. A trustee buying residential property pays the same rate, and so does a transfer of residential property into a living trust.
+
+Housing developers pay the same as entities, plus a further 5 percentage points that cannot be remitted.
+
+## What changed
+
+The rates for second and later homes, for foreigners and for entities were raised on 27 April 2023. The earlier rates, from 16 December 2021, are on IRAS's page for comparison. The duty is rounded down to the whole dollar, subject to a S$1 minimum.
+
+## Related pages
+
+Buyer's Stamp Duty and Seller's Stamp Duty have their own pages.
+",Singapore ABSD Rates for Home Buyers,Additional Buyer's Stamp Duty in Singapore is {fact:sg_absd_sc2} for a citizen's second home and {fact:sg_absd_fr} for foreigners. See the rate for each buyer and number of homes.,,
