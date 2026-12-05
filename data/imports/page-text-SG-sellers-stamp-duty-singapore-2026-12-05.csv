@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,property-taxes,sellers-stamp-duty-singapore,Seller's Stamp Duty (SSD),"How Seller's Stamp Duty works in Singapore when you sell a home soon after buying it, the four-year holding period and the rate for each year.","## SSD applies if you sell a home soon after buying it
+
+SSD applies to homes and residential land acquired from 20 February 2010 that are sold inside the holding period. The duty is worked out on the higher of the selling price and the market value at the date of sale. It is rounded down to the nearest dollar.
+
+## The rates for homes bought from 4 July 2025
+
+On 3 July 2025 the Government announced two changes, which apply to residential property bought on or after 4 July 2025, with no transition period. The holding period grew from three years to {fact:sg_ssd_years}, and every rate rose by four percentage points. The duty is {fact:sg_ssd_y1} for a sale within the first year, {fact:sg_ssd_y2} in the second year, {fact:sg_ssd_y3} in the third and {fact:sg_ssd_y4} in the fourth. After four years there is none.
+
+## Homes bought earlier
+
+A home bought before 4 July 2025 keeps the old rules, which IRAS's page sets out in tables for each period. For a home bought between 11 March 2017 and 3 July 2025 there is a three-year holding period. Use the table for the date you bought the property.
+
+## Part interests and several purchase dates
+
+If a property was bought in parts at different times, each part has its own holding period, counted from its own date. Where only part of the property is sold, IRAS's page explains the computation.
+
+## Related pages
+
+Buyer's Stamp Duty and Additional Buyer's Stamp Duty are charged when you buy, and each has its own page.
+",Singapore Seller's Stamp Duty Rates,"Seller's Stamp Duty in Singapore is {fact:sg_ssd_y1} on a home sold within a year of buying it, falling to {fact:sg_ssd_y4} in year four. See each rate and the holding period.",,
