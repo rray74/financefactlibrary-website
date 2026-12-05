@@ -309,7 +309,7 @@ function failJob(PDO $pdo, int $jobId, string $error, bool $retry = true): strin
  * Recover jobs whose worker vanished. A job that has been 'running' for more
  * than $minutes is treated like a failed attempt: it goes back in the queue,
  * or is failed if it has no attempts left. (This is what was missing when a
- * polish job once vanished mid-run and its row stayed 'running' for ever.)
+ * background job once vanished mid-run and its row stayed 'running' for ever.)
  *
  * Each recovery is guarded by the lock time it saw, so a worker that finishes
  * at the very moment this runs is not overwritten. Returns how many were

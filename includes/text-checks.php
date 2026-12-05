@@ -152,31 +152,6 @@ function typedNumbers(string $text): array
     return $numbers;
 }
 
-/**
- * Numbers in a text that don't match any of the given figures, as
- * written. Used for AI drafts and by the quick checks.
- */
-function findUnmatchedNumbers(string $text, array $facts): array
-{
-    $known = [];
-    foreach ($facts as $fact) {
-        foreach (factNumberForms($fact) as $form) {
-            $known[$form] = true;
-        }
-        foreach (factLabelNumbers($fact) as $number) {
-            $known[$number] = true;
-        }
-    }
-
-    $unmatched = [];
-    foreach (typedNumbers($text) as $written => $plain) {
-        if (!isset($known[$plain])) {
-            $unmatched[] = $written;
-        }
-    }
-    return array_values(array_unique($unmatched));
-}
-
 // ------------------------------------------------------------
 // Sentences that follow a source too closely
 // ------------------------------------------------------------
@@ -207,7 +182,7 @@ const CLOSE_COPY_STREAM_WORDS = 40000;
  *   ['quote' => the sentence as written, 'score' => 0..1, 'source' => name,
  *    'matched' => the source sentence it follows, as the source wrote it]
  * The quote is an exact part of $text. 'matched' is shown to the writer by the
- * automatic rewrite (includes/ai-drafts.php), so it knows what to avoid.
+ * triage script, so the writer knows what to avoid.
  */
 function findCloseCopies(string $text, array $sourceTexts, array $sourceNames = []): array
 {
@@ -746,8 +721,8 @@ const HEDGE_WORDS = ['usually', 'mostly', 'generally'];
 /**
  * The hedge words (HEDGE_WORDS) in a text that should be flagged.
  *
- * $sourceTexts  the page's source texts, when they have been read (the drafting loop and Propose
- *               fix have them). A hedge a source also uses is kept, as lesson L9 asks, so it is
+ * $sourceTexts  the page's source texts, when they have been read (the near-copy check and the AI check
+ *               have them). A hedge a source also uses is kept, as lesson L9 asks, so it is
  *               not returned. When null (the editor's quick check on saved text reads no sources),
  *               every hedge is returned, and the note tells the reader to keep it only if a source says it.
  */
@@ -1106,10 +1081,10 @@ function aiTextCheck(array $subject, array $facts, array $fields): array
     // --- Ask, and read the reply. ---
     // The JSON is taken from the first { to the last }, so a sentence or a
     // ```json fence around it doesn't matter. (Findings are short, so JSON
-    // is safe here, unlike the long explanations in AI drafts.)
+    // is safe here, unlike long explanations.)
     //
     // A reply that is not valid JSON as a whole is no longer fatal. The first
-    // polish test on Pension Tax Relief failed at check 1 with a reply that
+    // test run on Pension Tax Relief failed at check 1 with a reply that
     // began as a findings list and then stopped being valid JSON (cut off at the
     // old 4,000-token ceiling, or an unescaped quote inside a finding). So:
     //   1. the ceiling is 8,000 tokens (findings are short, the ceiling is not

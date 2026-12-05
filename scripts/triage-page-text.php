@@ -29,12 +29,12 @@
  *
  * THE NEAR-COPY CHECK (added 22 Nov 2026). Sentences that follow a source page's wording closely (60% of
  * the words in the same order, findCloseCopies() in includes/text-checks.php, the same check the AI check
- * and the drafting loop use) are found by comparing the filled-in explanation and intro with the pages the
+ * uses) are found by comparing the filled-in explanation and intro with the pages the
  * page's figure cards cite plus its reference sources. That needs those pages downloaded, which takes a few
  * seconds a page, so it runs by default only with --page (the per-page routine in docs/page-checklist.md)
  * and with --close-copies for the whole list. A source page the site cannot read is reported as a finding,
  * because the check is then incomplete. With the source pages read, a hedge word is flagged only when no
- * source page says it too, as in the drafting loop; without them it is flagged in the editor's way,
+ * source page says it too, as in the AI check; without them it is flagged in the editor's way,
  * "keep it only if a source says it". Before this was added, a page could be clean here and still copy
  * its sources (Tenancy Deposits, 22 Nov).
  *

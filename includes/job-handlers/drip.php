@@ -37,8 +37,8 @@
  *   - at least one of its figures is published, so the page is not an empty
  *     shell
  *   The explanation lives in subjects.explanation, which is only filled when
- *   a person saves text in the editor. AI drafts sit in subject_drafts and are
- *   never counted, so nothing unreviewed can be published by this job.
+ *   a person saves text in the editor or imports it from a page-text CSV. Old AI
+ *   drafts in subject_drafts (a table no code reads now) are never counted, so nothing unreviewed can be published by this job.
  *
  * ORDER   Lowest subject id first, i.e. the order pages were imported, so the
  *         content map order is the publishing order.

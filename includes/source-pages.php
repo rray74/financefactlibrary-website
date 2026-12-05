@@ -199,8 +199,7 @@ function textFromExcerpt(string $text, ?string $excerptFrom): string
  * Read the source pages that a page's figures cite, once each, plus the page's reference
  * sources (see getReferenceSourcesForSubject()) when $subjectId is given.
  *
- * Used by the AI drafts (so the writer works from the sources, not from
- * memory) and by the AI check (so it can compare the text with them).
+ * Used by the AI check (so it can compare the text with them) and the near-copy check.
  * Pages handled by other jobs (SKIP_SOURCE_URLS) are left out. A page that
  * can't be read is reported, not fatal.
  *

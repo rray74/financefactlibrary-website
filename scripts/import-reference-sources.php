@@ -3,7 +3,7 @@
  * Add (or remove) reference sources for pages, from a CSV.
  *
  * A reference source is an official page that supports what a page's TEXT says but that no
- * figure card cites (migration 030). The AI check, Propose fix and the drafting loop read it
+ * figure card cites (migration 030). The AI check and the near-copy check read it
  * in addition to the card sources, so correct text isn't flagged as unsupported, and the daily
  * source check records its fingerprint so a page is re-checked when it changes. It is not shown to
  * readers, and it changes no page and no figure.

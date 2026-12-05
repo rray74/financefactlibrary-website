@@ -171,7 +171,7 @@ function aiNormaliseTaxYear($raw, ?string $countryCode): ?string
 /**
  * The first 150 characters of an AI reply, on one line, for error
  * messages, so a reply that can't be read shows what came back. Used by
- * the AI drafts and the AI text check.
+ * the AI source and text checks.
  */
 function aiReplyStart(string $reply): string
 {
@@ -185,7 +185,7 @@ function aiReplyStart(string $reply): string
  * Hostinger's MySQL closes connections that sit idle for a short time,
  * and an AI call can take a minute or more with the connection unused.
  * The next query then fails with "MySQL server has gone away" (which is
- * what stopped the first nightly run of scripts/draft-pages.php). This
+ * what stopped the first nightly run of the AI drafting script, since removed). This
  * raises the idle limit for this one connection only, to 15 minutes. It
  * changes nothing for any other connection or the server.
  *
@@ -211,9 +211,8 @@ function keepDbConnectionOpenForAi(PDO $pdo, int $seconds = 900): void
  * Why: one key for everything made it impossible to tell what a page cost from
  * what the multi-country work, local testing and the daily source checks cost.
  * With a key per purpose the Console's Cost page can filter by API key. The
- * purposes in use: none (the live site's editor, polish jobs and nightly
- * drafting: the default), MULTICOUNTRY, and SOURCES (check-sources.php and
- * check-page-text.php).
+ * purposes in use: none (the live site's editor AI check and the drip: the default),
+ * MULTICOUNTRY, and SOURCES (check-sources.php and check-page-text.php).
  */
 function anthropicApiKey(): string
 {
@@ -393,11 +392,11 @@ function claudeTransport(string $body): array
 /**
  * Ask the AI one question and return its text reply.
  *
- * $model           the model to use (default: ANTHROPIC_MODEL). Drafting passes
- *                  AI_DRAFT_MODEL when that is set.
+ * $model           the model to use (default: ANTHROPIC_MODEL).
  * $lowEffort       ask for low effort (output_config), which for models that
- *                  reason makes them reason and write less. Drafting uses it;
- *                  the checks, where thoroughness matters, don't.
+ *                  reason makes them reason and write less. Only the retired AI
+ *                  drafting used it; the checks, where thoroughness matters, don't,
+ *                  so no caller passes it now.
  * $retryMaxTokens  if the reply is EMPTY because the model spent the whole
  *                  ceiling reasoning, ask once more with this larger ceiling.
  *                  0 (the default) means don't: the editor has limited time.

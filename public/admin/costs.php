@@ -145,7 +145,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
         </table>
     </div>
     <p class="text-sm opacity-80 mt-2 max-w-2xl">
-        <strong>default</strong> is the pages key (editor, polish jobs, drafting, the drip), <strong>sources</strong> is the nightly check and the source check,
+        <strong>default</strong> is the pages key (the editor's AI check and the drip), <strong>sources</strong> is the nightly check and the source check,
         <strong>multicountry</strong> is the multi-country work on this machine.
     </p>
     <?php endif; ?>

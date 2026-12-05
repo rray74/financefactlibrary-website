@@ -23,9 +23,6 @@ define('ANTHROPIC_API_KEY', '************');
 define('ANTHROPIC_API_KEY_MULTICOUNTRY', '************');
 define('ANTHROPIC_API_KEY_SOURCES', '************');
 
-// AI draft model
-define('AI_DRAFT_MODEL', 'example-model');
-
 // AI prices for different models
 define('AI_PRICES', ['claude-sonnet-4-6' => [*.**, *.**], 'claude-sonnet-5-5' => [*.**, *.**]]);
 
@@ -33,5 +30,3 @@ define('AI_PRICES', ['claude-sonnet-4-6' => [*.**, *.**], 'claude-sonnet-5-5' =>
 define('ALERT_EMAIL_TO', 'your@address.com');
 define('ALERT_EMAIL_FROM', 'alerts@financefactlibrary.com'); // optional
 
-// Drafts paused setting
-// define('DRAFTS_PAUSED', true);
