@@ -1,0 +1,24 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,support-for-seniors,silver-support-scheme-singapore,Silver Support Scheme,"What the Silver Support Scheme pays seniors in Singapore every quarter, the amounts by HDB flat type, who qualifies and how the payment is made.","## Silver Support pays a quarterly amount to lower-income seniors
+
+Silver Support tops up the retirement income of older Singaporeans who earned little while working. The Ministry of Manpower says it was enhanced from 2025. There is no need to apply: every Singaporean aged {fact:sg_ss_age} and above is assessed automatically.
+
+## Who qualifies
+
+Eligibility starts with Singapore citizenship and an age of {fact:sg_ss_age} or more, plus all of these:
+
+- you contributed no more than {fact:sg_ss_cpf} to your CPF by age 55
+- if you were self-employed or a platform worker, your net trade income averaged no more than {fact:sg_ss_se} a year between ages 45 and 54
+- you live in an HDB flat of five rooms or fewer, and neither you nor your spouse owns a larger HDB flat, any private property or more than one property
+- your household earns no more than {fact:sg_ss_inc_hi} a month for each person
+
+## How much you get each quarter
+
+The payment depends on your household's monthly income per person and on your flat type. At {fact:sg_ss_inc_lo} or less, the amounts are {fact:sg_ss_12} for a 1- or 2-room flat, {fact:sg_ss_3} for a 3-room flat, {fact:sg_ss_4} for a 4-room flat and {fact:sg_ss_5} for a 5-room flat you live in but do not own. Above that and up to {fact:sg_ss_inc_hi}, you get half of those amounts.
+
+Seniors aged {fact:sg_ss_age} or more who are on the ComCare Long-Term Assistance Scheme receive {fact:sg_ss_comcare} a quarter, whatever the flat.
+
+## When it is paid
+
+Payments are made each quarter, at the end of the quarter before. Eligibility is assessed once a year, and those who qualify get a letter in December of the year before.
+",Singapore Silver Support Scheme Payments,Silver Support in Singapore pays up to {fact:sg_ss_12} a quarter to eligible seniors aged {fact:sg_ss_age} and above. See the amounts by flat type and who qualifies.,,
