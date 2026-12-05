@@ -143,6 +143,11 @@ const FACT_SOURCE_ALLOWLIST = [
     // them, as gov.ie and gov.za do. Read from the Mac and the server on 4 Dec 2026. Licence is NULL (not verified).
     // sdic.org.sg (the Singapore Deposit Insurance Corporation) is NOT here: it is asked for only when its page is built.
     'gov.sg'                  => null,
+    // The Singapore Deposit Insurance Corporation, added 5 Dec 2026 on Richard's instruction, for the Singapore deposit
+    // insurance page (plan: docs/content-maps/sg-content-map.md). sdic.org.sg is the statutory body's own site, which
+    // states what deposits are insured and the amount. Read from the Mac and the server on 4 Dec 2026. Licence is NULL
+    // (not verified).
+    'sdic.org.sg'             => null,
 ];
 
 /**
