@@ -664,6 +664,58 @@ const COUNTRY_TEXT_RULES = [
             'fix'     => 'Write amounts with a comma, as in R245,100, not a space as SARS does.',
         ],
     ],
+    // Singapore (added 5 Dec 2026, planned and not live: there is no SG jurisdiction row until migration 054). The
+    // rules in docs/house-style/sg.md that a program can check exactly. They are the South African ones (day-first
+    // dates with no ordinal and no comma, no em dashes, single quotation marks) with a Singapore-dollar rule in place
+    // of the rand rule, plus a rule against the bare dollar sign, which would read as a US dollar, and a rule against a
+    // space as the thousands separator. The single-quote and em-dash rules are marked provisional in sg.md, so if
+    // Richard decides otherwise remove them here in the same commit.
+    'SG' => [
+        [
+            'pattern' => '/\x{2014}/u',
+            'label'   => 'an em dash',
+            'fix'     => 'Singapore house style does not use em dashes. Use a comma, a colon or a full stop instead.',
+        ],
+        [
+            'pattern' => '/\b\d{1,2}(?:st|nd|rd|th)\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/',
+            'label'   => 'a date with an ordinal',
+            'fix'     => 'Write dates as in 1 January 2027, with no "st", "nd", "rd" or "th".',
+        ],
+        [
+            'pattern' => '/\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December),\s+\d{4}\b/',
+            'label'   => 'a comma between the month and the year',
+            'fix'     => 'Write dates as in 1 January 2027, with no comma between the month and the year.',
+        ],
+        [
+            'pattern' => '/["\x{201C}\x{201D}]/u',
+            'label'   => 'double quotation marks',
+            'fix'     => 'Singapore house style uses single quotation marks.',
+        ],
+        // sg.md: whole dollars have no cents (S$1,000, not S$1,000.00).
+        [
+            'pattern' => '/S\$\d[\d,]*\.00(?!\d)/',
+            'label'   => 'a whole-dollar amount with ".00"',
+            'fix'     => 'Write whole dollars without cents, as in S$1,000.',
+        ],
+        // sg.md: do not write "SGD" or "Singapore dollars" before a figure: the S$ goes straight in front of the numerals.
+        [
+            'pattern' => '/\b(?:SGD|Singapore dollars?)\s?\d/',
+            'label'   => 'SGD or "dollars" written before a figure',
+            'fix'     => 'Write S$ straight in front of the numerals, as in S$1,000.',
+        ],
+        // sg.md: amounts carry S$, never a bare $ (the sources write "$20000", which reads as a US dollar here).
+        [
+            'pattern' => '/(?<![A-Za-z])\$\d/',
+            'label'   => 'a bare dollar sign in front of a figure',
+            'fix'     => 'Write Singapore dollars as S$, as in S$1,000, so they are not read as another dollar.',
+        ],
+        // sg.md: use a comma, never a space, as the thousands separator.
+        [
+            'pattern' => '/S\$\d{1,3}(?:[ \x{00A0}]\d{3})+\b/u',
+            'label'   => 'a space as the thousands separator',
+            'fix'     => 'Write amounts with a comma, as in S$20,000, not a space.',
+        ],
+    ],
 ];
 
 /**

@@ -33,7 +33,7 @@
  * When each country's tax year starts, and how it's written:
  *   slash   2026/27  (UK, South Africa)
  *   dash    2026–27  (Australia and New Zealand, with an en dash)
- *   single  2026     (US, Canada, Ireland: the tax year is the calendar year)
+ *   single  2026     (US, Canada, Ireland, Singapore: the year is the calendar year)
  * Keyed by jurisdiction code, like COUNTRY_WORDING. A country missing from
  * the list is treated as a calendar-year country.
  */
@@ -53,6 +53,12 @@ const COUNTRY_TAX_YEARS = [
     // (the "2027 tax year"). Richard approved the slash style on 4 Dec 2026. Must agree with the ZA jurisdiction row
     // (month 3, day 1).
     'ZA' => ['month' => 3, 'day' => 1, 'style' => 'slash'],
+    // Singapore (added 5 Dec 2026, plan: docs/content-maps/sg-content-map.md): income is taxed by calendar year and
+    // assessed in the next calendar year (the Year of Assessment, "YA 2027" for income earned in 2026). The year is
+    // written as the year of the income, in the single style as the US, Canada and Ireland, and each tax page names the
+    // YA in its first sentence. This is the plan's recommendation and Richard approved the plan on 5 Dec 2026. Must
+    // agree with the SG jurisdiction row (month 1, day 1).
+    'SG' => ['month' => 1, 'day' => 1, 'style' => 'single'],
 ];
 
 /**
