@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,property-taxes,property-tax-singapore,Property Tax,"How owner-occupier property tax is worked out in Singapore on a home's annual value, the bands and rates from 2025 and who qualifies for the lower rates.","## Property tax is charged on a home's annual value
+
+Property tax in Singapore is worked out by applying a rate to the property's annual value (AV), which IRAS sets from the estimated yearly rent. The rate rises in steps as the annual value rises, so the tax grows faster than the value. Owner-occupiers pay the lower owner-occupier rates, which IRAS sets out for each year.
+
+## The owner-occupier bands from 2025
+
+The owner-occupier rates from 1 January 2025 are:
+
+- annual value up to {fact:sg_pt_t1}: {fact:sg_pt_r1}
+- up to {fact:sg_pt_t2}: {fact:sg_pt_r2}
+- up to {fact:sg_pt_t3}: {fact:sg_pt_r3}
+- up to {fact:sg_pt_t4}: {fact:sg_pt_r4}
+- up to {fact:sg_pt_t5}: {fact:sg_pt_r5}
+- up to {fact:sg_pt_t6}: {fact:sg_pt_r6}
+- up to {fact:sg_pt_t7}: {fact:sg_pt_r7}
+- above {fact:sg_pt_t7}: {fact:sg_pt_r8}
+
+Each rate applies only to the slice of annual value in its band. The limits were raised from 1 January 2025 from the bands used in 2024, and the rates stayed in step with them.
+
+## Who gets the owner-occupier rates
+
+A home counts as owner-occupied when it is a condominium, an HDB flat or another residence that the owner lives in. The lower rates apply to one property only. A second home does not qualify, even if you live in it, and is taxed at the non-owner-occupier residential rates. IRAS shows the rate on your property tax notice. Other kinds of property pay {fact:sg_pt_other} of annual value.
+
+## Related pages
+
+IRAS's page also sets out the non-owner-occupier residential rates, which are not repeated here. The stamp duties on buying and selling a home are on their own pages.
+",Singapore Property Tax Rates for Homes,"Owner-occupiers in Singapore pay property tax from {fact:sg_pt_r1} to {fact:sg_pt_r8} on a home's annual value, with the first {fact:sg_pt_t1} at nil. See each band and who qualifies.",,
