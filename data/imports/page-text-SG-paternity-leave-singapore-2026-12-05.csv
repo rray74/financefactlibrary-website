@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,leave,paternity-leave-singapore,Paternity Leave and Shared Parental Leave,"How much Government-Paid Paternity Leave and shared parental leave working parents get in Singapore, who qualifies and when the leave must be taken.","## Fathers get four weeks of Government-Paid Paternity Leave
+
+A working father of a Singapore citizen child can take {fact:sg_gppl} of Government-Paid Paternity Leave (GPPL), including a self-employed father, when the child's birth, estimated delivery date or formal intent to adopt falls on or after 1 April 2025. Before that date the entitlement was 2 weeks, with another 2 weeks if the employer agreed. A father of a stillborn child is entitled to 2 weeks.
+
+## Who qualifies for paternity leave
+
+The child must be a Singapore citizen. You need to have been lawfully married to the child's mother at some point from conception until a year after the birth. An employee must have served the employer, and a self-employed father must have been in his work, for at least {fact:sg_gppl_service} before the birth, and a self-employed father must lose income during the leave. Adoptive fathers can qualify too. Dismissing an employee who is on GPPL has been an offence since 1 April 2025.
+
+## Taking paternity leave
+
+Without any agreement, the four weeks run together and start within {fact:sg_gppl_default} of the birth. If your employer agrees, you can take them any time in the {fact:sg_spl_window} after the birth, or split the weeks into days. You give your employer {fact:sg_gppl_notice} of notice, unless they accept a shorter period. The weeks are counted in your working days, up to 6 a week.
+
+## Shared parental leave
+
+Parents of a Singapore citizen child can also share parental leave, taken within {fact:sg_spl_window} of the birth. The amount is {fact:sg_spl} for children born from 1 April 2026, and {fact:sg_spl_prev} for children born between 1 April 2025 and 31 March 2026. The parents decide how to divide the weeks. Mothers are always eligible, and fathers must meet the marriage condition above. If the parents and the employer cannot agree on how to take it, it is taken in one block within 26 weeks of the birth.
+",Singapore Paternity Leave: {fact:sg_gppl},"Fathers of Singapore citizen children get {fact:sg_gppl} of paternity leave, and parents share {fact:sg_spl}. See who qualifies and when to take the leave.",,
