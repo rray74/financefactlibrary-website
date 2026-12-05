@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,savings-and-investments,deposit-insurance,deposit-insurance-singapore,Deposit Insurance,"How deposit insurance protects savings in Singapore if a bank or finance company fails, the insured limit, what is covered and what is not.","## Deposit insurance protects small depositors if a bank fails
+
+Banks and finance companies in Singapore are supervised by the Monetary Authority of Singapore (MAS), which works to keep the banking system stable. MAS does not guarantee any single institution. The Deposit Insurance (DI) Scheme exists to protect the core savings of small depositors if a full bank or finance company fails. The Singapore Deposit Insurance Corporation (SDIC) runs it.
+
+## How much is insured
+
+If a scheme member fails, all your insured deposits with that member are added together and insured up to {fact:sg_di_limit}. The deposits in different branches of the same member are added together too, so the limit is not doubled by using more than one branch. If you run a sole proprietorship, deposits in your own name are added to those in the business's name. A loan or credit card balance you owe the failed member does not reduce what SDIC pays you, although you still have to repay it.
+
+Money you hold with a scheme member under the CPF Investment Scheme or the CPF Retirement Sum Scheme is added up and insured separately, up to {fact:sg_di_cpf}. Insured deposits that a non-bank depositor holds in trust or in client accounts are insured up to {fact:sg_di_trust} for each account, with no adding together.
+
+## What is covered
+
+The scheme insures Singapore dollar deposits placed with a member in any of its branches in Singapore, held in:
+
+- a savings account
+- a fixed deposit account
+- a current account
+- the Supplementary Retirement Scheme, the CPF Investment Scheme or the CPF Retirement Sum Scheme
+- other products that MAS prescribes
+
+Individuals and other non-bank depositors, such as sole proprietorships, partnerships, companies, associations and societies, are covered.
+
+## What is not covered
+
+Foreign currency deposits, structured deposits and investment products such as unit trusts, shares and other securities are not insured. Each scheme member keeps a register of the insured deposits it offers, which you can check.
+",Singapore Deposit Insurance: {fact:sg_di_limit},"Deposits at Singapore banks are insured up to {fact:sg_di_limit} for each depositor at each scheme member. See what is covered, what is not and how the limit works.",,
