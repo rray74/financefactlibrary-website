@@ -42,7 +42,9 @@ below means the fetcher got a real page back. It does not mean a figure was chec
 - [x] Migrations 054 (jurisdiction row, hidden) and 055 (20 source rows), applied on MAMP. **Not yet on the server (waits for the push).** The launch migration comes later (next free number 056).
 - [x] `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the `S$` unit, `docs/house-style/sg.md`, the `sg.svg` flag and the line in `core.md`'s style list.
 - [ ] Run the slug collision query (below) on MAMP.
-- [ ] Build the reference page first (page 14, public holidays), then the rest in the order under "Order of work".
+- [x] The 17 launch pages are written, imported on MAMP and on the server, and committed one per page (5 December). See the build log.
+- [ ] **Launch:** `is_active = 1` on the `SG` row (a migration, next free number 056), once Richard says.
+- [ ] Deposit insurance (needs `sdic.org.sg`), and the rate and HDB pages if readable sources are found.
 
 ## Decisions (go-ahead and allowlist approved by Richard on 5 December 2026, the rest provisionally following the recommendations)
 
@@ -236,4 +238,16 @@ corporate tax rates. All need their source pages found and tested first.
 - Plan approved by Richard (Singapore next, `gov.sg` on the allowlist). The remaining decisions follow the plan's recommendations, provisionally.
 - `docs/house-style/sg.md` drafted and listed in `core.md`. `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries for `SG` added (the eight text rules tested on fourteen sentences). The `S$` unit added to the money units. `sg.svg` flag added. `gov.sg` added to `FACT_SOURCE_ALLOWLIST`, with a test that `sdic.org.sg` and look-alike domains are refused (every `gov.sg` subdomain is admitted by design).
 - Migrations 054 (the `SG` row, hidden, `is_active` 0) and 055 (20 source rows) written and applied on MAMP. `/sg/` answers 404, as it should while hidden. The two Ministry of Manpower leave pages (annual leave and sick leave) still need a test from the server before a card cites them.
-- Not done: any page. First is page 14, the public holidays reference page, then the income tax pages. Also the push and the server migration, the slug collision query and the launch migration.
+- Pushed (`5b169d5`), deployed, and migrations 054 and 055 applied on the server. The two Ministry of Manpower leave pages read from the server too.
+- **17 launch pages written (5 December 2026, in three batches, hidden drafts, subjects 307 to 323).** Facts and page text imported on MAMP and on the server, one commit per page. Richard asked for the pages to be drafted without a preview step, so **no page is stamped reviewed** and no AI check was run. Every page passed the free triage (typed fixed figures and names of bodies are the only notes left) and every placeholder fills. The 17: Public Holidays, Annual Leave and Sick Leave, Maternity Leave, Paternity Leave and Shared Parental Leave, Childcare Leave, Income Tax Rates, Personal Income Tax Reliefs, GST, Property Tax, Buyer's Stamp Duty, Additional Buyer's Stamp Duty, Seller's Stamp Duty, CPF Contribution Rates, CPF Retirement Sums, Supplementary Retirement Scheme, Silver Support Scheme, Employment Pass Qualifying Salary. Slugs end in `-singapore`.
+- **How the 17 differ from the 18 planned:** the deposit insurance page (page 13) was not built because `sdic.org.sg` is not on the allowlist (only `gov.sg` was approved). The CPF interest rates page (rate page) and the HDB grants page stay held back.
+- **Source notes, for Richard to know when checking the live site:**
+  - **Public holidays:** the page lists 2025, 2026 and 2027. Cards hold the 2026 and 2027 dates (date-type cards), and the count of 11 is counted from the list, since the page does not state it. `{tax_year}` therefore shows 2027 in the title.
+  - **Income tax:** the table is labelled "From YA 2024 onwards". IRAS lists a Personal Income Tax Rebate for YA 2024 and YA 2025 only, and the page says so without claiming none exists now.
+  - **Stamp duties:** Seller's Stamp Duty uses only the table for homes bought on or after 4 July 2025, and the older holding period is mentioned in words. For Buyer's Stamp Duty the page's table is ambiguous about the non-residential rate above the top band, but its text says the non-residential top rate is lower, so the page says non-residential property pays the earlier rate there.
+  - **CPF rates:** the table covers citizens and Permanent Residents from the third year of PR status, for monthly wages above S$750. The wage ceilings were not found and are not stated. The CPF retirement sums are for members turning 55 in 2026.
+  - **Employment Pass:** the cards hold the minimums in force. MOM's page also lists higher minimums for applications from 1 January 2027, which are mentioned without figures.
+  - **Maternity and childcare leave:** MOM's pages say enhancements announced at the 2026 National Day Rally are coming, with details later. The text says so and gives no figures.
+  - **Property tax:** the page gives the owner-occupier scale from 1 January 2025. The non-owner-occupier rates are on the same page and were left out.
+  - **Annual leave:** MOM's worked examples use dates from 2013 to 2016, and the text says they illustrate the rule.
+- Not done: deposit insurance (needs `sdic.org.sg`), CPF interest rates (rate page), HDB housing grants (page unreadable), the AI check on the 17 pages (costs money), the nightly check for Singapore, and the launch (`is_active = 1`, a migration, next free number 056).
