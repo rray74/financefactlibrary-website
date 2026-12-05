@@ -1,0 +1,233 @@
+# Singapore content map
+
+Status: **plan only, first written 4 December 2026 (source tests run from the Mac and the server the same day). Nothing is built, nothing is decided, nothing in code or the database has changed.**
+The plan lists **20 pages** (18 can be built from the sources read so far and are proposed as the launch set; 2 are held back, see their rows) and a second wave, in the
+shape of `za-content-map.md` and `ie-content-map.md` (the templates). The tables hold **no figure values**: a value goes into a CSV only after it has been read off its official
+source page on the day the CSV is built (`core.md`, `scripts/read-source.php`). Where a page's *kind* of figure is named, it is a label.
+
+Why Singapore: it was proposed on 4 December 2026 as the next country after South Africa. English is the main language of government and business, the sources are clear,
+static government pages that read from both machines, it is one jurisdiction with no regional layer, and its readers search high-value topics (CPF, income tax, property stamp
+duties, HDB grants). The audience is smaller than South Africa's. The traffic and ranking reasons are judgements, not search-volume data. Check Search Console for the existing
+pages before committing if the choice is still open.
+
+How the sources were found: addresses came from web search results and from a first test on 4 December 2026 (the IRAS, CPF and Ministry of Manpower pages). They were then
+**tested with `scripts/check-source-access.php` from the Mac and from the server the same day** and read with `read-source.php` for the kinds of figure they state. "Read"
+below means the fetcher got a real page back. It does not mean a figure was checked. Search summaries also quoted figures. They are **not recorded here**, and several are
+**unverified until the page itself is read**.
+
+## What already exists in code for Singapore
+
+| Where | What is there |
+|---|---|
+| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | **Nothing for `SG`.** Income is taxed by calendar year, and the tax is assessed in the next calendar year, which IRAS calls the Year of Assessment (YA). Income earned in 2026 is assessed in YA 2027. Needs a style decision, see below |
+| `includes/functions.php`, `COUNTRY_WORDING` | **Nothing for `SG`.** Needs short "Singapore", adjective "Singapore" or "Singaporean", sources "IRAS, the CPF Board and the Ministry of Manpower" (to confirm) |
+| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | No `SG` rules yet |
+| `jurisdictions` row, sources, `FACT_SOURCE_ALLOWLIST` | **Nothing yet** |
+| Currency unit | The code shows `£`, `$`, `€` and `R` before a number. **`S$` is not supported yet**: it needs the same small change that added `R` for South Africa (`formatFactValue()` in `includes/functions.php` and the type detector in `includes/fact-writer.php`) |
+| Flag | `public/assets/img/flags/sg.svg` is not in the folder yet (copy it from circle-flags, MIT, and note it in `public/assets/fonts/LICENSES.txt` and `docs/design-style.md`) |
+| Slugs | Generic slugs are taken by other countries (`income-tax-rates`, `public-holidays`, `capital-gains-tax` and others appear in earlier CSVs), so Singapore needs a `-singapore` suffix on generic subjects |
+
+## To do
+
+`[x]` done, `[ ]` still to do. Last updated 4 December 2026.
+
+- [x] Test the main official sites from the Mac and the server (4 December): IRAS, the CPF Board, the Ministry of Manpower, the Ministry of Finance, the government benefits site and
+      SDIC all read, from both machines. **16 of 20 addresses in the second round read from both. Not readable from either machine: three CPF "service/article" pages (the Enhanced
+      Retirement Sum, the Basic Retirement Sum and the monthly payouts pages) and the HDB flat and grant eligibility page.**
+- [x] Read the key pages with `read-source.php` (4 December): see "What the source pages state" below.
+- [ ] **Richard approves or edits this plan** (page list, the decisions below).
+- [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
+- [ ] Migrations for the `SG` jurisdiction row, then source rows, then the launch migration (check `sql/migrations` for the next free number: 053 at the time of writing).
+- [ ] `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the `S$` unit, `docs/house-style/sg.md`, the `sg.svg` flag and the line in `core.md`'s style list.
+- [ ] Run the slug collision query (below) on MAMP.
+- [ ] Build the reference page first (page 14, public holidays), then the rest in the order under "Order of work".
+
+## Decisions waiting
+
+1. **Is Singapore the next country, and how many pages at launch?** The plan proposes the 18 buildable pages. The drip now runs 3 a day across all countries, so a new country joins the
+   same queue (`docs/drip-rules.md`).
+2. **Domains on the allowlist.** Every Singapore government agency site (`iras.gov.sg`, `cpf.gov.sg`, `mom.gov.sg`, `mof.gov.sg`, `hdb.gov.sg`, `govbenefits.gov.sg`) is a subdomain of
+   `gov.sg`, so **allowing `gov.sg` once admits them all**, as `gov.ie` and `gov.za` do. `sdic.org.sg` (the Singapore Deposit Insurance Corporation, a statutory body) is separate.
+   **Recommend `gov.sg` now, and `sdic.org.sg` when page 13 is built.**
+3. **Tax year style.** The rates and reliefs are labelled by Year of Assessment (for example "YA 2027"), which is the year after the income was earned. Options: write the year of the
+   income (2026) with `COUNTRY_TAX_YEARS` set to a calendar year in the single style, and say "Year of Assessment 2027, for income earned in 2026" on first mention; or write the
+   YA as the page's year. **Recommend the calendar year of income in the single style, with the YA named in the first sentence of each tax page**, so `{tax_year}` agrees with the
+   other calendar-year countries.
+4. **Writing amounts.** The sources write "$20000" for Singapore dollars. Options: `S$` (the Singapore convention in international writing, and it separates these pages from the
+   other dollar countries), or `$`. **Recommend `S$` in front of the numerals, with a comma, no cents on whole dollars, and the small code change above.** Spelling follows British English.
+5. **Names.** Use the official name for each thing: the Inland Revenue Authority of Singapore (IRAS), the Central Provident Fund (CPF) and the CPF Board, Medisave, the Housing & Development
+   Board (HDB), the Ministry of Manpower (MOM), the Supplementary Retirement Scheme (SRS), the Goods and Services Tax (GST), Buyer's Stamp Duty (BSD), Additional Buyer's Stamp Duty
+   (ABSD), Seller's Stamp Duty (SSD), the Basic, Full and Enhanced Retirement Sums, CPF LIFE, the Silver Support Scheme, Government-Paid Maternity and Paternity Leave. Say "Singapore
+   Citizen" and "Permanent Resident" as the sources do, with capitals.
+6. **Category names.** Proposed: Tax; Savings & Investments; Pensions & Retirement; Mortgages & Property; Work & Benefits.
+7. **Rate page.** CPF interest rates (page 19) are held back as a possible rate page. See its row. Singapore has no policy interest rate (the Monetary Authority of Singapore uses the
+   exchange rate), so there is no central bank rate page.
+8. **Regions.** Singapore has no states or provinces, so no sub-region rows are needed. Where a figure differs by flat type or area, the page says so.
+9. **Drip pace.** Start the Singapore drip alongside the others, or hold until the second waves finish.
+
+## The 20 pages listed (18 buildable, 2 held back)
+
+Each row: the page, why it is in, the kinds of figure planned, the source address, whether it read, and when it changes.
+Prefer the agency page over a news article. Where a news item or a parliamentary reply is the only source, say so in the card note.
+
+### Tax (7 pages)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 1 | **Income tax rates** `income-tax-rates-singapore` | Anchor tax page | The resident bands (a band width and a rate for each) and the top rate | `https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates` | OK. **Labelled "From YA 2024 onwards", so it has not changed for several years** | Each Budget. **Dated wording** |
+| 2 | **Personal income tax reliefs** `tax-reliefs-singapore` | The reliefs, not allowances, decide the tax | Earned Income Relief by age, the CPF cash top-up relief maximum, the overall relief cap | `https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief` and the CPF cash top-up relief page in the same section | Both OK. **The personal income tax rebate was not found. Look again before writing "no rebate"** | Each Budget |
+| 3 | **Goods and Services Tax (GST)** `gst-singapore` | The consumption tax | The prevailing rate and the dates of the earlier rates | `https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/current-gst-rates` | OK | Budget |
+| 4 | **Property tax** `property-tax-singapore` | Yearly tax on homes with owner-occupier and other rates | The owner-occupier annual value bands and rates, the non-owner-occupier rates | `https://www.iras.gov.sg/taxes/property-tax/property-owners/property-tax-rates` | OK. **The tables did not come out of the page text in the first read: find them before building** | Budget |
+| 5 | **Buyer's Stamp Duty (BSD)** `buyers-stamp-duty-singapore` | The tax on every property purchase | The bands and rates for residential property, the top rate | `https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)` | OK | Budget. **Dated wording** |
+| 6 | **Additional Buyer's Stamp Duty (ABSD)** `additional-buyers-stamp-duty-singapore` | A large cost for second homes and for foreigners | Rates by buyer type and by number of residential properties | `https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)` | OK | When the Government changes it. **Dated wording** |
+| 7 | **Seller's Stamp Duty (SSD)** `sellers-stamp-duty-singapore` | A charge on selling a home soon after buying it | The holding period and the rate for each year of it | `https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property` | OK. **The page keeps a table for each earlier period, so use only the table for sales of homes bought on or after 4 July 2025** | When the Government changes it |
+
+Subcategories: Income tax (1, 2), Consumption tax (3), Property taxes (4, 5, 6, 7).
+
+### Savings and investments (1 page buildable, 1 held)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 13 | **Deposit insurance** `deposit-insurance-singapore` | What a bank failure protects | The insured amount per depositor for each scheme member | `https://www.sdic.org.sg/` | OK. **A home page: look for a deeper page that states the coverage and the separate cover for client accounts. Needs `sdic.org.sg`** | When the limit changes |
+| 19 | **CPF interest rates** `cpf-interest-rates-singapore` (**held back**) | The rates people ask about | The rate on each account and the extra interest | `https://www.cpf.gov.sg/member/growing-your-savings/earning-higher-returns/earning-attractive-interest` | OK. **The Ordinary Account rate is reviewed every quarter and the page names the quarter, so this is a rate page: no rate typed or placeholder in any field, nothing on rising or falling, and the 42-day check (core.md, section 2)** | Quarterly |
+
+### Pensions and retirement (4 pages)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 8 | **CPF contribution rates** `cpf-contribution-rates-singapore` | The payroll charge for every employee | Employee, employer and total rates by age group, the monthly wage ceiling | `https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay` | OK. **The rate table is on the page. The wage ceiling was not found in the text: find the page that states it** | 1 January. **Dated wording** |
+| 9 | **CPF retirement sums** `cpf-retirement-sums-singapore` | The target amounts at 55 | The Basic, Full and Enhanced Retirement Sums, and the estimated monthly payouts | `https://www.cpf.gov.sg/member/infohub/educational-resources/what-is-the-cpf-retirement-sum` | OK. **The dedicated CPF pages for each sum did not read. The Enhanced Retirement Sum rises each year, and the Basic and Full sums depend on the year a member turns 55: say so on the page. The year labels must be read from the page** | 1 January. **Dated wording** |
+| 10 | **Supplementary Retirement Scheme (SRS)** `supplementary-retirement-scheme-singapore` | A tax-relief retirement account | The yearly contribution caps for citizens and for foreigners, the share of withdrawals that is taxable | `https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/special-tax-schemes/srs-contributions` and `https://www.mof.gov.sg/news-resources/supplementary-retirement-scheme/` | Both OK. **The caps did not come out of the text in the first read: find them** | When the Government changes it |
+| 11 | **Silver Support Scheme** `silver-support-scheme-singapore` | Quarterly cash for lower-income seniors | The payment range, the CPF limit at 55, the household income limit per person, the age | `https://www.mom.gov.sg/employment-practices/silver-support-scheme` | OK | When the Government changes it. **Dated wording** |
+
+Subcategories: CPF (8, 9), Other retirement schemes (10), Support for seniors (11).
+
+### Mortgages and property (1 page held)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 20 | **HDB housing grants** `hdb-housing-grants-singapore` (**held back**) | The biggest first-home subsidies | The grant amounts, the household income ceiling | the HDB flat and grant eligibility page | **BLOCKED.** The HDB page answers but the fetcher cannot read it from either machine. The older HDB addresses tested earlier also failed. Find a readable page (for example a CPF Board page on the housing grants) or drop to the second wave | Government announcements |
+
+The stamp duties (5, 6, 7) and property tax (4) are in the Tax category because their sources are IRAS. Move them to Mortgages & Property if Richard prefers.
+
+### Work and benefits (6 pages)
+
+| # | Page and slug | Why it is in | Planned figures (labels only) | Source address | Read | Changes when |
+|---|---|---|---|---|---|---|
+| 14 | **Public holidays** `public-holidays-singapore` (**the reference page**) | Fixed list, one source, no regional layer: settles `sg.md` first | The number of public holidays and the dates for the year | `https://www.mom.gov.sg/employment-practices/public-holidays` | OK. **The page lists 2025 and 2026 dates. Check it shows the next year before the page is built** | Each year |
+| 12 | **Annual leave and sick leave** `annual-leave-and-sick-leave-singapore` | Fixed in law (the Employment Act) | Days of annual leave in the first year and the yearly increase, the sick leave days for outpatient and hospital care | `https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement` and `https://www.mom.gov.sg/employment-practices/leave/sick-leave/eligibility-and-entitlement` | Both OK from the Mac (**not yet tested from the server**). **The annual leave table uses example dates from 2013 to 2016: read it as the rule, not as figures for a year** | Fixed in law, under review |
+| 15 | **Maternity leave** `maternity-leave-singapore` | Government-paid leave | The weeks of Government-Paid Maternity Leave and of Employment Act leave, the service needed | `https://www.mom.gov.sg/employment-practices/leave/maternity-leave/eligibility-and-entitlement` | OK | When the Government changes it |
+| 16 | **Paternity leave and shared parental leave** `paternity-leave-singapore` | Newer leave rules for fathers and couples | The weeks of paternity leave and of shared parental leave, the dates the rules started | `https://www.mom.gov.sg/employment-practices/leave/paternity-leave` and the shared parental leave page (**address to test**) | Paternity OK. **The page gives the entitlement by the child's date of birth. Dated wording** | When the Government changes it |
+| 17 | **Childcare leave** `childcare-leave-singapore` | Paid days for parents | The days for a citizen child and for a non-citizen child | `https://www.mom.gov.sg/employment-practices/leave/childcare-leave/eligibility-and-entitlement` | OK | When the Government changes it |
+| 18 | **Employment Pass qualifying salary** `employment-pass-singapore` | A high-interest topic for people moving to Singapore | The minimum monthly salary and the scoring threshold | `https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility` | OK. **The page says there are updates and holds the salary on a section that did not come out of the text: find it** | When MOM changes it. **Dated wording** |
+
+Subcategories: Public holidays (14), Leave (12, 15, 16, 17), Work passes (18).
+
+Singapore has **no national minimum wage** (the Government uses the Progressive Wage Model for certain jobs). Do not write a minimum wage page, and say so on the leave or pay pages if it comes up.
+
+## What the source pages state (read 4 December 2026)
+
+Kinds of figure only. "Date" is what the page itself says, which is not always right.
+
+| Page (publisher) | Kinds of figure it states | Date label |
+|---|---|---|
+| IRAS, individual income tax rates | The resident rates from YA 2024 onwards, with the tax payable at each band, the top rate | none |
+| IRAS, Earned Income Relief | The relief by age band, capped at earned income | for YA 2026 |
+| IRAS, CPF cash top-up relief | The maximum for self and for family, the overall relief cap, the end of relief for matched top-ups | for YA 2026 |
+| IRAS, SRS contributions | The overall relief cap and the contribution rules. The SRS caps are on this page or the MOF page | for YA 2026 |
+| IRAS, property tax rates | The owner-occupier progressive scale, a flat rate for other properties. **Tables not read from the text** | 2027 bill mentioned |
+| IRAS, Seller's Stamp Duty | A table of rates for each of several periods, the latest from 4 July 2025 | the 3 July 2025 announcement |
+| IRAS, GST | The prevailing rate and a history of earlier rates | none |
+| CPF Board, contribution rates | The rates by age group for employee and employer from 1 January 2026 | 2026 |
+| CPF Board, interest rates | The Ordinary Account rate for the quarter and the extra interest | 1 October 2026 to 31 December 2026 |
+| CPF Board, retirement sums | The three retirement sums and estimated payouts for those turning 55 in 2026 | 2026 |
+| MOM, public holidays | A list of holidays with dates for 2025 and 2026 | none |
+| MOM, annual leave and sick leave | The entitlement by year of service, outpatient and hospitalisation days, pro-rating | none |
+| MOM, maternity, paternity and childcare leave | The weeks or days of each, the conditions, the dates rules started | none |
+| MOM, Employment Pass | The scheme's criteria. The salary figure is not in the text read | updates on 3 November 2026 |
+| MOM, Silver Support Scheme | The payment amounts, the CPF limit at 55, the household income limit, the age | none |
+| MOF, Supplementary Retirement Scheme | How the scheme works and the relief cap | 15 April 2026 |
+| Government benefits site, Budget 2026 measures | One-off payments (a cost-of-living payment, a CPF top-up, U-Save, CDC Vouchers) with eligibility | 19 November 2026 |
+| SDIC | The amount insured per depositor for each member, in Singapore dollars | none |
+
+### What this means for the plan
+
+1. **Several pages read fully, a few figure tables did not.** The property tax scales, the SRS caps, the CPF wage ceiling and the Employment Pass salary are all on pages that read, but
+   the figures did not come out of the text in the first pass. Read each page again with `--find=` and the figure's label before it goes in a CSV.
+2. **The CPF Board's own article pages and the HDB page cannot be read.** The CPF "infohub" page on the retirement sums reads and states the figures, so page 9 rests on that. The HDB grants
+   page is held back until a readable page is found.
+3. **Many rules changed in 2025 and 2026**: SSD was raised on 4 July 2025, paternity leave and shared parental leave changed, and annual leave is under review. Check each page's content,
+   never its label, and record the date the page was read in the card note.
+4. **The next Budget lands in about three months.** Budget 2027 is expected in February 2027. Reliefs and rebates follow it. Add the dated wording to the key dates in `docs/TODO.md` when
+   each page is built.
+5. **The tax year in the sources is the Year of Assessment.** A reader looking for "2026 tax rates" may mean the income year or the YA, so every tax page names both.
+
+## Things that differ from the UK and the other countries
+
+- **The Year of Assessment is the year after the income.** Tax on 2026 income is "YA 2027".
+- **The CPF is the main retirement and housing savings system**, with three accounts that earn different interest and each member's contributions split between them. It is a payroll charge and
+  a savings pot at the same time. Never call a CPF contribution a tax.
+- **Reliefs, not allowances or credits.** Singapore reduces taxable income with reliefs and then applies the rates, and there is an overall cap on the total of reliefs claimed.
+- **No capital gains tax, no inheritance tax and no minimum wage.** Do not write pages on them, but mention it in one sentence where a reader might look for them.
+- **Currency is the Singapore dollar**, `S$` in front of the number, a comma for thousands.
+- **Property stamp duties are large and depend on who buys.** BSD, ABSD and SSD get a page each because each decides a purchase.
+
+## Slugs
+
+Subject slugs are unique across all countries. Rule used: a plain descriptive slug, with `-singapore` added where the subject is generic.
+Run this on the local database before importing anything. Any row it returns needs a different Singapore slug:
+
+```
+SELECT slug, status FROM subjects WHERE slug IN (
+  'income-tax-rates-singapore','tax-reliefs-singapore','gst-singapore','property-tax-singapore',
+  'buyers-stamp-duty-singapore','additional-buyers-stamp-duty-singapore','sellers-stamp-duty-singapore',
+  'cpf-contribution-rates-singapore','cpf-retirement-sums-singapore','supplementary-retirement-scheme-singapore',
+  'silver-support-scheme-singapore','deposit-insurance-singapore','cpf-interest-rates-singapore',
+  'public-holidays-singapore','annual-leave-and-sick-leave-singapore','maternity-leave-singapore',
+  'paternity-leave-singapore','childcare-leave-singapore','employment-pass-singapore','hdb-housing-grants-singapore');
+```
+
+Public addresses would be `/sg/<category>/<subcategory>/<slug>/`. Take the real address from the sitemap, never from the slug.
+
+## The jurisdiction row
+
+A migration (next free number, check the folder first), modelled on `050_south_africa_jurisdiction.sql` and `052_south_africa_launch.sql`. No semicolons in comments or text.
+
+| Column | Value |
+|---|---|
+| `code` | `SG` |
+| `name` | Singapore |
+| `url_prefix` | `sg` |
+| `currency_code`, `locale` | `SGD`, `en-SG` |
+| `tax_year_start_month`, `tax_year_start_day` | 1, 1 (must agree with `COUNTRY_TAX_YEARS`) |
+| `is_active` | **0** until launch |
+| Sub-regions | None |
+
+## The source allowlist
+
+| Domain | Used by | Status |
+|---|---|---|
+| `gov.sg` | Pages 1 to 12, 14 to 20 (IRAS, CPF Board, MOM, MOF, HDB and the government benefits site are all subdomains of it) | **Needs approval** (code change in `includes/fact-writer.php`). Read from the Mac and the server. Admits every Singapore government agency, like `gov.ie` and `gov.za` |
+| `sdic.org.sg` | Page 13 | **Ask only when page 13 is built** |
+
+Source rows for the `sources` table would go in a migration, as for South Africa (051): one row per page used, `is_allowlisted` 1, `source_type` primary.
+
+## Second wave (not in the launch set)
+
+CPF LIFE and the monthly payouts, the CPF contribution allocation rates and the wage ceilings, Medisave, the CPF Housing Grants and the HDB loan rules (once a readable page is found), the
+Government Paid-Leave portal pages, the GST Voucher and the Budget 2026 one-off payments, the Child Development Account and Baby Bonus, the Employment Pass and S Pass criteria in more detail,
+the Progressive Wage Model, the Workfare Income Supplement, the Majulah Package and the Assurance Package, property tax reliefs, the Employment Act's overtime and rest day rules, and the
+corporate tax rates. All need their source pages found and tested first.
+
+## Order of work
+
+1. Richard approves the plan and the decisions above.
+2. Allowlist change (`gov.sg`), the `SG` jurisdiction migration (hidden), source rows, then the `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the `S$` unit, the flag and `sg.md`.
+3. Build page 14 (public holidays) first as the reference page, then the income tax pages (1, 2, 3), then the property pages and the rest. One commit per page, as the other countries.
+4. Import as hidden drafts on MAMP, triage (with `--include-hidden`), then the server. Do not switch the country on until Richard says: the launch is `is_active = 1` on the `SG` row (a migration) and the
+   global drip does the rest.
+5. Put the February 2027 Budget refresh in the key dates in `docs/TODO.md` as soon as the first tax page is written.
+
+## Build log
+
+Nothing built yet.
