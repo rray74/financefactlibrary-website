@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,other-retirement-schemes,supplementary-retirement-scheme-singapore,Supplementary Retirement Scheme (SRS),"How the Supplementary Retirement Scheme works in Singapore, the yearly contribution caps, the tax relief and how withdrawals are taxed.","## The SRS is a voluntary retirement account with tax relief
+
+Singapore's Supplementary Retirement Scheme (SRS) is an extra savings account for retirement, alongside the CPF. It was introduced in 2001, is voluntary and is run by the private sector, and the money can be invested. Contributions earn tax relief, the investment returns are not taxed before you withdraw, and withdrawals get a tax concession at retirement.
+
+## How much you can pay in
+
+Each year you can contribute up to {fact:sg_srs_cap} if you are a Singapore Citizen or Permanent Resident, and up to {fact:sg_srs_cap_fr} if you are a foreigner. These caps have applied since 1 January 2016. Contributions can be made whenever you like until 31 December. The relief counts towards the overall cap of S$80,000 a year on all personal income tax reliefs.
+
+A foreigner declares that status to the SRS operator each year, and a person who becomes a citizen or Permanent Resident must update the operator. Opening SRS accounts with more than one operator is an offence.
+
+## How withdrawals are taxed
+
+- Withdrawals taken before the statutory retirement age are taxed in full and attract a {fact:sg_srs_penalty} penalty.
+- At or after the retirement age that applied when you first contributed, or on medical grounds, only {fact:sg_srs_conc} of a withdrawal is taxed, and you can spread withdrawals over {fact:sg_srs_spread}.
+- On death or terminal illness, up to {fact:sg_srs_death} of withdrawals is exempt.
+",Singapore Supplementary Retirement Scheme,The SRS contribution cap in Singapore is {fact:sg_srs_cap} a year for citizens and PRs and {fact:sg_srs_cap_fr} for foreigners. See the relief and withdrawal rules.,,
