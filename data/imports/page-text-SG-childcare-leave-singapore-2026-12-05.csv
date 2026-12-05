@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,leave,childcare-leave-singapore,Childcare Leave,"How many days of paid childcare leave parents get in Singapore each year, the age limit, the cap for each child and the days for older children.","## Parents get paid days off each year for young children
+
+Parents who work and have a Singapore citizen child below {fact:sg_cc_age} get {fact:sg_cc_citizen} of paid Government-Paid Childcare Leave (GPCL) each year, under the Child Development Co-Savings Act. Each parent gets the days, whatever the number of children, until the year the youngest child turns {fact:sg_cc_age}. Parents of a child who is not a citizen get {fact:sg_cc_other} a year under the Employment Act.
+
+## Who qualifies
+
+The child must be under {fact:sg_cc_age} and, for the six days, a Singapore citizen. An employee must have served the employer, and a self-employed parent must have been in their work, for at least 3 months continuously, and a self-employed parent must lose income during the leave.
+
+## How it is paid and used
+
+The employer pays the first 3 days at your gross rate of pay, and the Government reimburses the other 3 days up to a cap, which includes CPF contributions. Across a child's early years the total is limited to {fact:sg_cc_cap}. It is based on the calendar year by default, though you can agree another 12-month period with your employer. Unused days lapse at the end of the leave year.
+
+## Older children
+
+An extra {fact:sg_cc_ext} of extended childcare leave may be available when your youngest citizen child is 7 to 12.
+
+## What may change
+
+MOM's page says that, as announced at the 2026 National Day Rally, childcare leave will increase and the Government will reimburse employers for the full length of the leave, with the details and start date to follow. They are not in the figures above.
+",Singapore Childcare Leave: {fact:sg_cc_citizen} a Year,Parents of a Singapore citizen child under 7 get {fact:sg_cc_citizen} of paid childcare leave a year. See the days for other children and the cap for each child.,,
