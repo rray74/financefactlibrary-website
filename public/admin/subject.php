@@ -3,12 +3,8 @@ require_once __DIR__ . '/../../includes/functions.php';
 require_once __DIR__ . '/../../includes/fact-writer.php';
 require_once __DIR__ . '/../../includes/admin-auth.php';
 require_once __DIR__ . '/../../includes/admin-queries.php';
-require_once __DIR__ . '/../../includes/ai-drafts.php'; // AI drafts of the four text fields
-require_once __DIR__ . '/../../includes/ai-polish.php'; // the polish loop and its background queue
 require_once __DIR__ . '/../../includes/text-checks.php'; // quick checks and the AI check of the text
-require_once __DIR__ . '/../../includes/ai-fixes.php';     // "Propose fix": an AI fix for one finding of the check
 require_once __DIR__ . '/../../includes/review-flags.php'; // why this page needs reviewing, if it does
-require_once __DIR__ . '/../../includes/lessons.php';       // keeps drafts with the saved text, to learn from the edits
 
 // Must be first: sends anyone not logged in to /admin/login.php.
 requireAdmin();
@@ -18,37 +14,14 @@ requireAdmin();
  * title and description) and status, plus the label, context and review cadence of
  * each fact the page owns, and add new facts to it.
  *
- * AI drafts: pages without an explanation are drafted overnight by
- * scripts/draft-pages.php, and "Draft this page" redrafts one now. The
- * draft (all four text fields) is stored in subject_drafts and shown
- * under each field with a "Use draft" button, which copies it into the
- * box. Nothing reaches the live page until you click Save page details,
- * and saving with an explanation clears the draft.
- *
- * Propose fix (includes/ai-fixes.php): each finding of the AI check has a
- * button that asks the AI for the smallest change that fixes just that finding.
- * The proposal (old words, new words, why) is shown under the finding, with
- * "Apply to the box", which changes that one passage in the text box. Nothing is
- * saved until you save the page. Proposals are kept in the session, per page and
- * finding number, and cleared when the AI check is run again or the page is saved.
- *
- * "Propose fixes for all findings" asks for a proposal for every finding that has
- * none yet (substance findings first), reading the source pages once. A request has a
- * time limit, so it stops after about a minute and says how many are left; click it
- * again for the rest. "Apply all proposals" applies every proposal shown, one at a time,
- * each all-or-nothing. After either, the message at the top gives the AI use and its
- * estimated cost (see AI_PRICES), so what the editor's AI buttons cost is visible.
+ * Pages are written in Claude Code and imported from a CSV (docs/content-creation-process.md),
+ * so this editor no longer drafts, polishes or proposes fixes: it is for reading, small edits
+ * and running the AI check.
  *
  * Checks (includes/text-checks.php): quick house-style checks run on the
  * saved text whenever the page opens. "Check with AI" reads whatever is in
  * the boxes against the page's figures and source pages, without saving,
  * and the result stays on the page, marked if the text has changed since.
- *
- * Learning (includes/lessons.php): when a page is saved with an explanation
- * while it still has an AI draft, the draft and the saved text are kept
- * together, so the lessons page can suggest what the AI should learn from
- * how it was edited. The AI draft and the AI check are both given the
- * approved lessons.
  *
  * Review flags (includes/review-flags.php): if the page needs reviewing,
  * the reasons are shown at the top of Page details. Saving the page
@@ -105,17 +78,8 @@ foreach ($facts as $fact) {
 // Text with its placeholders filled in, as the public page shows it.
 $fillPreview = fn(?string $text) => fillPlaceholders($text, $countryCode, $facts);
 
-// This page's stored AI draft (subject_drafts), or NULL.
-$draft = getSubjectDraft($subjectId);
-// This page's latest polish job (migration 020), or NULL.
-$polishJob = getPolishJob($subjectId);
-
 // This page's latest AI text check (subject_text_checks), or NULL.
 $textCheck = getSubjectTextCheck($subjectId);
-
-// Fixes proposed for that check's findings, by finding number (1 = the first), kept in
-// the session by the "Propose fix" buttons. See includes/ai-fixes.php.
-$fixProposals = $_SESSION['fix_proposals'][$subjectId] ?? [];
 
 // Where in the page to land after saving, so you're returned to the form
 // you just used rather than the top.
@@ -149,8 +113,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
             $result = aiTextCheck($subject, $facts, $typed);
             saveSubjectTextCheck($pdo, $subjectId, $result, textCheckHash($typed));
-            // The old finding numbers no longer mean anything, so neither do proposals made for them.
-            unset($_SESSION['fix_proposals'][$subjectId]);
             rememberAdminInput($_POST);
 
             $found = count($result['findings']);
@@ -158,125 +120,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ? "AI check: $found thing" . ($found === 1 ? '' : 's') . ' to look at, listed under Page details.'
                 : 'AI check: no problems found.') . ' Nothing has been saved.');
 
-        } elseif ($action === 'save_subject' && !empty($_POST['queue_polish'])) {
-            // "Draft and polish in the background": add the page to the polish
-            // queue (migration 020). A cron job (scripts/run-polish-jobs.php)
-            // drafts it, runs the AI check and rewrite loop, stores the result
-            // as the page's draft and emails. Nothing is drafted here, so this
-            // returns at once; what is typed comes back unchanged.
-            $returnAnchor = '#subject-details';
-            $jobId = queuePolishJob($pdo, $subjectId);
-            rememberAdminInput($_POST);
-
-            if ($jobId === null) {
-                setAdminFlash('info', 'This page is already waiting in the polish queue, or being polished now.');
-            } else {
-                setAdminFlash('info', 'Queued. The draft will be written and polished in the background, which takes about five to ten minutes. '
-                    . 'You will get an email, and the draft appears here. You can leave this page.');
-            }
-
-        } elseif ($action === 'save_subject' && isset($_POST['propose_fix'])) {
-            // "Propose fix" beside one finding of the AI check. The button is inside
-            // the page details form, so everything typed comes back too and is put
-            // back in the boxes unchanged. Nothing is saved or changed: the proposal
-            // is shown under the finding, and "Apply to the box" (JavaScript) makes the
-            // change in the text box. The number is the finding's place in the check
-            // plus one, so that the first finding's value is not 0 (which isset()
-            // accepts but which reads as empty elsewhere).
-            $returnAnchor = '#text-check';
-
-            // Reading the source pages and the AI together can take a minute or two.
-            set_time_limit(300);
-            keepDbConnectionOpenForAi($pdo);
-            claudeUsageLedger(null, true); // so the message can say what this cost
-
-            $typed = [];
-            foreach (array_keys(TEXT_FIELD_LABELS) as $field) {
-                $typed[$field] = (string) ($_POST[$field] ?? '');
-            }
-            $number = (int) $_POST['propose_fix'];
-            $finding = $textCheck['findings'][$number - 1] ?? null;
-            if (!$finding) {
-                throw new RuntimeException('That finding is not in the latest AI check any more. Run Check with AI again.');
-            }
-
-            $proposal = proposeFix($pdo, $subject, $facts, $typed, $finding);
-            if (session_status() !== PHP_SESSION_ACTIVE) {
-                session_start();
-            }
-            $_SESSION['fix_proposals'][$subjectId][$number] = $proposal;
-            rememberAdminInput($_POST);
-
-            setAdminFlash('info', (($proposal['ok'] && $proposal['action'] !== 'none')
-                ? 'Fix proposed under the finding. Nothing has changed: click "Apply to the box" to use it, then save the page as usual.'
-                : 'No change proposed: ' . $proposal['reason'])
-                . ' ' . claudeUsageText(claudeUsageLedger()));
-
-        } elseif ($action === 'save_subject' && isset($_POST['propose_all'])) {
-            // "Propose fixes for all findings": a proposal for every finding of the stored AI
-            // check that has none yet. As for one finding, nothing is changed or saved: the
-            // proposals are shown under their findings and applied from there. The batch stops
-            // after about a minute (a request's time limit) and says how many are left; clicking
-            // again does those, because findings that already have a proposal are skipped.
-            $returnAnchor = '#text-check';
-            set_time_limit(300);
-            keepDbConnectionOpenForAi($pdo);
-            claudeUsageLedger(null, true);
-
-            if (!$textCheck || !$textCheck['findings']) {
-                throw new RuntimeException('There are no findings to propose fixes for. Run Check with AI first.');
-            }
-            $typed = [];
-            foreach (array_keys(TEXT_FIELD_LABELS) as $field) {
-                $typed[$field] = (string) ($_POST[$field] ?? '');
-            }
-            if (session_status() !== PHP_SESSION_ACTIVE) {
-                session_start();
-            }
-            $already = array_keys($_SESSION['fix_proposals'][$subjectId] ?? []);
-            $batch = proposeFixes($pdo, $subject, $facts, $typed, $textCheck['findings'], $already);
-            foreach ($batch['proposals'] as $number => $made) {
-                $_SESSION['fix_proposals'][$subjectId][$number] = $made;
-            }
-            rememberAdminInput($_POST);
-
-            $withChange = count(array_filter($batch['proposals'], fn($p) => $p['ok'] && $p['action'] !== 'none'));
-            $message = count($batch['proposals']) . ' proposal' . (count($batch['proposals']) === 1 ? '' : 's') . ' made'
-                . ' (' . $withChange . ' with a change). Nothing has changed: read them under the findings and apply the ones that are right, then save the page as usual.';
-            if ($batch['remaining'] > 0) {
-                $message .= ' ' . $batch['remaining'] . ' finding' . ($batch['remaining'] === 1 ? '' : 's') . ' still without one'
-                    . ($batch['error'] === '' ? ': click the button again for the rest.' : '.');
-            }
-            if ($batch['error'] !== '') {
-                $message .= ' It stopped on an error: ' . $batch['error'];
-            }
-            setAdminFlash('info', $message . ' ' . claudeUsageText(claudeUsageLedger()));
-
-        } elseif ($action === 'save_subject' && !empty($_POST['draft_page'])) {
-            // "Draft this page": the button is inside the page details form,
-            // so everything typed comes back too, and is put back in the
-            // boxes unchanged (nothing typed is lost or saved). The new draft
-            // replaces any stored one and appears under each field.
-            $returnAnchor = '#subject-details';
-
-            // Reading the source pages and writing the draft can take a couple of minutes.
-            set_time_limit(300);
-            // The draft is saved afterwards, so keep the connection open meanwhile.
-            keepDbConnectionOpenForAi($pdo);
-
-            // One automatic rewrite round, and only if drafting left time for it
-            // (the defaults): a web request has limited time.
-            $newDraft = draftSubjectPage($pdo, $subject, $facts);
-            saveSubjectDraft($pdo, $subjectId, $newDraft, 'editor');
-            rememberAdminInput($_POST);
-
-            setAdminFlash('info', 'New AI draft below each field. Click "Use draft" to copy one into its box. '
-                . 'Nothing on the page has changed.');
-
         } elseif ($action === 'save_subject') {
             $returnAnchor = '#subject-details';
-            // Proposals were made for the text as it was; once it is saved they are done with.
-            unset($_SESSION['fix_proposals'][$subjectId]);
             updateSubjectDetails($pdo, $subjectId, [
                 'intro'            => $_POST['intro'] ?? null,
                 'explanation'      => $_POST['explanation'] ?? null,
@@ -297,31 +142,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             // "yearly review" flags (see includes/review-flags.php).
             markSubjectTextReviewed($pdo, $subjectId);
 
-            // Once the page has an explanation, the draft has done its job.
-            // (A page saved with only an intro, say, keeps its draft.) Before
-            // it goes, it's kept with the text it was saved as, so the lessons
-            // page can learn from how it was edited. This is best-effort: a
-            // problem here must not make the save look as if it failed.
-            $editRecorded = false;
-            if (cleanEditorText($_POST['explanation'] ?? null) !== null) {
-                $draftToKeep = getSubjectDraft($subjectId);
-                if ($draftToKeep) {
-                    try {
-                        $savedRow = getAdminSubject($subjectId);
-                        recordDraftEdit($pdo, $subjectId, $draftToKeep, [
-                            'intro'            => $savedRow['intro'],
-                            'explanation'      => $savedRow['explanation'],
-                            'meta_title'       => $savedRow['meta_title'],
-                            'meta_description' => $savedRow['meta_description'],
-                        ]);
-                        $editRecorded = true;
-                    } catch (Throwable $e) {
-                        // Not recorded (for example migration 017 isn't applied yet).
-                    }
-                }
-                deleteSubjectDraft($pdo, $subjectId);
-            }
-
             // Quick house-style checks on what was just saved. They're listed
             // under Page details, so the message only says how many.
             $quickNotes = quickTextChecks([
@@ -332,8 +152,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ], $facts);
             $toCheck = count($warnings) + count($quickNotes);
             setAdminFlash($toCheck ? 'info' : 'success', 'Subject saved.'
-                . ($toCheck ? " $toCheck thing" . ($toCheck === 1 ? '' : 's') . ' to check, listed under Page details.' : '')
-                . ($editRecorded ? ' Your changes to the draft are kept, for the lessons page to learn from.' : ''));
+                . ($toCheck ? " $toCheck thing" . ($toCheck === 1 ? '' : 's') . ' to check, listed under Page details.' : ''));
 
         } elseif ($action === 'save_fact') {
             $factId = (int) ($_POST['fact_id'] ?? 0);
@@ -462,30 +281,6 @@ $savedQuickNotes = quickTextChecks($savedFields, $facts);
 
 // Why this page is on the dashboard's "Needs reviewing" list, if it is.
 $reviewFlags = getReviewFlagsForSubject($subjectId);
-
-/**
- * The AI draft for one field, shown under the field: the draft text and a
- * "Use draft" button that copies it into the box (see the script at the
- * end). Nothing is shown if there's no draft for the field, or it's
- * already what's in the box. Open when the box is empty, folded away
- * when you've already written something there.
- */
-function renderFieldDraft(?array $draft, string $field, string $currentValue): string
-{
-    $text = $draft[$field] ?? null;
-    if ($text === null || $text === '' || trim($text) === trim($currentValue)) {
-        return '';
-    }
-
-    $open = trim($currentValue) === '' ? ' open' : '';
-    $when = date('j M', strtotime($draft['created_at']));
-    return '<details class="mt-2 border-l-2 border-secondary/40 pl-3"' . $open . '>'
-        . '<summary class="text-xs cursor-pointer link">AI draft (' . e($when) . ')</summary>'
-        . '<div class="whitespace-pre-wrap text-sm opacity-80 my-2' . ($field === 'explanation' ? ' font-mono' : '') . '">'
-        . e($text) . '</div>'
-        . '<button type="button" class="btn btn-xs btn-outline" data-use-draft="' . e($field) . '">Use draft</button>'
-        . '</details>';
-}
 
 // What each status means for the public page, shown next to the choice.
 $statusHelp = [
@@ -623,84 +418,14 @@ include __DIR__ . '/../../includes/admin-nav.php';
         <details class="card card-border border-base-content/20 bg-base-100 p-4 text-sm">
             <summary class="font-semibold cursor-pointer">Checklist for finishing a page</summary>
             <ol class="list-decimal pl-5 mt-3 space-y-2">
-                <li><strong>Draft.</strong> Draft and polish in the background, then run the job. Keep its "AI use" line. Open this page and click Use draft on all four fields.</li>
-                <li><strong>Rate pages</strong> (a figure checked every 42 days or less): no rate or odds in any field, not even as a placeholder, and nothing about it rising or falling. The checks below say so after you save.</li>
+                <li><strong>Write and import in Claude Code.</strong> The page text comes from a dated CSV (docs/content-creation-process.md). Small edits can be made here.</li>
+                <li><strong>Rate pages</strong> (a figure checked every 42 days or less): no rate or odds in any field, not even as a placeholder, and nothing about it rising or falling. The checks below say so.</li>
                 <li><strong>Typed figures.</strong> Replace any figure typed by hand that is on a card with its placeholder. The checks list them.</li>
-                <li><strong>Check with AI once</strong>, then <strong>Propose fixes for all findings</strong>. Apply a proposal only if the new words are true to the source, in your own words, and say nothing the sources don't.</li>
-                <li><strong>Substance findings</strong> (contradicts, probably wrong, missing exception, heading mismatch, regional): fix them, or decide they're wrong. <strong>Style findings:</strong> ignore them unless they are a typed figure, a stated rate or a dating word.</li>
-                <li><strong>Skip</strong> any finding that asks for a typed figure that changes, the history of a figure, or a section that only repeats the cards.</li>
-                <li><strong>Read the intro and meta description against the headings.</strong> Nothing may be promised that the page doesn't cover, and a topic the cards show counts as covered. Meta description 140 to 155 characters. No Oxford comma.</li>
-                <li><strong>Save</strong>, hard-refresh the live page, then use Look for lessons. Approve a lesson only if it is general and doesn't contradict the house style. Lessons can't be edited: retire and add.</li>
-                <li><strong>Note the time</strong> and the cost (the "AI use" lines).</li>
-                <?php // Added 27 Nov 2026 to match the two rules in docs/page-checklist.md ("When the nightly check finds something"). ?>
-                <li><strong>When the nightly check finds something:</strong> act only on "contradicts source", "likely wrong" and "missing exception", and only after reading the source page (a stored result counts only if it is for the live text). Fix the page once; a recheck that raises only style points or points you already judged wrong means stop.</li>
+                <li><strong>Read the intro and meta description against the headings.</strong> Nothing may be promised that the page does not cover, and a topic the cards show counts as covered.</li>
+                <li><strong>Check with AI</strong> if you want a second reading. Act only on "contradicts source", "likely wrong" and "missing exception", and only after reading the source page.</li>
+                <li><strong>Save</strong> to record the review, then hard-refresh the live page. The per-page routine is in docs/page-checklist.md.</li>
             </ol>
         </details>
-
-        <?php // AI draft: what's stored, anything to check, and the button to redraft now. ?>
-        <?php if ($draft || aiProposalsAvailable()): ?>
-        <div class="card card-border border-base-content/20 bg-base-100 p-4 text-sm">
-            <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <p class="font-semibold">
-                    <?php if ($draft): ?>
-                    AI draft from <?= e(date('j M Y, H:i', strtotime($draft['created_at']))) ?>
-                    <span class="font-normal opacity-70">(<?= $draft['made_by'] === 'nightly' ? 'made overnight' : 'made here' ?>)</span>
-                    <?php else: ?>
-                    No AI draft for this page yet
-                    <?php endif; ?>
-                </p>
-                <?php if (aiProposalsAvailable()): ?>
-                <div class="flex flex-wrap gap-2">
-                    <?php // Submits this form with queue_polish set: nothing is drafted here, a job is queued. ?>
-                    <button type="submit" name="queue_polish" value="1" formnovalidate
-                        class="btn btn-xs btn-outline" id="polish-button"><?= icon('sparkles', 'size-3.5') ?>Draft and polish in the background</button>
-                    <?php // Submits this form with draft_page set: what's typed comes back unchanged. ?>
-                    <button type="submit" name="draft_page" value="1" formnovalidate
-                        class="btn btn-xs btn-outline" id="draft-button"><?= icon('sparkles', 'size-3.5') ?><?= $draft ? 'Redraft this page' : 'Draft this page' ?></button>
-                </div>
-                <?php endif; ?>
-            </div>
-            <p class="text-xs opacity-70 mt-1">
-                <?= $draft
-                    ? 'Shown under each field. "Use draft" copies it into the box to rewrite in your own words. Nothing changes until you save.'
-                    : 'Pages without an explanation are drafted overnight, most-searched first. Or draft this one now: it reads the sources, writes the draft and fixes what it can, which takes two to four minutes.' ?>
-            </p>
-            <?php // Where this page's polish job has got to (migration 020). A finished job needs no line: its draft is below. ?>
-            <?php if ($polishJob && in_array($polishJob['status'], ['queued', 'running'], true)): ?>
-            <p class="text-xs mt-2">
-                <strong>Polish:</strong>
-                <?= $polishJob['status'] === 'queued'
-                    ? 'waiting in the queue since ' . e(date('H:i', strtotime($polishJob['requested_at']))) . '. A cron job starts it within a minute or two; if nothing has started after ten minutes, the cron job for scripts/run-polish-jobs.php may not be set up.'
-                    : 'being drafted and polished now (started ' . e(date('H:i', strtotime($polishJob['started_at']))) . '). It takes about five to ten minutes; reload to see it.' ?>
-            </p>
-            <?php elseif ($polishJob && $polishJob['status'] === 'failed'): ?>
-            <p class="text-xs mt-2"><strong>Polish failed</strong> (<?= e(date('j M, H:i', strtotime($polishJob['finished_at']))) ?>): <?= e((string) $polishJob['note']) ?></p>
-            <?php endif; ?>
-            <?php // What the automatic rewrite did to this draft (migration 019), if anything. ?>
-            <?php if ($draft && !empty($draft['rewrite_note'])): ?>
-            <?php // The note, then (after " | Details: ") how many tokens the writing took, in small type. ?>
-            <?php [$rewriteSummary, $rewriteDetails] = array_pad(explode(' | Details: ', (string) $draft['rewrite_note'], 2), 2, ''); ?>
-            <?php if ($rewriteSummary !== ''): ?>
-            <p class="text-xs mt-2"><strong>Automatic rewrite:</strong> <?= e($rewriteSummary) ?></p>
-            <?php endif; ?>
-            <?php if ($rewriteDetails !== ''): ?>
-            <p class="text-xs mt-1 opacity-70"><?= e($rewriteDetails) ?></p>
-            <?php endif; ?>
-            <?php endif; ?>
-            <?php if ($draft && $draft['problems']): ?>
-            <?php // What is still wrong with the draft: near-copies, length, numbers, placeholders. ?>
-            <div class="alert alert-error items-start mt-3 text-sm">
-                <?= icon('circle-x', 'size-5') ?>
-                <span>
-                    <strong>Check before using:</strong>
-                    <?php foreach (explode("\n", $draft['problems']) as $problem): ?>
-                    <br><?= e($problem) ?>
-                    <?php endforeach; ?>
-                </span>
-            </div>
-            <?php endif; ?>
-        </div>
-        <?php endif; ?>
 
         <?php // AI check: the latest result, and the button to check the text in the boxes now. ?>
         <?php if ($textCheck || aiProposalsAvailable()): ?>
@@ -720,14 +445,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 </p>
                 <?php if (aiProposalsAvailable()): ?>
                 <span class="flex flex-wrap gap-2">
-                    <?php if ($textCheck && $textCheck['findings']): ?>
-                    <?php // Proposals for every finding without one (see the file header). Nothing is changed. ?>
-                    <button type="submit" name="propose_all" value="1" formnovalidate
-                        class="btn btn-xs btn-outline" data-propose-all><?= icon('lightbulb', 'size-3.5') ?>Propose fixes for all findings</button>
-                    <?php if ($fixProposals): ?>
-                    <button type="button" class="btn btn-xs btn-primary" data-fix-apply-all><?= icon('check', 'size-3.5') ?>Apply all proposals</button>
-                    <?php endif; ?>
-                    <?php endif; ?>
                     <?php // Submits this form with check_page set: nothing is saved, what's typed comes back. ?>
                     <button type="submit" name="check_page" value="1" formnovalidate
                         class="btn btn-xs btn-outline" id="check-button"><?= icon('sparkles', 'size-3.5') ?>Check with AI</button>
@@ -756,8 +473,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <p class="mt-3 opacity-70">No problems found.</p>
             <?php else: ?>
             <ul class="mt-3 space-y-3">
-                <?php foreach ($textCheck['findings'] as $findingIndex => $finding): ?>
-                <?php $findingNumber = $findingIndex + 1; $proposal = $fixProposals[$findingNumber] ?? null; ?>
+                <?php foreach ($textCheck['findings'] as $finding): ?>
                 <li class="border-l-2 border-error/50 pl-3">
                     <span class="font-mono text-xs uppercase tracking-wide text-error">
                         <?= e(TEXT_CHECK_KINDS[$finding['kind']] ?? $finding['kind']) ?>
@@ -765,61 +481,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     </span>
                     <span class="block italic opacity-80">&ldquo;<?= e($finding['quote']) ?>&rdquo;</span>
                     <span class="block"><?= e($finding['problem']) ?></span>
-
-                    <?php // Propose fix: submits this form with the finding's number, as Check with AI does. ?>
-                    <?php if (aiProposalsAvailable()): ?>
-                    <span class="block mt-2">
-                        <button type="submit" name="propose_fix" value="<?= (int) $findingNumber ?>" formnovalidate
-                            class="btn btn-xs btn-outline" data-propose-fix><?= icon('lightbulb', 'size-3.5') ?>Propose fix</button>
-                        <span class="text-xs opacity-70 ml-1">asks the AI for the smallest change that fixes this one; nothing changes until you apply it</span>
-                    </span>
-                    <?php endif; ?>
-
-                    <?php if ($proposal): ?>
-                    <?php
-                    // The proposal's changes. A proposal made before changes could span fields has
-                    // one change in 'field', 'old' and 'new': read that as a list of one.
-                    $changes = $proposal['changes'] ?? (($proposal['old'] ?? '') !== ''
-                        ? [['field' => $proposal['field'], 'old' => $proposal['old'], 'new' => $proposal['new'] ?? '']]
-                        : []);
-                    ?>
-                    <div class="mt-2 rounded border border-base-300 p-3 text-xs space-y-2">
-                        <?php if ($proposal['ok'] && $changes): ?>
-                        <p class="font-semibold">Proposed change<?= count($changes) === 1 ? '' : 's (' . count($changes) . ', applied together)' ?></p>
-                        <?php foreach ($changes as $change): ?>
-                        <div class="space-y-1">
-                            <p class="opacity-70 uppercase tracking-wide">
-                                <?= e(TEXT_FIELD_LABELS[$change['field']] ?? $change['field']) ?>:
-                                <?= $change['new'] === '' ? 'delete this text' : 'replace this text' ?>
-                            </p>
-                            <p class="font-mono whitespace-pre-wrap line-through opacity-80"><?= e($change['old']) ?></p>
-                            <?php if ($change['new'] !== ''): ?>
-                            <p class="opacity-70 uppercase tracking-wide">Instead</p>
-                            <p class="font-mono whitespace-pre-wrap"><?= e($change['new']) ?></p>
-                            <?php if (strpos($change['new'], '{') !== false): ?>
-                            <p class="opacity-70">Shows as: <?= e($fillPreview($change['new'])) ?></p>
-                            <?php endif; ?>
-                            <?php endif; ?>
-                        </div>
-                        <?php endforeach; ?>
-                        <?php if ($proposal['reason'] !== ''): ?>
-                        <p><?= e($proposal['reason']) ?></p>
-                        <?php endif; ?>
-                        <?php // A meta field of the wrong length is shown, not refused: trim it by hand after applying. ?>
-                        <?php foreach (($proposal['warnings'] ?? []) as $warning): ?>
-                        <p class="text-warning"><?= e($warning) ?></p>
-                        <?php endforeach; ?>
-                        <p>
-                            <?php // The page's JavaScript makes the changes in the boxes, all or none; each passage must still be in its box exactly once. ?>
-                            <button type="button" class="btn btn-xs btn-primary" data-fix-apply
-                                data-fix-changes="<?= e(json_encode($changes, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)) ?>"><?= icon('check', 'size-3.5') ?>Apply to the box<?= count($changes) === 1 ? '' : 'es' ?></button>
-                            <span class="opacity-70 ml-1" data-fix-status>Nothing is saved until you save the page.</span>
-                        </p>
-                        <?php else: ?>
-                        <p><strong>No change proposed.</strong> <?= e($proposal['reason']) ?></p>
-                        <?php endif; ?>
-                    </div>
-                    <?php endif; ?>
                 </li>
                 <?php endforeach; ?>
             </ul>
@@ -873,7 +534,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <textarea id="intro" name="intro" rows="3" class="textarea w-full"
                 data-counter="intro-count" data-limit="200" data-min="120"><?= e($form['intro']) ?></textarea>
             <p id="intro-count" class="text-xs opacity-70 mt-1"></p>
-            <?= renderFieldDraft($draft, 'intro', $form['intro']) ?>
         </div>
 
         <div id="explanation-field" class="scroll-mt-6">
@@ -888,7 +548,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <textarea id="explanation" name="explanation" rows="16" class="textarea w-full font-mono text-sm"
                 data-counter="explanation-count" data-words="1"><?= e($form['explanation']) ?></textarea>
             <p id="explanation-count" class="text-xs opacity-70 mt-1"></p>
-            <?= renderFieldDraft($draft, 'explanation', $form['explanation']) ?>
 
             <?php // Preview of the SAVED version, rendered exactly as the public page does it. ?>
             <?php // Placeholders filled in, as on the public page. ?>
@@ -920,7 +579,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <p id="meta-title-count" class="text-xs opacity-70 mt-1"></p>
             <?php // Filled in by the script below when the title uses placeholders. ?>
             <p id="meta-title-preview" class="text-xs mt-1"></p>
-            <?= renderFieldDraft($draft, 'meta_title', $form['meta_title']) ?>
         </div>
 
         <div>
@@ -940,7 +598,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 data-preview="meta-description-preview"><?= e($form['meta_description']) ?></textarea>
             <p id="meta-description-count" class="text-xs opacity-70 mt-1"></p>
             <p id="meta-description-preview" class="text-xs mt-1"></p>
-            <?= renderFieldDraft($draft, 'meta_description', $form['meta_description']) ?>
         </div>
 
         <fieldset>
@@ -1292,9 +949,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
 </script>
 
 <script>
-    // ---- Confirmation before the AI buttons ----
-    // Draft / Redraft and Check with AI each take minutes, and Redraft replaces the
-    // drafts under the fields, so each asks first, in a box that DEFAULTS TO CANCEL:
+    // ---- Confirmation before Check with AI ----
+    // Check with AI takes up to two minutes, so it asks first, in a box that DEFAULTS TO CANCEL:
     // Enter and Escape cancel, and the action has to be clicked on purpose. The box
     // also says if the four text boxes hold changes that aren't saved yet.
     (function () {
@@ -1401,28 +1057,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
             });
         }
 
-        guard('draft-button', function (button) {
-            var again = /^Redraft/i.test(button.textContent.trim());
-            return {
-                title: again ? 'Redraft this page?' : 'Draft this page with the AI?',
-                lines: (again ? ['This replaces the AI drafts under each field with new ones. The old drafts cannot be brought back.'] : [])
-                    .concat(['It reads the source pages and takes two to four minutes.',
-                             'What is in the boxes is kept, and nothing on the page is saved.']),
-                action: again ? 'Yes, redraft' : 'Yes, draft'
-            };
-        }, 'Drafting… (two to four minutes)');
-
-        guard('polish-button', function () {
-            var hasDraft = !!document.getElementById('draft-button') && /^Redraft/i.test(document.getElementById('draft-button').textContent.trim());
-            return {
-                title: 'Draft and polish this page in the background?',
-                lines: (hasDraft ? ['This replaces the current AI drafts under the fields. The old drafts cannot be brought back.'] : [])
-                    .concat(['It writes a draft, checks it with the AI, rewrites what the check finds, and checks again. This takes about five to ten minutes and runs in the background, so you can leave this page. What is left over is for you to fix, with the Propose fix buttons.',
-                             'You will get an email when it is ready. What is in the boxes is kept, and nothing on the page is saved.']),
-                action: 'Yes, queue it'
-            };
-        }, 'Queued…');
-
         guard('check-button', function () {
             return {
                 title: 'Check this page with the AI?',
@@ -1431,74 +1065,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 action: 'Yes, check'
             };
         }, 'Checking… (up to two minutes)');
-    })();
-
-    // "Use draft": copy a field's stored draft into its box, asking first
-    // if the box already has something in it. Nothing is saved.
-    (function () {
-        var drafts = <?= json_encode($draft ? array_intersect_key($draft, array_flip(DRAFT_FIELDS)) : new stdClass(),
-            JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE) ?>;
-
-        document.querySelectorAll('[data-use-draft]').forEach(function (button) {
-            button.addEventListener('click', function () {
-                var field = document.getElementById(button.dataset.useDraft);
-                if (field.value.trim() !== '' && !confirm('Replace what\'s in this box with the draft? Nothing is saved until you click Save page details.')) {
-                    return;
-                }
-                field.value = drafts[button.dataset.useDraft];
-                field.dispatchEvent(new Event('input')); // updates the count and preview
-                field.focus();
-            });
-        });
-
-        // Saving with an explanation deletes the AI draft, including any field
-        // drafts not used. So before saving, name the drafts that haven't been
-        // dealt with and ask. A draft counts as dealt with if the box differs
-        // from what is SAVED: you used it, or you wrote your own text. (The
-        // saved text, not the page-load text, is compared, because Check with
-        // AI reloads the page with your edits in the boxes.)
-        var saved = <?= json_encode([
-            'intro'            => (string) ($subject['intro'] ?? ''),
-            'explanation'      => (string) ($subject['explanation'] ?? ''),
-            'meta_title'       => (string) ($subject['meta_title'] ?? ''),
-            'meta_description' => (string) ($subject['meta_description'] ?? ''),
-        ], JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE) ?>;
-        var fieldLabels = {intro: 'Intro', explanation: 'Explanation', meta_title: 'Meta title', meta_description: 'Meta description'};
-
-        // Labels of the fields whose draft is unused: a draft exists that differs
-        // from the saved text, and the box is still the saved text.
-        function unusedDrafts(drafts, saved, current) {
-            var flat = function (text) { return String(text || '').replace(/\s+/g, ' ').trim(); };
-            var unused = [];
-            Object.keys(fieldLabels).forEach(function (name) {
-                var draft = flat(drafts[name]);
-                if (draft !== '' && draft !== flat(saved[name]) && flat(current[name]) === flat(saved[name])) {
-                    unused.push(fieldLabels[name]);
-                }
-            });
-            return unused;
-        }
-
-        var detailsForm = document.getElementById('details-form');
-        if (detailsForm) {
-            detailsForm.addEventListener('submit', function (event) {
-                // Only the Save button. Draft this page and Check with AI submit this form too.
-                var submitter = event.submitter;
-                if (!submitter || submitter.name === 'draft_page' || submitter.name === 'check_page' || submitter.name === 'queue_polish' || submitter.name === 'propose_fix' || submitter.name === 'propose_all') return;
-                // The draft is only deleted when the page is saved with an explanation.
-                if (document.getElementById('explanation').value.trim() === '') return;
-
-                var current = {};
-                Object.keys(fieldLabels).forEach(function (name) { current[name] = document.getElementById(name).value; });
-                var unused = unusedDrafts(drafts, saved, current);
-                if (unused.length && !confirm(
-                    'These AI drafts have not been used, and saving deletes the draft:\n\n\u2022 ' + unused.join('\n\u2022 ')
-                    + '\n\nSave anyway? Choose Cancel to go back, then use the Use draft button under the field.'
-                )) {
-                    event.preventDefault();
-                }
-            });
-        }
     })();
 </script>
 
@@ -1679,80 +1245,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 lastField.setSelectionRange(start + token.length, start + token.length);
                 // Updates the count and preview.
                 lastField.dispatchEvent(new Event('input'));
-            });
-        });
-    })();
-</script>
-
-<script>
-    // ---- Propose fix: Apply to the box, and a working label on the button ----
-    // "Apply to the box" makes the proposed changes in the text boxes, and nothing
-    // else: each passage must still be in its box exactly once, or nothing is
-    // changed and you are told. A proposal can change up to three places, in
-    // different boxes; they are applied together or not at all. The blank lines a deletion leaves are tidied the
-    // same way as on the server (3 or more in a row become one blank line), so the
-    // text that was checked there is the text that ends up here. Nothing is saved.
-    (function () {
-        document.querySelectorAll('[data-fix-apply]').forEach(function (button) {
-            button.addEventListener('click', function () {
-                var status = button.parentNode.querySelector('[data-fix-status]');
-                var changes;
-                try { changes = JSON.parse(button.dataset.fixChanges); } catch (e) { changes = []; }
-                if (!changes.length) return;
-
-                // All or none: work out every new value first, on copies of the boxes' text.
-                var values = {};
-                for (var i = 0; i < changes.length; i++) {
-                    var box = document.getElementById(changes[i].field);
-                    if (!box) return;
-                    if (!(changes[i].field in values)) values[changes[i].field] = box.value.replace(/\r\n/g, '\n');
-                    var text = values[changes[i].field];
-                    var first = text.indexOf(changes[i].old);
-                    if (first === -1 || text.indexOf(changes[i].old, first + 1) !== -1) {
-                        if (status) status.textContent = 'The text in a box has changed, so this cannot be applied safely. Run Check with AI again.';
-                        return;
-                    }
-                    values[changes[i].field] = (text.slice(0, first) + changes[i].new + text.slice(first + changes[i].old.length)).replace(/\n{3,}/g, '\n\n');
-                }
-                Object.keys(values).forEach(function (field) {
-                    var box = document.getElementById(field);
-                    box.value = values[field];
-                    box.dispatchEvent(new Event('input')); // updates the count and preview
-                });
-                button.disabled = true;
-                button.textContent = 'Applied';
-                if (status) status.textContent = 'Changed in the box' + (Object.keys(values).length === 1 ? '' : 'es') + '. Save the page to keep it, or run Check with AI again first.';
-            });
-        });
-
-        // Apply all proposals: click every Apply button that is still enabled, one after another.
-        // Each is all-or-nothing, so one that no longer fits (its text has changed, or an earlier
-        // proposal changed the same sentence) says so under itself and the others still apply.
-        document.querySelectorAll('[data-fix-apply-all]').forEach(function (all) {
-            all.addEventListener('click', function () {
-                var applied = 0;
-                document.querySelectorAll('[data-fix-apply]').forEach(function (button) {
-                    if (button.disabled) return;
-                    button.click();
-                    if (button.disabled) applied++;
-                });
-                all.textContent = applied + ' applied. Save the page to keep them';
-                all.disabled = true;
-            });
-        });
-
-        // Propose fixes for all findings can take two minutes (one proposal after another).
-        document.querySelectorAll('[data-propose-all]').forEach(function (button) {
-            button.addEventListener('click', function () {
-                setTimeout(function () { button.textContent = 'Working… (up to two minutes)'; }, 50);
-            });
-        });
-
-        // Propose fix reads the source pages and asks the AI, which takes up to a minute.
-        // The label changes after the form is on its way (a disabled button would not be sent).
-        document.querySelectorAll('[data-propose-fix]').forEach(function (button) {
-            button.addEventListener('click', function () {
-                setTimeout(function () { button.textContent = 'Working… (up to a minute)'; }, 50);
             });
         });
     })();

@@ -342,19 +342,6 @@ function getTopQueriesForPath(string $path, int $limit = 10): array
     return $stmt->fetchAll();
 }
 
-// ------------------------------------------------------------
-// Page writing (subject_drafts, migration 012)
-// ------------------------------------------------------------
-
-/** A subject's stored AI draft, or NULL if it has none. */
-function getSubjectDraft(int $subjectId): ?array
-{
-    $pdo = getDbConnection();
-    $stmt = $pdo->prepare('SELECT * FROM subject_drafts WHERE subject_id = :sid');
-    $stmt->execute(['sid' => $subjectId]);
-    return $stmt->fetch() ?: null;
-}
-
 /**
  * Names of the category and subcategory pages, keyed by their public path
  * (e.g. /uk/savings/nsandi/), for the dashboard's Google search table: Google
