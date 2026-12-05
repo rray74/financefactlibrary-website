@@ -353,7 +353,7 @@ job and AI flows are unchanged: classes and markup only.
 
 ### Flags
 *Added 2 Dec 2026.* Round country flags from [circle-flags](https://github.com/HatScripts/circle-flags) (MIT; credited in
-`public/assets/fonts/LICENSES.txt`), one SVG per lowercase ISO code in `public/assets/img/flags/` (gb, au, ca, nz, us, ie, za), drawn by
+`public/assets/fonts/LICENSES.txt`), one SVG per lowercase ISO code in `public/assets/img/flags/` (gb, au, ca, nz, us, ie, za, sg), drawn by
 `flag($code, $class, $label)` in `includes/icons-helper.php` from a jurisdiction's `code`. They are `<img>` tags, not inline SVG,
 because every file uses the same internal mask id and several inlined together would clash. Always round (`rounded-full`), sized
 with Tailwind (`size-4` in small print, `size-5` beside text, `size-6` in the switcher button, `size-8` on landing cards).
