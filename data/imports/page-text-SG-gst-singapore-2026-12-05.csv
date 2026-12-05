@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,consumption-tax,gst-singapore,Goods and Services Tax (GST),"The GST rate in Singapore, who charges it and how the rate has risen since GST began in 1994.","## GST is a tax on spending
+
+The Goods and Services Tax (GST) is Singapore's consumption tax. The rate is {fact:sg_gst_rate}. Registered businesses must add GST to their sales of goods and services in Singapore and account for it, except where a sale is zero-rated or exempt.
+
+## How the rate has changed
+
+IRAS's page shows that GST began on 1 April 1994 at 3%. It rose to 4% in 2003 and 5% in 2004, to 7% in 2007 and to 8% in 2023, and it then became the present rate. The earlier rates are shown for reference.
+
+## Where GST is not charged
+
+Some sales are zero-rated, which means GST is charged at 0%, and some are exempt. IRAS has pages on when to charge GST at 0% and on when GST is not charged.
+
+## GST is separate from income tax
+
+GST is a tax on what people buy and does not depend on income. It is separate from income tax, from property tax and from the stamp duties on property, which have their own pages.
+",Singapore GST Rate: {fact:sg_gst_rate},The Goods and Services Tax in Singapore is {fact:sg_gst_rate}. GST-registered businesses charge it on sales unless zero-rated or exempt. See how it has changed.,,
