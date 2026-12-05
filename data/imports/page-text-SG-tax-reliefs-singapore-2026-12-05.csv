@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,income-tax,tax-reliefs-singapore,Personal Income Tax Reliefs,"The main personal income tax reliefs in Singapore: Earned Income Relief by age, the CPF cash top-up relief and the overall cap on all reliefs.","## Reliefs lower the income that is taxed
+
+Singapore reduces your taxable income with reliefs and then applies the rates. A relief reduces the income that is taxed, instead of reducing the tax itself, as a credit would. IRAS publishes many reliefs, and there is an overall cap on the total you can claim in a Year of Assessment (YA), which is {fact:sg_relief_cap}.
+
+## Earned Income Relief
+
+Earned Income Relief is for people who have taxable earned income from employment, a pension, or a trade, business, profession or vocation in the previous year. The amount depends on age on 31 December of that year, and it cannot be more than your taxable earned income:
+
+- under 55: {fact:sg_eir_u55}
+- aged 55 to 59: {fact:sg_eir_55}
+- aged 60 and above: {fact:sg_eir_60}
+
+People with a permanent physical disability, or a mental impairment that seriously limits their ability to work, get a higher relief. It is {fact:sg_eir_d_u55} under 55, {fact:sg_eir_d_55} at 55 to 59 and {fact:sg_eir_d_60} from 60. As IRAS's example shows, a 55-year-old with taxable earned income of S$5,000 in 2025 gets a relief of S$5,000 for YA 2026, and not the larger maximum.
+
+## CPF cash top-up relief
+
+A cash top-up to a CPF account, under the CPF Retirement Sum Topping-Up Scheme, can earn relief of up to {fact:sg_cpf_top_self} for topping up your own accounts and up to {fact:sg_cpf_top_family} for family members' accounts, a year. Transfers out of your own CPF accounts do not count, and only cash top-ups do. From YA 2027, cash top-ups from 1 January 2026 that attract the MediSave matching grant no longer qualify for the relief.
+
+## Supplementary Retirement Scheme
+
+Contributions to the Supplementary Retirement Scheme also earn relief, within the same overall cap. That scheme has its own page.
+",Singapore Tax Reliefs: Earned Income,"Earned Income Relief in Singapore is up to {fact:sg_eir_u55} under 55, {fact:sg_eir_55} at 55 to 59 and {fact:sg_eir_60} from 60. All reliefs together are capped at {fact:sg_relief_cap}.",,
