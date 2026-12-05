@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,cpf,cpf-retirement-sums-singapore,CPF Retirement Sums,"The CPF Basic, Full and Enhanced Retirement Sums for members turning 55 in 2026, what monthly payouts they give from 65 and how CPF LIFE works.","## Three retirement sums set the savings target at 55
+
+The CPF Board uses three retirement sums. The Basic Retirement Sum (BRS) is meant to fund basic living costs in retirement, not including rent. The Full Retirement Sum (FRS) is the CPF Board's suggested reference point for what most people need. The Enhanced Retirement Sum (ERS) suits people who want a larger monthly income.
+
+## The sums for members turning 55 in {tax_year}
+
+- Basic Retirement Sum: {fact:sg_brs}
+- Full Retirement Sum: {fact:sg_frs}
+- Enhanced Retirement Sum: {fact:sg_ers}
+
+The BRS and the FRS depend on the year a member turns 55, and are fixed for life, so two members of different ages can have different sums. The CPF Board adjusts them each year to allow for inflation, longer life expectancy and rising living standards. The ERS is different: it changes every year and is the most a member aged 55 or above can top up to.
+
+## Monthly payouts
+
+For members who turn 55 in {tax_year}, the CPF Board estimates a monthly payout from age 65 of {fact:sg_brs_pay} on the Basic Retirement Sum, {fact:sg_frs_pay} on the Full Retirement Sum and {fact:sg_ers_pay} for a member who tops up to the Enhanced Retirement Sum. The estimates rest on the CPF LIFE Standard Plan and 4% CPF interest.
+
+## CPF LIFE
+
+A member born in 1958 or after who has at least {fact:sg_life_min} in their Retirement Account when they start their payouts is automatically included in CPF LIFE, a national annuity that pays monthly for as long as the member lives. A member who owns a property in Singapore with a lease that lasts until they are 95 or older can meet up to half of the Full Retirement Sum with the property and the rest in cash.
+",Singapore CPF Retirement Sums {tax_year},"The CPF Full Retirement Sum for members turning 55 in {tax_year} is {fact:sg_frs}, and the Basic Retirement Sum {fact:sg_brs}. See the Enhanced Sum and payouts.",,
