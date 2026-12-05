@@ -1,6 +1,6 @@
 # Singapore content map
 
-Status: **plan only, first written 4 December 2026 (source tests run from the Mac and the server the same day). Nothing is built, nothing is decided, nothing in code or the database has changed.**
+Status: **plan approved by Richard on 5 December 2026 (Singapore as the next country, and `gov.sg` on the code allowlist). He did not answer the other decisions one by one, so the foundation follows the plan's recommendations and is marked provisional. The foundation is built and hidden: house style, code settings, `S$` unit, flag, allowlist, and migrations 054 (the `SG` country row, `is_active` 0) and 055 (20 source rows). No page is written yet.**
 The plan lists **20 pages** (18 can be built from the sources read so far and are proposed as the launch set; 2 are held back, see their rows) and a second wave, in the
 shape of `za-content-map.md` and `ie-content-map.md` (the templates). The tables hold **no figure values**: a value goes into a CSV only after it has been read off its official
 source page on the day the CSV is built (`core.md`, `scripts/read-source.php`). Where a page's *kind* of figure is named, it is a label.
@@ -19,41 +19,43 @@ below means the fetcher got a real page back. It does not mean a figure was chec
 
 | Where | What is there |
 |---|---|
-| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | **Nothing for `SG`.** Income is taxed by calendar year, and the tax is assessed in the next calendar year, which IRAS calls the Year of Assessment (YA). Income earned in 2026 is assessed in YA 2027. Needs a style decision, see below |
-| `includes/functions.php`, `COUNTRY_WORDING` | **Nothing for `SG`.** Needs short "Singapore", adjective "Singapore" or "Singaporean", sources "IRAS, the CPF Board and the Ministry of Manpower" (to confirm) |
-| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | No `SG` rules yet |
-| `jurisdictions` row, sources, `FACT_SOURCE_ALLOWLIST` | **Nothing yet** |
-| Currency unit | The code shows `£`, `$`, `€` and `R` before a number. **`S$` is not supported yet**: it needs the same small change that added `R` for South Africa (`formatFactValue()` in `includes/functions.php` and the type detector in `includes/fact-writer.php`) |
-| Flag | `public/assets/img/flags/sg.svg` is not in the folder yet (copy it from circle-flags, MIT, and note it in `public/assets/fonts/LICENSES.txt` and `docs/design-style.md`) |
-| Slugs | Generic slugs are taken by other countries (`income-tax-rates`, `public-holidays`, `capital-gains-tax` and others appear in earlier CSVs), so Singapore needs a `-singapore` suffix on generic subjects |
+| `includes/placeholders.php`, `COUNTRY_TAX_YEARS` | `SG`: month 1, day 1, style `single` (the year of the income, as the US, Canada and Ireland). Added 5 December 2026. Each tax page names the Year of Assessment in its first sentence |
+| `includes/functions.php`, `COUNTRY_WORDING` | `SG`: short "Singapore", adjective "Singapore", sources "IRAS, the CPF Board and the Ministry of Manpower" |
+| `includes/text-checks.php`, `COUNTRY_TEXT_RULES` | `SG`: eight provisional rules (em dash, ordinal dates, comma between month and year, double quotes, whole dollars with ".00", "SGD" or "Singapore dollars" before a figure, a bare `$` before a figure, a space as the thousands separator). Tested on fourteen cases |
+| Currency unit | `S$` added to the money units in `formatFactValue()` and the fact type detector (values show as S$20,000) |
+| `jurisdictions` row and sources | Migration 054 (the row, hidden) and 055 (20 source rows), applied on MAMP |
+| `FACT_SOURCE_ALLOWLIST` | `gov.sg` (which admits `iras.gov.sg`, `cpf.gov.sg`, `mom.gov.sg`, `mof.gov.sg`, `hdb.gov.sg` and `govbenefits.gov.sg`). `sdic.org.sg` is not on it |
+| Flag | `public/assets/img/flags/sg.svg` (circle-flags, MIT), noted in `public/assets/fonts/LICENSES.txt` and `docs/design-style.md` |
+| House style | `docs/house-style/sg.md` (draft, listed in `core.md`) |
+| Slugs | Generic slugs are taken by other countries, so Singapore needs a `-singapore` suffix on generic subjects |
 
 ## To do
 
-`[x]` done, `[ ]` still to do. Last updated 4 December 2026.
+`[x]` done, `[ ]` still to do. Last updated 5 December 2026 (after approval).
 
 - [x] Test the main official sites from the Mac and the server (4 December): IRAS, the CPF Board, the Ministry of Manpower, the Ministry of Finance, the government benefits site and
       SDIC all read, from both machines. **16 of 20 addresses in the second round read from both. Not readable from either machine: three CPF "service/article" pages (the Enhanced
       Retirement Sum, the Basic Retirement Sum and the monthly payouts pages) and the HDB flat and grant eligibility page.**
 - [x] Read the key pages with `read-source.php` (4 December): see "What the source pages state" below.
-- [ ] **Richard approves or edits this plan** (page list, the decisions below).
-- [ ] Allowlist change in `includes/fact-writer.php` (**code change, ask first**): see "The source allowlist".
-- [ ] Migrations for the `SG` jurisdiction row, then source rows, then the launch migration (check `sql/migrations` for the next free number: 053 at the time of writing).
-- [ ] `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the `S$` unit, `docs/house-style/sg.md`, the `sg.svg` flag and the line in `core.md`'s style list.
+- [x] **Richard approved Singapore as the next country and `gov.sg` on the allowlist (5 December).** The other decisions follow the plan's recommendations, provisionally.
+- [x] Allowlist change: `gov.sg` only (5 December).
+- [x] Migrations 054 (jurisdiction row, hidden) and 055 (20 source rows), applied on MAMP. **Not yet on the server (waits for the push).** The launch migration comes later (next free number 056).
+- [x] `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the `S$` unit, `docs/house-style/sg.md`, the `sg.svg` flag and the line in `core.md`'s style list.
 - [ ] Run the slug collision query (below) on MAMP.
 - [ ] Build the reference page first (page 14, public holidays), then the rest in the order under "Order of work".
 
-## Decisions waiting
+## Decisions (go-ahead and allowlist approved by Richard on 5 December 2026, the rest provisionally following the recommendations)
 
-1. **Is Singapore the next country, and how many pages at launch?** The plan proposes the 18 buildable pages. The drip now runs 3 a day across all countries, so a new country joins the
+1. **Decided: Singapore is the next country, with the 18 buildable pages as the launch set.** **Is Singapore the next country, and how many pages at launch?** The plan proposes the 18 buildable pages. The drip now runs 3 a day across all countries, so a new country joins the
    same queue (`docs/drip-rules.md`).
-2. **Domains on the allowlist.** Every Singapore government agency site (`iras.gov.sg`, `cpf.gov.sg`, `mom.gov.sg`, `mof.gov.sg`, `hdb.gov.sg`, `govbenefits.gov.sg`) is a subdomain of
+2. **Decided: `gov.sg` now (done), `sdic.org.sg` when page 13 is built.** **Domains on the allowlist.** Every Singapore government agency site (`iras.gov.sg`, `cpf.gov.sg`, `mom.gov.sg`, `mof.gov.sg`, `hdb.gov.sg`, `govbenefits.gov.sg`) is a subdomain of
    `gov.sg`, so **allowing `gov.sg` once admits them all**, as `gov.ie` and `gov.za` do. `sdic.org.sg` (the Singapore Deposit Insurance Corporation, a statutory body) is separate.
    **Recommend `gov.sg` now, and `sdic.org.sg` when page 13 is built.**
-3. **Tax year style.** The rates and reliefs are labelled by Year of Assessment (for example "YA 2027"), which is the year after the income was earned. Options: write the year of the
+3. **Provisionally the calendar year of the income, in the single style (done).** **Tax year style.** The rates and reliefs are labelled by Year of Assessment (for example "YA 2027"), which is the year after the income was earned. Options: write the year of the
    income (2026) with `COUNTRY_TAX_YEARS` set to a calendar year in the single style, and say "Year of Assessment 2027, for income earned in 2026" on first mention; or write the
    YA as the page's year. **Recommend the calendar year of income in the single style, with the YA named in the first sentence of each tax page**, so `{tax_year}` agrees with the
    other calendar-year countries.
-4. **Writing amounts.** The sources write "$20000" for Singapore dollars. Options: `S$` (the Singapore convention in international writing, and it separates these pages from the
+4. **Provisionally `S$` with a comma, British spelling (done).** **Writing amounts.** The sources write "$20000" for Singapore dollars. Options: `S$` (the Singapore convention in international writing, and it separates these pages from the
    other dollar countries), or `$`. **Recommend `S$` in front of the numerals, with a comma, no cents on whole dollars, and the small code change above.** Spelling follows British English.
 5. **Names.** Use the official name for each thing: the Inland Revenue Authority of Singapore (IRAS), the Central Provident Fund (CPF) and the CPF Board, Medisave, the Housing & Development
    Board (HDB), the Ministry of Manpower (MOM), the Supplementary Retirement Scheme (SRS), the Goods and Services Tax (GST), Buyer's Stamp Duty (BSD), Additional Buyer's Stamp Duty
@@ -207,7 +209,7 @@ A migration (next free number, check the folder first), modelled on `050_south_a
 
 | Domain | Used by | Status |
 |---|---|---|
-| `gov.sg` | Pages 1 to 12, 14 to 20 (IRAS, CPF Board, MOM, MOF, HDB and the government benefits site are all subdomains of it) | **Needs approval** (code change in `includes/fact-writer.php`). Read from the Mac and the server. Admits every Singapore government agency, like `gov.ie` and `gov.za` |
+| `gov.sg` | Pages 1 to 12, 14 to 20 (IRAS, CPF Board, MOM, MOF, HDB and the government benefits site are all subdomains of it) | **Approved and added 5 December 2026.** Read from the Mac and the server. Admits every Singapore government agency, like `gov.ie` and `gov.za` |
 | `sdic.org.sg` | Page 13 | **Ask only when page 13 is built** |
 
 Source rows for the `sources` table would go in a migration, as for South Africa (051): one row per page used, `is_allowlisted` 1, `source_type` primary.
@@ -221,8 +223,8 @@ corporate tax rates. All need their source pages found and tested first.
 
 ## Order of work
 
-1. Richard approves the plan and the decisions above.
-2. Allowlist change (`gov.sg`), the `SG` jurisdiction migration (hidden), source rows, then the `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the `S$` unit, the flag and `sg.md`.
+1. ~~Richard approves the plan and the decisions above~~ (done 5 December).
+2. ~~Allowlist change (`gov.sg`), the `SG` jurisdiction migration (hidden), source rows, then the `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries, the `S$` unit, the flag and `sg.md`~~ (done 5 December, on MAMP and in commits, not yet pushed).
 3. Build page 14 (public holidays) first as the reference page, then the income tax pages (1, 2, 3), then the property pages and the rest. One commit per page, as the other countries.
 4. Import as hidden drafts on MAMP, triage (with `--include-hidden`), then the server. Do not switch the country on until Richard says: the launch is `is_active = 1` on the `SG` row (a migration) and the
    global drip does the rest.
@@ -230,4 +232,8 @@ corporate tax rates. All need their source pages found and tested first.
 
 ## Build log
 
-Nothing built yet.
+**5 December 2026**
+- Plan approved by Richard (Singapore next, `gov.sg` on the allowlist). The remaining decisions follow the plan's recommendations, provisionally.
+- `docs/house-style/sg.md` drafted and listed in `core.md`. `COUNTRY_TAX_YEARS`, `COUNTRY_WORDING` and `COUNTRY_TEXT_RULES` entries for `SG` added (the eight text rules tested on fourteen sentences). The `S$` unit added to the money units. `sg.svg` flag added. `gov.sg` added to `FACT_SOURCE_ALLOWLIST`, with a test that `sdic.org.sg` and look-alike domains are refused (every `gov.sg` subdomain is admitted by design).
+- Migrations 054 (the `SG` row, hidden, `is_active` 0) and 055 (20 source rows) written and applied on MAMP. `/sg/` answers 404, as it should while hidden. The two Ministry of Manpower leave pages (annual leave and sick leave) still need a test from the server before a card cites them.
+- Not done: any page. First is page 14, the public holidays reference page, then the income tax pages. Also the push and the server migration, the slug collision query and the launch migration.
