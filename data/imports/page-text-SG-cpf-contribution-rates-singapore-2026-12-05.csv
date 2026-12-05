@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,cpf,cpf-contribution-rates-singapore,CPF Contribution Rates,"The CPF contribution rates for employers and employees in Singapore by age group, who pays CPF and how the rates change as employees get older.","## Employers and employees both pay into the CPF
+
+The Central Provident Fund (CPF) is Singapore's compulsory savings scheme. For Singapore Citizens and Permanent Residents, the employer and the employee each pay a share of the employee's wages into the CPF, and the shares depend on the employee's age. A CPF contribution is a payroll contribution that builds the employee's own savings, not a tax.
+
+## The rates from 1 January 2026
+
+The CPF Board's table is for citizens and for Permanent Residents from the third year of PR status, on monthly wages above S$750. The shares of wages are:
+
+- Employees up to 55: the employer puts in {fact:sg_cpf_er_55} and the employee {fact:sg_cpf_ee_55}, {fact:sg_cpf_tot_55} altogether.
+- From 56 to 60: {fact:sg_cpf_er_60} and {fact:sg_cpf_ee_60}, {fact:sg_cpf_tot_60} altogether.
+- From 61 to 65: {fact:sg_cpf_er_65} and {fact:sg_cpf_ee_65}, {fact:sg_cpf_tot_65} altogether.
+- From 66 to 70: {fact:sg_cpf_er_70} and {fact:sg_cpf_ee_70}, {fact:sg_cpf_tot_70} altogether.
+- Over 70: {fact:sg_cpf_er_71} and {fact:sg_cpf_ee_71}, {fact:sg_cpf_tot_71} altogether.
+
+A birthday at 55, 60, 65 or 70 moves an employee into the next age group from the first day of the following month.
+
+## Who pays and on what
+
+Employers pay CPF for any citizen or Permanent Resident employee whose total wages are over S$50 a month. The base is the month's total wages, ordinary plus additional, and each kind has its own ceiling, which this page does not give.
+
+## Permanent Residents in their first two years
+
+A Permanent Resident in the first or second year of PR status has a different, graduated table. The employer and the employee can jointly apply to contribute at the full rates instead. The CPF Board publishes the full set of tables.
+",Singapore CPF Contribution Rates {tax_year},"CPF contributions in Singapore total {fact:sg_cpf_tot_55} of wages for employees aged 55 and below, split between employer and employee. See each age group's rates.",,
