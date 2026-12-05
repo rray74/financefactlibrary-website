@@ -1,0 +1,33 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,income-tax,income-tax-rates-singapore,Income Tax Rates,"The income tax bands and rates for Singapore tax residents, how the tax is worked out and who counts as a tax resident.","## Singapore taxes residents on a sliding scale
+
+The resident rates are progressive: the more you earn, the higher the rate on the top slice. IRAS, the Inland Revenue Authority of Singapore, sets out 13 bands that run from {fact:sg_it_r1} to {fact:sg_it_r13}. The tax is assessed in the year after the income is earned, which IRAS calls the Year of Assessment (YA), so income earned in {tax_year} is assessed in YA 2027. The rates below apply from YA 2024 onwards.
+
+## The bands
+
+Each rate applies only to the slice of chargeable income in its band:
+
+- up to {fact:sg_it_t1}: {fact:sg_it_r1}
+- up to {fact:sg_it_t2}: {fact:sg_it_r2}
+- up to {fact:sg_it_t3}: {fact:sg_it_r3}
+- up to {fact:sg_it_t4}: {fact:sg_it_r4}
+- up to {fact:sg_it_t5}: {fact:sg_it_r5}
+- up to {fact:sg_it_t6}: {fact:sg_it_r6}
+- up to {fact:sg_it_t7}: {fact:sg_it_r7}
+- up to {fact:sg_it_t8}: {fact:sg_it_r8}
+- up to {fact:sg_it_t9}: {fact:sg_it_r9}
+- up to {fact:sg_it_t10}: {fact:sg_it_r10}
+- up to {fact:sg_it_t11}: {fact:sg_it_r11}
+- up to {fact:sg_it_t12}: {fact:sg_it_r12}
+- above {fact:sg_it_t12}: {fact:sg_it_r13}
+
+Chargeable income is your income after reliefs and deductions, which have their own page.
+
+## Who is a tax resident
+
+The resident rates apply to a tax resident. A Singapore Citizen or Permanent Resident who lives in Singapore, apart from short absences, is a tax resident. A foreigner is one if they have stayed or worked in Singapore for at least 183 days in the previous calendar year, or for three years in a row, or worked in Singapore across two calendar years for a total of at least 183 days. Directors, public entertainers and professionals are excluded from the last rule. Anyone else is a non-resident for tax, and IRAS publishes separate rates for them.
+
+## Rebates
+
+IRAS's page records a Personal Income Tax Rebate for YA 2024 and for YA 2025, with a cap on each, and lists none for later years. Income tax is separate from CPF contributions, which have their own pages.
+",Singapore Income Tax Rates {tax_year},"Singapore residents pay income tax from {fact:sg_it_r1} up to {fact:sg_it_r13}, with the first {fact:sg_it_t1} taxed at nil. See each band's limit and who is a tax resident.",,
