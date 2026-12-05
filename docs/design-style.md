@@ -267,7 +267,7 @@ the subject page, smaller (`card-body p-4`). The old `.article-body` CSS is dele
 and the same rules as the public site: daisyUI components, tokens only, light and dark. Behaviour, form field names and the
 job and AI flows are unchanged: classes and markup only.
 
-- **Section nav:** daisyUI `tabs tabs-border` (Dashboard, Subjects, Review, Lessons), the current one `tab-active` with
+- **Section nav:** daisyUI `tabs tabs-border` (Dashboard, Subjects, Review, Checks, Drip, Costs; the Lessons tab was retired on 5 Dec 2026), the current one `tab-active` with
   `aria-current="page"`, and Log out on its own right-aligned line ABOVE the tabs (`link link-hover`, `min-h-11`, `log-out` icon; moved 2 Dec 2026, so it is in the same place at every width). Each tab has a Lucide icon (`layout-dashboard`, `files`,
   `clipboard-check`, `lightbulb`, `log-out`). The tabs wrap onto two rows on a phone, where they use `text-sm` and tighter padding. There is no
   visible "Admin" label (removed 2 Dec 2026: with seven tabs plus Log out it pushed Log out onto its own line on a wide screen); the nav keeps `aria-label="Admin"`.
@@ -284,7 +284,7 @@ job and AI flows are unchanged: classes and markup only.
   for a problem. Soft badges and plain red text are too faint on the page surface, so use the solid badge.
 - **Review note (admin Review page, 5 December 2026):** under the problem text on a "Needs a look" row, a box `mt-2 rounded-box border p-2 border-base-content/20 bg-base-200` holding the note (`facts.review_note`) and, if set, a bold "Check again from <date>" line. Once the date has passed the box changes to `border-warning bg-warning/10` and the line reads "Check due since <date>". It only explains the flag; it never hides the row. Set in the importer (`review_note`, `review_note_date` columns) or the figure form's "Review note" section.
 - **Country tag (dashboard, 28 November 2026):** `badge badge-outline badge-sm font-mono ml-1` with the country code (GB, AU, CA,
-  NZ, US) after a page name in the dashboard's Needs reviewing, Writing queue and Google search tables
+  NZ, US) after a page name in the dashboard's Needs reviewing, Pages without an explanation and Google search tables
   (`printCountryBadge()` in `public/admin/index.php`). Category and subcategory pages in the search table show their name in
   plain semibold text, with no editor link.
 - **Nightly check queue (`public/admin/checks.php`, 1 December 2026):** the same admin patterns, no new component. Four summary
@@ -318,10 +318,9 @@ job and AI flows are unchanged: classes and markup only.
 - **Where used so far:**
   - Admin (icon rollout Step 3): tabs (above); flash and page alerts (`circle-check`, `circle-x`, `info`, `triangle-alert`), with `items-start`
     on alerts that can run to several lines so the icon stays level with the first line; primary buttons (`save`, `plus`, `check` for approve and
-    apply, `x` for reject, `archive` for retire, `circle-check` for "Still correct", `refresh-cw` for Update, `log-in`); AI actions share `sparkles`
-    (draft, polish, check, look for lessons) and `lightbulb` (propose fixes); status badges (`circle-check` / `circle-dashed` on published or draft,
+    apply, `x` for reject, `archive` for retire, `circle-check` for "Still correct", `refresh-cw` for Update, `log-in`); the AI action (Check with AI) uses `sparkles`; status badges (`circle-check` / `circle-dashed` on published or draft,
     `clock` on waiting or overdue, `triangle-alert` / `circle-check` on a scheduled job, `eye-off` on a fact that is not shown). Button icons are
-    `size-3.5` in `btn-xs`, `size-4` in `btn-sm`, `size-5` in default buttons; badge icons are `size-3`. No icons on the "Use draft" and
+    `size-3.5` in `btn-xs`, `size-4` in `btn-sm`, `size-5` in default buttons; badge icons are `size-3`. No icons on the
     placeholder-insert buttons or in the JavaScript-built dialog (it can't call `icon()`). The page's JavaScript replaces a button's text while a
     job runs ("Working…"), which also drops its icon; that is intended.
   - Header: the menu button and the theme toggle (moon or sun).
@@ -365,9 +364,8 @@ with Tailwind (`size-4` in small print, `size-5` beside text, `size-6` in the sw
   each all-country search result, and the "Browse by country" buttons on search. Not on the changes feed or subject pages
   (the URL and breadcrumbs already say the country). In admin (2 Dec 2026): the country tag beside page names on the dashboard (`printCountryBadge()`, a `badge badge-outline badge-sm`
   with flag and code), the Drip page's country tags and "By country" list, the Checks page's `flag, code, slug` line under each page name
-  (`flex items-center gap-1`), the country in the page editor's breadcrumb, the dashboard's "Latest figure changes" (a `size-3.5` flag before each date line), the Subjects list (a flag before each page name, because a group mixes countries) and every page or fact name on the Review page (held changes, needs a look, due, overlaps; `size-4 inline-block align-[-0.2em] mr-1.5`), and the scope label on each Lessons entry (flag inline,
-  `size-3.5 inline-block align-[-0.15em] mr-1`). A `<select>` cannot hold an image, so the Lessons scope dropdown and the Subjects
-  picker stay text only.
+  (`flex items-center gap-1`), the country in the page editor's breadcrumb, the dashboard's "Latest figure changes" (a `size-3.5` flag before each date line), the Subjects list (a flag before each page name, because a group mixes countries) and every page or fact name on the Review page (held changes, needs a look, due, overlaps; `size-4 inline-block align-[-0.2em] mr-1.5`). A `<select>` cannot hold an image, so the Subjects
+  picker stays text only.
 
 ### Other daisyUI components
 *Rewritten in Step 4.* Every component is a daisyUI component (card, badge, table, timeline, alert, navbar, menu, dropdown,

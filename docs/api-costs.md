@@ -16,7 +16,7 @@ Credits are shared. A separate key separates the *reporting*, not the balance: o
 
 | Key | Ends | Used for | Config constant |
 |---|---|---|---|
-| **ffl-pages** | `JgAA` | The live site: the editor (Check with AI, Propose fix), `run-polish-jobs.php`, `draft-pages.php` | `ANTHROPIC_API_KEY` (the default) |
+| **ffl-pages** | `JgAA` | The live site: the editor's Check with AI and the drip (the polish and drafting scripts were retired on 5 Dec 2026) | `ANTHROPIC_API_KEY` (the default) |
 | **ffl-multicountry** | `GQAA` | Multi-country work and everything run on the Mac | `ANTHROPIC_API_KEY_MULTICOUNTRY` |
 | **ffl-sources** | `jQAA` | `scripts/check-sources.php` and `scripts/check-page-text.php` (daily/weekly source and page checks) | `ANTHROPIC_API_KEY_SOURCES` |
 | **ff-website** | `aQAA` | Nothing. Retired: no spend after 5 Nov. | none (disable it in the Console) |
@@ -48,7 +48,7 @@ The Mac's default key is the multi-country key on purpose: anything run locally 
 |---|---|---|
 | `check-sources.php`, `check-page-text.php` | `define('AI_KEY_PURPOSE', 'SOURCES');` | ffl-sources |
 | Multi-country worker and any AI script written for the Australian build | `define('AI_KEY_PURPOSE', 'MULTICOUNTRY');` | ffl-multicountry (on the server) |
-| Editor, `run-polish-jobs.php`, `draft-pages.php`, everything else | none | ffl-pages (default) |
+| Editor, everything else | none | ffl-pages (default) |
 
 Every new script that calls the AI should state its purpose in its first lines. On the server, a script without one bills to ffl-pages.
 
@@ -85,6 +85,8 @@ All six were confirmed on 12 Nov 2026.
 Balance: **$4.51** on 3 Dec, about 09:00 UTC (the Console's badge, read from the 3 Dec screenshots); **$5.10** on 2 Dec, about 17:30 UTC (badge); $6.38 on 30 Nov, 19:58 UTC (badge). The 3 Dec drop of $0.59 equals the 3 Dec nightly check as logged by the site. The 1 Dec estimate of about $5.90 was too high: the real fall from 30 Nov to 2 Dec evening was $1.28, which includes the 1 Dec and 2 Dec nightly runs. (It was $7.13 on 28 Nov, 16:53 UTC, after a top-up of about $5 by Richard: $2.57 on 27 Nov - $0.44 + $5.00. It was $3.41 on 25 Nov, $3.71 on 24 Nov, $4.94 on 21 Nov, $6.19 on 19 Nov, $3.38 on 12 Nov). The drop from 24 Nov to 25 Nov, $0.30, equals the rise on ffl-sources ($0.30), and the drop from 21 to 24 Nov ($1.23) equals its rise then ($1.22), so the keys account for all of the spend.
 
 ## 7. Cost of one page
+
+> **Historical.** This section and section 9 describe the API drafting route, retired on 5 December 2026 (`docs/admin-cleanup-2026-12-05.md`). The figures are kept to show what drafting cost. Pages are now written in Claude Code at no per-page API cost.
 
 A page has two parts. The **background job** (draft, AI check, one rewrite, second check) is reported in its own "AI use:" line at the end of the job note. The **editor work** is one Check with AI, Propose fixes for all findings, and Look for lessons. The editor messages after each Propose fix button also end with an "AI use:" line.
 
@@ -123,10 +125,8 @@ Prices (per million tokens, from Anthropic's pricing page, 27 Oct 2026), as set 
 | Item | Cost |
 |---|---|
 | Daily source and page checks (ffl-sources) | about $0.12 a day before 20 Nov. Since 20 Nov the nightly page check has run 5 pages every night (`cron_runs`: 5, 5, 5, 5, 5, 5 for 20 to 25 Nov), at **about $0.05 to $0.09 a page, average about $0.07**, so $0.25 to $0.47 a night. That explains the rise. (`check-sources.php` costs close to nothing on a normal day: its 24 Nov dry run found 380 figures, 0 missing, 0 AI calls.) **From 25 Nov the check is capped to a fixed sample** (`data/nightly-check-sample.txt`), now 25 pages: 5 nights at about $0.35, **about $1.75 in all**, finishing about 30 Nov, then nothing. **Beware reading `subject_text_checks` for run counts:** it keeps one row per page, so a recheck overwrites the earlier result. On 24 Nov the table seemed to show only 1 to 2 checks on 22 and 23 Nov; `cron_runs` shows 5 each night |
-| Nightly drafting (paused; `DRAFTS_PAUSED`) | about $0.17 to $0.32 a page for the jobs alone, so about $0.75 to $0.95 a night at three pages |
+| Nightly drafting (retired 5 Dec 2026) | no longer run; it was about $0.17 to $0.32 a page for the jobs alone |
 | A new country at 15 to 20 pages | roughly $7 to $9 of AI cost, plus your time |
-
-If nightly drafting is resumed, set `DRAFTS_PER_NIGHT` to the number of pages actually finished each day, because drafts that wait go stale.
 
 ## 9. Where the cost goes, and the levers
 
@@ -161,6 +161,5 @@ An individual Console account ("Richard's Individual Org") cannot create an Admi
 - Add `define('AI_KEY_PURPOSE', 'MULTICOUNTRY');` to the multi-country worker and any AI script written for it, so they bill correctly on the server.
 - ffl-sources rise: explained (25 Nov). The nightly page check ran 5 pages a night from 20 Nov at about $0.07 a page. Now capped to the fixed sample; the 26 Nov run (second sample batch) cost $0.47 (about $0.09 a page, dearer than average); **read on 30 Nov: the bar had not fallen back** (about $0.40 to $0.63 a day for 28 to 30 Nov, the last three sample days), so the fall to about $0.12 can only show from 1 Dec, and the plain all-pages run costs about $0.35 to $0.45 a night. Re-read the Console after a few nights of the new queue.
 - For Cash ISA, Average Savings Rates and Buy-to-Let, the job estimates were not all recorded. Note each page's "Estimated cost" line when it finishes.
-- Update the stale "about ten minutes" comment in `run-polish-jobs.php`.
 - Optional: a separate Console workspace with a monthly spend limit for the multi-country key.
 - **Top up soon (by about 9 Dec).** The balance was $4.51 on 3 Dec (Console badge). The nightly check of 5 pages cost about $0.59 on 3 Dec (about $0.12 a page, dearer than the $0.09 I first assumed), so $4.51 lasts about 7 nights. About 145 pages were in the queue on 3 Dec, which is about $17 at $0.12 a page. Earlier note: at the first run's cost of about $0.09 a page, the 107 pages then queued needed roughly $9.60. The all-pages nightly check (plain `check-page-text.php`, live since 30 Nov evening, about 110 pages queued) costs about $0.35 to $0.45 a night, so $6.38 lasts about two weeks and does not quite cover the 110 pages (about $7.70). Top up before any further AI work (a new country's drafting is Claude Code, so $0).

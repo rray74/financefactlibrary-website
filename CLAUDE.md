@@ -21,8 +21,8 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
 | Path | Purpose |
 |---|---|
 | `public/` | Web root: pages, `admin/` editor, `assets/` |
-| `includes/` | Shared PHP: AI drafting/polish/fixes (`ai-*.php`), text checks, jobs (`jobs.php`, `job-handlers/`), placeholders, source fetching |
-| `scripts/` | CLI scripts: `check-bank-rate.php`, `triage-page-text.php`, `import-reference-sources.php`, `import-facts.php`, `import-page-text.php`, `export-page-text.php`, `read-source.php`, `mark-page-reviewed.php`, `check-sources.php`, `import-glossary.php`, `glossary-candidates.php`, `glossary-links.php` (free report of fact pages that use a glossary term but are not in its related list), `check-site.php` (free structure check of every page: headings, JSON-LD, titles, noindex, 404; `--base=https://financefactlibrary.com` for live), `check-page-text.php`, `mark-check-handled.php`, `run-jobs.php`, `run-polish-jobs.php`, `draft-pages.php`, `send-alerts.php`, `fetch-boe-rates.php`, `report-api-costs.php` (AI spend from our own log, free; `--record-balance=` stores a Console reading), `migrate.php` |
+| `includes/` | Shared PHP: the AI source and text checks (`ai-proposer.php`, `text-checks.php`), review flags, jobs (`jobs.php`, `job-handlers/`), placeholders, source fetching |
+| `scripts/` | CLI scripts: `check-bank-rate.php`, `triage-page-text.php`, `import-reference-sources.php`, `import-facts.php`, `import-page-text.php`, `export-page-text.php`, `read-source.php`, `mark-page-reviewed.php`, `check-sources.php`, `import-glossary.php`, `glossary-candidates.php`, `glossary-links.php` (free report of fact pages that use a glossary term but are not in its related list), `check-site.php` (free structure check of every page: headings, JSON-LD, titles, noindex, 404; `--base=https://financefactlibrary.com` for live), `check-page-text.php`, `mark-check-handled.php`, `run-jobs.php`, `send-alerts.php`, `fetch-boe-rates.php`, `report-api-costs.php` (AI spend from our own log, free; `--record-balance=` stores a Console reading), `migrate.php` |
 | `sql/migrations/` | Schema changes only. Next free number: **057** (check the folder before using) |
 | `data/imports/` | Content CSVs (figures, page text) |
 | `config/` | `database.php` plus `database.local.php` (secrets: never read or committed) |
@@ -41,7 +41,8 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
 - Page workflow (default, from 22 Nov 2026): Claude Code drafts the page (reads the sources live,
   writes the page-text CSV, imports on MAMP, runs triage and the near-copy check, reads every claim
   against its source) → human review → one commit per page → deploy and import on the server.
-  The API route (draft and polish in the editor → AI check → Propose fixes) is the fallback.
+  The editor's old API drafting route (draft, polish, Propose fix, Lessons) was retired on 5 Dec 2026 (see
+  `docs/admin-cleanup-2026-12-05.md`); the editor keeps Check with AI, and git history keeps the rest.
   End to end: `docs/content-creation-process.md`; evidence: `docs/claude-code-drafting-test.md`.
   `scripts/mark-page-reviewed.php` records a person's review of imported text (dry run first).
 - Keeping UK pages right: when a figure changes, update the CSV and re-import it, then re-check any page text that
@@ -52,8 +53,7 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
   `--page=<slug>` also runs the near-copy check, `--close-copies` does it for every page.
 
 ## Cron and manual routines
-- hPanel cron: `fetch-search-console` 06:00, `draft-pages` 05:00 (paused:
-  `DRAFTS_PAUSED`), `check-page-text` 05:30 (the cron line still has the finished 30-page sample, `--pages-file=data/nightly-check-sample.txt`, so it does nothing; the plan is plain `check-page-text.php` over every page, with the nightly number and the queue on `/admin/checks.php`, see `docs/nightly-checks.md`), `check-sources` 07:30,
+- hPanel cron: `fetch-search-console` 06:00, `check-page-text` 05:30 (the cron line still has the finished 30-page sample, `--pages-file=data/nightly-check-sample.txt`, so it does nothing; the plan is plain `check-page-text.php` over every page, with the nightly number and the queue on `/admin/checks.php`, see `docs/nightly-checks.md`), `check-sources` 07:30,
   `send-alerts` 08:00, `fetch-boe-rates` 07:00,
   `check-bank-rate` 13:00, 15:00 and 17:00 (acts only on MPC decision days; emails a draft CSV), `run-jobs.php` every 5 minutes
   (the global drip). Keep exactly one worker row.
@@ -65,7 +65,7 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
 
 ## AI keys (they cost money; no bulk AI jobs without asking)
 Scripts choose a key with `define('AI_KEY_PURPOSE', ...)` before loading anything.
-- `ffl-pages` (default on the server): editor, polish jobs, drafting.
+- `ffl-pages` (default on the server): the editor's Check with AI and the drip.
 - `ffl-multicountry` (`'MULTICOUNTRY'`; default on the Mac): multi-country work and local testing.
 - `ffl-sources` (`'SOURCES'`): `check-sources.php`, `check-page-text.php`.
 Every new AI script must set its purpose in its first lines. Model: `claude-sonnet-5-5`.
@@ -105,11 +105,12 @@ The old `ff-website` key is retired.
 - `docs/handover-2026-11-21-australia-launch.md`: Australia state, pipeline, gotchas.
 - `docs/content-maps/au-content-map.md`: Australia plan, to-do, build log.
 - `docs/drip-rules.md`: the global drip (order rules, pages a day, admin page, cutover).
-- `docs/drafting-loop-progress.md`: how the drafting loop works and what's next.
+- `docs/drafting-loop-progress.md`: history of the retired API drafting loop (not current).
+- `docs/admin-cleanup-2026-12-05.md`: what the admin cleanup removed (AI drafting, Lessons), what replaced it, and what is left.
 - `docs/api-costs.md`: key setup, wiring checks, spend.
 - `docs/content-creation-process.md`: end-to-end process for creating content (start here).
 - `docs/claude-code-drafting-test.md`: the test that made Claude Code drafting the default.
 - `docs/page-checklist.md`: per-page finishing routine.
 - `docs/nightly-checks.md`: how the nightly AI check works, the routine for reading, fixing and recording its results, rules, cost and current decisions (start here for any nightly check work).
-- `docs/house-style/core.md`, `uk.md`, `au.md`: writing rules (the drafting tool reads these). `docs/house-style/glossary.md`: glossary terms (one list per country, no figures, term-page quality bar, slow release of term pages by the `drip_glossary` job, auto-linking; import with `scripts/import-glossary.php`, keep related pages current with `scripts/glossary-links.php`).
+- `docs/house-style/core.md`, the country file (`uk.md`, `au.md` and so on) and `lessons.md` (25 numbered lessons from past edits, L1 to L38): writing rules. Claude Code and the AI check read all three. `docs/house-style/glossary.md`: glossary terms (one list per country, no figures, term-page quality bar, slow release of term pages by the `drip_glossary` job, auto-linking; import with `scripts/import-glossary.php`, keep related pages current with `scripts/glossary-links.php`).
 - `docs/design-style.md`: visual design guide (theme, type, components). `docs/restyle-plan.md`: step-by-step restyle plan.

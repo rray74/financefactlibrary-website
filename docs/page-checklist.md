@@ -1,7 +1,8 @@
 # Checklist for finishing a page
 
-The same list is in the editor (Page details, "Checklist for finishing a page").
-It is for a page that has been through "Draft and polish in the background".
+A short version is in the editor (Page details, "Checklist for finishing a page").
+It is for a page written in Claude Code and imported from a CSV
+(`docs/content-creation-process.md`).
 
 Choosing which page: run `php scripts/triage-page-text.php` (free, read-only, no AI)
 for a ranked list of every written page by program findings, with `--details` for
@@ -13,13 +14,9 @@ sentence follows a source's wording at 60% or more. For the whole list add
 for one page. A source page the site cannot read is shown as a finding, because
 the check is then incomplete.
 
-Aim: about 25 minutes from the finished job to a saved page, with no help from
-Claude in the browser. If a page still needs that help, note which step it was
-needed for.
-
-1. **Draft.** Click "Draft and polish in the background" and run
-   `php scripts/run-polish-jobs.php` (or wait for cron). Keep the job's
-   "AI use" line. Open the page and click "Use draft" on all four fields.
+1. **Write and import.** Claude Code writes the page text to a dated CSV, imports it on
+   MAMP and runs the triage (Steps 4 and 5 of `docs/content-creation-process.md`). The
+   editor's old draft, polish and Propose fix buttons were retired on 5 Dec 2026.
 
 2. **Rate pages.** A rate page is one whose figure is checked every 42 days or
    less (Premium Bonds, Base Rate, mortgage rates). No rate or odds in any
@@ -40,18 +37,17 @@ needed for.
    figure card cites (the freeze to 2031, a tax code, what claiming does to other
    benefits), add that page as a reference source: a row in a CSV for
    `php scripts/import-reference-sources.php --dry-run <file>` (see
-   `data/imports/reference-sources-2026-11.csv`). The AI check, Propose fix and the
-   drafting loop then read it, so correct text isn't flagged as unsupported.
+   `data/imports/reference-sources-2026-11.csv`). The AI check and the
+   near-copy check then read it, so correct text isn't flagged as unsupported.
    A page much longer than 50,000 characters (a Bank of England Monetary Policy
    Report is about 177,000) is cut there, so give the row an `excerpt_from` phrase
    from the page: it is read from just before that phrase, and the importer refuses
    a phrase that isn't on the page. `--list=<slug>` shows a page's reference sources. Read the page first with
    `scripts/read-source.php` and use only what it says.
 
-4. **Check with AI once**, then **Propose fixes for all findings**. Read each
-   proposal. Apply it only if the new words are true to the source, in your own
-   words, and say nothing the sources don't. "Apply all proposals" applies every
-   one shown; use it only after reading them.
+4. **Check with AI once** if you want a second reading (the nightly check also
+   reads every page). It only lists findings. Fix any that are right in the CSV or
+   the box, in words true to the source and in your own words.
 
 4b. **Five patterns (added 30 Nov 2026).** Before saving, read the text for the five things the nightly check finds most (full list in `docs/content-creation-process.md`, Step 4): a heading or meta that says more than the text under it; a dropped "usually", "up to", "may" or "most"; a condition or exception the source states that the text omits; a count the source never gives; a sentence under the wrong heading or a repeat.
 
@@ -61,7 +57,7 @@ needed for.
    they are a typed figure, a stated rate or a dating word.
 
 6. **Skip** a finding that asks for any of these, because the house style or a
-   lesson forbids them:
+   lesson (`docs/house-style/lessons.md`) forbids them:
    - a typed figure that changes (Scottish rates, thresholds with no card)
    - the history of a figure (when it changed, what it was)
    - a section that only repeats what the figure cards say
@@ -76,14 +72,12 @@ needed for.
    as it did on the Capital Gains Tax and Child Benefit descriptions), and a
    description of exactly 200 may already have been cut off.
 
-8. **Save**, hard-refresh the live page (Cmd+Shift+R), then "Look for lessons".
-   Approve a lesson only if it is general and doesn't contradict the house
-   style. Lessons are edited in place ("Edit the wording" on the lessons
-   page); deleting lessons is on hold.
+8. **Save**, hard-refresh the live page (Cmd+Shift+R). If a general rule came
+   out of the review, add it to `docs/house-style/lessons.md` with the next
+   L-number, only if it doesn't contradict the house style.
 
-9. **Note the time and the cost.** The job's "AI use" line, and the "AI use"
-   line in the message after each Propose fix button, give tokens and an
-   estimated cost (set AI_PRICES in config/database.local.php).
+9. **Note the time.** AI spend (the nightly checks, and the editor's Check with AI)
+   is on the admin Costs page.
 
 10. **After a deploy, or any template, header or schema change, run the free site check** (added 1 Dec 2026):
     `php scripts/check-site.php` on the Mac, and `php scripts/check-site.php --base=https://financefactlibrary.com`

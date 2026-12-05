@@ -49,8 +49,8 @@ If a claim in the text comes from an official page that no card cites (a freeze 
 - Very long pages are cut at 50,000 characters, so give the row an `excerpt_from` phrase.
 - `--list=<slug>` shows a page's reference sources. They are fetched daily by `check-sources.php` so a change is noticed.
 
-### Step 4: Draft the text (in Claude Code, by default)
-**New pages are drafted in a Claude Code session, not by the API drafter.** This became the default on 22 November 2026 after a test on three pages (Marriage Allowance, Statutory Sick Pay, Auto-Enrolment): $0 of API spend for drafting, review time under 5 minutes a page against 5 to 25 on the API route, no page needing Claude in the browser, and card problems found along the way. Results: `docs/claude-code-drafting-test.md`. It used a tiny fraction of the monthly plan allowance (reported, not measured).
+### Step 4: Draft the text (in Claude Code)
+**New pages are drafted in a Claude Code session.** This became the default on 22 November 2026 after a test on three pages (Marriage Allowance, Statutory Sick Pay, Auto-Enrolment): $0 of API spend for drafting, review time under 5 minutes a page against 5 to 25 on the API route, no page needing Claude in the browser, and card problems found along the way. Results: `docs/claude-code-drafting-test.md`. It used a tiny fraction of the monthly plan allowance (reported, not measured).
 
 For each page, Claude Code:
 1. **Audits the cards.** Lists the page's figure cards, their labels, notes and sources (read-only) and checks each against its source. A wrong label, a source that does not state the figure, or a note with no source is raised and fixed through a card CSV (`import-facts.php`) before any text is written. Examples found this way: a State Pension age label that said 66 for everyone born before 6 April 1960 (it holds only from 6 October 1954), and an age-22 card citing a page that does not say 22. Stop and ask when a card looks wrong.
@@ -78,7 +78,7 @@ After approval: one commit per page, push, wait for the deploy, then `import-ref
 
 **Watch the meta text when placeholders sit next to articles.** "with a {fact:x} minimum" filled to "with a 8% minimum" and went live. Reword around the placeholder, and read the filled-in meta text, not the typed one.
 
-**The API route is still there** as a fallback: in the editor click **Draft and polish in the background**, then run `php scripts/run-polish-jobs.php` (or wait for cron) and click **Use draft** on all four fields. Nightly auto-drafting (`draft-pages.php`) stays **paused** (`DRAFTS_PAUSED`): review time is the bottleneck and drafts that wait go stale.
+**The API drafting route was retired on 5 December 2026** (the editor's draft, polish and Propose fix buttons, the polish queue, nightly drafting and the Lessons page). Claude Code is the only drafting route. Git history keeps the old code (`docs/admin-cleanup-2026-12-05.md`). The house style, including the numbered lessons in `docs/house-style/lessons.md`, is what Claude Code and the AI check both read.
 
 **Glossary terms (added 2 Dec 2026).** While drafting, note any official term or acronym a reader would not know. After the page is approved, add the ones missing from the country's glossary (`docs/house-style/glossary.md`; CSV, `scripts/import-glossary.php`, dry run and MAMP first). The glossary is kept up to date as content is made, and is not part of the drip. Auto-linking on the page then needs no text change.
 
@@ -89,15 +89,13 @@ Before paying for any AI check:
 - `--page=<slug>` also runs the near-copy check against the page's source pages; `--close-copies` does it for every page. No sentence may follow a source's wording at 60% or more.
 - The program checks cover: dating words, hedge words ("usually", "mostly", "generally"), typed figures that equal a card (including small ones like "2%" and "£5"), a unit repeated after a placeholder, rates on rate pages, and meta-length limits.
 
-### Step 6: AI check and fixes (API route only)
-For a page drafted in Claude Code, the claim-by-claim read in Step 4 replaces this step, and the nightly `check-page-text.php` is the independent second opinion (record its first result for each new page in `docs/reference-sources-evaluation.md`). The steps below are for pages drafted by the API route, or when a reviewer wants a second pass.
+### Step 6: AI check (optional second reading)
+The claim-by-claim read in Step 4 is the main check, and the nightly `check-page-text.php` is the independent second opinion (record its first result for each new page in `docs/reference-sources-evaluation.md`). The editor's **Check with AI** button is there when a reviewer wants a second pass on text in the boxes.
 
-1. **Check with AI** once.
-2. **Propose fixes for all findings.** Each fix is the smallest change for one finding and is program-checked before it is offered.
-3. Read every proposal. Apply it only if it is true to the source, in your own words, and says nothing the sources don't. Only then use "Apply all proposals".
-4. Substance findings (contradicts a source, wrong, missing exception or regional difference): fix them or decide the checker is wrong. Style findings: ignore unless they are a typed figure, a stated rate or a dating word.
-5. Skip findings that ask for forbidden things: changing typed figures, figure history, or a section that only repeats the cards.
-6. **Stop** after two AI checks. The checker raises a different point each run.
+1. **Check with AI** once. It only lists findings; nothing is changed (the Propose fix buttons were retired on 5 December 2026, so make any fix in the CSV or the box yourself).
+2. Substance findings (contradicts a source, wrong, missing exception or regional difference): fix them or decide the checker is wrong. Style findings: ignore unless they are a typed figure, a stated rate or a dating word.
+3. Skip findings that ask for forbidden things: changing typed figures, figure history, or a section that only repeats the cards.
+4. **Stop** after two AI checks. The checker raises a different point each run.
 
 ### Step 7: Review (claim by claim, then a verifiable preview)
 Two reviews happen, and the second only works because of the first.
@@ -123,11 +121,11 @@ Also check:
 - **UK**: set the subject live when reviewed.
 - **Other countries**: pages stay hidden drafts until the **drip publisher** releases them (`drip_country` job, handled by `scripts/run-jobs.php` every 5 minutes; Australia is 3 a week). The drip only publishes a page once its explanation is written. Keep exactly one worker row in hPanel.
 - Verify live: the public address comes from the sitemap, not from guessing the slug (`/au/<category>/<subcategory>/<slug>/`).
-- Click **Look for lessons** and approve a lesson only if it is general and doesn't contradict house style.
+- If a general rule came out of the review, add it to `docs/house-style/lessons.md` with the next L-number (the Lessons page was retired on 5 December 2026).
 - **Record the review.** Saving the page in the editor stamps `text_reviewed_at`. For text that arrived by import and that a person has approved, `php scripts/mark-page-reviewed.php --dry-run --page=<slug>[,<slug>]` does the same, using the editor's own function. Run it only for pages a person has actually reviewed, and check the dry run first: a page already saved in the editor shows its real time, and re-stamping would replace it.
 
 ### Step 9: Record the cost
-For a Claude Code draft there is no per-page API cost for drafting, so there is nothing to record beyond the nightly check's spend (`ffl-sources`). For the API route, note the job's "AI use" line and the line after each Propose fix: a page has averaged about $0.43, with 5 to 25 minutes of review time.
+There is no per-page API cost for drafting in Claude Code, so there is nothing to record beyond the nightly check's spend (`ffl-sources`), which the admin Costs page shows. (The old API route averaged about $0.43 a page.)
 
 ## 4. Moving text between machines
 
@@ -136,7 +134,6 @@ Page text lives in the database, so it moves by CSV:
 - `php scripts/export-page-text.php --country=AU --out=data/imports/<name>.csv`
 - `php scripts/import-page-text.php [--dry-run] [--overwrite] <file>`: fills empty fields only by default, never changes figures or status, never marks a page reviewed.
 - Before pushing an export, compare its word counts with the pages. A page saved into the wrong page in the admin once put the super guarantee text on the GST page.
-- Approved lessons do not transfer between machines: approve again on the server.
 
 ## 5. After a page is live: keeping it right
 
@@ -180,8 +177,7 @@ Pilot the claims table on the first country's pages before relying on the proces
 | Add a supporting official page | CSV + `scripts/import-reference-sources.php` |
 | Rank pages by problems, free | `scripts/triage-page-text.php` |
 | Check every source is readable from this machine | `scripts/check-source-access.php` |
-| Draft page text (default) | A Claude Code session: sources read live, CSV, `import-page-text.php`, triage |
-| Draft and polish page text (fallback) | Editor button + `scripts/run-polish-jobs.php` |
+| Draft page text | A Claude Code session: sources read live, CSV, `import-page-text.php`, triage |
 | Record a person's review of imported text | `scripts/mark-page-reviewed.php` |
 | Move page text between machines | `scripts/export-page-text.php`, `scripts/import-page-text.php` |
 | Check job queue | `php scripts/run-jobs.php --status` |
@@ -191,7 +187,7 @@ Pilot the claims table on the first country's pages before relying on the proces
 
 - The AI check is noisy, partly because some card sources are out of date. It is a prompt to look, not a verdict.
 - A self-contradiction in the text cannot be caught by program checks. Only the claim-by-claim read finds it.
-- Lessons are per machine, and lesson deletion is on hold.
+- Lessons are now plain text in `docs/house-style/lessons.md`, so they are the same on every machine.
 - Some regulators' pages (e.g. the Fair Work Commission) cannot be read by any fetcher, so those cards need a manual look.
 - The Claude Code route has written 30 UK pages. The nightly AI check had not read them when this was written, so the claim that quality holds is not yet independently tested.
 - Claude Code makes its own mistakes (the list in Step 7, and a grammar slip that reached a live meta description). The writer's read, the claims table and the live check are not optional.

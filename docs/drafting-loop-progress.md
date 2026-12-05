@@ -1,3 +1,5 @@
+> **Retired 5 December 2026.** This describes the API drafting loop (editor draft and polish buttons, the polish queue, nightly drafting, Propose fix and the Lessons page). It was removed in the admin cleanup (`docs/admin-cleanup-2026-12-05.md`); pages are written in Claude Code (`docs/content-creation-process.md`). Kept as history only.
+
 # Drafting loop: progress to 21 Nov 2026, and what comes next
 
 This file summarises the "writing the subject pages" work: what was built, what it cost, where it stands and what to do next. It goes with `docs/api-costs.md` (key setup and costs) and `docs/page-checklist.md` (the per-page routine). It contains no key values.
