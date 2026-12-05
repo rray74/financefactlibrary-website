@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,leave,annual-leave-and-sick-leave-singapore,Annual Leave and Sick Leave,"How much paid annual leave and sick leave employees get under Singapore's Employment Act, how it grows with service and how it is pro-rated.","## Paid annual leave grows with each year of service
+
+An employee covered by the Employment Act can apply for paid annual leave after working for their employer for {fact:sg_lv_service}. The entitlement starts at {fact:sg_al_min} in the first year of service and goes up by one day for each year, until it reaches {fact:sg_al_max} from the eighth year onwards. Your service year is counted from the date you start working for the employer.
+
+## Leave in the first year and in part years
+
+People in their first year, from the third month on, get a share of the leave based on the months completed, even during probation. In later years the share follows the months worked in that year. The formula is the completed months divided by 12, multiplied by the leave days, and a fraction of a day under a half is rounded down while a half or more is rounded up. Periods of approved unpaid leave are left out of the months, and a notice period counts as service.
+
+## Paid sick leave
+
+After {fact:sg_lv_service} of service an employee can claim both paid outpatient sick leave and paid hospitalisation leave. A person who has worked for {fact:sg_sl_full} or more gets the full amount: {fact:sg_sl_out} of paid outpatient sick leave and {fact:sg_sl_hosp} of paid hospitalisation leave in a year, and the hospitalisation days include the outpatient days. For service of 3 to 6 months, sick leave is worked out pro rata.
+
+Paid outpatient leave needs a certificate from a registered doctor or dentist declaring you unfit for work, and you must tell your employer, or try to, within 48 hours. Hospitalisation leave covers a stay in hospital or day surgery, quarantine and further rest after discharge, certified by a doctor who can admit patients. Cosmetic procedures carry no right to paid sick leave.
+
+## Where the figures come from
+
+The annual leave page's worked examples use dates from 2013 to 2016. They illustrate the rule, and the rule is not tied to those years.
+",Singapore Annual Leave and Sick Leave Days,"Employees in Singapore get {fact:sg_al_min} of annual leave in the first year, rising to {fact:sg_al_max}. Paid sick leave is {fact:sg_sl_out} outpatient and {fact:sg_sl_hosp} in hospital.",,
