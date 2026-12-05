@@ -137,6 +137,12 @@ const FACT_SOURCE_ALLOWLIST = [
     // asked for only when the pages that need them are built.
     'sars.gov.za'             => null,
     'gov.za'                  => null,
+    // Singapore, added 5 Dec 2026 on Richard's instruction (he approved gov.sg when he approved the plan in
+    // docs/content-maps/sg-content-map.md). ONE domain only. gov.sg is the root of every Singapore government agency
+    // site (iras.gov.sg, cpf.gov.sg, mom.gov.sg, mof.gov.sg, hdb.gov.sg, govbenefits.gov.sg), so this admits all of
+    // them, as gov.ie and gov.za do. Read from the Mac and the server on 4 Dec 2026. Licence is NULL (not verified).
+    // sdic.org.sg (the Singapore Deposit Insurance Corporation) is NOT here: it is asked for only when its page is built.
+    'gov.sg'                  => null,
 ];
 
 /**
@@ -183,8 +189,8 @@ function parseFactValue(string $value, ?string $unit): array
 
     if ($unit === '%') {
         $type = 'percent';
-    } elseif (in_array($unit, ['£', '$', '€', 'R'], true)) {
-        // 'R' is the South African rand (added 4 Dec 2026): a currency, shown before the number like the others.
+    } elseif (in_array($unit, ['£', '$', '€', 'R', 'S$'], true)) {
+        // 'R' is the South African rand (added 4 Dec 2026) and 'S$' the Singapore dollar (added 5 Dec 2026): currencies, shown before the number like the others.
         $type = 'currency';
     } elseif (strpos($plain, '.') === false) {
         $type = 'integer';
