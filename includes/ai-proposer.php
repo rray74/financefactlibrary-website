@@ -924,6 +924,13 @@ function valueIsInEvidence(string $value, string $evidence): bool
         $candidates[] = rtrim(rtrim($value, '0'), '.'); // 3.50 -> 3.5
     }
     $evidence = normaliseForMatch($evidence);
+    // Small whole numbers are often written as words ("two years", "six months", Irish pages
+    // especially: 11 such figures went to "Needs a look" on 5 Dec 2026), so accept the word too.
+    $words = [1 => 'one', 2 => 'two', 3 => 'three', 4 => 'four', 5 => 'five', 6 => 'six', 7 => 'seven', 8 => 'eight',
+        9 => 'nine', 10 => 'ten', 11 => 'eleven', 12 => 'twelve'];
+    if (preg_match('/^\d+$/', $value) && isset($words[(int) $value]) && preg_match('/\b' . $words[(int) $value] . '\b/', $evidence)) {
+        return true;
+    }
     foreach ($candidates as $candidate) {
         if ($candidate !== '' && preg_match('/(?<![\d.])' . preg_quote($candidate, '/') . '(?!\d|\.\d)/', $evidence)) {
             return true;

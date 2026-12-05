@@ -200,6 +200,10 @@ try {
             )->execute(['h' => sourceFingerprint($text), 'id' => $source['id']]);
         }
 
+        // The fingerprint above is of the page as fetched. From here the text is only used to look for
+        // figures, so write South African amounts the way the facts are stored (see below).
+        $text = normaliseRandAmounts($text);
+
         // Figures not found on this page, for the AI step after the loop.
         $missing = [];
 
@@ -403,6 +407,34 @@ function pageContainsText(string $pageText, string $lookFor): bool
     // so remove them from the words looked for too: "£1,000" -> "£1000".
     $needle = preg_replace('/(\d),(\d{3})(?!\d)/', '$1$2', $needle);
     return $needle !== '' && strpos($normalise($pageText), $needle) !== false;
+}
+
+/**
+ * Write South African rand amounts the way our figures are stored. gov.za pages write R16,62 (a decimal
+ * comma) and R2 400 or R2 455 200 (spaces between thousands), so 98 South African figures went to
+ * "Needs a look" on 5 Dec 2026 although the pages showed the right values. This turns "R16,62" into
+ * "R16.62" and "R2 455 200" into "R2455200". Only amounts after an R are touched, so no other page's
+ * numbers change, and it is used only for looking for figures: the page fingerprint is taken first.
+ */
+function normaliseRandAmounts(string $text): string
+{
+    // Spaces (or non-breaking spaces) between groups of three digits: R2 455 200 -> R2455200.
+    $text = preg_replace_callback(
+        '/\bR\s?\d{1,3}(?:[ \x{00A0}\x{202F}]\d{3})+(?!\d)/u',
+        fn($m) => preg_replace('/[ \x{00A0}\x{202F}]/u', '', $m[0]),
+        $text
+    ) ?? $text;
+    // A page full of rand amounts sometimes leaves the R off one ("assets worth more than 1 227 600 if you are
+    // single or R2 455 200 if married"), so on such a page group digits written with spaces too.
+    if (preg_match_all('/\bR\s?\d/', $text) >= 3) {
+        $text = preg_replace_callback(
+            '/(?<![\d.,])\d{1,3}(?:[ \x{00A0}\x{202F}]\d{3})+(?!\d)/u',
+            fn($m) => preg_replace('/[ \x{00A0}\x{202F}]/u', '', $m[0]),
+            $text
+        ) ?? $text;
+    }
+    // A decimal comma with one or two digits after it: R16,62 -> R16.62.
+    return preg_replace('/\b(R\s?\d+),(\d{1,2})(?!\d)/u', '$1.$2', $text) ?? $text;
 }
 
 /**
