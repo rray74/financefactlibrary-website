@@ -1,0 +1,37 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,public-holidays,public-holidays-singapore,Public Holidays,"The dates of Singapore's public holidays for 2026 and 2027, which fall on a weekend, and what happens when a holiday lands on a Sunday.","## Singapore's public holidays fall on set dates each year
+
+The Ministry of Manpower (MOM) lists Singapore's public holidays, and counting Chinese New Year as two days there are {fact:sg_ph_days} in each of 2026 and 2027. The holidays are New Year's Day, Chinese New Year, Hari Raya Puasa, Good Friday, Labour Day, Hari Raya Haji, Vesak Day, National Day, Deepavali and Christmas Day.
+
+## The dates for {tax_year}
+
+- New Year's Day: {fact:sg_ph27_newyear}
+- Chinese New Year: {fact:sg_ph27_cny} and the day after
+- Hari Raya Puasa: {fact:sg_ph27_puasa}
+- Good Friday: {fact:sg_ph27_goodfri}
+- Labour Day: {fact:sg_ph27_labour}
+- Hari Raya Haji: {fact:sg_ph27_haji}
+- Vesak Day: {fact:sg_ph27_vesak}
+- National Day: {fact:sg_ph27_national}
+- Deepavali: {fact:sg_ph27_deepavali}
+- Christmas Day: {fact:sg_ph27_christmas}
+
+## The dates for 2026
+
+- New Year's Day: {fact:sg_ph26_newyear}
+- Chinese New Year: {fact:sg_ph26_cny} and the day after
+- Hari Raya Puasa: {fact:sg_ph26_puasa}
+- Good Friday: {fact:sg_ph26_goodfri}
+- Labour Day: {fact:sg_ph26_labour}
+- Hari Raya Haji: {fact:sg_ph26_haji}
+- Vesak Day: {fact:sg_ph26_vesak}
+- National Day: {fact:sg_ph26_national}
+- Deepavali: {fact:sg_ph26_deepavali}
+- Christmas Day: {fact:sg_ph26_christmas}
+
+## When a holiday falls on a Sunday
+
+In 2026, Vesak Day, National Day and Deepavali all fall on a Sunday. MOM says the Monday after is a public holiday if your rest day falls on that Sunday. It gives the same rule for the second day of Chinese New Year in 2027, which falls on a Sunday.
+
+MOM's page also covers public holiday pay and entitlement, in a separate page it links to.
+",Singapore Public Holidays {tax_year},"Singapore has {fact:sg_ph_days} of public holidays a year. In {tax_year}, New Year's Day is {fact:sg_ph27_newyear} and National Day is {fact:sg_ph27_national}. See the dates for 2026 and 2027.",,
