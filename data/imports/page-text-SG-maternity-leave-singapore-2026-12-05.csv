@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,leave,maternity-leave-singapore,Maternity Leave,"How much maternity leave mothers get in Singapore, the Government-Paid Maternity Leave and the leave under the Employment Act, and who qualifies.","## Mothers get one of two leave entitlements, depending on the child
+
+A working mother in Singapore gets one of two entitlements. If her child is a Singapore citizen, the Child Development Co-Savings Act gives her {fact:sg_gpml} of Government-Paid Maternity Leave. Otherwise the Employment Act gives {fact:sg_mat_ea} of maternity leave.
+
+## Government-Paid Maternity Leave
+
+To qualify, the child must be a Singapore citizen. An employee must have served the same employer, and a self-employed person must have been in their work, for at least {fact:sg_mat_service} before the birth, and a self-employed person must lose income during the leave. Notice of at least {fact:sg_gpml_notice} is needed before the leave starts, or word of the delivery as soon as possible. Late notice means only half the payment, unless there is a good reason.
+
+The employer makes the payments and then claims the Government's share back. On a first or second child, the employer bears the first 8 weeks at your gross pay, and the Government's reimbursement covers the final 8 weeks, up to a cap. For a third or later child, the Government's reimbursement covers the whole leave, up to a cap.
+
+## Employment Act maternity leave
+
+The Employment Act's {fact:sg_mat_ea} apply to mothers it covers who have been with their employer continuously for at least {fact:sg_mat_service} before the birth. The first {fact:sg_mat_ea_paid} are paid at your usual monthly salary, provided you have fewer than two living children and gave at least a week's notice. The final 4 weeks are unpaid.
+
+## What may change
+
+MOM's page says that enhancements announced at the 2026 National Day Rally will have the Government reimburse employers for the full length of maternity leave for parents of Singapore citizen children, and that the details and start date will come later. They are not in the figures above.
+",Singapore Maternity Leave: {fact:sg_gpml},"Mothers of Singapore citizen children get {fact:sg_gpml} of Government-Paid Maternity Leave, and others {fact:sg_mat_ea}. See who qualifies and the notice you must give.",,
