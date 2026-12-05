@@ -1,0 +1,32 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+GB,tax,stamp-duty,scottish-stamp-duty-lbtt,Scottish Stamp Duty (LBTT) Rates,"How Land and Buildings Transaction Tax works for residential purchases in Scotland: the bands, first-time buyer relief and the Additional Dwelling Supplement on extra homes.","## Each LBTT rate applies only to the slice of the price inside its band
+
+In Scotland, residential purchases are taxed through Land and Buildings Transaction Tax (LBTT), which takes the place of Stamp Duty Land Tax. A purchase at or below {fact:lbtt_nil_rate_threshold} owes nothing. Above that, the rate climbs from {fact:lbtt_band_2pct} up to {fact:lbtt_band_12pct}, and each rate is charged only on the part of the price that falls inside its band.
+
+A return has to be sent to Revenue Scotland for most residential purchases of £40,000 or more, even when no tax turns out to be due.
+
+## First-time buyers have a higher nil-rate band
+
+First-time buyer relief lifts the nil-rate band to {fact:lbtt_ftb_nil_rate_threshold}. For a buyer who qualifies, that cuts the bill by up to £600.
+
+## The Additional Dwelling Supplement is charged on the whole price
+
+Buying an additional home, such as a second home, a rental property or a holiday home, can bring a supplement of {fact:lbtt_ads_rate}. Unlike the bands, it is worked out on the entire purchase price and added on top of any LBTT. The trigger is already owning at least one home, wherever in the world it is, while buying another that does not replace the buyer's only or main residence. A home used by family or friends counts, even when no rent is charged. Where there are several buyers, one of them owning a home is enough.
+
+Companies and other buyers that are not individuals normally pay it on residential purchases of £40,000 or more even when they own nothing else. An individual who buys jointly with a company is jointly responsible for the supplement, even if they own no other property.
+
+For buyers who are individuals, the supplement does not apply when:
+
+- the buyer owns only one home at the end of the purchase day
+- the buyer has sold their only or main home in the 36 months before buying a replacement main home
+- the only other property owned, or the owner's share of a jointly owned one, is worth less than £40,000
+
+No buyer pays the supplement when the price is under £40,000.
+
+The supplement is worked out alongside the LBTT, put on the same return and paid at the same time. A repayment can be claimed when all of these are true: the previous home is sold within 36 months of the purchase that was charged the supplement, that home was the buyer's only or main residence at some point in the 36 months before the purchase, and the buyer has lived in the replacement home as their only or main residence. Revenue Scotland cannot consider exceptional circumstances where the conditions are not met. How a repayment is claimed depends on whether the taxpayer or an agent is making the claim.
+
+For joint buyers on or after 1 April 2024, only one of them has to meet the first two conditions, but both buyers must have lived in the replacement home.
+
+## England and Northern Ireland use Stamp Duty Land Tax instead
+
+Stamp Duty Land Tax applies in England and Northern Ireland, with different bands. For comparison, its standard nil-rate threshold is {fact:sdlt_nil_rate_threshold}.",Scottish Stamp Duty (LBTT) Rates {tax_year},"Scottish residential LBTT is nil up to {fact:lbtt_nil_rate_threshold}, with higher bands above it, first-time buyer relief and an additional dwelling supplement of {fact:lbtt_ads_rate}.",,
