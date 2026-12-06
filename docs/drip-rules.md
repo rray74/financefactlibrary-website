@@ -47,7 +47,7 @@ migration 049). It is separate from `drip_global` and does not touch fact pages.
 the highest of demand 0.45 (published fact pages that use the term, log-scaled) + country share 0.35 (same formula as the pages
 drip: the country's share of terms waiting vs its share of glossary releases in the last 14 days) + links 0.20 (related published
 terms, log-scaled); ties go to the oldest term. No pins or needed-by dates. The weights are constants at the top of the glossary
-drip block in `includes/glossary.php`. The admin queue is built one pick at a time, so "Next 20" is the real order. Terms themselves are not dripped: they show on
+drip block in `includes/glossary.php`. The admin queue is built one pick at a time, so the glossary timeline is the real order. It is drawn like the pages timeline (cards per day, time, score, reason, parts) from the later of now, the last release plus one slot and the job's `run_after`, without the Priority form. Terms themselves are not dripped: they show on
 the A-Z page when imported. Start it once per machine: `php scripts/run-jobs.php --enqueue=drip_glossary --payload='{}'
 --unique=drip_glossary`. The same worker row (`run-jobs.php` every 5 minutes) runs both jobs.
 

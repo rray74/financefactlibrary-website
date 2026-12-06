@@ -73,6 +73,41 @@ $oldJobs = (int) $pdo->query("SELECT COUNT(*) FROM jobs WHERE unique_key LIKE 'd
 $glossaryPerDay = getGlossaryPerDay($pdo);
 $glossaryQueue = glossaryReleaseQueue($pdo);
 $glossaryJob = $pdo->query("SELECT status, run_after, result_note FROM jobs WHERE unique_key = 'drip_glossary' LIMIT 1")->fetch();
+// Glossary timeline, drawn like the pages timeline: one row per waiting term at its planned release time, grouped by day.
+// The first row is the later of now, the last release plus one slot and the queued job's own run time (same rule as the
+// pages timeline, see includes/drip-plan.php). The job decides from the calculated time; this is display only.
+$glossarySlot = $glossaryPerDay > 0 ? (int) round(86400 / $glossaryPerDay) : 0;
+$glossaryItems = [];
+if ($glossarySlot > 0 && $glossaryQueue) {
+    $lastRel = glossarySecondsSinceRelease($pdo);
+    $gDue = $lastRel === null ? time() : time() - $lastRel + $glossarySlot;
+    $gJob = $glossaryJob && !empty($glossaryJob['run_after']) ? (int) strtotime((string) $glossaryJob['run_after']) : 0;
+    $gAt = max(time(), $gDue, $gJob);
+    foreach ($glossaryQueue as $q) {
+        $p = $q['parts'];
+        $bits = [];
+        if ($p['demand'] >= 0.5) {
+            $bits[] = 'used by published fact pages';
+        }
+        if ($p['country'] >= 0.55) {
+            $bits[] = $q['code'] . ' is behind its share';
+        } elseif ($p['country'] <= 0.4) {
+            $bits[] = $q['code'] . ' is ahead of its share';
+        }
+        if ($p['links'] >= 0.5) {
+            $bits[] = 'well linked to related terms';
+        }
+        $q['why'] = ucfirst($bits ? implode('; ', $bits) : 'balanced score');
+        $q['at'] = $gAt;
+        $glossaryItems[] = $q;
+        $gAt += $glossarySlot;
+    }
+}
+$glossaryDays = [];
+foreach ($glossaryItems as $gi) {
+    $glossaryDays[date('Y-m-d', $gi['at'])][] = $gi;
+}
+
 try {
     // Held back because they do not meet the quality bar yet (no body, or fewer than two related pages or terms).
     $glossaryNotReady = (int) $pdo->query("SELECT COUNT(*) FROM glossary_terms WHERE status = 'published' AND page_released_at IS NULL")->fetchColumn() - count($glossaryQueue);
@@ -308,7 +343,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
 
 <?php // ---------- Glossary term pages ---------- ?>
 <section class="mb-12">
-    <h2 class="font-display text-2xl font-semibold mb-2">Glossary term pages</h2>
+    <h2 class="font-display text-2xl font-semibold mb-2">Glossary term pages timeline (all <?= count($glossaryQueue) ?> waiting)</h2>
     <p class="text-sm opacity-80 mb-4 max-w-2xl">
         A glossary term shows on the A-Z page as soon as it is imported. Its own page, sitemap entry and auto-link wait here and are
         released slowly, in the order below (scored like the pages: fact pages that use the term, country share, related terms). Only terms that meet the quality bar are queued.
@@ -331,12 +366,41 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <?php if (!$glossaryQueue): ?>
     <p class="opacity-80 text-sm">No term page is waiting.</p>
     <?php else: ?>
-    <p class="text-sm mb-2"><?= count($glossaryQueue) ?> waiting<?= $glossaryPerDay > 0 ? ', about ' . (int) ceil(count($glossaryQueue) / $glossaryPerDay) . ' day(s) at ' . $glossaryPerDay . ' a day' : '' ?>. Next 20, in the order the job will release them:</p>
-    <ol class="text-sm space-y-1 list-decimal list-inside mb-6">
-        <?php foreach (array_slice($glossaryQueue, 0, 20) as $q): ?>
-        <li><?= $badge($q['code']) ?> <?= e($q['term']) ?> <span class="opacity-70">(score <?= number_format($q['score'], 2) ?>: <?= (int) $q['page_count'] ?> fact pages, <?= (int) $q['related_count'] ?> related terms<?= $q['fair'] > $q['actual'] ? ', ' . e($q['code']) . ' behind its share' : ', ' . e($q['code']) . ' ahead of its share' ?>)</span></li>
+    <p class="opacity-80 text-sm max-w-2xl mb-4">
+        <?= count($glossaryQueue) ?> waiting<?= $glossaryPerDay > 0 ? ', about ' . (int) ceil(count($glossaryQueue) / $glossaryPerDay) . ' day(s) at ' . $glossaryPerDay . ' a day' : '' ?>.
+        Planned times, from the current pace. They move if you change the number or a term becomes ready. Terms have no pins or needed-by dates.
+    </p>
+    <?php if ($glossaryDays): ?>
+    <div class="space-y-4 mb-6">
+        <?php foreach ($glossaryDays as $date => $dayItems): $ts = strtotime($date); ?>
+        <div class="rounded-box border border-base-300 bg-base-100">
+            <div class="px-4 py-2 border-b border-base-300 flex justify-between items-center">
+                <h3 class="font-semibold"><?= e(date('D j M Y', $ts)) ?></h3>
+                <span class="text-sm opacity-70"><?= count($dayItems) ?> page<?= count($dayItems) === 1 ? '' : 's' ?></span>
+            </div>
+            <ul class="divide-y divide-base-300">
+                <?php foreach ($dayItems as $it): $p = $it['parts']; ?>
+                <li class="px-4 py-3">
+                    <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span class="font-mono text-sm w-12"><?= e(date('H:i', $it['at'])) ?></span>
+                        <?= $badge($it['code']) ?>
+                        <span class="font-semibold"><?= e($it['term']) ?></span>
+                        <span class="badge badge-sm badge-ghost">Scored</span>
+                        <span class="font-mono text-xs opacity-70" title="Score out of 1.00">score <?= number_format($it['score'], 2) ?></span>
+                    </div>
+                    <p class="text-sm opacity-80 mt-1 sm:ml-15"><?= e($it['why']) ?></p>
+                    <p class="font-mono text-xs opacity-60 mt-1 sm:ml-15">
+                        demand <?= number_format($p['demand'], 2) ?> &middot; country <?= number_format($p['country'], 2) ?>
+                        &middot; links <?= number_format($p['links'], 2) ?>
+                        &middot; <?= (int) $it['page_count'] ?> fact page<?= (int) $it['page_count'] === 1 ? '' : 's' ?>, <?= (int) $it['related_count'] ?> related term<?= (int) $it['related_count'] === 1 ? '' : 's' ?>
+                    </p>
+                </li>
+                <?php endforeach; ?>
+            </ul>
+        </div>
         <?php endforeach; ?>
-    </ol>
+    </div>
+    <?php endif; ?>
     <?php endif; ?>
     <?php if ($glossaryRecent): ?>
     <h3 class="font-semibold mb-1">Released in the last 14 days</h3>

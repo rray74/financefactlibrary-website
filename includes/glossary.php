@@ -150,7 +150,7 @@ const GLOSSARY_COUNTRY_WINDOW_DAYS = 14;
  * drip). The list is built one pick at a time, counting each pick as released, so the "next 20" on the admin page is
  * the real order the job will follow (until something changes). Ties go to the oldest term (lowest id).
  *
- * @return array[] each: id, term, slug, code (country), page_count, related_count, score, fair, actual
+ * @return array[] each: id, term, slug, code (country), page_count, related_count, score, fair, actual, parts (demand, country, links)
  */
 function glossaryReleaseQueue(PDO $pdo): array
 {
@@ -207,13 +207,15 @@ function glossaryReleaseQueue(PDO $pdo): array
             $score = GLOSSARY_WEIGHT_DEMAND * $demandPart + GLOSSARY_WEIGHT_COUNTRY * $countryPart + GLOSSARY_WEIGHT_LINKS * $linksPart;
             // Strictly greater, and $cands is in id order, so a tie keeps the oldest term.
             if ($best === null || $score > $best['score'] + 1e-9) {
-                $best = ['i' => $i, 'score' => $score, 'fair' => $fair, 'actual' => $actual];
+                $best = ['i' => $i, 'score' => $score, 'fair' => $fair, 'actual' => $actual,
+                         'parts' => ['demand' => $demandPart, 'country' => $countryPart, 'links' => $linksPart]];
             }
         }
         $pick = $cands[$best['i']];
         $pick['score'] = $best['score'];
         $pick['fair'] = $best['fair'];
         $pick['actual'] = $best['actual'];
+        $pick['parts'] = $best['parts']; // the three scored parts, for the admin timeline
         $ordered[] = $pick;
         // Count the pick as released so the next pick sees the shifted shares.
         $recent[$pick['code']] = ($recent[$pick['code']] ?? 0) + 1;
