@@ -290,6 +290,67 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
 </section>
 <?php endif; ?>
 
+<?php // Flagged figures that are only waiting for new data: not counted as needing a look (factWaitingUntil()). ?>
+<?php $waitingFacts = getFactsWaiting(); ?>
+<?php if (!empty($waitingFacts)): ?>
+<section class="mb-12">
+    <details class="collapse collapse-arrow border border-base-300 bg-base-100">
+        <summary class="collapse-title font-display text-xl font-semibold">
+            Waiting for new figures (<?= count($waitingFacts) ?>)
+        </summary>
+        <div class="collapse-content">
+            <p class="opacity-80 max-w-xl mb-4">
+                These figures are flagged only because their source has no new data yet. They are not counted
+                under Needs a look, in the dashboard count or in the alert email. Each comes back on the day shown.
+            </p>
+            <div class="overflow-x-auto rounded-box border border-base-300">
+                <table class="table table-sm">
+                    <thead>
+                        <tr class="text-left font-mono text-xs uppercase tracking-wide">
+                            <th>Fact</th>
+                            <th>Current value</th>
+                            <th>Why it waits</th>
+                            <th>Look again from</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <?php foreach ($waitingFacts as $fact): ?>
+                        <tr class="align-top">
+                            <td>
+                                <?= $subjectFlag($fact['primary_subject_id']) ?><a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" target="_blank" class="link link-hover">
+                                    <?= e($fact['label']) ?>
+                                </a>
+                                <span class="block font-mono text-xs opacity-70"><?= e($fact['fact_key']) ?></span>
+                                <?php if ($fact['source_url']): ?>
+                                <a href="<?= e($fact['source_url']) ?>" target="_blank" rel="noopener"
+                                    class="block text-xs link"><?= e($fact['source_name'] ?? 'Source') ?> &#8599;</a>
+                                <?php endif; ?>
+                            </td>
+                            <td class="tabular-nums font-semibold"><?= e(formatFactValue($fact)) ?></td>
+                            <td class="text-xs max-w-sm"><?= e($fact['waiting_text']) ?></td>
+                            <td class="whitespace-nowrap"><?= e(date('j M Y', strtotime($fact['waiting_until']))) ?></td>
+                            <td>
+                                <?php // The new figure can be entered early if the source publishes it sooner. ?>
+                                <form method="post" class="flex flex-wrap gap-1 items-center">
+                                    <input type="hidden" name="csrf_token" value="<?= e($_SESSION['csrf_token']) ?>">
+                                    <input type="hidden" name="fact_id" value="<?= (int) $fact['id'] ?>">
+                                    <input type="hidden" name="action" value="update">
+                                    <input type="text" name="new_value" placeholder="New value" required class="input input-xs w-24">
+                                    <input type="date" name="effective_from" title="Effective from (optional)" class="input input-xs">
+                                    <button type="submit" class="btn btn-xs btn-primary"><?= icon('refresh-cw', 'size-3.5') ?>Update</button>
+                                </form>
+                            </td>
+                        </tr>
+                        <?php endforeach; ?>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
+</section>
+<?php endif; ?>
+
 <?php if (empty($dueFacts)): ?>
 <p class="card card-border border-base-content/20 bg-base-100 p-6 opacity-70 font-display text-lg">
     Nothing due right now — every fact is within its review window.

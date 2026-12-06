@@ -703,25 +703,116 @@ function getFactsDueForReview(): array
 }
 
 /**
- * Published facts whose most recent check failed: the figure couldn't be
- * found on its source page any more, or the page couldn't be reached.
- * Powers the "Needs a look" section of the review page. Confirming or
- * updating a fact there records a newer check, which clears it.
+ * How long after a country's next tax year starts a source is given to publish the new year's
+ * figures before a figure waiting for them goes back on the "Needs a look" count (see factWaitingUntil()).
  */
-function getFactsNeedingAttention(): array
+const ADMIN_WAITING_LAG_DAYS = 30;
+
+/**
+ * Is a flagged figure just waiting for new data? Returns null if it needs a person now, or
+ * ['until' => 'Y-m-d', 'text' => '...'] if it can wait until that day (added 6 Dec 2026).
+ * Two cases, and both go back on the "Needs a look" count once their day passes:
+ *
+ *   1. A note date set on the figure (migration 053, review_note_date). A future date means a person has
+ *      read the source and decided when to look again; the note's own text is shown. A date that has
+ *      passed means the check is due, so the figure is NOT waiting, whatever else is true.
+ *   2. No note date, and the check said the figure's tax year has ended. If that year is the one
+ *      before the current one, the source can't have published the new figure yet, so it waits until
+ *      the next tax year starts (from COUNTRY_TAX_YEARS) plus ADMIN_WAITING_LAG_DAYS. Once that day
+ *      has passed, or for an older year, it is not waiting, so a figure can never wait for ever.
+ *
+ * A source that could not be opened is never waiting on its own: only a dated note (case 1) parks it.
+ *
+ * @param array       $fact A row from the query in loadAttentionFacts(), with country_code.
+ * @param string|null $today YYYY-MM-DD, for testing; defaults to today.
+ */
+function factWaitingUntil(array $fact, ?string $today = null): ?array
 {
-    $pdo = getDbConnection();
-    return $pdo->query(
+    $today = $today ?? date('Y-m-d');
+
+    if (!empty($fact['review_note_date'])) {
+        if ($fact['review_note_date'] <= $today) {
+            return null; // the day to look again has come
+        }
+        $text = trim((string) ($fact['review_note'] ?? ''));
+        return ['until' => (string) $fact['review_note_date'], 'text' => $text !== '' ? $text : 'Waiting for the date set on this figure.'];
+    }
+
+    if (($fact['check_note'] ?? null) !== 'tax_year_ended' || !preg_match('/^(\d{4})/', (string) ($fact['tax_year'] ?? ''), $m)) {
+        return null;
+    }
+    $rule = COUNTRY_TAX_YEARS[$fact['country_code'] ?? ''] ?? ['month' => 1, 'day' => 1];
+    // The start of the tax year after the one running now (tax year T is over, T+1 is running, T+2 is next).
+    $nextStart = date('Y-m-d', mktime(0, 0, 0, $rule['month'], $rule['day'], (int) $m[1] + 2));
+    $until = date('Y-m-d', strtotime($nextStart . ' +' . ADMIN_WAITING_LAG_DAYS . ' days'));
+    if ($today >= $until) {
+        return null; // the source has had its grace period (or the year is older still): a person should look
+    }
+    return [
+        'until' => $until,
+        'text'  => 'Tax year ' . trim((string) $fact['tax_year']) . ' has ended and the source has not published its new figures yet. '
+            . 'Nothing to do until the new tax year starts; look again from ' . date('j M Y', strtotime($until)) . '.',
+    ];
+}
+
+/**
+ * Published facts whose most recent check failed, split into those a person should look at now and
+ * those that are only waiting for new data (factWaitingUntil()). Worked out once per request.
+ *
+ * @return array{look: array, waiting: array} waiting rows carry waiting_until and waiting_text.
+ */
+function loadAttentionFacts(): array
+{
+    static $split = null;
+    if ($split !== null) {
+        return $split;
+    }
+    $rows = getDbConnection()->query(
         "SELECT f.*, fc.result AS check_result, fc.observed_value AS check_note, fc.checked_at,
-                src.publisher AS source_name, src.url AS source_url, src.is_allowlisted AS source_allowlisted
+                src.publisher AS source_name, src.url AS source_url, src.is_allowlisted AS source_allowlisted,
+                j.code AS country_code
          FROM facts f
          JOIN (SELECT fact_id, MAX(id) AS latest_id FROM fact_checks GROUP BY fact_id) latest
               ON latest.fact_id = f.id
          JOIN fact_checks fc ON fc.id = latest.latest_id
          LEFT JOIN sources src ON src.id = f.source_id
+         LEFT JOIN jurisdictions j ON j.id = f.jurisdiction_id
          WHERE f.status = 'published' AND fc.result IN ('not_found', 'source_error')
          ORDER BY fc.result DESC, src.publisher, f.label"
     )->fetchAll();
+
+    $split = ['look' => [], 'waiting' => []];
+    foreach ($rows as $row) {
+        $wait = factWaitingUntil($row);
+        if ($wait === null) {
+            $split['look'][] = $row;
+        } else {
+            $row['waiting_until'] = $wait['until'];
+            $row['waiting_text'] = $wait['text'];
+            $split['waiting'][] = $row;
+        }
+    }
+    // The waiting list reads best soonest first.
+    usort($split['waiting'], fn($a, $b) => strcmp($a['waiting_until'], $b['waiting_until']));
+    return $split;
+}
+
+/**
+ * Published facts whose most recent check failed and that a person should look at now: the
+ * figure couldn't be found on its source page any more, or the page couldn't be reached.
+ * Powers the "Needs a look" section of the review page, its dashboard count and the alert email.
+ * Confirming or updating a fact there records a newer check, which clears it. Figures that are
+ * only waiting for new data are left out (see getFactsWaiting()).
+ */
+function getFactsNeedingAttention(): array
+{
+    return loadAttentionFacts()['look'];
+}
+
+/** Flagged figures that are only waiting for new data (factWaitingUntil()), soonest first. Not counted as needing a look. */
+function getFactsWaiting(): array
+{
+    return loadAttentionFacts()['waiting'];
 }
 
 /**
