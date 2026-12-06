@@ -919,6 +919,10 @@ function evidenceIsOnPage(string $evidence, string $pageText): bool
 function valueIsInEvidence(string $value, string $evidence): bool
 {
     $candidates = [$value];
+    // 440000 as 440 000 (South African pages group thousands with spaces).
+    if (preg_match('/^\d{4,}$/', $value)) {
+        $candidates[] = number_format((float) $value, 0, '', ' ');
+    }
     if (strpos($value, '.') !== false) {
         $candidates[] = rtrim(rtrim($value, '0'), '.'); // 3.50 -> 3.5
     }

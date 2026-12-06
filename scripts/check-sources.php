@@ -420,19 +420,10 @@ function normaliseRandAmounts(string $text): string
 {
     // Spaces (or non-breaking spaces) between groups of three digits: R2 455 200 -> R2455200.
     $text = preg_replace_callback(
-        '/\bR\s?\d{1,3}(?:[ \x{00A0}\x{202F}]\d{3})+(?!\d)/u',
+        '/\bR\s?\d{1,4}(?:[ \x{00A0}\x{202F}]\d{3})+(?!\d)/u',
         fn($m) => preg_replace('/[ \x{00A0}\x{202F}]/u', '', $m[0]),
         $text
     ) ?? $text;
-    // A page full of rand amounts sometimes leaves the R off one ("assets worth more than 1 227 600 if you are
-    // single or R2 455 200 if married"), so on such a page group digits written with spaces too.
-    if (preg_match_all('/\bR\s?\d/', $text) >= 3) {
-        $text = preg_replace_callback(
-            '/(?<![\d.,])\d{1,3}(?:[ \x{00A0}\x{202F}]\d{3})+(?!\d)/u',
-            fn($m) => preg_replace('/[ \x{00A0}\x{202F}]/u', '', $m[0]),
-            $text
-        ) ?? $text;
-    }
     // A decimal comma with one or two digits after it: R16,62 -> R16.62.
     return preg_replace('/\b(R\s?\d+),(\d{1,2})(?!\d)/u', '$1.$2', $text) ?? $text;
 }
@@ -458,6 +449,11 @@ function valueCandidates(array $fact): array
     // Money with pence is also written with two decimals: 3.5 -> 3.50.
     if ($fact['value_type'] === 'currency' && strpos($trimmed, '.') !== false) {
         $candidates[] = number_format($number, 2, '.', '');
+    }
+    // South African pages group thousands with spaces and often leave off the R in tables ("Not exceeding 245 100",
+    // "440 000"), so look for that form too. It is searched as written, never merged with the next column's number.
+    if ($number >= 1000 && $number == floor($number)) {
+        $candidates[] = number_format($number, 0, '', ' ');
     }
     // Large round sums are often written in words: 2000000 -> "2 million" or "2m".
     if ($number >= 1000000 && round($number / 1000000, 2) * 1000000 == $number) {
