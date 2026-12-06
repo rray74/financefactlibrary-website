@@ -291,6 +291,21 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <?php endif; ?>
 </section>
 
+<?php // ---------- Recent ---------- ?>
+<section class="mb-12">
+    <h2 class="font-display text-2xl font-semibold mb-2">Pages published in the last 14 days</h2>
+    <?php if (!$recent): ?>
+    <p class="opacity-80 text-sm">Nothing.</p>
+    <?php else: ?>
+    <ul class="text-sm space-y-1">
+        <?php foreach ($recent as $r): ?>
+        <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['published_at']))) ?></span> <?= $badge($r['country_code']) ?>
+            <a href="/admin/subject.php?id=<?= (int) $r['id'] ?>" class="link link-hover"><?= e($r['name']) ?></a></li>
+        <?php endforeach; ?>
+    </ul>
+    <?php endif; ?>
+</section>
+
 <?php // ---------- Glossary term pages ---------- ?>
 <section class="mb-12">
     <h2 class="font-display text-2xl font-semibold mb-2">Glossary term pages</h2>
@@ -328,21 +343,6 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <ul class="text-sm space-y-1">
         <?php foreach ($glossaryRecent as $r): ?>
         <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['page_released_at']))) ?></span> <?= $badge($r['code']) ?> <?= e($r['term']) ?></li>
-        <?php endforeach; ?>
-    </ul>
-    <?php endif; ?>
-</section>
-
-<?php // ---------- Recent ---------- ?>
-<section class="mb-12">
-    <h2 class="font-display text-2xl font-semibold mb-2">Published in the last 14 days</h2>
-    <?php if (!$recent): ?>
-    <p class="opacity-80 text-sm">Nothing.</p>
-    <?php else: ?>
-    <ul class="text-sm space-y-1">
-        <?php foreach ($recent as $r): ?>
-        <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['published_at']))) ?></span> <?= $badge($r['country_code']) ?>
-            <a href="/admin/subject.php?id=<?= (int) $r['id'] ?>" class="link link-hover"><?= e($r['name']) ?></a></li>
         <?php endforeach; ?>
     </ul>
     <?php endif; ?>
