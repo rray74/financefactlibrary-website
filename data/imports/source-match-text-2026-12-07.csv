@@ -1,0 +1,5 @@
+category_slug,category_name,category_description,subcategory_slug,subcategory_name,subcategory_description,subject_slug,subject_name,subject_intro,subject_meta_title,subject_meta_description,subject_status,fact_key,label,value,unit,context,source_name,source_url,last_updated,review_frequency_days,jurisdiction_code,link_type,value_display,effective_from,previous_value,tax_year,status,source_match_text
+retirement-and-pensions,,,canada-pension-plan,,,rrif-minimum-withdrawal,,,,,,ca_rrif_72,,,,,,,,,CA,,,,,,,72 .0556 .0540 .0540
+retirement-and-pensions,,,canada-pension-plan,,,rrif-minimum-withdrawal,,,,,,ca_rrif_80,,,,,,,,,CA,,,,,,,80 .1000 .0682 .0682
+retirement-and-pensions,,,canada-pension-plan,,,rrif-minimum-withdrawal,,,,,,ca_rrif_90,,,,,,,,,CA,,,,,,,90 .0000 .1192 .1192
+retirement-and-pensions,,,canada-pension-plan,,,rrif-minimum-withdrawal,,,,,,ca_rrif_95,,,,,,,,,CA,,,,,,,95 or older .0000 .2000 .2000
