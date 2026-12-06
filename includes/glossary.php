@@ -131,16 +131,30 @@ function glossarySecondsSinceRelease(PDO $pdo): ?int
     return ($v === false || $v === null) ? null : (int) $v;
 }
 
+// Glossary drip ordering (changed 6 Dec 2026): scored like the pages drip (includes/drip-plan.php) so the countries mix
+// instead of going one after another. Weights add up to 1.0. Pins and needed-by dates do not apply to terms.
+const GLOSSARY_WEIGHT_DEMAND  = 0.45; // published fact pages that use the term (log-scaled against the best waiting term)
+const GLOSSARY_WEIGHT_COUNTRY = 0.35; // country furthest behind its fair share of releases
+const GLOSSARY_WEIGHT_LINKS   = 0.20; // related published terms (log-scaled)
+const GLOSSARY_COUNTRY_WINDOW_DAYS = 14;
+
 /**
- * Terms that would qualify for their own page but are still waiting for the glossary drip, best first, across every
- * active country. Used by the drip_glossary job and /admin/drip.php. Best first = most published fact pages, then most
- * related terms, then oldest. Only active countries (a hidden country's term page could not be seen anyway).
+ * Terms that would qualify for their own page but are still waiting for the glossary drip, in release order, across
+ * every active country. Used by the drip_glossary job and /admin/drip.php. Only active countries (a hidden country's
+ * term page could not be seen anyway).
  *
- * @return array[] each: id, term, slug, code (country), page_count, related_count
+ * ORDER: each pick takes the highest score of
+ *   demand 0.45 (fact pages using the term) + country 0.35 + links 0.20 (related terms).
+ * Country part: the country's share of the terms still waiting is its fair share; its actual share is its share of
+ * glossary releases in the last 14 days. Behind its fair share scores high, ahead scores low (same formula as the pages
+ * drip). The list is built one pick at a time, counting each pick as released, so the "next 20" on the admin page is
+ * the real order the job will follow (until something changes). Ties go to the oldest term (lowest id).
+ *
+ * @return array[] each: id, term, slug, code (country), page_count, related_count, score, fair, actual
  */
 function glossaryReleaseQueue(PDO $pdo): array
 {
-    return $pdo->query(
+    $cands = $pdo->query(
         "SELECT x.* FROM (
             SELECT t.id, t.term, t.slug, j.code,
                    (SELECT COUNT(*) FROM glossary_term_subjects ts
@@ -155,8 +169,58 @@ function glossaryReleaseQueue(PDO $pdo): array
               AND t.body IS NOT NULL AND TRIM(t.body) <> '' AND TRIM(t.source_url) <> ''
          ) x
          WHERE x.page_count + x.related_count >= " . GLOSSARY_PAGE_MIN_LINKS . "
-         ORDER BY x.page_count DESC, x.related_count DESC, x.id"
+         ORDER BY x.id"
     )->fetchAll();
+    if (!$cands) {
+        return [];
+    }
+
+    // Releases per country in the window (the "actual" share). Falls back to none if migration 049 is not applied.
+    $recent = [];
+    try {
+        $rows = $pdo->query(
+            "SELECT j.code, COUNT(*) AS n FROM glossary_terms t JOIN jurisdictions j ON j.id = t.jurisdiction_id
+             WHERE t.page_released_at >= DATE_SUB(NOW(), INTERVAL " . GLOSSARY_COUNTRY_WINDOW_DAYS . " DAY) GROUP BY j.code"
+        )->fetchAll();
+        foreach ($rows as $r) {
+            $recent[$r['code']] = (int) $r['n'];
+        }
+    } catch (Throwable $e) {
+        $recent = [];
+    }
+
+    $maxPages = max(array_column($cands, 'page_count'));
+    $maxLinks = max(array_column($cands, 'related_count'));
+    $left = array_count_values(array_column($cands, 'code')); // terms still waiting, per country
+    $ordered = [];
+
+    while ($cands) {
+        $remaining = count($cands);
+        $recentTotal = array_sum($recent);
+        $best = null;
+        foreach ($cands as $i => $c) {
+            $fair = $left[$c['code']] / $remaining;
+            $actual = $recentTotal > 0 ? (($recent[$c['code']] ?? 0) / $recentTotal) : 0.0;
+            $countryPart = max(0.0, min(1.0, (($fair - $actual) + 1) / 2));
+            $demandPart = $maxPages > 0 ? log(1 + $c['page_count']) / log(1 + $maxPages) : 0.0;
+            $linksPart = $maxLinks > 0 ? log(1 + $c['related_count']) / log(1 + $maxLinks) : 0.0;
+            $score = GLOSSARY_WEIGHT_DEMAND * $demandPart + GLOSSARY_WEIGHT_COUNTRY * $countryPart + GLOSSARY_WEIGHT_LINKS * $linksPart;
+            // Strictly greater, and $cands is in id order, so a tie keeps the oldest term.
+            if ($best === null || $score > $best['score'] + 1e-9) {
+                $best = ['i' => $i, 'score' => $score, 'fair' => $fair, 'actual' => $actual];
+            }
+        }
+        $pick = $cands[$best['i']];
+        $pick['score'] = $best['score'];
+        $pick['fair'] = $best['fair'];
+        $pick['actual'] = $best['actual'];
+        $ordered[] = $pick;
+        // Count the pick as released so the next pick sees the shifted shares.
+        $recent[$pick['code']] = ($recent[$pick['code']] ?? 0) + 1;
+        $left[$pick['code']]--;
+        unset($cands[$best['i']]);
+    }
+    return $ordered;
 }
 
 /** One published term by its address, or null. */

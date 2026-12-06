@@ -40,9 +40,14 @@ from this display, so what is published and when did not change.
 ## Glossary term pages (added 4 Dec 2026)
 
 `/admin/drip.php` also has a "Glossary term pages" section: pages a day (default 4, 0 pauses), the queue (terms that meet the
-quality bar and wait for their page, most published fact pages first) and the pages released in the last 14 days. A second
+quality bar and wait for their page, in release order) and the pages released in the last 14 days. A second
 job, `drip_glossary`, does the releasing (`includes/job-handlers/drip-glossary.php`, `glossary_terms.page_released_at`,
-migration 049). It is separate from `drip_global` and does not touch fact pages. Terms themselves are not dripped: they show on
+migration 049). It is separate from `drip_global` and does not touch fact pages.
+**Order (changed 6 Dec 2026):** scored like the pages drip so the countries mix instead of going one after another. Each pick takes
+the highest of demand 0.45 (published fact pages that use the term, log-scaled) + country share 0.35 (same formula as the pages
+drip: the country's share of terms waiting vs its share of glossary releases in the last 14 days) + links 0.20 (related published
+terms, log-scaled); ties go to the oldest term. No pins or needed-by dates. The weights are constants at the top of the glossary
+drip block in `includes/glossary.php`. The admin queue is built one pick at a time, so "Next 20" is the real order. Terms themselves are not dripped: they show on
 the A-Z page when imported. Start it once per machine: `php scripts/run-jobs.php --enqueue=drip_glossary --payload='{}'
 --unique=drip_glossary`. The same worker row (`run-jobs.php` every 5 minutes) runs both jobs.
 

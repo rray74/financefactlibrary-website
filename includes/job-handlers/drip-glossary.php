@@ -7,7 +7,7 @@
  * A term shows on its country's A-Z page as soon as it is imported. Its OWN page (/xx/glossary/<term>/), its sitemap entry
  * and the auto-link to it wait for this job, which stamps glossary_terms.page_released_at. Only terms that already meet the
  * quality bar (body, source, at least GLOSSARY_PAGE_MIN_LINKS related published pages or terms) are released; the order is
- * in glossaryReleaseQueue(): most published fact pages first, then most related terms, then oldest.
+ * in glossaryReleaseQueue(): scored like the pages drip (fact pages that use the term, country share, related terms), so countries mix.
  *
  * EACH RUN
  *   1. Pages a day is 0?  Paused. Check again in 6 hours.
@@ -48,7 +48,7 @@ function handleDripGlossary(PDO $pdo, array $payload, array $job, array $context
     }
 
     $next = $queue[0];
-    $why = $next['page_count'] . ' published fact page(s), ' . $next['related_count'] . ' related term(s)';
+    $why = $next['page_count'] . ' published fact page(s), ' . $next['related_count'] . ' related term(s), score ' . number_format($next['score'], 2);
     if ($dryRun) {
         return 'WOULD release the page for "' . $next['term'] . '" (' . $next['code'] . '): ' . $why . '. Then wait ' . dripDuration($slot) . '.';
     }

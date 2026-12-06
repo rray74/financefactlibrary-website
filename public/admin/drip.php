@@ -311,7 +311,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <h2 class="font-display text-2xl font-semibold mb-2">Glossary term pages</h2>
     <p class="text-sm opacity-80 mb-4 max-w-2xl">
         A glossary term shows on the A-Z page as soon as it is imported. Its own page, sitemap entry and auto-link wait here and are
-        released slowly, in the order below (most published fact pages first). Only terms that meet the quality bar are queued.
+        released slowly, in the order below (scored like the pages: fact pages that use the term, country share, related terms). Only terms that meet the quality bar are queued.
         <?= $glossaryNotReady > 0 ? $glossaryNotReady . ' published term' . ($glossaryNotReady === 1 ? '' : 's') . ' not queued: no body, or fewer than two related pages or terms.' : '' ?>
     </p>
     <?php if (!$glossaryJob): ?>
@@ -331,10 +331,10 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <?php if (!$glossaryQueue): ?>
     <p class="opacity-80 text-sm">No term page is waiting.</p>
     <?php else: ?>
-    <p class="text-sm mb-2"><?= count($glossaryQueue) ?> waiting<?= $glossaryPerDay > 0 ? ', about ' . (int) ceil(count($glossaryQueue) / $glossaryPerDay) . ' day(s) at ' . $glossaryPerDay . ' a day' : '' ?>. Next 20:</p>
+    <p class="text-sm mb-2"><?= count($glossaryQueue) ?> waiting<?= $glossaryPerDay > 0 ? ', about ' . (int) ceil(count($glossaryQueue) / $glossaryPerDay) . ' day(s) at ' . $glossaryPerDay . ' a day' : '' ?>. Next 20, in the order the job will release them:</p>
     <ol class="text-sm space-y-1 list-decimal list-inside mb-6">
         <?php foreach (array_slice($glossaryQueue, 0, 20) as $q): ?>
-        <li><?= $badge($q['code']) ?> <?= e($q['term']) ?> <span class="opacity-70">(<?= (int) $q['page_count'] ?> fact pages, <?= (int) $q['related_count'] ?> related terms)</span></li>
+        <li><?= $badge($q['code']) ?> <?= e($q['term']) ?> <span class="opacity-70">(score <?= number_format($q['score'], 2) ?>: <?= (int) $q['page_count'] ?> fact pages, <?= (int) $q['related_count'] ?> related terms<?= $q['fair'] > $q['actual'] ? ', ' . e($q['code']) . ' behind its share' : ', ' . e($q['code']) . ' ahead of its share' ?>)</span></li>
         <?php endforeach; ?>
     </ol>
     <?php endif; ?>
