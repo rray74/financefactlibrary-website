@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,pensions-and-retirement,state-grants,older-persons-grant-south-africa,Older Persons Grant,"What the Older Persons Grant pays in South Africa, who qualifies by age, income and assets, and how it is paid.","## The Older Persons Grant is a monthly State payment for older people
+
+People in South Africa who are {fact:za_opg_age} old or older can get the Older Persons Grant, which was formerly known as the old age pension. The South African Social Security Agency (SASSA) pays it. The maximum is {fact:za_opg_max} a month, and people older than 75 get {fact:za_opg_75}. The amount rose by R80 from April 2026, according to SASSA.
+
+## Who qualifies
+
+Applicants must hold South African citizenship, permanent residence or refugee status, and be living in the country. You cannot already get a different social grant for yourself, and you cannot be in the care of a state institution. The grant has a means test, which looks at your income and your assets:
+
+- a single person must earn no more than {fact:za_opg_inc_s} a year and have assets worth no more than {fact:za_opg_ass_s}
+- a married person's limits are {fact:za_opg_inc_m} a year for income and {fact:za_opg_ass_m} for assets
+
+## How it is paid
+
+SASSA pays the grant in cash at a pay point on a set day, by electronic deposit into a bank or Postbank account, or through an institution such as an old age home. Someone you name as procurator at SASSA, or who holds your power of attorney, may collect it on your behalf.
+
+## Reviews, suspension and lapse
+
+SASSA can review a grant, using the income you declared when you applied, and it gives three months' notice. People paid through a bank, an institution or a procurator must complete a life certificate at SASSA each year. A grant can be suspended after a change in your circumstances, a review outcome, a failure to co-operate, fraud or a mistake in approval. It ends if the recipient dies, enters a state institution, leaves the country or fails to claim for three consecutive months. If you move to an institution with a state contract, the grant falls to 25% of the maximum from the fourth month.
+",South Africa Older Persons Grant: {fact:za_opg_max},The Older Persons Grant in South Africa pays up to {fact:za_opg_max} a month from {fact:za_opg_age} old. See the income and asset limits and how SASSA pays the grant.,,
