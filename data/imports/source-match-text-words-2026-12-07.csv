@@ -1,0 +1,9 @@
+category_slug,subcategory_slug,subject_slug,fact_key,jurisdiction_code,source_match_text
+work-and-benefits,pay-and-leave,minimum-wage-south-africa,za_mw_hourly,ZA,"R30,23 per hour"
+work-and-benefits,pay-and-leave,minimum-wage-south-africa,za_mw_epwp,ZA,"R16,62 per hour"
+work-and-benefits,families-and-children,parents-benefit-ireland,ie_pb_child_age,IE,"child aged under two years"
+work-and-benefits,families-and-children,parents-benefit-ireland,ie_pb_apply,IE,"within six months of taking your Parent"
+work-and-benefits,families-and-children,paternity-benefit-ireland,ie_pat_emp,IE,"at least four weeks before you plan to go on paternity leave"
+tax,filing-and-paying,late-filing-and-payment-penalties,us_pen_file,US,"usually five percent of the tax owed for each month"
+mortgages-and-property,first-home-buyers,help-to-buy-ireland,ie_htb_live_years,IE,"main home for five years after you purchase"
+work-and-benefits,pay-and-leave,annual-leave-ireland,ie_ph_count,IE,"there are ten public holidays each year"
