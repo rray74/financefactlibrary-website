@@ -1,0 +1,24 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,pensions-and-retirement,state-pension,state-pension-non-contributory-ireland,State Pension (Non-Contributory),"What the State Pension (Non-Contributory) is in Ireland, the maximum weekly rates, who qualifies, how the means test works and how to apply.","## A pension for people who lack the PRSI record for the contributory one
+
+The State Pension (Non-Contributory) is aimed at people of {fact:ie_spnc_age} and over whose Pay Related Social Insurance (PRSI) record is too thin for the State Pension (Contributory), or who earn only a reduced contributory rate. It depends on income and capital instead of contributions. For someone on a reduced contributory pension, the department notes the non-contributory one may be the better option. As taxable income it counts for tax, though a person with no other income is unlikely to owe any.
+
+## What you can be paid
+
+Someone with no income at all can receive up to {fact:ie_spnc_rate_66} a week between 66 and 80, and up to {fact:ie_spnc_rate_80} a week from 80. Anything you have coming in from other sources lowers the amount, as the means test decides the rate.
+
+## Conditions
+
+- You have reached {fact:ie_spnc_age}.
+- Ireland is where you live, and you satisfy the habitual residence condition.
+- You hold a Personal Public Service (PPS) number.
+- Your means are low enough under the test below.
+
+## How means are measured
+
+Your income and your spouse's, civil partner's or cohabitant's are added together. Wages of up to {fact:ie_spnc_earn} a week are ignored for each of you, but self-employment and farming income do not get that allowance. Capital covers savings, investments, shares and any property other than the home you live in, and the first {fact:ie_spnc_cap} of it is not assessed. Your home is left out, but money it brings in, such as rent from a lodger, can be counted.
+
+## Claiming
+
+Claims can go in about six months before your 66th birthday. Use MyWelfare with a verified MyGovID, or post form SPNC1 to the State Pension (Non-contributory) Section in Sligo.
+",State Pension (Non-Contributory) Ireland,The State Pension (Non-Contributory) in Ireland pays up to {fact:ie_spnc_rate_66} a week to people aged 66 and over who pass a means test. See who qualifies and claiming.,,
