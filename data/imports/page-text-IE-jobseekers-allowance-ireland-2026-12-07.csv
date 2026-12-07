@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,government-payments,jobseekers-allowance-ireland,Jobseeker's Allowance,"What Jobseeker's Allowance is in Ireland, the weekly rates, who qualifies, how the means test works, the rates for under 25s and how to apply.","## A means-tested payment for people who are out of work
+
+It is the means-tested option for unemployed people. Those who cannot get an insurance-based jobseeker's payment can claim it, and so can people whose entitlement to Jobseeker's Pay-Related Benefit, Jobseeker's Benefit or Jobseeker's Benefit for the Self-Employed has ended. Someone who does qualify for one of those can still choose the allowance instead. It depends on your income and on being habitually resident in Ireland, which means living here and having close links to the country. Before any payment, the department needs to have verified your identity to SAFE Level 2.
+
+## Who qualifies
+
+The age band is over 18 and under {fact:ie_jsa_age}. You also need to pass a means test, be habitually resident in Ireland, be fit for work, be free to take full-time work and be looking for it in earnest. A further condition is partial or full unemployment, meaning four or more days without work in each seven. Self-employed people are excepted from that last condition: they can work as much as three days a week and be paid for the remaining days.
+
+## Rates
+
+A single person aged 25 or over with no means receives {fact:ie_jsa_rate} a week. An increase for a qualified adult adds {fact:ie_jsa_qa}. A Child Support Payment is usually paid for each qualified child living with you, at a full rate of {fact:ie_jsa_csp_u12} a week for a child under 12 and {fact:ie_jsa_csp_o12} for a child aged 12 or over.
+
+People aged 18 to 24 receive {fact:ie_jsa_u25} as the personal rate, with {fact:ie_jsa_qa_u25} as the increase for a qualified adult. Some of them are paid the full {fact:ie_jsa_rate} rate. That applies if you have a qualified child, move straight over from Disability Allowance, take part in an approved training or education course (including Back to Education Allowance), or were in the care of the HSE or Tusla in the 12 months before you turned 18. Independent living with support from Rent Supplement, Housing Assistance Payment, the Rental Accommodation Scheme, council housing or some approved housing body homes also leads to the full rate. Any means reduce the amount.
+
+## The means test
+
+The department assesses household income, savings, shares, investments and property you own other than your own home, including the income of a spouse, civil partner or cohabitant. If that person gets Jobseeker's Pay-Related Benefit, half of it is counted, and your claim is reviewed every 13 weeks to match changes in that benefit. Child maintenance is not counted, but other maintenance still is. Rent from a room in your home is disregarded up to {fact:ie_jsa_rent} a year, as long as the person renting is not an employee or an immediate family member.
+
+## Working, travelling and age 62
+
+Payment is made weekly in arrears. If you start part-time or casual work, your employer completes a UP80 form, and you can declare the days you work online on MyWelfare. You may be away from Ireland for {fact:ie_jsa_absence} in each calendar year, for example on holiday, and still be paid for that time on your return. People over 62 do not have to meet a case officer or sign on in person each month.
+
+## Applying and appeals
+
+Apply on MyWelfare with a verified MyGovID, or ask for form UP1 or visit your local Intreo Centre or Branch Office. Form UP6 is the one for a repeat claim, meaning less than a year since the last one. You can appeal a decision within {fact:ie_jsa_appeal}, and the appeals officer's decision is final.
+",Ireland Jobseeker's Allowance,"Jobseeker's Allowance in Ireland pays up to {fact:ie_jsa_rate} a week to unemployed people on a means test. See the rates, who qualifies and how to apply.",,
