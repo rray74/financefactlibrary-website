@@ -1,0 +1,59 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,holding-deposit-and-tenancy-deposit-england,How much can a landlord charge for a holding deposit or tenancy deposit in England?,"The limits on holding deposits and tenancy deposits for renters in England, when each must be repaid, and how a tenancy deposit has to be protected.",Rental Deposits in England: What's Allowed,"A holding deposit is capped at {fact:td_holding_deposit_cap} and a tenancy deposit at {fact:td_cap_weeks_standard} or {fact:td_cap_weeks_high_rent}. See when each is refunded and how it is protected.","This guide covers renting in England only. A landlord or letting agent can ask for two kinds of deposit: a holding deposit to reserve the property, capped at {fact:td_holding_deposit_cap}, and a tenancy deposit once you move in, capped at {fact:td_cap_weeks_standard}, or {fact:td_cap_weeks_high_rent} where annual rent is {fact:td_high_rent_threshold} or more. Both are refundable. A tenancy deposit must be placed in a government-approved scheme within {fact:td_protection_deadline_days}.
+
+## What is the difference between a holding deposit and a tenancy deposit?
+
+The two have different purposes and different rules, so a payment described as a deposit can mean either.
+
+| Point | Holding deposit | Tenancy deposit |
+|---|---|---|
+| What it is for | Keeping a property off the market while references and checks are done | Security held against the tenancy |
+| Most that can be asked | {fact:td_holding_deposit_cap} | {fact:td_cap_weeks_standard}, or {fact:td_cap_weeks_high_rent} where annual rent is {fact:td_high_rent_threshold} or more |
+| Protected in a scheme | Not until you become a tenant, when it counts as a deposit | Yes, within {fact:td_protection_deadline_days} of the landlord receiving it |
+| Must the landlord take one | No | No |
+| Returned | Within 7 days when the landlord has no ground to keep it | Within 10 days of both sides agreeing the amount |
+
+These rules come from the Tenant Fees Act. Its scope is assured periodic tenancies, student accommodation and licences to occupy, which includes a lodger living in the landlord's home. It does not cover social housing, shared ownership leases, short holiday lets or properties above the Act's rent ceiling. The fuller picture, including what a court can order for an unprotected deposit, is on [Tenancy Deposits in England](/uk/mortgages/housing-costs/tenancy-deposits/).
+
+## When does a holding deposit have to be repaid?
+
+A landlord has 15 calendar days from receiving a holding deposit to go ahead, unless both sides agree a different period in writing. Only one holding deposit can be taken for a tenancy at a time, and the cap applies to the tenancy, not to each person. Three people sharing one agreement pay one week's rent between them.
+
+The landlord must hand the money back unless you:
+
+- fail a Right to Rent check
+- withdraw from the application
+- stop responding, so the tenancy cannot go ahead
+- supply untrue or misleading details that bear on your suitability
+
+Mistakes that do not matter to suitability, such as a misspelling or a missing earlier address, are not grounds to keep it. If you sign the tenancy agreement, the money is refunded, and with your agreement the landlord can do this by lowering your first month's rent or your tenancy deposit. A landlord who keeps all or part of a holding deposit must say why in writing within 7 days, or risks a financial penalty.
+
+## How much can a tenancy deposit be?
+
+The cap rises with rent: {fact:td_cap_weeks_standard} where annual rent is under {fact:td_high_rent_threshold}, and {fact:td_cap_weeks_high_rent} at {fact:td_high_rent_threshold} or above, up to the Act's ceiling. To find the figure, work out the annual rent, then take the number of weeks' rent from the cap. A landlord may ask for less or none.
+
+## What happens to the deposit once you move in?
+
+A landlord or letting agent must put the tenancy deposit into a government-approved scheme: the Deposit Protection Service, MyDeposits or the Tenancy Deposit Scheme. A custodial scheme holds the money for free. In an insured scheme, the landlord or agent keeps it and pays the scheme to insure it. The duty applies even if someone else paid the deposit, such as a parent or a rent deposit scheme.
+
+Within {fact:td_protection_deadline_days} of getting the money, the landlord must also give you the details of the protection. These cover:
+
+- the property address and the amount paid
+- the way the deposit is protected, with contact details for the scheme and for its dispute service
+- the landlord's or agent's name and contact details
+- the reasons any of the deposit could be withheld, how to apply for it at the end, and the steps open to you if the landlord cannot be reached or you disagree over the amount returned
+
+If you dispute the amount, the money stays protected until the matter is settled.
+
+## What else can a landlord ask you to pay?
+
+The Act lists what can be charged, and any other payment is prohibited. Beyond the two deposits, a landlord can ask for rent, payments for utilities, communication services, the TV licence and council tax where the agreement provides for them, a default fee for late rent or a lost key where the agreement says so, a capped payment for a change to the tenancy, a payment where a tenant ends the tenancy with too little notice, and damages for a breach of the agreement. Rent cannot be taken before the tenancy agreement is signed. Once it is signed, up to one month's rent can be requested in advance. If council tax is not in the rent, it is paid to the council, never to the landlord. [Council Tax Bands](/uk/mortgages/housing-costs/council-tax-bands/) explains the bands.
+
+## What this guide doesn't cover
+
+Scotland and Northern Ireland have their own deposit rules and schemes. The guide leaves out lodgers' deposits in detail, social housing and what happens in court when a deposit was never protected, which is on the fact page linked above.
+","GOV.UK: Fees you can charge as part of a tenancy | https://www.gov.uk/guidance/fees-you-can-charge-as-part-of-a-tenancy
+GOV.UK: Tenant Fees Act 2019 guidance | https://www.gov.uk/government/publications/tenant-fees-act-2019-guidance
+GOV.UK: Tenancy deposit protection, overview | https://www.gov.uk/tenancy-deposit-protection
+GOV.UK: Tenancy deposit protection, information landlords must give tenants | https://www.gov.uk/tenancy-deposit-protection/information-landlords-must-give-tenants
+GOV.UK: Deposit protection schemes and landlords | https://www.gov.uk/deposit-protection-schemes-and-landlords",/uk/mortgages/housing-costs/tenancy-deposits/|/uk/mortgages/housing-costs/council-tax-bands/,published
