@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,household-supports,household-benefits-package-ireland,Household Benefits Package,"What the Household Benefits Package is in Ireland, the daily electricity or gas allowance, the free television licence, who qualifies by age and how to apply.","## Help with electricity or gas, and a free television licence
+
+The package helps towards household energy costs and includes a Free Television Licence. The energy part is a Free Electricity Allowance or a Free Gas Allowance of {fact:ie_hbp_rate} a day, paid into your bank account or post office on the first Tuesday of each month. Because months differ in length, the amount varies a little. Each household can have one package only, and you need to be living in Ireland full time.
+
+## Who qualifies
+
+Age sets the test:
+
+- Reaching {fact:ie_hbp_age_70} removes both the means test and the need for a qualifying payment.
+- Between {fact:ie_hbp_age_66} and {fact:ie_hbp_age_70}, a qualifying payment is the usual route. Payments that count include the Contributory and Non-Contributory State Pensions, Carer's Allowance, Deserted Wife's Benefit and the Bereaved Partner's (Contributory) Pension. Without one, a means test applies.
+- Below {fact:ie_hbp_age_66}, one of these payments is required: Disability Allowance, Invalidity Pension, Blind Pension, Carer's Allowance (if you live with the person you care for), or an Incapacity Supplement with Disablement Pension held for a year or more.
+
+A carer can also qualify by looking after someone they live with who gets Constant Attendance Allowance. Bereaved partners in their early 60s, up to 65, can also qualify if they receive a Bereaved Partner's Pension or a Garda Widow's Ordinary Pension. Under {fact:ie_hbp_age_70}, a spouse, civil partner or cohabitant brings extra conditions about their payments or means.
+
+## Renting
+
+A tenant needs written confirmation of the tenancy from the landlord, with the electricity meter number (MPRN) or gas meter number (GPRN) of the address. The landlord also has to state that the tenant pays the energy bills.
+
+## How it is paid and how to apply
+
+Anyone who applied from 8 September 2025 has the allowance paid straight to a bank account or post office. People already on the package may keep getting it as a credit on the utility bill while their circumstances stay the same. The television licence is available from its next renewal date, and you can ask for it on the same application. Apply on MyWelfare.ie, or send form HB1 to the Household Benefits Package Section in Sligo.
+",Ireland Household Benefits Package,"The Household Benefits Package in Ireland gives {fact:ie_hbp_rate} a day towards electricity or gas, plus a free TV licence. See who qualifies and how to apply.",,
