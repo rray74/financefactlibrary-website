@@ -1,0 +1,38 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,tax-reliefs,charitable-donation-relief-ireland,Charitable Donation Relief,"How tax relief on donations to approved bodies works in Ireland, who claims it, the minimum and maximum donation, the conditions and the certificates needed.","## The charity claims the relief, not the donor
+
+A person who donates to an approved body cannot claim tax relief on the donation. The approved body claims it instead, provided you authorise it to. The body can claim tax relief of {fact:ie_cd_rate}, and it receives the donation grossed up, which means the amount you gave plus the tax relief. The repayment to the body cannot be more than the tax you paid for that year, and you cannot receive a repayment of any tax that has already gone to the body.
+
+Because the refund comes from your own tax, any other PAYE refunds you could claim for the year of the donation leave that amount out. That covers claims such as Health Expenses, the Rent Tax Credit and relief for Additional Voluntary Contributions (AVCs).
+
+## Amounts that qualify
+
+A donation to an approved body qualifies for relief if it is at least {fact:ie_cd_min}, and the most that qualifies in any one year is {fact:ie_cd_max}.
+
+## Conditions on the donation
+
+The donation has to be:
+
+- Paid in cash or in designated securities, meaning quoted shares and debentures, or partly in each.
+- Not repayable to you.
+- Of no benefit to you or anyone connected with you.
+- Free of any link to an arrangement for getting property other than as a gift from you to the approved body.
+
+## If you are connected with the body
+
+Where there is a connection between you and the approved body, the relief is restricted to {fact:ie_cd_conn} of your annual income. You are connected if you are an employee or member of the body, or a member of another approved body connected with it. Two bodies are connected where the same person or group can direct the activities of both, or can control both.
+
+## Which bodies are approved
+
+For this scheme an approved body is one of the following:
+
+- An eligible charity, which is one Revenue has authorised to run the scheme.
+- Schools and colleges at primary, second or third level whose programmes the Minister for Education and Skills has approved.
+- Providers of courses that Quality and Qualifications Ireland (QQI) has certified.
+- Institutes the Minister for Finance has approved for arts education.
+- Human rights organisations of the kind described in section 209 of the Taxes Consolidation Act 1997.
+
+## The certificate
+
+To give the approved body what it needs to claim, you send either an Annual Certificate, valid for a year, or an Enduring Certificate, valid for {fact:ie_cd_enduring}.
+",Charitable Donation Relief Ireland,"In Ireland, tax relief on donations to approved bodies goes to the charity, not the donor. See the {fact:ie_cd_min} minimum, the limits and the conditions.",,
