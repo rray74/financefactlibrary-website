@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,tax-reliefs,remote-working-relief-ireland,Remote Working Relief,"What Remote Working Relief is in Ireland, which costs count, how the relief is worked out, what an employer can pay tax-free and how to claim.","## Tax relief for the cost of running a home office
+
+Remote Working Relief is for people whose job requires them to work from home, full time or for part of the week. It gives relief on a share of the electricity, heating and broadband bills. Relief comes at your top rate of tax, so the saving is the allowable cost multiplied by that rate. It does not cover work you carry home outside normal working hours.
+
+## What counts as remote working
+
+Revenue describes it as working for substantial periods from home. Typical tasks are connecting to your employer's systems, exchanging emails and files, and coming up with ideas, products or services while away from the office. The claim counts only days you actually worked from home.
+
+## Costs you can claim
+
+{fact:ie_rwr_pct} of what you spend on electricity, heating and broadband can be put down to remote working, scaled by how many days in the year you worked from home. If broadband comes in a bundle with television or a phone line, use the supplier's breakdown where one is given. If the supplier gives none, a reasonable split of the bundle price is acceptable to Revenue. Equipment you buy yourself, such as a laptop, computer or desk, cannot be claimed.
+
+## How the relief is calculated
+
+Leave out weekends and public holidays when you had no work to do, any annual leave, and days when you only brought work home outside normal hours. Take your allowable utility bills (A), multiply by your remote working days (B) and divide by the days in the year (C). Subtract any remote working allowance your employer reimbursed (D). Then take {fact:ie_rwr_pct} of the result. Where two or more people share a cost, each person's portion follows what they paid.
+
+## Payments from your employer
+
+Employers can cover these extra costs tax-free up to {fact:ie_rwr_employer} a day, with no income tax, Pay Related Social Insurance (PRSI) or Universal Social Charge (USC) deducted. They may pay more, though the part above that figure is taxed. You can claim the relief if your employer pays nothing or less than your allowable costs, and whatever your employer pays is taken off the claim.
+
+## Claiming the relief
+
+A claim can be made as the year goes on, by putting receipts and bill images into the Receipts tracker under PAYE Services in myAccount. Once the year has ended, the claim is made in your Income Tax Return, which is also the route for any earlier year. Images must be readable and show what was paid. Anyone who skips the upload must hold on to the original bills for {fact:ie_rwr_keep}.
+
+## Effect on other taxes
+
+Setting aside part of your home for remote working leaves Principal Private Residence Relief from Capital Gains Tax (CGT) intact. Equally, a room used for work earns no reduction in Local Property Tax.
+",Ireland Remote Working Relief,"Remote Working Relief in Ireland gives tax relief on home electricity, heating and broadband costs for remote workers. See how it works and how to claim.",,
