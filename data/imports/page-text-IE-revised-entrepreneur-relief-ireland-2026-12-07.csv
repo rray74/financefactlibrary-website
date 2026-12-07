@@ -1,0 +1,34 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,capital-taxes,revised-entrepreneur-relief-ireland,Revised Entrepreneur Relief,"What Revised Entrepreneur Relief is in Ireland, the reduced Capital Gains Tax rate, the lifetime limit, who qualifies and which assets and disposals do not.","## A lower CGT rate on gains from business assets
+
+Revised Entrepreneur Relief charges Capital Gains Tax (CGT) at {fact:ie_ere_rate} on gains from the disposal of chargeable business assets, in place of the standard rate. It took the place of the earlier Entrepreneur Relief. The relief covers the first {fact:ie_ere_limit} of gains arising on or after 1 January 2026. Earlier gains on qualifying disposals count towards that lifetime limit, so add them up to see where you stand, ignoring any disposal before 1 January 2016.
+
+## Who qualifies
+
+You must have owned the business assets without a break for {fact:ie_ere_own}, inside the {fact:ie_ere_window} that end with the disposal. They must also have been used in a qualifying business. For shares, you need at least {fact:ie_ere_share} of the ordinary shares, held without a break for that same period, which can fall at any point before the disposal.
+
+If a company runs the business, you also need to have been a director or employee of it, or of a company in the qualifying group. You must have spent at least {fact:ie_ere_time} of your time working for it in a managerial or technical role, over the same {fact:ie_ere_own} within those {fact:ie_ere_window}.
+
+## Qualifying assets and businesses
+
+Two kinds of asset qualify: an individual's shares in a trading company or in a qualifying group's holding company, and assets that a sole trader owns and uses in the trade. A business qualifies unless it consists of investment holdings, holding development land, or developing or letting land.
+
+A holding company is one whose business is wholly or mainly holding shares, with every company it holds shares in being a 51% subsidiary. A qualifying group is a set of 51% subsidiaries that each mainly or wholly run a qualifying business. The relief does not apply where a group has a dormant company or a subsidiary that is not a trading company.
+
+## What the relief does not cover
+
+Disposals of these are outside the relief:
+
+- Shares, securities or other assets held as investments, other than shares that qualify.
+- Development land.
+- Assets whose disposal would produce no chargeable gain.
+- Assets you own personally outside a company, even where the company uses them.
+- Goodwill disposed of to a connected company.
+- Shares or securities in a company you are still connected with once the disposal is done.
+
+The relief may still be available for those last two if the disposal has real commercial reasons and is not aimed at avoiding tax.
+
+## Claiming
+
+Work out your CGT with the reduced rate applied to gains on the chargeable business assets. Revenue's Revised Entrepreneur Relief manual has the full details.
+",Revised Entrepreneur Relief Ireland,Revised Entrepreneur Relief in Ireland cuts the Capital Gains Tax rate to {fact:ie_ere_rate} on gains from business assets. See the lifetime limit and who qualifies.,,
