@@ -38,7 +38,7 @@
  * sentences that follow a source closely; it is slow, so use it on the final dry run.
  *
  * REVIEW DATE. Importing never marks an article reviewed. Changed text clears the date; --reviewed stamps the rows the
- * run writes with now, and is for after a person has approved the file.
+ * run writes with now, and also an unchanged row that has no review date yet. Use it after a person has approved the file.
  */
 
 if (PHP_SAPI !== 'cli') {
@@ -293,6 +293,14 @@ foreach ($rows as $row) {
         $words, count($factKeys), count($subjectIds), count($sources), $status === 'draft' ? ' (draft)' : '');
     foreach ($warnings as $w) { echo "         ! $w\n"; }
 
+    // An unchanged article that a person has now approved: --reviewed stamps the review date without touching the text.
+    // (This is the normal route: import unreviewed, read it in the admin preview, then run again with --reviewed.)
+    if ($action === 'same' && $stampReviewed && empty($current['reviewed_at'])) {
+        echo "         > not yet reviewed: " . ($dryRun ? 'would stamp' : 'stamping') . " the review date\n";
+        if (!$dryRun) {
+            $pdo->prepare('UPDATE article_templates SET reviewed_at = NOW() WHERE id = ?')->execute([$current['id']]);
+        }
+    }
     if ($dryRun || $action === 'same') { continue; }
 
     // ---- Write ----

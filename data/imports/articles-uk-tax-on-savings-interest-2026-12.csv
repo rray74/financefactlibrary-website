@@ -1,0 +1,60 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,tax-on-savings-interest,Do you pay tax on savings interest in the UK?,"How much savings interest is tax-free, how the three allowances work, what is taxed above them and how HMRC collects the tax.",Tax on Savings Interest in the UK,"Most people can earn some savings interest tax-free. See how three allowances cover it, what is taxed above them and how HMRC collects the tax.","Most people have some room to earn savings interest before any tax is due. Interest beyond your allowances is charged to Income Tax. Whether you owe anything turns on three things: the amount of interest, your other taxable income and your allowances. Interest in an ISA is usually not taxed at all.
+
+## Which savings interest can be taxed?
+
+Taxable interest comes from accounts held with banks, building societies and credit unions. Your total for the tax year is the interest from every account, added up by HMRC.
+
+Interest paid in Individual Savings Accounts (ISAs), and in some National Savings and Investments products, usually falls outside tax. [Cash ISA Allowance](/uk/savings/isas/cash-isa-allowance/) shows how much you can pay into ISAs each year.
+
+On a joint account, HMRC treats the interest as shared equally between the holders. If the interest is shared in some other proportion, tell HMRC.
+
+## What are the three allowances that can cover your interest?
+
+Three allowances can cover savings interest before any tax is due. The allowances are set for each tax year (6 April to 5 April), and the amount that applies to you depends on the rest of your income.
+
+- **Personal Allowance.** The standard [Personal Allowance](/uk/tax/income-tax/income-tax-personal-allowance/) is {fact:personal_allowance}. If your wages, pension or other income do not use all of it, HMRC applies what is left to your savings interest.
+- **Starting rate for savings.** If your other taxable income, which leaves out savings interest and dividends, is below {fact:starting_rate_income_limit}, you can earn up to {fact:starting_rate_savings_band} of interest without paying tax on it. It shrinks as your other income grows: each £1 of other income over your Personal Allowance takes £1 off it.
+- **Personal Savings Allowance.** This depends on your Income Tax band, as the next section explains.
+
+The starting rate for savings and the Personal Savings Allowance are not either-or: you can have both, alongside any Personal Allowance you have not used.
+
+## How much is your Personal Savings Allowance?
+
+The **Personal Savings Allowance** depends on your Income Tax band. Your band is found by adding the interest you earned in the year to your other income.
+
+| Income Tax band | Personal Savings Allowance |
+|---|---|
+| Basic rate | {fact:psa_basic_rate} |
+| Higher rate | {fact:psa_higher_rate} |
+| Additional rate | {fact:psa_additional_rate} |
+
+Because the interest is added to your other income to find your band, a large amount of interest can place you in a higher band, which has a lower allowance. An additional rate taxpayer has no Personal Savings Allowance. The [Personal Savings Allowance](/uk/savings/savings-tax/personal-savings-allowance/) page has the full set of figures.
+
+## What tax do you pay on interest above your allowances?
+
+Interest beyond what your allowances cover is usually charged to Income Tax at the rate for your band. That is {fact:income_tax_basic_rate} for a basic rate taxpayer, {fact:income_tax_higher_rate} for a higher rate taxpayer and {fact:income_tax_additional_rate} for an additional rate taxpayer. See [Income Tax Rates and Bands](/uk/tax/income-tax/income-tax-rates-and-bands/) for where each band starts.
+
+Only the part above the allowance is taxed. As an example, a basic rate taxpayer whose interest is £300 more than their allowance pays {fact:income_tax_basic_rate} of that £300 in tax, and nothing on the rest.
+
+## Savings tax rates change from 6 April 2027
+
+From 6 April 2027 the rates of Income Tax on savings income are {fact:savings_basic_rate_2027} for the basic rate, {fact:savings_higher_rate_2027} for the higher rate and {fact:savings_additional_rate_2027} for the additional rate. The starting rate for savings and the Personal Savings Allowance are not part of this change.
+
+## How is the tax on savings interest collected?
+
+Once the tax year is over, your bank or building society reports the interest it paid you to HMRC. What happens next depends on your situation and on how much interest you earned.
+
+- **You file a Self Assessment return anyway.** Include the interest on that return.
+- **You are employed or get a pension, and your interest is {fact:savings_interest_return_threshold} or less.** If you owe tax, HMRC sends you a tax calculation, usually between June and the end of November, and usually collects the tax through your tax code. HMRC may also add an estimate of the interest you will earn during the year the code covers, based on the previous year's figure. Where there is no tax code to adjust, HMRC may instead send a Simple Assessment letter setting out the amount, the way to pay and the deadline. If tax is due and nothing has arrived by the end of November, it is up to you to get in touch with HMRC.
+- **Your interest is more than {fact:savings_interest_return_threshold}.** You have to report it on a Self Assessment return. HMRC sends you a notice to file one when your bank or building society reports an amount that large, and if you do not already send a return you need to register.
+
+If you think the estimate in your tax code is wrong, compare it with your average monthly interest multiplied by 12, then contact HMRC to have it updated, which gives you a revised tax code. Your Personal Tax Account shows the figure HMRC has used.
+
+## What this guide does not cover
+
+This guide deals with ordinary savings accounts at banks, building societies and credit unions. Foreign savings and children's accounts follow different rules, and so does Scottish Income Tax, which has its own rates and bands ([Scottish Income Tax Rates](/uk/tax/income-tax/scottish-income-tax-rates/)). Claiming back tax you have overpaid on savings is covered in the GOV.UK guide listed below.
+","GOV.UK: Tax on savings interest | https://www.gov.uk/apply-tax-free-interest-on-savings
+GOV.UK: Tax on savings interest, how much is tax free | https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free
+GOV.UK: Tax on savings interest, how you pay tax on savings interest | https://www.gov.uk/apply-tax-free-interest-on-savings/how-you-pay-tax-on-savings-interest
+GOV.UK: Tax-free savings newsletter 19, November 2025 | https://www.gov.uk/government/publications/tax-free-savings-newsletter-19/tax-free-savings-newsletter-19-november-2025",/uk/savings/savings-tax/personal-savings-allowance/|/uk/savings/isas/cash-isa-allowance/|/uk/tax/income-tax/income-tax-personal-allowance/|/uk/tax/income-tax/income-tax-rates-and-bands/,published
