@@ -17,6 +17,9 @@
  *   php scripts/mark-check-handled.php --dry-run --page=slug[,slug...] [--outcome=fixed|no_change] [--note="what was done"]
  *   php scripts/mark-check-handled.php --page=slug[,slug...] [--outcome=fixed|no_change] [--note="..."]
  *
+ *   php scripts/mark-check-handled.php [--dry-run] --article=slug[,slug...] [--country=GB] [--outcome=...] [--note="..."]
+ *              the same for an article (guide), by its slug in a country (default GB). Migration 058.
+ *
  *   --outcome  fixed (default): the text was changed to answer the findings
  *              no_change: the findings were read and judged not to need a change
  *   --note     up to 500 characters, shown on the admin page (what was fixed, what was dismissed)
@@ -37,14 +40,16 @@ define('AI_KEY_PURPOSE', 'SOURCES');
 
 require_once __DIR__ . '/../includes/functions.php';
 require_once __DIR__ . '/../includes/check-queue.php';
+require_once __DIR__ . '/../includes/article-checks.php'; // --article: the same record for articles (guides)
 
-$options = getopt('', ['page:', 'dry-run', 'outcome:', 'note:']);
+$options = getopt('', ['page:', 'article:', 'country:', 'dry-run', 'outcome:', 'note:']);
 $dryRun = isset($options['dry-run']);
 $outcome = (string) ($options['outcome'] ?? 'fixed');
 $note = trim((string) ($options['note'] ?? ''));
 $slugs = array_values(array_filter(array_map('trim', explode(',', (string) ($options['page'] ?? '')))));
-if (!$slugs || !in_array($outcome, ['fixed', 'no_change'], true)) {
-    fwrite(STDERR, "Usage: php scripts/mark-check-handled.php [--dry-run] --page=slug[,slug...] [--outcome=fixed|no_change] [--note=\"...\"]\n");
+$articleSlugs = array_values(array_filter(array_map('trim', explode(',', (string) ($options['article'] ?? '')))));
+if ((!$slugs && !$articleSlugs) || !in_array($outcome, ['fixed', 'no_change'], true)) {
+    fwrite(STDERR, "Usage: php scripts/mark-check-handled.php [--dry-run] --page=slug[,slug...] | --article=slug[,slug...] [--country=GB] [--outcome=fixed|no_change] [--note=\"...\"]\n");
     exit(2);
 }
 
@@ -73,6 +78,35 @@ foreach ($slugs as $slug) {
     }
     markCheckHandled($pdo, (int) $subject['id'], $outcome, $note);
     echo "  recorded: {$subject['name']} ($slug), outcome $outcome, answering the check of {$check['checked_at']} ($count finding(s)).\n";
+}
+
+// Articles (guides): looked up by slug within a country (slugs are unique per country, not across them).
+$countryCode = strtoupper((string) ($options['country'] ?? 'GB'));
+$findArticle = $pdo->prepare(
+    'SELECT a.id, a.title FROM article_templates a JOIN jurisdictions j ON j.id = a.jurisdiction_id
+     WHERE a.slug = :slug AND j.code = :code'
+);
+foreach ($articleSlugs as $slug) {
+    $findArticle->execute(['slug' => $slug, 'code' => $countryCode]);
+    $article = $findArticle->fetch();
+    if (!$article) {
+        echo "  NOT FOUND: no $countryCode article with the slug '$slug'.\n";
+        $failed++;
+        continue;
+    }
+    $check = getArticleTextCheck((int) $article['id']);
+    if (!$check) {
+        echo "  REFUSED: {$article['title']} ($slug) has no stored check to answer.\n";
+        $failed++;
+        continue;
+    }
+    $count = count($check['findings']);
+    if ($dryRun) {
+        echo "  would record: article {$article['title']} ($slug), outcome $outcome, answering the check of {$check['checked_at']} ($count finding(s)).\n";
+        continue;
+    }
+    markArticleCheckHandled($pdo, (int) $article['id'], $outcome, $note);
+    echo "  recorded: article {$article['title']} ($slug), outcome $outcome, answering the check of {$check['checked_at']} ($count finding(s)).\n";
 }
 
 echo ($dryRun ? "\nThat was a dry run. Nothing was written.\n" : '');

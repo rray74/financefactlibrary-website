@@ -3,6 +3,7 @@ require_once __DIR__ . '/../../includes/functions.php';
 require_once __DIR__ . '/../../includes/admin-auth.php';
 require_once __DIR__ . '/../../includes/admin-queries.php';
 require_once __DIR__ . '/../../includes/check-queue.php';
+require_once __DIR__ . '/../../includes/article-checks.php'; // the same queue for articles (guides), added 8 Dec 2026
 
 // Must be first: sends anyone not logged in to /admin/login.php.
 requireAdmin();
@@ -54,6 +55,16 @@ $queue = getTextCheckQueue($pdo);
 $due = $queue['due'];
 $waiting = $queue['waiting'];
 $handled = $queue['handled'];
+
+// Articles (guides) share the nightly number and are taken before pages (scripts/check-page-text.php). Before migration 058 is
+// applied on a machine the tables are missing: show an empty section rather than fail.
+$articleQueue = ['due' => [], 'waiting' => [], 'handled' => [], 'total' => 0];
+try {
+    $articleQueue = getArticleCheckQueue($pdo);
+} catch (Throwable $e) {
+    // migration 058 not applied here yet
+}
+$articleDue = $articleQueue['due'];
 
 $dueCount = count($due);
 $draftCount = count(array_filter($due, fn($p) => $p['status'] === 'draft'));
@@ -267,12 +278,71 @@ include __DIR__ . '/../../includes/admin-nav.php';
                         <?php endif; ?>
                     </td>
                     <td class="text-sm"><?= e(ucfirst(PAGE_TEXT_CHECK_REASONS[$page['reason']])) ?></td>
-                    <td class="text-sm whitespace-nowrap"><?= e($nightLabel($index)) ?></td>
+                    <td class="text-sm whitespace-nowrap"><?= e($nightLabel($index + count($articleDue))) ?></td>
                 </tr>
                 <?php endforeach; ?>
             </tbody>
         </table>
     </div>
+    <?php endif; ?>
+</section>
+
+<?php // ---------- Articles (guides) ---------- ?>
+<section class="mb-12">
+    <h2 class="font-display text-2xl font-semibold mb-2">Articles (guides) (<?= (int) $articleQueue['total'] ?>)</h2>
+    <p class="opacity-80 text-sm max-w-2xl mb-4">
+        Reviewed articles are checked by the same run, before pages, and count in the same nightly number. An article waiting for the
+        articles drip is checked before one that is already live. A changed source, an edit or 90 days puts one back in the queue.
+        Findings are read by Claude Code, who records the article as handled with
+        <code class="font-mono text-sm">php scripts/mark-check-handled.php --article=slug</code>.
+    </p>
+    <?php if (!$articleQueue['due'] && !$articleQueue['waiting']): ?>
+    <p class="opacity-80 text-sm">Every reviewed article has a current check with nothing waiting.</p>
+    <?php endif; ?>
+    <?php if ($articleQueue['due']): ?>
+    <h3 class="font-semibold mb-1">Waiting to be checked (<?= count($articleQueue['due']) ?>)</h3>
+    <ul class="rounded-box border border-base-300 bg-base-100 divide-y divide-base-300 mb-6 max-w-3xl">
+        <?php foreach ($articleQueue['due'] as $index => $a): ?>
+        <li class="px-4 py-3 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span class="font-mono text-xs"><?= e($nightLabel($index)) ?></span>
+            <span class="flex items-center gap-1 font-mono text-xs opacity-70"><?= flag((string) $a['country_code'], 'size-3.5') ?><?= e((string) $a['country_code']) ?></span>
+            <span class="font-semibold"><?= e($a['title']) ?></span>
+            <span class="text-xs opacity-70"><?= e(ucfirst(ARTICLE_TEXT_CHECK_REASONS[$a['reason']])) ?><?= $a['released'] ? '' : ', not released yet' ?></span>
+            <a href="/admin/preview-guide.php?id=<?= (int) $a['id'] ?>" target="_blank" rel="noopener" class="link link-primary text-sm ml-auto">Preview</a>
+        </li>
+        <?php endforeach; ?>
+    </ul>
+    <?php endif; ?>
+    <?php if ($articleQueue['waiting']): ?>
+    <h3 class="font-semibold mb-1">Findings waiting for Claude Code (<?= count($articleQueue['waiting']) ?>)</h3>
+    <div class="space-y-3 mb-6 max-w-3xl">
+        <?php foreach ($articleQueue['waiting'] as $a): ?>
+        <?php $findings = $a['check']['findings']; ?>
+        <details class="rounded-box border border-base-300 bg-base-100 px-4 py-3">
+            <summary class="cursor-pointer">
+                <span class="font-semibold"><?= e($a['title']) ?></span>
+                <span class="font-mono text-xs opacity-70">&middot; <?= e((string) $a['country_code']) ?> &middot; <?= e($a['slug']) ?> &middot; checked <?= e(date('j M Y', strtotime($a['check']['checked_at']))) ?> &middot; <?= count($findings) ?> finding<?= count($findings) === 1 ? '' : 's' ?></span>
+            </summary>
+            <ul class="mt-2 space-y-2 text-sm">
+                <?php foreach ($findings as $finding): ?>
+                <li>
+                    <span class="font-mono text-xs uppercase tracking-wide opacity-70"><?= e(TEXT_CHECK_KINDS[$finding['kind'] ?? ''] ?? ($finding['kind'] ?? '')) ?> &middot; <?= e($finding['field'] ?? '') ?></span><br>
+                    <span class="italic">&ldquo;<?= e($finding['quote'] ?? '') ?>&rdquo;</span><br>
+                    <?= e($finding['problem'] ?? '') ?>
+                </li>
+                <?php endforeach; ?>
+            </ul>
+        </details>
+        <?php endforeach; ?>
+    </div>
+    <?php endif; ?>
+    <?php if ($articleQueue['handled']): ?>
+    <h3 class="font-semibold mb-1">Recently handled</h3>
+    <ul class="text-sm space-y-1">
+        <?php foreach ($articleQueue['handled'] as $h): ?>
+        <li><span class="font-mono"><?= e(date('j M H:i', strtotime($h['handled_at']))) ?></span> <?= e($h['title']) ?> &middot; <?= e($h['outcome']) ?><?= $h['note'] ? ' &middot; ' . e($h['note']) : '' ?></li>
+        <?php endforeach; ?>
+    </ul>
     <?php endif; ?>
 </section>
 

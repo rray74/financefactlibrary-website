@@ -10,6 +10,10 @@
  *   php scripts/check-page-text.php --include-hidden   also check pages in countries not switched on yet
  *   php scripts/check-page-text.php --pages=slug1,slug2   check only these pages, in this order
  *   php scripts/check-page-text.php --pages-file=data/nightly-check-sample.txt   the same, slugs one per line
+ *   php scripts/check-page-text.php --no-articles | --articles-only   leave articles (guides) out / check only them
+ *
+ * ARTICLES (guides, 8 Dec 2026). Published, person-reviewed articles are checked by the same run, taken before pages and
+ * counted in the same nightly number (includes/article-checks.php, docs/nightly-checks.md section 11).
  *
  * A written page (one with an explanation) is checked when:
  *   - its saved text has changed since its last check (or it's never been
@@ -69,6 +73,7 @@ require_once __DIR__ . '/../includes/fact-writer.php';
 require_once __DIR__ . '/../includes/admin-queries.php';
 require_once __DIR__ . '/../includes/text-checks.php';
 require_once __DIR__ . '/../includes/check-queue.php'; // the queue rules, shared with /admin/checks.php
+require_once __DIR__ . '/../includes/article-checks.php'; // the same check for articles (guides), added 8 Dec 2026
 
 /**
  * Pages checked per run: see getNightlyCheckLimitInfo() in includes/check-queue.php. It is the number saved
@@ -77,8 +82,13 @@ require_once __DIR__ . '/../includes/check-queue.php'; // the queue rules, share
  * The recheck age (PAGE_TEXT_CHECK_MAX_AGE_DAYS) and the reasons a page is queued are in the same file.
  */
 
-$options = getopt('', ['dry-run', 'limit:', 'include-hidden', 'pages:', 'pages-file:']);
+$options = getopt('', ['dry-run', 'limit:', 'include-hidden', 'pages:', 'pages-file:', 'no-articles', 'articles-only']);
 $dryRun = isset($options['dry-run']);
+// ARTICLES (guides) share the nightly number with pages and are taken first: there are few, they are public, and they
+// quote live figures. --no-articles leaves them out; --articles-only checks only them. A fixed sample (--pages, --pages-file)
+// is a test of named pages, so it leaves articles out too.
+$wantArticles = !isset($options['no-articles']) && !isset($options['pages']) && !isset($options['pages-file']);
+$articlesOnly = isset($options['articles-only']);
 $includeHidden = isset($options['include-hidden']);
 
 // The fixed sample, if one was given: slugs in the order they should be checked. Null means no
@@ -161,11 +171,35 @@ try {
         $sampleNote = 'Fixed sample: ' . count($sample) . ' page(s) listed, ' . count($pages) . ' found'
             . ($queue['missing'] ? ' (no written page for: ' . implode(', ', $queue['missing']) . ')' : '') . ".\n";
     }
-    $batch = array_slice($due, 0, $limit);
+    // Articles first (see above), then pages, up to the nightly number in all. Each batch row says which it is.
+    $articleDue = [];
+    $articleTotal = 0;
+    if ($wantArticles || $articlesOnly) {
+        try {
+            $articleQueue = getArticleCheckQueue($pdo);
+            $articleDue = $articleQueue['due'];
+            $articleTotal = $articleQueue['total'];
+        } catch (Throwable $e) {
+            // Migration 058 not applied on this machine yet: carry on with pages only.
+            echo "Articles skipped: " . $e->getMessage() . "\n";
+        }
+    }
+    $batch = [];
+    foreach ($articleDue as $a) {
+        $batch[] = ['kind' => 'article'] + $a;
+    }
+    if (!$articlesOnly) {
+        foreach ($due as $pg) {
+            $batch[] = ['kind' => 'page'] + $pg;
+        }
+    }
+    $batch = array_slice($batch, 0, $limit);
 
     echo ($dryRun ? "DRY RUN: no AI calls, nothing written.\n" : '')
         . $sampleNote
-        . count($pages) . ' written page(s); ' . count($due) . ' need checking; ' . count($batch) . " this run.\n"
+        . count($pages) . ' written page(s); ' . count($due) . ' need checking; '
+        . ($articleTotal > 0 || $articleDue ? $articleTotal . ' article(s), ' . count($articleDue) . ' need checking; ' : '')
+        . count($batch) . " this run.\n"
         . ($hiddenCount > 0
             ? "Skipped $hiddenCount written page(s) in countries not switched on yet ("
                 . implode(', ', array_map(fn($h) => $h['country_name'] . ': ' . $h['pages'], $hidden))
@@ -174,6 +208,33 @@ try {
         . "\n";
 
     foreach ($batch as $page) {
+        if ($page['kind'] === 'article') {
+            // An article (guide): the same steps as a page, with its own check and tables (includes/article-checks.php).
+            $label = sprintf('%-46s %-13s %s', mb_substr($page['title'], 0, 46), $page['country_code'] . ' guide' . ($page['released'] ? '' : ' (unreleased)'),
+                ARTICLE_TEXT_CHECK_REASONS[$page['reason']]);
+            if ($dryRun) {
+                echo "  would check: $label\n";
+                continue;
+            }
+            try {
+                $result = aiArticleCheck($page);
+                saveArticleTextCheck($pdo, (int) $page['id'], $result, articleCheckHash($page['fields']));
+                $checked++;
+                $found = count($result['findings']);
+                if ($found) {
+                    $withFindings++;
+                }
+                echo "  checked: $label: " . ($found ? "$found problem(s)" : 'no problems') . "\n";
+            } catch (PDOException $e) {
+                $failed++;
+                echo "  FAILED: $label: " . $e->getMessage() . "\n";
+                throw new RuntimeException('Stopped: database error (' . $e->getMessage() . ')', 0, $e);
+            } catch (Throwable $e) {
+                $failed++;
+                echo "  FAILED: $label: " . $e->getMessage() . "\n";
+            }
+            continue;
+        }
         // Country, status and (for a draft) its place in the publishing order, so the output shows why a page is here.
         $where = ($page['country_code'] ?: '--') . ' ' . $page['status'] . ($page['draft_rank'] ? ' #' . $page['draft_rank'] : '');
         $label = sprintf('%-46s %-13s %s', $page['name'], $where, PAGE_TEXT_CHECK_REASONS[$page['reason']]);
@@ -205,7 +266,7 @@ try {
         }
     }
 
-    $remaining = count($due) - $checked;
+    $remaining = count($due) + count($articleDue) - $checked;
     $summary = "$checked checked ($withFindings with problems), $failed failed, $remaining still to check"
         . ($hiddenCount > 0 ? ", $hiddenCount skipped in countries not switched on" : '');
     echo "\nDone. $summary.\n";
