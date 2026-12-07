@@ -1,0 +1,32 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,income-tax,tax-on-social-welfare-payments-ireland,Tax on Social Welfare Payments,"Which Department of Social Protection payments are taxable in Ireland, which are tax-free, which you must declare yourself and how the tax is collected from you.","## Most payments are taxable unless they are specifically exempt
+
+A payment from the Department of Social Protection (DSP) counts as taxable income except where it is specifically exempt. The tax on it is income tax only, with no Universal Social Charge (USC) or Pay Related Social Insurance (PRSI). When a taxable payment is your only income, you may owe no tax because your tax credits cover the bill. Other income alongside it can bring a tax bill. Some recipients also get an Employee Tax Credit on top of their normal credits.
+
+## Taxable payments the DSP reports for you
+
+The DSP tells Revenue about these, so you do not need to declare them, although it is worth confirming they appear in any Income Tax return you file:
+
+- Maternity, Adoptive, Paternity, Parent's and Health and Safety Benefit.
+- Illness Benefit and Partial Capacity Benefit. Any child dependant element of Illness Benefit is exempt.
+- Invalidity Pension, State Pension (Contributory or Non-Contributory) and the Bereaved Partner's (Contributory) Pension.
+- Carer's Allowance and Carer's Benefit.
+- One-Parent Family Payment.
+- The Jobseeker's schemes: Pay-Related Benefit, Jobseeker's Benefit and its self-employed version. For the last two, the first {fact:ie_swtax_jb} of each week's payment is exempt.
+
+Community Employment and Rural Social Scheme payments follow other rules. They are taxable and subject to PRSI, but exempt from USC, and your employer reports them.
+
+## Taxable payments you must declare yourself
+
+Six taxable payments are never reported to Revenue by the DSP: the Bereaved Partner's (Non-Contributory) Pension, Blind Person's Pension, Death Benefit Pension, Deserted Wife's Allowance, Deserted Wife's Benefit, and Disablement Benefit where it comes as a pension instead of one lump sum. A PAYE taxpayer declares through myAccount, and a self-employed person includes them on Form 11. Tax can end up owing if you leave the income out.
+
+## Tax-free payments
+
+Many payments are exempt, among them Child Benefit, Disability Allowance, Domiciliary Care Allowance, Fuel Allowance, Working Family Payment, Jobseeker's Allowance, the Household Benefits Package, the Back to School Clothing and Footwear Allowance, the Carer's Support Grant and the Redundancy Payment Scheme. Revenue publishes the full list.
+
+## How the tax is collected
+
+A PAYE taxpayer's annual tax credits and rate band are cut by the annualised payment, and the result appears on the Tax Credit Certificate. Your employer or pension provider receives an amended Revenue Payroll Notification, so the tax comes out of your pay. A self-employed person pays the tax with their annual income tax payment.
+
+For Maternity Benefit and similar payments, the weekly amount is annualised by multiplying it by 52. Illness Benefit, Occupational Injury Benefit and Partial Capacity Benefit are taxed in a similar way, and increases for dependent children are exempt from income tax, USC and PRSI.
+",Tax on Social Welfare Payments Ireland,"Which social welfare payments are taxed in Ireland, which are tax-free, which you must declare yourself and how the tax is collected from you.",,
