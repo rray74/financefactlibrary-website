@@ -5,7 +5,7 @@ Status: planning only. Nothing built. Earlier decisions (2 Dec 2026) are in `doc
 ## Decisions (Richard, 7 Dec 2026)
 
 1. **What an article is:** a guide or an explainer that goes further into a topic than a fact page can. **No news** (too big a commitment).
-2. **Length and voice:** about 600 to 1,200 words is the starting guess, but **SEO is the main factor**: the length, title and structure follow what the searcher's query needs and what the pages ranking for it do. Plain, no advice wording, every figure a live `{{fact:key}}` placeholder, every claim on a cited official page.
+2. **Length and voice:** about 600 to 1,200 words is the starting guess, but **SEO is the main factor**: the length, title and structure follow what the searcher's query needs and what the pages ranking for it do. Plain, no advice wording, every figure a live `{fact:key}` placeholder, every claim on a cited official page.
 3. **Links:** an article can link to **several** fact pages (many-to-many).
 4. **Release:** articles get **their own drip**, like the glossary (a separate setting and job, so they never slow the fact-page drip).
 5. **Batches:** **5 articles at a time per country**, starting with the UK.
@@ -48,7 +48,7 @@ Chosen from Search Console (7 Nov to 4 Dec 2026, 28 days, 22 clicks site-wide, s
 
 Reserve: Carer's Allowance (earnings limit, carer premium, underlying entitlement).
 
-Rules for drafting these: read every figure live from the official page (search summaries disagreed on the Carer's Allowance earnings limit and the student loan thresholds, so none is used). Every figure is a `{{fact:key}}` placeholder pointing at an existing published fact; add missing facts by CSV first. A claim in one search source that tax rates on savings income rise in April 2027 is unverified: check GOV.UK before it goes in, and probably leave it out. Tenancy deposits: England only, say so. Premium Bonds: no dated claims.
+Rules for drafting these: read every figure live from the official page (search summaries disagreed on the Carer's Allowance earnings limit and the student loan thresholds, so none is used). Every figure is a `{fact:key}` placeholder pointing at an existing published fact; add missing facts by CSV first. A claim in one search source that tax rates on savings income rise in April 2027 is unverified: check GOV.UK before it goes in, and probably leave it out. Tenancy deposits: England only, say so. Premium Bonds: no dated claims.
 
 ## Build order (approved)
 

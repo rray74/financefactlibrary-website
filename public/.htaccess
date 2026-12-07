@@ -76,14 +76,16 @@ ErrorDocument 404 /404.php
     RewriteRule ^([a-z]{2})/glossary/?$ glossary.php?country=$1 [L,QSA]
     RewriteRule ^([a-z]{2})/glossary/([^/]+)/?$ glossary-term.php?country=$1&term=$2 [L,QSA]
 
+    # --- Articles (guides and explainers, per country): the index and one page per article. Before the generic country
+    # rules, which would read "guides" as a category slug. ---
+    RewriteRule ^([a-z]{2})/guides/?$ guides.php?country=$1 [L,QSA]
+    RewriteRule ^([a-z]{2})/guides/([^/]+)/?$ guide.php?country=$1&slug=$2 [L,QSA]
+
     # --- Country URLs ---
     RewriteRule ^([a-z]{2})/?$ index.php?country=$1 [L,QSA]
     RewriteRule ^([a-z]{2})/([^/]+)/?$ category.php?country=$1&slug=$2 [L,QSA]
     RewriteRule ^([a-z]{2})/([^/]+)/([^/]+)/?$ subcategory.php?country=$1&category=$2&slug=$3 [L,QSA]
     RewriteRule ^([a-z]{2})/([^/]+)/([^/]+)/([^/]+)/?$ fact.php?country=$1&category=$2&subcategory=$3&slug=$4 [L,QSA]
-
-    # --- Articles (dormant, not tied to a country yet) ---
-    RewriteRule ^article/([^/]+)/?$ article.php?slug=$1 [L,QSA]
 
     # --- Old pre-country URLs ---
     # Mapped to the same scripts without a country. The page falls back

@@ -219,7 +219,10 @@ old and new values in `font-semibold tabular-nums`. Don't add `timeline-snap-ico
 *Restyled in Step 4.* Built in PHP by `renderExplanation()` in `includes/functions.php`, so classes are set there, not in a
 template: paragraphs `mb-4`, h2 `font-display text-2xl font-semibold mt-8 mb-3`, h3 `font-display text-xl font-semibold mt-6
 mb-2`, lists `list-disc` or `list-decimal pl-6 mb-4 space-y-1`, links `link`. Wrapped in `max-w-2xl
-leading-relaxed`. No images, callouts or tables inside explanations.
+leading-relaxed`. No images or callouts inside explanations. Tables are allowed in guides only (added 7 Dec 2026): rows written `| a | b |` become the Tables component below, built by `renderExplanationTable()`, with no glossary links in cells.
+
+### Guides (articles, added 7 Dec 2026)
+`public/guide.php` (one article) and `public/guides.php` (the index), at `/uk/guides/`. The article page is the glossary term page's layout: breadcrumb, `font-display text-4xl` h1 and a `text-lg opacity-80 max-w-xl` summary, the body in the explanation text style (`max-w-2xl leading-relaxed`), then a `Related pages` divided list, a `Figures used in this guide` grid of the same figure cards as fact pages (`card card-border`), a `Sources` list with external-link icons, and a `Reviewed` line. The index is a `max-w-2xl divide-y divide-base-300` list of linked titles with summaries. A country with no released guide is `noindex` and out of the sitemap.
 
 ### Preview banner (admin and previews only)
 *Restyled in Step 4.* A daisyUI `alert alert-warning` with `role="alert"`, because the view is not public. Don't

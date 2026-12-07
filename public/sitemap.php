@@ -73,6 +73,19 @@ foreach (getActiveCountries() as $liveCountry) {
     }
 }
 
+// Guides (articles): /uk/guides/ is listed once the country has a released article, and each released article is listed with its own
+// date (the later of the text's update and the latest change to a figure it uses is not worked out here, to keep the sitemap cheap).
+foreach (getActiveCountries() as $liveCountry) {
+    $guides = getArticles((int) $liveCountry['id']);
+    if (!$guides) {
+        continue;
+    }
+    $touch(guidesUrl($liveCountry['url_prefix']), date('Y-m-d', strtotime(max(array_column($guides, 'updated_at')))));
+    foreach ($guides as $guide) {
+        $touch(guideUrl($liveCountry['url_prefix'], $guide['slug']), date('Y-m-d', strtotime($guide['updated_at'])));
+    }
+}
+
 // Site information pages, dated by when their file last changed.
 $infoPages = [
     '/about/'                    => 'about.php',

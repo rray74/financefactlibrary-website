@@ -25,10 +25,10 @@ reshuffling which facts are visible doesn't add information, so it earns
 no SEO benefit, and it hides some facts from some crawls for no reason.
 What genuinely helps is explained below.
 
-**Articles** (`article_templates`, `article.php`, `renderArticleBody()`)
-still work — a body can contain `{{fact:key:value}}`-style placeholders
-resolved live — but nothing currently links to them. That's intentional;
-wire them in whenever you're ready to start the articles/news stage.
+**Articles / guides** (`article_templates`, `public/guide.php`, `includes/articles.php`; plan `docs/articles-plan.md`)
+are per-country pages at `/uk/guides/<slug>/`. The body uses the same `{fact:key}` and `{tax_year}` placeholders as page text,
+resolved live. An article is visible only when it is published and released (`released_at`); the importer, the release drip and
+the "Further reading" block on fact pages are the next build steps.
 
 ## Fact update procedure
 
@@ -96,7 +96,7 @@ financefactlibrary/
 │   ├── category.php              # subcategories within a category
 │   ├── subcategory.php           # subjects within a subcategory
 │   ├── fact.php                  # a subject's full fact pool
-│   ├── article.php               # dormant — not linked yet, see "How content works"
+│   ├── guide.php / guides.php    # one guide and the guides index, /uk/guides/ (migration 057)
 │   ├── admin/
 │   │   ├── review.php            # facts overdue for review, see "Fact update procedure"
 │   │   ├── login.php             # admin login, see "Fact update procedure" step 3

@@ -7,6 +7,7 @@ require_once __DIR__ . '/icons-helper.php';
 require_once __DIR__ . '/country-switcher.php';
 // The glossary: term lookups and the auto-linker that renderExplanation() calls (migration 044).
 require_once __DIR__ . '/glossary.php';
+require_once __DIR__ . '/articles.php';
 
 /*
  * Read-side functions for the public site and admin pages.
@@ -118,66 +119,6 @@ function formatFactValue(array $fact): string
 function isRegionalFact(array $fact): bool
 {
     return !empty($fact['jurisdiction_parent_id']);
-}
-
-/**
- * Resolve {{fact:key}} or {{fact:key:field}} placeholders in an article
- * body against live data in the `facts` table.
- *
- * Not currently linked from navigation — articles/news are a later-stage
- * concern — but kept working for when that stage starts.
- *
- * Supported fields: value, unit, label, context, source, updated
- * Bare {{fact:key}} renders as "label: formatted value".
- */
-function renderArticleBody(string $body): string
-{
-    return preg_replace_callback(
-        '/\{\{fact:([a-z0-9_]+)(?::(value|unit|label|context|source|updated))?\}\}/i',
-        function ($matches) {
-            $fact = getFactByKey($matches[1]);
-
-            if (!$fact) {
-                return '<span class="text-error">[missing fact: ' . htmlspecialchars($matches[1]) . ']</span>';
-            }
-
-            $field = $matches[2] ?? null;
-
-            switch ($field) {
-                case 'value':
-                    return htmlspecialchars($fact['value']);
-                case 'unit':
-                    return htmlspecialchars($fact['unit'] ?? '');
-                case 'label':
-                    return htmlspecialchars($fact['label']);
-                case 'context':
-                    return htmlspecialchars($fact['context'] ?? '');
-                case 'source':
-                    return htmlspecialchars($fact['source_name'] ?? '');
-                case 'updated':
-                    return date('j F Y', strtotime($fact['last_updated']));
-                default:
-                    return htmlspecialchars($fact['label'] . ': ' . formatFactValue($fact));
-            }
-        },
-        $body
-    );
-}
-
-function extractFactKeysFromBody(string $body): array
-{
-    preg_match_all('/\{\{fact:([a-z0-9_]+)(?::[a-z]+)?\}\}/i', $body, $matches);
-    return array_values(array_unique($matches[1]));
-}
-
-function getArticleBySlug(string $slug): ?array
-{
-    $pdo = getDbConnection();
-    $stmt = $pdo->prepare(
-        "SELECT * FROM article_templates WHERE slug = :slug AND status = 'published' LIMIT 1"
-    );
-    $stmt->execute(['slug' => $slug]);
-    return $stmt->fetch() ?: null;
 }
 
 function getFactsByKeys(array $keys): array
@@ -916,6 +857,7 @@ function renderExplanation(?string $text): string
     $html = [];
     $paragraph = []; // lines of the paragraph being built
     $list = null;    // ['type' => 'ul' or 'ol', 'items' => [...]] while in a list
+    $table = [];     // lines of a plain table being built: "| a | b |" per line (articles, see renderExplanationTable())
 
     // Close off the paragraph or list being built and add it to $html.
     $flushParagraph = function () use (&$paragraph, &$html) {
@@ -936,8 +878,25 @@ function renderExplanation(?string $text): string
         }
     };
 
+    // Close off a table being built (the lines are turned into a table by renderExplanationTable()).
+    $flushTable = function () use (&$table, &$html) {
+        if ($table) {
+            $html[] = renderExplanationTable($table);
+            $table = [];
+        }
+    };
+
     foreach (explode("\n", $text) as $line) {
         $line = trim($line);
+
+        // A line that starts and ends with | is a table row (articles use plain tables for side-by-side comparisons).
+        if (preg_match('/^\|.*\|$/', $line)) {
+            $flushParagraph();
+            $flushList();
+            $table[] = $line;
+            continue;
+        }
+        $flushTable();
 
         // Blank line: ends the current paragraph or list.
         if ($line === '') {
@@ -987,8 +946,45 @@ function renderExplanation(?string $text): string
 
     $flushParagraph();
     $flushList();
+    $flushTable();
 
     return implode("\n", $html);
+}
+
+/**
+ * A plain table: rows like "| Heading | Heading |", with an optional separator row "|---|---|" after the first row.
+ * The first row is the header. Cells get the same inline formatting as a paragraph (links, **bold**) but no glossary
+ * links, so a header or cell never carries a link by accident. The wrapper scrolls sideways on a phone so a wide table
+ * never widens the page (docs/design-style.md, Tables).
+ *
+ * @param string[] $rows
+ */
+function renderExplanationTable(array $rows): string
+{
+    $cells = fn(string $row) => array_map('trim', explode('|', trim($row, '|')));
+    $isSeparator = fn(string $row) => (bool) preg_match('/^\|[\s:|-]+\|$/', $row) && str_contains($row, '-');
+
+    $header = $cells(array_shift($rows));
+    $body = [];
+    foreach ($rows as $row) {
+        if (!$isSeparator($row)) {
+            $body[] = $cells($row);
+        }
+    }
+
+    $out = '<div class="overflow-x-auto rounded-box border border-base-300 bg-base-100 mb-4"><table class="table"><thead><tr>';
+    foreach ($header as $cell) {
+        $out .= '<th class="whitespace-nowrap">' . renderExplanationInline($cell, false) . '</th>';
+    }
+    $out .= '</tr></thead><tbody>';
+    foreach ($body as $row) {
+        $out .= '<tr>';
+        foreach ($row as $i => $cell) {
+            $out .= ($i === 0 ? '<td class="font-semibold">' : '<td>') . renderExplanationInline($cell, false) . '</td>';
+        }
+        $out .= '</tr>';
+    }
+    return $out . '</tbody></table></div>';
 }
 
 /**
@@ -1134,10 +1130,6 @@ function subjectUrlById(int $subjectId): string
  * Articles aren't tied to a country yet. They're dormant, and this can
  * move under /uk/ when that stage starts.
  */
-function articleUrl(string $articleSlug): string
-{
-    return '/article/' . rawurlencode($articleSlug);
-}
 
 /**
  * Full URL including scheme and domain, for the canonical tag. Uses

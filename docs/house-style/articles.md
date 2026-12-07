@@ -36,7 +36,7 @@ Length, title and headings follow the searcher's question and what already ranks
 ## Facts, figures and dates
 
 - **Facts, not advice.** Say what the rules are and how they work. "You should" is flagged; so is any recommendation or ranking.
-- **Every figure that can change is a placeholder:** `{{fact:key}}`, pointing at a published fact in the same country. If the
+- **Every figure that can change is a placeholder:** `{fact:key}`, pointing at a published fact in the same country. If the
   fact doesn't exist, add it by CSV first. Figures fixed in law until a known date may be typed with the date, as in core.md.
 - **Worked examples:** the inputs may be placeholders, and illustrative incomes or amounts may be typed only if they're labelled
   as examples and not presented as facts. A result that depends on a changing figure must not be typed. Write it as a condition
@@ -85,7 +85,7 @@ No generic "What to check" or "Get advice" section: the site's disclaimer covers
 ## Format
 
 Same small format as page explanations: `## Heading`, `### Smaller heading`, `- bullet`, `1. numbered`, `**bold**`, `[text](url)`,
-a blank line between paragraphs, plus `{{fact:key}}` placeholders and a plain table (to be built with the page; see the plan).
+a blank line between paragraphs, plus `{fact:key}` and `{tax_year}` placeholders (the same as page text) and a plain table (rows like `| a | b |`, header first, an optional `|---|---|` row after it).
 Bold a term at its first explanation only.
 
 ## Before saving
