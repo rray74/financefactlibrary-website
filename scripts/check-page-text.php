@@ -84,8 +84,8 @@ require_once __DIR__ . '/../includes/article-checks.php'; // the same check for 
 
 $options = getopt('', ['dry-run', 'limit:', 'include-hidden', 'pages:', 'pages-file:', 'no-articles', 'articles-only']);
 $dryRun = isset($options['dry-run']);
-// ARTICLES (guides) share the nightly number with pages and are taken first: there are few, they are public, and they
-// quote live figures. --no-articles leaves them out; --articles-only checks only them. A fixed sample (--pages, --pages-file)
+// ARTICLES (guides) are taken first, up to the articles-a-night setting (default 1), and count in the nightly number: they
+// are public and quote live figures. --no-articles leaves them out; --articles-only checks only them. A fixed sample (--pages, --pages-file)
 // is a test of named pages, so it leaves articles out too.
 $wantArticles = !isset($options['no-articles']) && !isset($options['pages']) && !isset($options['pages-file']);
 $articlesOnly = isset($options['articles-only']);
@@ -185,7 +185,9 @@ try {
         }
     }
     $batch = [];
-    foreach ($articleDue as $a) {
+    // At most the articles-a-night setting (default 1, raised on /admin/checks.php); --articles-only uses the nightly number.
+    $articleCap = $articlesOnly ? $limit : getArticleChecksPerNight($pdo);
+    foreach (array_slice($articleDue, 0, $articleCap) as $a) {
         $batch[] = ['kind' => 'article'] + $a;
     }
     if (!$articlesOnly) {

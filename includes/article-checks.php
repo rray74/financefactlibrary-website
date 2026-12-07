@@ -41,6 +41,38 @@ const ARTICLE_TEXT_FIELD_LABELS = [
  */
 const ARTICLE_CLOSE_COPY_MIN_SCORE = 0.70;
 
+/** Articles checked each night: the saved setting (app_settings), else this default. Raise it on /admin/checks.php later. */
+const ARTICLE_CHECKS_PER_NIGHT_SETTING = 'nightly_article_checks_per_run';
+const ARTICLE_CHECKS_PER_NIGHT_DEFAULT = 1;
+const ARTICLE_CHECKS_PER_NIGHT_MAX = 10;
+
+/** How many articles one night's run may check (0 leaves articles out). They count within the nightly number for pages. */
+function getArticleChecksPerNight(PDO $pdo): int
+{
+    try {
+        $stmt = $pdo->prepare('SELECT setting_value FROM app_settings WHERE setting_key = :k');
+        $stmt->execute(['k' => ARTICLE_CHECKS_PER_NIGHT_SETTING]);
+        $saved = $stmt->fetchColumn();
+        if ($saved !== false && ctype_digit((string) $saved)) {
+            return min(ARTICLE_CHECKS_PER_NIGHT_MAX, (int) $saved);
+        }
+    } catch (Throwable $e) {
+        // no settings table: use the default
+    }
+    return ARTICLE_CHECKS_PER_NIGHT_DEFAULT;
+}
+
+function setArticleChecksPerNight(PDO $pdo, int $n): void
+{
+    if ($n < 0 || $n > ARTICLE_CHECKS_PER_NIGHT_MAX) {
+        throw new InvalidArgumentException('The number of articles a night must be between 0 and ' . ARTICLE_CHECKS_PER_NIGHT_MAX . '.');
+    }
+    $pdo->prepare(
+        'INSERT INTO app_settings (setting_key, setting_value) VALUES (:k, :v)
+         ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value)'
+    )->execute(['k' => ARTICLE_CHECKS_PER_NIGHT_SETTING, 'v' => (string) $n]);
+}
+
 /** Why an article is in the queue. Same keys as PAGE_TEXT_CHECK_REASONS. */
 const ARTICLE_TEXT_CHECK_REASONS = PAGE_TEXT_CHECK_REASONS;
 

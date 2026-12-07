@@ -31,6 +31,19 @@ $pdo = getDbConnection();
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     try {
         requireValidCsrf();
+        if (($_POST['action'] ?? '') === 'set_article_limit') {
+            // Articles checked each night (default 1): a separate setting, counted within the nightly number.
+            $raw = trim((string) ($_POST['per_night'] ?? ''));
+            if ($raw === '' || !ctype_digit($raw) || (int) $raw > ARTICLE_CHECKS_PER_NIGHT_MAX) {
+                throw new RuntimeException('Enter a whole number from 0 to ' . ARTICLE_CHECKS_PER_NIGHT_MAX . '.');
+            }
+            setArticleChecksPerNight($pdo, (int) $raw);
+            setAdminFlash('success', (int) $raw === 0
+                ? 'Articles will not be checked until the number is above 0.'
+                : 'The nightly check will take up to ' . (int) $raw . ' article' . ((int) $raw === 1 ? '' : 's') . ' a night.');
+            header('Location: /admin/checks.php');
+            exit;
+        }
         if (($_POST['action'] ?? '') !== 'set_limit') {
             throw new RuntimeException('Unknown action.');
         }
@@ -64,7 +77,8 @@ try {
 } catch (Throwable $e) {
     // migration 058 not applied here yet
 }
-$articleDue = $articleQueue['due'];
+$articleDue = array_slice($articleQueue['due'], 0, getArticleChecksPerNight($pdo)); // those the run will take first
+$articlesPerNight = getArticleChecksPerNight($pdo);
 
 $dueCount = count($due);
 $draftCount = count(array_filter($due, fn($p) => $p['status'] === 'draft'));
@@ -296,6 +310,15 @@ include __DIR__ . '/../../includes/admin-nav.php';
         Findings are read by Claude Code, who records the article as handled with
         <code class="font-mono text-sm">php scripts/mark-check-handled.php --article=slug</code>.
     </p>
+    <form method="post" class="flex flex-wrap items-end gap-3 mb-4">
+        <?= adminCsrfField() ?>
+        <input type="hidden" name="action" value="set_article_limit">
+        <label class="block">
+            <span class="block text-sm mb-1">Articles checked each night (0 to <?= ARTICLE_CHECKS_PER_NIGHT_MAX ?>; 0 leaves them out)</span>
+            <input type="number" name="per_night" min="0" max="<?= ARTICLE_CHECKS_PER_NIGHT_MAX ?>" step="1" value="<?= $articlesPerNight ?>" class="input w-32" required>
+        </label>
+        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+    </form>
     <?php if (!$articleQueue['due'] && !$articleQueue['waiting']): ?>
     <p class="opacity-80 text-sm">Every reviewed article has a current check with nothing waiting.</p>
     <?php endif; ?>
@@ -304,7 +327,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <ul class="rounded-box border border-base-300 bg-base-100 divide-y divide-base-300 mb-6 max-w-3xl">
         <?php foreach ($articleQueue['due'] as $index => $a): ?>
         <li class="px-4 py-3 flex flex-wrap items-center gap-x-3 gap-y-1">
-            <span class="font-mono text-xs"><?= e($nightLabel($index)) ?></span>
+            <span class="font-mono text-xs"><?= $articlesPerNight === 0 ? 'Paused' : ($index < $articlesPerNight ? 'Tonight' : 'Night ' . (intdiv($index, $articlesPerNight) + 1)) ?></span>
             <span class="flex items-center gap-1 font-mono text-xs opacity-70"><?= flag((string) $a['country_code'], 'size-3.5') ?><?= e((string) $a['country_code']) ?></span>
             <span class="font-semibold"><?= e($a['title']) ?></span>
             <span class="text-xs opacity-70"><?= e(ucfirst(ARTICLE_TEXT_CHECK_REASONS[$a['reason']])) ?><?= $a['released'] ? '' : ', not released yet' ?></span>
