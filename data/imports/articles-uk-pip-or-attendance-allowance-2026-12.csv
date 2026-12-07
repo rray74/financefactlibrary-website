@@ -1,0 +1,54 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,pip-or-attendance-allowance,What is the difference between PIP and Attendance Allowance?,"Who can claim Personal Independence Payment and who can claim Attendance Allowance, how the two differ, what each covers and what applies in Scotland.",PIP or Attendance Allowance: Which Applies,"PIP is for people under State Pension age and Attendance Allowance for those at or over it. See how the two differ side by side and what each one covers.","In England and Wales, which of the two you can claim depends mainly on your age. Personal Independence Payment (PIP) is for people aged 16 or over who are usually under State Pension age when they first claim. Attendance Allowance is for people who have reached State Pension age. You cannot be paid both. This guide covers England and Wales only, because Scotland and Northern Ireland have their own arrangements.
+
+## How do PIP and Attendance Allowance compare?
+
+Both are payments towards the extra costs of a long-term illness or disability. Neither depends on your income or savings. The table sets them side by side. The weekly amounts come from the figures on [PIP and Attendance Allowance](/uk/work-benefits/disability-and-caring/pip-and-attendance-allowance/).
+
+| Point | PIP | Attendance Allowance |
+|---|---|---|
+| Who it is for | People aged 16 or over, usually under State Pension age for a first claim | People who have reached State Pension age |
+| What has to apply | Difficulty with everyday tasks or getting around, expected to last at least 12 months from when it started | A need for help looking after yourself, or for supervision, for at least 6 months |
+| Mobility needs | Covered by the mobility part | Not covered |
+| How it is paid | A daily living part and a mobility part, each at a lower or higher rate | One payment, at a lower or higher rate |
+| Weekly rates | Daily living {fact:pip_daily_living_lower} or {fact:pip_daily_living_higher}; mobility {fact:pip_mobility_lower} or {fact:pip_mobility_higher} | {fact:aa_lower_rate} or {fact:aa_higher_rate} |
+| Income or savings affect the amount | No | No |
+| Scottish equivalent | Adult Disability Payment | Pension Age Disability Payment |
+
+## Which one applies to your age?
+
+For a first PIP claim, the rule is that you are usually under State Pension age. Having a job or savings does not stop you claiming. There is one exception: if you received PIP or Adult Disability Payment during the last 12 months, you can make a claim for PIP even above State Pension age.
+
+Attendance Allowance starts at State Pension age. If you are above it and cannot usually claim PIP, Attendance Allowance is the payment GOV.UK points you to instead.
+
+## Can you get both?
+
+No. Someone who already receives PIP cannot be paid Attendance Allowance. Four other payments rule it out in the same way: Disability Living Allowance, Adult Disability Payment, Scottish Adult Disability Living Allowance and Armed Forces Independence Payment. PIP, by contrast, can be paid alongside every other benefit except Armed Forces Independence Payment.
+
+## How is the level of help decided?
+
+PIP looks at tasks. The Department for Work and Pensions (DWP) judges each daily living and mobility task on three points: safety, time taken, and whether a person or equipment has to help you do it. The difficulty has to affect you most of the time, meaning more than half of the days across a 12-month period.
+
+Attendance Allowance looks at the level of help you need rather than at separate tasks:
+
+- **Lower rate:** you need help often during the day, need someone with you all the time during the day, or need supervision overnight.
+- **Higher rate:** you need care or supervision in the daytime and at night too, or a medical professional has said your life is nearing its end.
+
+An assessment is needed for Attendance Allowance only if it is unclear how your condition affects you.
+
+## What do people often get wrong?
+
+- **A carer is not required.** You do not have to have someone looking after you to claim Attendance Allowance. If you do have a carer, they could get [Carer's Allowance](/uk/work-benefits/disability-and-caring/carers-allowance/) when your care needs are substantial.
+- **Mobility is not part of Attendance Allowance.** Getting around is covered only by the PIP mobility part. That part also opens the door to other help, such as a Blue Badge and, at the higher mobility rate, a Motability Scheme vehicle.
+- **Care homes make a difference to Attendance Allowance.** You cannot usually get it if you live in a care home and your local authority pays for your care. If you meet every cost of the home from your own money, the claim is still open to you.
+- **Attendance Allowance can lead to more help.** Receiving it can open the way to extra [Pension Credit](/uk/pensions/retirement-benefits/pension-credit/), Housing Benefit or Council Tax Reduction.
+
+## What this guide doesn't cover
+
+In Scotland you apply for Adult Disability Payment or Pension Age Disability Payment, not for PIP or Attendance Allowance, and Northern Ireland has its own PIP arrangements. The guide also leaves out claims made when nearing the end of life, which follow different rules, and how to apply. The fact page linked above has the Scottish and care home details.
+","GOV.UK: Personal Independence Payment (PIP), what PIP is for | https://www.gov.uk/pip
+GOV.UK: Personal Independence Payment (PIP), eligibility | https://www.gov.uk/pip/eligibility
+GOV.UK: Personal Independence Payment (PIP), how much you'll get | https://www.gov.uk/pip/how-much-youll-get
+GOV.UK: Attendance Allowance, overview | https://www.gov.uk/attendance-allowance
+GOV.UK: Attendance Allowance, what you'll get | https://www.gov.uk/attendance-allowance/what-youll-get
+GOV.UK: Attendance Allowance, eligibility | https://www.gov.uk/attendance-allowance/eligibility",/uk/work-benefits/disability-and-caring/pip-and-attendance-allowance/|/uk/work-benefits/disability-and-caring/carers-allowance/|/uk/pensions/retirement-benefits/pension-credit/,published
