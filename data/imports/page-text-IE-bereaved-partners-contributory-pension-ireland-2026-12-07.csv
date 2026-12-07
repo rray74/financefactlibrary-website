@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,pensions-and-retirement,state-pension,bereaved-partners-contributory-pension-ireland,Bereaved Partner's (Contributory) Pension,"What the Bereaved Partner's (Contributory) Pension is in Ireland, the weekly rates, the contribution conditions, who counts as a qualified cohabitant and how to apply.","## A weekly pension for someone whose partner has died
+
+The person left behind can be a husband, wife, civil partner or qualified cohabitant. Pay Related Social Insurance (PRSI) contributions made by you or by the person who died can provide the entitlement. Cohabitants are only treated as qualified if the couple lived together in an intimate and committed relationship, for two years if they had children together or five if they did not. That group has been covered since 21 July 2025.
+
+## What you must satisfy
+
+You must not be living with someone else as a couple. The pension rests on your contribution record or your late partner's, never a mix of the two, and the contributions must predate the death. Both of the following have to be met:
+
+- At least {fact:ie_bpp_paid} paid in by the date of death, or by the time the person reached pension age if that came first.
+- A yearly average of contributions, which can be shown either way. The short version asks for 39 paid or credited contributions a year, counted over the three or five years that precede the death. The long yearly average is 24 paid or credited a year from first entering insurance to the year of death.
+
+## The amount
+
+A personal rate forms the payment, with any increases added. The department tests the short yearly average first, and 39 or more earns the full rate. Below that it uses the long yearly average, where 48 earns the full rate and 47 or less gives a reduced one.
+
+With a yearly average of 48 or more, the weekly rate is {fact:ie_bpp_u66_max} under 66 and {fact:ie_bpp_66_max} at 66 or over. With 36 to 47 it is {fact:ie_bpp_u66_mid} and {fact:ie_bpp_66_mid}, and with 24 to 35 it is {fact:ie_bpp_u66_low} and {fact:ie_bpp_66_low}.
+
+## Where to turn if you fall short
+
+The department's advice to a claimant under 66 who has a qualified child is to apply for One-Parent Family Payment. Someone under 66 with no qualified child can look at the Bereaved Partner's (Non-Contributory) Pension, and from 66 the State Pension (Non-contributory) is the option.
+
+## Making a claim
+
+The department suggests claiming soon after the death and within {fact:ie_bpp_apply}. Use MyWelfare with a verified MyGovID, or send form BPP1. People who paid insurance in an EU country, or one with a bilateral social security agreement with Ireland, make the claim to that country's agency, which forwards their records.
+",Bereaved Partner's Pension Ireland,"The Bereaved Partner's (Contributory) Pension in Ireland pays up to {fact:ie_bpp_u66_max} a week to under 66s. See contribution tests, reduced rates and how to apply.",,
