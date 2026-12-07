@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,mortgages-and-property,buying-property,mortgage-measures-ireland,Central Bank Mortgage Measures,"What the Central Bank of Ireland's mortgage measures are, the limits on loan-to-income and loan-to-value, the allowances lenders have and the loans that are exempt.","## Limits on how much you can borrow to buy a home
+
+The mortgage measures date from 2015, when the Central Bank of Ireland brought them in, and the bank calls them a permanent part of the mortgage market. They aim to keep lending sustainable, to stop credit and house prices from getting out of step in an unsustainable way, and to make borrowers, lenders and the wider economy more resilient. The limits cover borrowing to buy residential property and take two forms, a loan-to-income limit and a loan-to-value limit. The current limits took effect on 1 January 2023, after a review whose outcome was announced in October 2022.
+
+## Loan-to-income
+
+This limit caps the loan as a multiple of your gross income. First-time buyers can borrow up to {fact:ie_mm_lti_ftb} their gross income, and second and subsequent buyers up to {fact:ie_mm_lti_ssb}. The Central Bank gives first-time buyers the higher limit because they tend to be earlier in their income lifecycle, so their incomes are more likely to grow during the mortgage, which makes the loan easier to sustain.
+
+## Loan-to-value
+
+This limit means you need a minimum deposit. The deposit must be at least {fact:ie_mm_dep} for first-time buyers and for second and subsequent buyers, and at least {fact:ie_mm_dep_btl} for buy-to-let buyers.
+
+## Allowances above the limits
+
+Lenders can lend a set share of their business above the limits, and the share is counted for each type of borrower. It is {fact:ie_mm_allow_ftb} of lending to first-time buyers and {fact:ie_mm_allow_ssb} of lending to second and subsequent buyers. For buy-to-let buyers it is {fact:ie_mm_allow_btl}.
+
+## Bridging loans
+
+A principal home bridging loan sits outside the loan-to-income limits for both first-time buyers and second and subsequent buyers. It funds buying the next principal home ahead of selling the original one, and the sale proceeds repay it, so the income limit's affordability purpose matters less.
+
+## Lenders' own standards still apply
+
+These limits sit alongside a lender's own checks. Each lender still has to be satisfied that the mortgage is affordable for that borrower throughout the loan.
+",Central Bank Mortgage Measures Ireland,Ireland's Central Bank mortgage measures cap borrowing at {fact:ie_mm_lti_ftb} income for first-time buyers and set minimum deposits. See the limits and allowances.,,
