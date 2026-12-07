@@ -73,8 +73,8 @@ An article has no page until the job stamps `article_templates.released_at`, whi
 on fact pages.
 
 - **Pace:** `app_settings` key `articles_per_day` (default 1, maximum 6, 0 pauses), set in the "Articles (guides) waiting" section of `/admin/drip.php`.
-- **Preview:** every article in the queue, in the "Not queued" list and in "Released in the last 14 days" has a Preview link to `/admin/preview-guide.php?id=` (admin only, noindex, with a banner), so an article can be read before it is released.
   The last release is in `articles_last_release_at`. A slot is 24 hours divided by the number.
+- **Preview:** every article in the queue, in the "Not queued" list and in "Released in the last 14 days" has a Preview link to `/admin/preview-guide.php?id=` (admin only, noindex, with a banner), so an article can be read before it is released.
 - **Ready (queued):** published, reviewed by a person (`reviewed_at`), with text, meta title and description, a source and at least two published
   fact pages. A published article that is not ready shows as "not queued" on the admin page.
 - **Order:** the country with the fewest releases in the last 14 days first, then the article with the most published fact pages, then the oldest.
