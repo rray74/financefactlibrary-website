@@ -1,0 +1,30 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,disability-and-caring,domiciliary-care-allowance-ireland,Domiciliary Care Allowance,"What Domiciliary Care Allowance is in Ireland, the monthly rates, who qualifies, how the assessment works, when it stops and how to apply.","## A monthly payment for the parent of a child with a severe disability
+
+Domiciliary Care Allowance is paid monthly, and what counts is how much the disability affects the child, not what the disability is. If the child is in your care for five to seven days a week, you receive the full rate of {fact:ie_dca_full}. For two to four days a week, the half rate of {fact:ie_dca_half} is paid. A claim can be made for each qualifying child in the family.
+
+## Eligibility
+
+- The child is under {fact:ie_dca_age} and you provide their care.
+- The medical criteria are met and the care needed is expected to continue for {fact:ie_dca_months} or longer.
+- Both of you are ordinarily resident in the Republic of Ireland, with absences limited to holidays.
+- Your child is at home with you five or more days each week as a rule.
+
+Detention school, residential care and other placements rule a child out. The exception is a child in residential care who spends two or more days a week at home, where the half rate may be paid. A child who is away Monday to Friday and home at weekends is the department's example.
+
+## What happens to your claim
+
+The medical assessor goes through your GP's report, any specialist reports and your own account of the care your child needs, and never meets the child. The department therefore asks for as much detail as you can give. After that a Deciding Officer decides. A letter tells you the rate, the start date and any arrears. Payments start in the month after the one in which your form arrived. If the answer is no because the medical evidence fell short, a review can be requested once there is more.
+
+## Extra help
+
+Carer's Support Grant: all recipients get {fact:ie_dca_csg} each June for every person in their care, with no separate claim needed if you are due a June Domiciliary Care Allowance payment. A medical card is also available for every child on the allowance, without a means test, and the HSE handles that application.
+
+## When the payment ends
+
+Payments stop at {fact:ie_dca_age} of age, and the final one is for the month of the birthday. A letter arrives three months in advance. Your child may then apply for Disability Allowance in their own name, though the conditions differ and entitlement is not automatic.
+
+## How to apply
+
+Apply once you think the medical criteria are met, because that gives the earliest start date. Use MyWelfare with a verified MyGovID, or the Dom Care 1 form with the DCAMed1 medical report. Dom Care 3 is an optional specialist report, useful for a condition such as autism.
+",Domiciliary Care Allowance Ireland,"Domiciliary Care Allowance in Ireland pays {fact:ie_dca_full} a month for a child under 16 with a severe disability. See who qualifies, how it is assessed and applying.",,
