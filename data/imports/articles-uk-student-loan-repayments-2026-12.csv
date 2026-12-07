@@ -1,0 +1,51 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,how-student-loan-repayments-are-worked-out,How are student loan repayments worked out?,"How a student loan repayment is calculated from income above a threshold, which plan applies, when repayments start and how they are collected.",How Student Loan Repayments Are Worked Out,"Student loan repayments are a share of income above your plan's threshold, not of what you owe. See how the sum works, when it starts and who collects it.","A student loan repayment is a percentage of your income above a threshold, not a share of what you owe. On Plans 1, 2, 4 and 5 the rate is {fact:sl_undergraduate_rate}, and on a Postgraduate Loan it is {fact:sl_postgraduate_rate}. The threshold depends on which repayment plan your loan is on. If your income is below it, nothing is taken.
+
+## How is the repayment worked out?
+
+Your income here means what you earn before tax and other deductions, including bonuses and overtime. The sum has three steps:
+
+1. Take your income for the period, such as a year, a month or a week.
+2. Subtract your plan's threshold for the same period.
+3. Multiply what is left by the rate for your plan.
+
+If step 2 leaves nothing, no repayment is due for that period. How much you borrowed, and how much interest has been added, makes no difference to the yearly repayment. Two people on the same plan with the same income repay the same amount, even if one owes far more.
+
+## Which plan is your loan on?
+
+You cannot choose your plan. It is set by where you applied and when your course started, and someone with more than one loan can be on different plans. The thresholds below are the yearly ones, and the guide to [Student Loan Repayment Thresholds](/uk/work-benefits/student-loans/student-loan-repayment-thresholds/) has the weekly and monthly versions and the write-off periods.
+
+| Plan | Who is on it | Yearly threshold | Rate |
+|---|---|---|---|
+| Plan 1 | English and Welsh courses that began before 1 September 2012, and all Northern Ireland loans | {fact:sl_plan1_threshold} | {fact:sl_undergraduate_rate} |
+| Plan 2 | English courses from 1 September 2012 to 31 July 2023, and Welsh courses from 1 September 2012 | {fact:sl_plan2_threshold} | {fact:sl_undergraduate_rate} |
+| Plan 4 | Scottish loans | {fact:sl_plan4_threshold} | {fact:sl_undergraduate_rate} |
+| Plan 5 | English undergraduate courses from 1 August 2023 | {fact:sl_plan5_threshold} | {fact:sl_undergraduate_rate} |
+| Postgraduate Loan | English and Welsh master's and doctoral loans | {fact:sl_postgraduate_threshold} | {fact:sl_postgraduate_rate} |
+
+If you think your employer has you on the wrong plan, you can download your active plan type letter from your online account and show it to them. Repayments made because of the wrong plan can be refunded.
+
+## When do repayments start and stop?
+
+Repayments cannot begin before the April after you leave your course. A part-time course, if it is longer than four years and started before 1 January 2027, starts repayment in the April four years after it began. Courses taken at the same time can have separate start dates. The thresholds change every 6 April.
+
+Nothing needs to be cancelled when work ends or income drops under the threshold, because the deduction simply stops. The check is made each pay period, so a bonus or overtime that lifts one payment over the weekly or monthly threshold triggers a repayment even if your yearly income is under the threshold. Once the tax year is over, a refund can be requested for any year in which your total income fell short of the yearly threshold.
+
+## What if you have more than one loan or more than one job?
+
+- **Two plans.** You repay {fact:sl_undergraduate_rate} of income above the lower of the two thresholds, taken as a single deduction each time you are paid.
+- **A Postgraduate Loan alongside another plan.** Two sums are added: {fact:sl_postgraduate_rate} of what you earn over the Postgraduate Loan threshold, and {fact:sl_undergraduate_rate} of what you earn over the lowest threshold among your other plans.
+- **Two employers.** Each job is looked at on its own, and only one paying above the threshold for your plan leads to a deduction. Pay from two jobs is not combined, so two salaries that are each under the threshold lead to no repayment.
+
+## How is the money collected?
+
+If you are employed, your employer takes the repayment from your salary. If you work for yourself, or file a Self Assessment tax return for any other reason, HMRC calculates the amount from that return, based on a full year of income. Someone who is both employed and self-employed has the two incomes added together for the year. Interest is added to the loan whether or not you are repaying. Paying some or all of it off early carries no penalty.
+
+## What this guide doesn't cover
+
+It leaves out how interest rates are set, when a loan is written off or cancelled, and what to do after a spell abroad of more than three months. [Student Loan Repayment Thresholds](/uk/work-benefits/student-loans/student-loan-repayment-thresholds/) covers the write-off periods, and the GOV.UK pages below cover the rest. Tax on your pay is explained in [Income Tax Rates and Bands](/uk/tax/income-tax/income-tax-rates-and-bands/) and [Employee National Insurance](/uk/tax/national-insurance/employee-national-insurance/).
+","GOV.UK: Repaying your student loan, overview | https://www.gov.uk/repaying-your-student-loan
+GOV.UK: Repaying your student loan, which repayment plan you're on | https://www.gov.uk/repaying-your-student-loan/which-repayment-plan-you-are-on
+GOV.UK: Repaying your student loan, when you start repaying | https://www.gov.uk/repaying-your-student-loan/when-you-start-repaying
+GOV.UK: Repaying your student loan, how much you repay | https://www.gov.uk/repaying-your-student-loan/what-you-pay
+GOV.UK: Repaying your student loan, getting a refund | https://www.gov.uk/repaying-your-student-loan/getting-a-refund",/uk/work-benefits/student-loans/student-loan-repayment-thresholds/|/uk/tax/income-tax/income-tax-rates-and-bands/|/uk/tax/national-insurance/employee-national-insurance/,published
