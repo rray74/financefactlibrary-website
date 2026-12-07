@@ -1,0 +1,32 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,families-and-children,one-parent-family-payment-ireland,One-Parent Family Payment,"What One-Parent Family Payment is in Ireland, the weekly rate, who qualifies, when it stops, how it is means tested and how to apply.","## A payment for a parent bringing up a young child alone
+
+The payment goes to a parent aged under {fact:ie_opfp_age} who is not living with a partner and whose youngest child is below {fact:ie_opfp_child}. It pays up to {fact:ie_opfp_rate} a week at the maximum, with a Child Support Payment for each qualified child on top, and a means test decides how much you get.
+
+## Conditions
+
+- A child under the age limit is yours by birth, step-parenthood, adoption or legal guardianship.
+- You are that child's main carer and the child lives with you. Joint equal custody rules the payment out.
+- A spouse, civil partner or cohabitant does not share your home.
+- You pass the means test.
+- After a separation, divorce or dissolved civil partnership, {fact:ie_opfp_apart} apart must have passed before you apply.
+
+## The age of the youngest child
+
+The payment ends once your youngest child reaches {fact:ie_opfp_child}, unless one of these cases applies:
+
+- You get Domiciliary Care Allowance for a child. Payment can run until that child is 16, or until your youngest reaches {fact:ie_opfp_child}, if that is later.
+- You get the Blind Pension. Payment can run until your youngest child is 16.
+- You get Carer's Allowance. Payment can run until your youngest is 16, or until the allowance ends if that comes sooner.
+- Your spouse or civil partner has died. After a bereavement, a claim runs for as long as two years from the date of death, and stops earlier if your youngest child reaches 18.
+
+## Means test
+
+Child maintenance is not counted as means. Other maintenance, spousal maintenance for example, still is. Rent from a room in your home does not count against you up to {fact:ie_opfp_rent} a year, so long as the tenant is neither your employee nor a close family member.
+
+## When and how to claim
+
+The time limit depends on your situation. Widowed people and surviving civil partners should claim within three months of the death, and single parents within three months of the birth. After a separation or divorce, the advice is to claim within three to six months. For a prisoner's spouse or civil partner, the trigger is six months in custody without a sentence, or the start of a sentence of six months or more. The form to use is OFP1, which goes to your local Intreo Centre or Social Welfare Branch Office.
+
+If you disagree with a decision, you can appeal within {fact:ie_opfp_appeal}, and MyWelfare is the fastest way. You may ask for an oral hearing, and the appeals officer's decision is final. A change in your circumstances, or fresh information, lets you apply again.
+",One-Parent Family Payment: Up to {fact:ie_opfp_rate},"One-Parent Family Payment in Ireland is up to {fact:ie_opfp_rate} a week for parents whose youngest child is under 7. See who qualifies, when it ends and how to apply.",,
