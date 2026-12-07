@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,disability-and-caring,invalidity-pension-ireland,Invalidity Pension,"What Invalidity Pension is in Ireland, the weekly rates, the medical and PRSI conditions, how it is taxed and how to apply.","## A weekly payment when long-term illness or disability ends your working life
+
+Invalidity Pension suits people with Pay Related Social Insurance (PRSI) cover whose long-term illness or disability stops them working. The personal rate is {fact:ie_inv_rate} a week. A spouse or partner with income under a set level means you can add {fact:ie_inv_qa} a week as an increase for a qualified adult. Each qualified child brings a Child Support Payment, at a full rate of {fact:ie_inv_csp_u12} a week under 12 and {fact:ie_inv_csp_o12} from 12. Your payment changes automatically to the full-rate State Pension (Contributory) at {fact:ie_inv_age} old.
+
+## Medical test
+
+Claimants have to show {fact:ie_inv_incap} or more out of work through incapacity, with at least the same period still to come. Time spent on Illness Benefit or Disability Allowance can be part of that. A person who is permanently unable to work meets the test too. The most serious cases can skip the wait, with the claim made straight from a different payment or while still employed.
+
+## Social insurance test
+
+Contributions only count if they are Class A, E, H or S. A claimant needs {fact:ie_inv_paid} paid, which equals 5 years of insurance since starting out. On top of that, {fact:ie_inv_recent} must be paid or credited in the last or second-last full contribution year ahead of the relevant date, which comes from when the permanent incapacity started. Voluntary contributions are no use for either condition.
+
+## Tax and extras
+
+Income tax can apply to part or all of it, depending on your own position. The department tells Revenue what is taxable and pays without deducting anything, so you do not have to do anything to have the right tax applied. No PRSI or Universal Social Charge (USC) is due on the pension. The pension carries entitlement to a Free Travel Scheme pass, and extras like the Household Benefits Package may also be available. Partial Capacity Benefit may be open to recipients who want to take up some work.
+
+## How to claim
+
+Claims are made through MyWelfare or on paper using form INV1. Whichever route you pick, your doctor or GP must fill in the INVMed1 medical report, and without it the department cannot fully assess the claim. Anyone who has been on Illness Benefit for 468 days can be assessed medically, and an INV2 form is sent if the department thinks Invalidity Pension may be due.
+",Ireland Invalidity Pension: {fact:ie_inv_rate} a Week,Invalidity Pension in Ireland pays {fact:ie_inv_rate} a week to people who cannot work because of long-term illness or disability. See conditions and how to claim.,,
