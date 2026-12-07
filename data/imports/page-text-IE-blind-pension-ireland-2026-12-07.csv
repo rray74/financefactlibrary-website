@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,disability-and-caring,blind-pension-ireland,Blind Pension,"What Blind Pension is in Ireland, the weekly rates, who qualifies, how work affects the means test, the extras that come with it and how to apply.","## A means-tested payment for blind and visually impaired people
+
+The pension goes to blind and visually impaired people living in Ireland on a habitual residence basis, and a means test applies. The maximum personal rate is {fact:ie_bp_rate} a week. A spouse or partner on a low enough income counts as a qualified adult and brings an extra {fact:ie_bp_qa} a week. Child Support Payment can be added for a child who lives with you in Ireland, is the right age and is not in legal custody. The full rate is {fact:ie_bp_csp_u12} a week for a child under 12 and {fact:ie_bp_csp_o12} for a child aged 12 or over. Blind Pension is taxable as a source of income, and it is not paid after you turn {fact:ie_bp_age}.
+
+## Who qualifies
+
+You have to provide an eye test from an eye surgeon that confirms your visual impairment.
+
+## Working while on the pension
+
+Taking a job, or becoming self-employed, does not end the pension. The means test ignores your first {fact:ie_bp_dis_low} of weekly earnings, counted after PRSI, pension contributions and union dues. Of the earnings between that amount and {fact:ie_bp_dis_high}, half is ignored. Anything above {fact:ie_bp_dis_high} a week is assessed in full. A person getting Partial Capacity Benefit as well does not have that benefit counted in the Blind Pension means test, though earnings from other sources are counted.
+
+## Other supports
+
+Being awarded Blind Pension brings automatic entitlement to the Free Travel Scheme. You receive a Free Travel Pass, and a Companion Free Travel Pass lets a companion aged 16 or over travel with you free. Other possible entitlements are the HSE's Blind Welfare Allowance, the Living Alone Increase and the Household Benefits Package. Someone who looks after you full time may be eligible for Carer's Allowance or Carer's Benefit. Under {fact:ie_bp_age}, you may also qualify for other payments if you meet their conditions, among them Illness Benefit, Maternity Benefit, Jobseeker's Benefit and One-Parent Family Payment.
+
+## When to apply
+
+If you were blind or seriously visually impaired before turning 18, the department says to claim {fact:ie_bp_early} before your 18th birthday. Disablement Benefit may also be open to those aged 16 to 18. If you lose your sight after 18, apply as soon as you can, because payment can only run from the date the department receives your application. The application form is the BP1, available from the department, your local Intreo Centre or Social Welfare Branch Office, or a Citizens Information Centre. Braille and audio versions are available from Vision Ireland.
+",Ireland Blind Pension: {fact:ie_bp_rate} a Week,"Blind Pension in Ireland pays up to {fact:ie_bp_rate} a week to blind and visually impaired people on a means test. See how it works, the extras and how to apply.",,
