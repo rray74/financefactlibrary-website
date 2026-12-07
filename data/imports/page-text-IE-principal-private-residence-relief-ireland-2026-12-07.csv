@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,capital-taxes,principal-private-residence-relief-ireland,Principal Private Residence Relief,"What Principal Private Residence Relief is in Ireland, when a home sale is free of Capital Gains Tax, the cases where the relief is restricted and how to claim it.","## Selling your own home can be free of Capital Gains Tax
+
+The term Principal Private Residence (PPR) means a house or flat you own and live in as your main or only home. Selling it triggers no Capital Gains Tax (CGT) provided that, throughout your ownership, you lived in it and used the whole property as your home. Land of up to {fact:ie_ppr_land} around the house is covered by the exemption too. Two situations cut the relief back: not occupying the property fully, and a sale price that includes development value.
+
+## When you did not live there the whole time
+
+Relief is given only for the time you actually lived there. The last {fact:ie_ppr_last} of ownership is treated as time spent living there, which allows for moving house before the old one sells. Some absences are also treated as living there:
+
+- A requirement from your employer to live elsewhere, counted for no more than {fact:ie_ppr_employer}.
+- A job whose duties were all performed outside the Republic of Ireland.
+- Time when the property sat empty because you were in hospital, a nursing home or a convalescent home, or paying to live in a retirement home.
+
+## When only part of the property was your home
+
+The exemption reaches only the share of the house that was your home. If you used half for a business, half of the chargeable gain is exempt. Letting a room under Rent a Room Relief does not stop you claiming the full exemption, and using part of your home for remote working does not affect it either.
+
+## When the sale price includes development value
+
+A property may be worth more than it is under its current use, because of its potential for development. Where you sell the house and land of up to an acre for that higher price, the relief applies only to the value without the development element. Revenue works this out from a notional gain, using the current use value and a share of the sale expenses.
+
+## Claiming the relief
+
+Build the relief into your CGT calculation and your return. Even when reliefs or exemptions leave no tax to pay, a return must still be filed.
+",Principal Private Residence Relief Ireland,"Principal Private Residence Relief in Ireland can remove Capital Gains Tax when you sell your main home. See when it applies, its limits and how to claim.",,
