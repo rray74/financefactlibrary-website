@@ -137,11 +137,22 @@ $articlesJob = $pdo->query("SELECT status, run_after, result_note FROM jobs WHER
 $articleQueue = [];
 $articleNotReady = 0;
 $articleRecent = [];
+$articleHeld = [];
 try {
     $articleQueue = articleReleaseQueue($pdo);
     $articleNotReady = (int) $pdo->query("SELECT COUNT(*) FROM article_templates WHERE status = 'published' AND released_at IS NULL")->fetchColumn() - count($articleQueue);
+    // Published but not queued (not reviewed yet, or missing something): listed with a preview link so they can be read.
+    $queuedIds = array_map(static fn($q) => (int) $q['id'], $articleQueue);
+    foreach ($pdo->query(
+        "SELECT a.id, a.title, a.reviewed_at, j.code FROM article_templates a JOIN jurisdictions j ON j.id = a.jurisdiction_id
+         WHERE a.status = 'published' AND a.released_at IS NULL ORDER BY a.id"
+    )->fetchAll() as $h) {
+        if (!in_array((int) $h['id'], $queuedIds, true)) {
+            $articleHeld[] = $h;
+        }
+    }
     $articleRecent = $pdo->query(
-        "SELECT a.title, a.released_at, j.code FROM article_templates a JOIN jurisdictions j ON j.id = a.jurisdiction_id
+        "SELECT a.id, a.title, a.released_at, j.code FROM article_templates a JOIN jurisdictions j ON j.id = a.jurisdiction_id
          WHERE a.released_at >= DATE_SUB(NOW(), INTERVAL 14 DAY) ORDER BY a.released_at DESC LIMIT 40"
     )->fetchAll();
 } catch (Throwable $e) {
@@ -482,6 +493,21 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <?= $badge($q['code']) ?>
             <span class="font-semibold"><?= e($q['title']) ?></span>
             <span class="text-xs opacity-70"><?= (int) $q['page_count'] ?> fact page<?= (int) $q['page_count'] === 1 ? '' : 's' ?></span>
+            <?php // Admin-only preview of the unreleased article (noindex, with a banner): public/admin/preview-guide.php. ?>
+            <a href="/admin/preview-guide.php?id=<?= (int) $q['id'] ?>" target="_blank" rel="noopener" class="link link-primary text-sm ml-auto">Preview</a>
+        </li>
+        <?php endforeach; ?>
+    </ul>
+    <?php endif; ?>
+    <?php if ($articleHeld): ?>
+    <h3 class="font-semibold mb-1">Not queued (<?= count($articleHeld) ?>)</h3>
+    <ul class="rounded-box border border-base-300 bg-base-100 divide-y divide-base-300 mb-6 max-w-3xl">
+        <?php foreach ($articleHeld as $h): ?>
+        <li class="px-4 py-3 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <?= $badge($h['code']) ?>
+            <span class="font-semibold"><?= e($h['title']) ?></span>
+            <span class="text-xs opacity-70"><?= $h['reviewed_at'] ? 'reviewed, but missing text, meta fields, a source or enough fact pages' : 'not reviewed yet' ?></span>
+            <a href="/admin/preview-guide.php?id=<?= (int) $h['id'] ?>" target="_blank" rel="noopener" class="link link-primary text-sm ml-auto">Preview</a>
         </li>
         <?php endforeach; ?>
     </ul>
@@ -490,7 +516,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <h3 class="font-semibold mb-1">Released in the last 14 days</h3>
     <ul class="text-sm space-y-1">
         <?php foreach ($articleRecent as $r): ?>
-        <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['released_at']))) ?></span> <?= $badge($r['code']) ?> <?= e($r['title']) ?></li>
+        <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['released_at']))) ?></span> <?= $badge($r['code']) ?> <?= e($r['title']) ?> <a href="/admin/preview-guide.php?id=<?= (int) $r['id'] ?>" target="_blank" rel="noopener" class="link link-primary">Preview</a></li>
         <?php endforeach; ?>
     </ul>
     <?php endif; ?>
