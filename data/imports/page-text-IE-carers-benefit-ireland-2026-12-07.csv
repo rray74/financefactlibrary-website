@@ -1,0 +1,31 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,disability-and-caring,carers-benefit-ireland,Carer's Benefit,"What Carer's Benefit is in Ireland, the weekly rates, how long it is paid, the PRSI and work conditions, and how it connects to Carer's Leave.","## A payment for insured people who step back from work to care
+
+Carer's Benefit is for people with social insurance cover who may need to leave work or cut their hours to care for someone who needs full-time care. It pays {fact:ie_carb_rate} a week for one person. A carer looking after two or more people can be paid a higher {fact:ie_carb_rate2}. You can receive it for up to {fact:ie_carb_weeks} for each person you care for, in one period or several, and caring for more than one person can mean the periods run at the same time. A parent with children may be entitled to a Child Support Payment as well. Carer's Benefit is taxable.
+
+## Who qualifies
+
+Claimants must be {fact:ie_carb_age} or over, and caring for someone, or about to, who needs full-time care and lives outside a hospital, convalescent home or similar institution. The claimant must not live in such a place either. In the previous 26 weeks you need {fact:ie_carb_work} of work, as an employee or self-employed, at 16 or more hours a week or 32 or more a fortnight. The exception is a person who got Carer's Benefit during those 26 weeks. Your weekly total of paid work, voluntary work, training and study must stay within {fact:ie_carb_hours}. Caring for a child who gets Domiciliary Care Allowance can qualify you too, and the allowance does not have to be yours.
+
+## PRSI conditions
+
+Your first claim needs {fact:ie_carb_paid} paid in since you began working. You also need one of these:
+
+- {fact:ie_carb_yr39} paid during the relevant tax year.
+- {fact:ie_carb_yr39} paid across the 12 months leading up to the start of the claim.
+- {fact:ie_carb_yr26} in the relevant tax year and again in the year before that.
+
+Count back from the year the claim starts: the relevant tax year is the second-last full tax year. The classes that count are A, B, C, D, E, H and S. These contribution tests apply only on your first award of the benefit.
+
+## Gaps in a claim
+
+A claim lasting under {fact:ie_carb_wait} in a row means a {fact:ie_carb_wait} wait before you can claim again for the same person. Whenever you are away, someone suitable must provide the person's full-time care.
+
+## Carer's Leave
+
+The Carer's Leave Act 2001 lets employees take time away from work to give full-time care and attention personally. By law the leave lasts at least 13 weeks, and up to {fact:ie_carb_weeks} for any one person. The department decides whether a person needs full-time care, using their doctor's information and its own medical assessor. Carer's Leave is not tied to those payments, so you can take it even if neither is open to you.
+
+## Applying
+
+Apply on MyWelfare with a verified MyGovID, or use form CARB1. If the child is on Domiciliary Care Allowance, no medical report is required. Applying at least {fact:ie_carb_apply} before you plan to leave work is the department's advice. After that, you must tell the department about any change in your circumstances.
+",Ireland Carer's Benefit: {fact:ie_carb_rate} a Week,Carer's Benefit in Ireland pays {fact:ie_carb_rate} a week for up to {fact:ie_carb_weeks} to insured people who leave work to care for someone. See who qualifies and how to apply.,,
