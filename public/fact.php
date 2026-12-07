@@ -81,6 +81,10 @@ glossaryAutoLinkStart($country);
 $explanationHtml = renderExplanation($fill($subject['explanation'] ?? null));
 glossaryAutoLinkStop();
 
+// Released guides (articles) that support this page, for the "Further reading" block (includes/articles.php). Empty most of the
+// time, and then the block is not drawn.
+$furtherReading = getReleasedArticlesForSubject((int) $subject['id']);
+
 // Structured data (see jsonLdTag() in includes/functions.php): the page as a WebPage with its dates, plus the
 // Category > Subcategory > Page trail, so search results can show the trail instead of a bare URL.
 // dateModified follows the same rule as the sitemap's lastmod: the latest real change to the page or to any figure on
@@ -237,6 +241,23 @@ include __DIR__ . '/../includes/header.php';
 <?php if ($explanationHtml !== ''): ?>
 <section class="mt-14 max-w-2xl leading-relaxed [&>:first-child]:mt-0">
     <?= $explanationHtml ?>
+</section>
+<?php endif; ?>
+
+<?php // Further reading: released guides that go further than this page, with their summaries. Not drawn when there are none. ?>
+<?php if ($furtherReading): ?>
+<section class="mt-14 max-w-2xl">
+    <h2 class="font-display text-2xl font-semibold mb-3">Further reading</h2>
+    <ul class="divide-y divide-base-300">
+        <?php foreach ($furtherReading as $guide): ?>
+        <li class="py-3">
+            <a href="<?= e($guide['url']) ?>" class="link font-semibold min-h-11 inline-flex items-center"><?= e($guide['title']) ?></a>
+            <?php if (!empty($guide['summary'])): ?>
+            <span class="block text-sm opacity-80"><?= e($guide['summary']) ?></span>
+            <?php endif; ?>
+        </li>
+        <?php endforeach; ?>
+    </ul>
 </section>
 <?php endif; ?>
 

@@ -116,3 +116,137 @@ function parseArticleSources(?string $sourceList): array
     }
     return $sources;
 }
+
+// ------------------------------------------------------------
+// Slow release (the articles drip), like fact pages and glossary term pages
+// ------------------------------------------------------------
+
+const ARTICLES_PER_DAY_SETTING = 'articles_per_day';
+const ARTICLES_LAST_RELEASE_SETTING = 'articles_last_release_at';
+const ARTICLES_DEFAULT_PER_DAY = 1;
+const ARTICLES_MAX_PER_DAY = 6;
+/** An article needs at least this many published fact pages to link to (the importer asks for two; a page may be retired later). */
+const ARTICLE_MIN_PAGES = 2;
+const ARTICLES_COUNTRY_WINDOW_DAYS = 14;
+
+/** Articles released a day. 0 pauses. */
+function getArticlesPerDay(PDO $pdo): int
+{
+    try {
+        $stmt = $pdo->prepare('SELECT setting_value FROM app_settings WHERE setting_key = :k');
+        $stmt->execute(['k' => ARTICLES_PER_DAY_SETTING]);
+        $saved = $stmt->fetchColumn();
+        if ($saved !== false && ctype_digit((string) $saved)) {
+            return min(ARTICLES_MAX_PER_DAY, (int) $saved);
+        }
+    } catch (Throwable $e) {
+        // app_settings comes from migration 041; use the default if it is missing.
+    }
+    return ARTICLES_DEFAULT_PER_DAY;
+}
+
+function setArticlesPerDay(PDO $pdo, int $perDay): void
+{
+    if ($perDay < 0 || $perDay > ARTICLES_MAX_PER_DAY) {
+        throw new InvalidArgumentException('Articles a day must be between 0 and ' . ARTICLES_MAX_PER_DAY . '.');
+    }
+    $pdo->prepare(
+        "INSERT INTO app_settings (setting_key, setting_value) VALUES (:k, :v)
+         ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value)"
+    )->execute(['k' => ARTICLES_PER_DAY_SETTING, 'v' => (string) $perDay]);
+}
+
+/** Seconds since the last article release, or null if none yet (so the first release is not delayed). */
+function articlesSecondsSinceRelease(PDO $pdo): ?int
+{
+    $stmt = $pdo->prepare('SELECT TIMESTAMPDIFF(SECOND, setting_value, NOW()) FROM app_settings WHERE setting_key = :k');
+    $stmt->execute(['k' => ARTICLES_LAST_RELEASE_SETTING]);
+    $v = $stmt->fetchColumn();
+    return ($v === false || $v === null) ? null : (int) $v;
+}
+
+/**
+ * Articles waiting for the drip, in release order, across every active country. Only an article that is READY is queued:
+ * published, REVIEWED by a person (reviewed_at set, so nothing unapproved ever goes out), with a body, a meta title and
+ * description, at least one source, and at least ARTICLE_MIN_PAGES published fact pages to link to.
+ *
+ * ORDER: the country that has had the fewest releases in the last 14 days first (so countries mix), then the article with
+ * the most published fact pages, then the oldest. Each pick is counted as released before the next, so the list is the
+ * real order the job will follow (until something changes).
+ *
+ * @return array[] each: id, title, slug, code, page_count
+ */
+function articleReleaseQueue(PDO $pdo): array
+{
+    $cands = $pdo->query(
+        "SELECT x.* FROM (
+            SELECT a.id, a.title, a.slug, j.code,
+                   (SELECT COUNT(*) FROM subject_articles sa JOIN subjects s ON s.id = sa.subject_id AND s.status = 'published'
+                    WHERE sa.article_id = a.id) AS page_count
+            FROM article_templates a
+            JOIN jurisdictions j ON j.id = a.jurisdiction_id AND j.is_active = 1
+            WHERE a.status = 'published' AND a.released_at IS NULL AND a.reviewed_at IS NOT NULL
+              AND TRIM(a.body) <> '' AND TRIM(COALESCE(a.meta_title, '')) <> '' AND TRIM(COALESCE(a.meta_description, '')) <> ''
+              AND TRIM(COALESCE(a.source_list, '')) <> ''
+         ) x
+         WHERE x.page_count >= " . ARTICLE_MIN_PAGES . "
+         ORDER BY x.id"
+    )->fetchAll();
+    if (!$cands) {
+        return [];
+    }
+
+    $recent = [];
+    $rows = $pdo->query(
+        "SELECT j.code, COUNT(*) AS n FROM article_templates a JOIN jurisdictions j ON j.id = a.jurisdiction_id
+         WHERE a.released_at >= DATE_SUB(NOW(), INTERVAL " . ARTICLES_COUNTRY_WINDOW_DAYS . " DAY) GROUP BY j.code"
+    )->fetchAll();
+    foreach ($rows as $r) {
+        $recent[$r['code']] = (int) $r['n'];
+    }
+
+    $ordered = [];
+    while ($cands) {
+        $best = null;
+        foreach ($cands as $i => $c) {
+            // Fewest recent releases, then most pages, then oldest (the list is in id order, so a tie keeps the oldest).
+            $key = [$recent[$c['code']] ?? 0, -(int) $c['page_count']];
+            if ($best === null || $key < $best['key']) {
+                $best = ['i' => $i, 'key' => $key];
+            }
+        }
+        $pick = $cands[$best['i']];
+        $ordered[] = $pick;
+        $recent[$pick['code']] = ($recent[$pick['code']] ?? 0) + 1;
+        unset($cands[$best['i']]);
+    }
+    return $ordered;
+}
+
+/**
+ * The released articles that support a fact page, in sort order, for its "Further reading" block (public/fact.php).
+ * Empty when there are none, in which case the block is not drawn.
+ *
+ * @return array[] title, summary, url
+ */
+function getReleasedArticlesForSubject(int $subjectId): array
+{
+    $stmt = getDbConnection()->prepare(
+        "SELECT a.title, a.summary, a.slug, j.url_prefix
+         FROM subject_articles sa
+         JOIN article_templates a ON a.id = sa.article_id AND a.status = 'published' AND a.released_at IS NOT NULL
+         JOIN jurisdictions j ON j.id = a.jurisdiction_id
+         WHERE sa.subject_id = :s
+         ORDER BY sa.sort_order, a.released_at, a.id"
+    );
+    try {
+        $stmt->execute(['s' => $subjectId]);
+    } catch (Throwable $e) {
+        return []; // migration 057 not applied on this machine yet
+    }
+    $out = [];
+    foreach ($stmt->fetchAll() as $r) {
+        $out[] = ['title' => $r['title'], 'summary' => $r['summary'], 'url' => guideUrl($r['url_prefix'], $r['slug'])];
+    }
+    return $out;
+}

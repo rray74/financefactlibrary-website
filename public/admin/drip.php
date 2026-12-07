@@ -43,6 +43,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             setAdminFlash('success', (int) $raw === 0
                 ? 'Glossary page release paused.'
                 : 'The glossary drip will release ' . (int) $raw . ' term page' . ((int) $raw === 1 ? '' : 's') . ' a day.');
+        } elseif ($action === 'set_articles_rate') {
+            // The articles drip releases guides slowly (migration 057, includes/job-handlers/drip-articles.php).
+            $raw = trim((string) ($_POST['per_day'] ?? ''));
+            if ($raw === '' || !ctype_digit($raw) || (int) $raw > ARTICLES_MAX_PER_DAY) {
+                throw new RuntimeException('Enter a whole number from 0 to ' . ARTICLES_MAX_PER_DAY . '.');
+            }
+            setArticlesPerDay($pdo, (int) $raw);
+            setAdminFlash('success', (int) $raw === 0
+                ? 'Article release paused.'
+                : 'The articles drip will release ' . (int) $raw . ' article' . ((int) $raw === 1 ? '' : 's') . ' a day.');
         } elseif ($action === 'save_priority') {
             $id = (int) ($_POST['subject_id'] ?? 0);
             if ($id < 1) {
@@ -118,6 +128,33 @@ try {
 } catch (Throwable $e) {
     $glossaryNotReady = 0; // migration 049 not applied yet
     $glossaryRecent = [];
+}
+
+// Articles (guides): the queue (ready, not yet released), the pace and the job's last decision. Planned times follow the
+// pace from the later of now, the last release plus one slot and the queued job's own run time, as for the glossary.
+$articlesPerDay = getArticlesPerDay($pdo);
+$articlesJob = $pdo->query("SELECT status, run_after, result_note FROM jobs WHERE unique_key = 'drip_articles' LIMIT 1")->fetch();
+$articleQueue = [];
+$articleNotReady = 0;
+$articleRecent = [];
+try {
+    $articleQueue = articleReleaseQueue($pdo);
+    $articleNotReady = (int) $pdo->query("SELECT COUNT(*) FROM article_templates WHERE status = 'published' AND released_at IS NULL")->fetchColumn() - count($articleQueue);
+    $articleRecent = $pdo->query(
+        "SELECT a.title, a.released_at, j.code FROM article_templates a JOIN jurisdictions j ON j.id = a.jurisdiction_id
+         WHERE a.released_at >= DATE_SUB(NOW(), INTERVAL 14 DAY) ORDER BY a.released_at DESC LIMIT 40"
+    )->fetchAll();
+} catch (Throwable $e) {
+    // migration 057 not applied on this machine yet: the section shows an empty queue
+}
+$articleSlot = $articlesPerDay > 0 ? (int) round(86400 / $articlesPerDay) : 0;
+$articleAt = time();
+if ($articleSlot > 0) {
+    $lastArticle = articlesSecondsSinceRelease($pdo);
+    $articleAt = $lastArticle === null ? time() : max(time(), time() - $lastArticle + $articleSlot);
+    if ($articlesJob && !empty($articlesJob['run_after'])) {
+        $articleAt = max($articleAt, (int) strtotime((string) $articlesJob['run_after']));
+    }
 }
 
 // Recent releases (last 14 days), newest first.
@@ -407,6 +444,53 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <ul class="text-sm space-y-1">
         <?php foreach ($glossaryRecent as $r): ?>
         <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['page_released_at']))) ?></span> <?= $badge($r['code']) ?> <?= e($r['term']) ?></li>
+        <?php endforeach; ?>
+    </ul>
+    <?php endif; ?>
+</section>
+
+<?php // ---------- Articles (guides) ---------- ?>
+<section class="mb-12">
+    <h2 class="font-display text-2xl font-semibold mb-2">Articles (guides) waiting (<?= count($articleQueue) ?>)</h2>
+    <p class="text-sm opacity-80 mb-4 max-w-2xl">
+        An article has no page until it is released here, which also adds its sitemap entry and its "Further reading" links on the
+        fact pages it supports. Only a ready article is queued: published, reviewed by a person, with its text, meta fields, a source and
+        at least <?= ARTICLE_MIN_PAGES ?> published fact pages. Countries are mixed.
+        <?= $articleNotReady > 0 ? $articleNotReady . ' published article' . ($articleNotReady === 1 ? '' : 's') . ' not queued: not reviewed yet, or missing something above.' : '' ?>
+    </p>
+    <?php if (!$articlesJob): ?>
+    <div class="alert alert-info mb-4"><?= icon('info', 'size-5') ?><span>The articles drip job is not queued on this machine yet, so nothing is released. Start it with <code class="font-mono text-sm">php scripts/run-jobs.php --enqueue=drip_articles --payload='{}' --unique=drip_articles</code>.</span></div>
+    <?php elseif (!empty($articlesJob['result_note'])): ?>
+    <p class="text-sm opacity-80 mb-4">Last decision: <?= e($articlesJob['result_note']) ?></p>
+    <?php endif; ?>
+    <form method="post" class="flex flex-wrap items-end gap-3 mb-4">
+        <?= adminCsrfField() ?>
+        <input type="hidden" name="action" value="set_articles_rate">
+        <label class="block">
+            <span class="block text-sm mb-1">Articles a day (0 to <?= ARTICLES_MAX_PER_DAY ?>; 0 pauses)</span>
+            <input type="number" name="per_day" min="0" max="<?= ARTICLES_MAX_PER_DAY ?>" step="1" value="<?= $articlesPerDay ?>" class="input w-32" required>
+        </label>
+        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+    </form>
+    <?php if (!$articleQueue): ?>
+    <p class="opacity-80 text-sm">No article is ready and waiting.</p>
+    <?php else: ?>
+    <ul class="rounded-box border border-base-300 bg-base-100 divide-y divide-base-300 mb-6 max-w-3xl">
+        <?php foreach ($articleQueue as $i => $q): ?>
+        <li class="px-4 py-3 flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span class="font-mono text-sm"><?= $articleSlot > 0 ? e(date('D j M H:i', $articleAt + $i * $articleSlot)) : 'paused' ?></span>
+            <?= $badge($q['code']) ?>
+            <span class="font-semibold"><?= e($q['title']) ?></span>
+            <span class="text-xs opacity-70"><?= (int) $q['page_count'] ?> fact page<?= (int) $q['page_count'] === 1 ? '' : 's' ?></span>
+        </li>
+        <?php endforeach; ?>
+    </ul>
+    <?php endif; ?>
+    <?php if ($articleRecent): ?>
+    <h3 class="font-semibold mb-1">Released in the last 14 days</h3>
+    <ul class="text-sm space-y-1">
+        <?php foreach ($articleRecent as $r): ?>
+        <li><span class="font-mono"><?= e(date('j M H:i', strtotime($r['released_at']))) ?></span> <?= $badge($r['code']) ?> <?= e($r['title']) ?></li>
         <?php endforeach; ?>
     </ul>
     <?php endif; ?>

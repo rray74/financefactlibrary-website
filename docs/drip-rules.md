@@ -65,3 +65,18 @@ blocked until then.
 
 Set a needed-by date on the page in admin (for example Canada Capital Gains Tax, US 2027 figures on 1 Jan). The
 dates in `docs/TODO.md` are still the master list.
+
+## Articles (guides) (added 7 Dec 2026)
+
+Articles have their own drip, `drip_articles` (`includes/job-handlers/drip-articles.php`), like the glossary: it never slows the fact-page drip.
+An article has no page until the job stamps `article_templates.released_at`, which also adds its sitemap entry and its "Further reading" links
+on fact pages.
+
+- **Pace:** `app_settings` key `articles_per_day` (default 1, maximum 6, 0 pauses), set in the "Articles (guides) waiting" section of `/admin/drip.php`.
+  The last release is in `articles_last_release_at`. A slot is 24 hours divided by the number.
+- **Ready (queued):** published, reviewed by a person (`reviewed_at`), with text, meta title and description, a source and at least two published
+  fact pages. A published article that is not ready shows as "not queued" on the admin page.
+- **Order:** the country with the fewest releases in the last 14 days first, then the article with the most published fact pages, then the oldest.
+  No pins or needed-by dates.
+- **Start it:** `php scripts/run-jobs.php --enqueue=drip_articles --payload='{}' --unique=drip_articles` (one worker row only).
+

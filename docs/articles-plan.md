@@ -52,4 +52,4 @@ Rules for drafting these: read every figure live from the official page (search 
 
 ## Build order (approved)
 
-1. House style (`docs/house-style/articles.md`): done 7 Dec. 2. Migration 057 and the article page and routes: done 7 Dec 2026 (MAMP only). 3. `import-articles.php`: done 7 Dec 2026 (MAMP only). 4. "Further reading" block on fact pages. 5. `drip_articles` job and admin section. 6. Draft article 1 only once 1 to 3 work, so the format is settled before the rest.
+1. House style (`docs/house-style/articles.md`): done 7 Dec. 2. Migration 057 and the article page and routes: done 7 Dec 2026 (MAMP only). 3. `import-articles.php`: done 7 Dec 2026 (MAMP only). 4. Further reading block on fact pages and 5. `drip_articles` job and admin section: done 7 Dec 2026 (MAMP only). Not yet: the nightly check queue for articles, and glossary-links for articles. 4. "Further reading" block on fact pages. 5. `drip_articles` job and admin section. 6. Draft article 1 only once 1 to 3 work, so the format is settled before the rest.
