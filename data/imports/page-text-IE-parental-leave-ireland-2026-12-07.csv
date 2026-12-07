@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,pay-and-leave,parental-leave-ireland,Parental Leave,"What Parental Leave is in Ireland, how many weeks each parent can take, the age limits for the child, how the leave can be split and the service you need.","## Unpaid time off for each parent, child by child
+
+Every parent has a right under the Parental Leave Act 1998, as amended, to up to {fact:ie_pl_weeks} of unpaid leave for each eligible child. A child's {fact:ie_pl_age} old birthday is the cut-off, or the {fact:ie_pl_age_dis} old birthday where the child has a disability or long-term illness. One parent cannot hand their leave to the other, unless both work for the same employer and that employer agrees.
+
+## How the leave can be taken
+
+There are two ways to take it. One is a single block of {fact:ie_pl_weeks}. The other is two separate periods, each of at least {fact:ie_pl_min}, with a gap of {fact:ie_pl_gap} between them or a shorter one if you and your employer agree. If your employer agrees, you can also split the leave into days or hours, for example taking one day a week until the whole entitlement is used. A parent of more than one child is limited to {fact:ie_pl_weeks} in any single year, unless the employer agrees to more.
+
+## Service you need
+
+In general, you need {fact:ie_pl_service} of continuous service with your employer. There is an exception when the child is nearing the age limit and you have more than three months' service but under a year. Leave is then pro rata: a week for each completed month of continuous employment as at the start date.
+
+## Force majeure leave
+
+Separately, force majeure leave is limited paid leave for a family emergency caused by a relative's injury or illness. The cap is three days in any one-year stretch, and five days in any three-year stretch. The Workplace Relations Commission treats Parent's Leave as a separate entitlement from Parental Leave.
+",Ireland Parental Leave,"Parental Leave in Ireland gives each parent up to {fact:ie_pl_weeks} of unpaid leave for each child, before the child turns {fact:ie_pl_age}. See how it can be split.",,
