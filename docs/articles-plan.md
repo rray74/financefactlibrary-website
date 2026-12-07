@@ -50,6 +50,10 @@ Reserve: Carer's Allowance (earnings limit, carer premium, underlying entitlemen
 
 Rules for drafting these: read every figure live from the official page (search summaries disagreed on the Carer's Allowance earnings limit and the student loan thresholds, so none is used). Every figure is a `{fact:key}` placeholder pointing at an existing published fact; add missing facts by CSV first. A claim in one search source that tax rates on savings income rise in April 2027 is unverified: check GOV.UK before it goes in, and probably leave it out. Tenancy deposits: England only, say so. Premium Bonds: no dated claims.
 
+## Reviewing an article
+
+An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
+
 ## Build order (approved)
 
 1. House style (`docs/house-style/articles.md`): done 7 Dec. 2. Migration 057 and the article page and routes: done 7 Dec 2026 (MAMP only). 3. `import-articles.php`: done 7 Dec 2026 (MAMP only). 4. Further reading block on fact pages and 5. `drip_articles` job and admin section: done 7 Dec 2026 (MAMP only). Not yet: the nightly check queue for articles, and glossary-links for articles. 4. "Further reading" block on fact pages. 5. `drip_articles` job and admin section. 6. Draft article 1 only once 1 to 3 work, so the format is settled before the rest.

@@ -212,12 +212,31 @@ foreach ($rows as $row) {
         }
     }
 
+    // With --near-copy the source pages are read first (over the network), so the hedge-word check can tell a hedge a source
+    // says itself ("usually") from the writer's own, and the near-copy check below can compare sentences.
+    $sourceTexts = null;
+    if ($nearCopy && !$problems && $country) {
+        $sourceTexts = [];
+        $urls = array_column($sources, 1);
+        foreach ($factKeys ? getFactsByKeys($factKeys) : [] as $f) {
+            if (!empty($f['source_url'])) { $urls[] = $f['source_url']; }
+        }
+        foreach (array_unique($urls) as $url) {
+            $text = fetchPageText($url);
+            if ($text === '') {
+                $warnings[] = "source page $url could not be read, so the near-copy check is incomplete";
+            } else {
+                $sourceTexts[$url] = $text;
+            }
+        }
+    }
+
     // House-style notes: the same checks as page text (typed figures, hedges, advice, rate placeholders...). The body is
     // checked as the "explanation" and the summary as the "intro". The explanation word limit is for pages, not guides.
     if ($country) {
         $facts = $factKeys ? getFactsByKeys($factKeys) : [];
         $fields = ['intro' => $summaryText, 'explanation' => $body, 'meta_title' => $metaTitle, 'meta_description' => $metaDescription];
-        foreach (quickTextChecks($fields, $facts, $code) as $note) {
+        foreach (quickTextChecks($fields, $facts, $code, $sourceTexts) as $note) {
             if (str_contains($note, "house style's limit of")) {
                 continue;
             }
@@ -234,26 +253,13 @@ foreach ($rows as $row) {
         $filledDescription = mb_strlen($metaDescription);
     }
     if ($filledDescription < 140 || $filledDescription > 155) { $warnings[] = "the meta description is $filledDescription characters once filled in (the target is 140 to 155)"; }
-    if (!preg_match('/^##\s.*doesn.?t cover/im', $body)) { $warnings[] = 'no "What this guide doesn\'t cover" section (the house style asks for one)'; }
+    if (!preg_match('/^##\s.*(doesn.?t|does not) cover/im', $body)) { $warnings[] = 'no "What this guide doesn\'t cover" section (the house style asks for one)'; }
     if (preg_match_all('/^##\s/m', $body) < 3) { $warnings[] = 'fewer than 3 headings (the house style asks for 3 to 7)'; }
 
-    // Near-copy check: sentences that follow a source page closely (reads the sources over the network).
-    if ($nearCopy && !$problems && $country) {
-        $texts = [];
-        $urls = array_column($sources, 1);
-        foreach ($facts as $f) {
-            if (!empty($f['source_url'])) { $urls[] = $f['source_url']; }
-        }
-        foreach (array_unique($urls) as $url) {
-            $text = fetchPageText($url);
-            if ($text === '') {
-                $warnings[] = "source page $url could not be read, so the near-copy check is incomplete";
-            } else {
-                $texts[$url] = $text;
-            }
-        }
+    // Near-copy check: sentences that follow a source page closely.
+    if ($sourceTexts !== null && $country) {
         $filledBody = trim((string) fillPlaceholders($body, $country['code'], $facts));
-        foreach (array_slice(findCloseCopies($filledBody, $texts, array_keys($texts)), 0, 6) as $copy) {
+        foreach (array_slice(findCloseCopies($filledBody, $sourceTexts, array_keys($sourceTexts)), 0, 6) as $copy) {
             $warnings[] = "Body follows the wording of {$copy['source']} closely (" . round($copy['score'] * 100)
                 . '% of the words match, in order): "' . quoteWords($copy['quote'], 25) . '". Restate it in your own words and order.';
         }

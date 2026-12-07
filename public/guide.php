@@ -9,18 +9,26 @@
 require_once __DIR__ . '/../includes/functions.php';
 require_once __DIR__ . '/../includes/site-info.php';
 
+// PREVIEW MODE, as on fact pages: public/admin/preview-guide.php (admin login required) defines FFL_PREVIEW and loads this file, so a
+// reviewer can read an article that is a draft or still waiting for the drip. The public route never defines it, so visitors
+// still get a 404 until the article is released. A preview is noindex and carries a banner.
+$previewMode = defined('FFL_PREVIEW');
+$noindex = $previewMode;
+
 $country = resolveCountryFromRequest();
 if (!$country) {
     showErrorPage(404, 'Page not found.');
 }
 
-$article = getArticleForCountry((int) $country['id'], (string) ($_GET['slug'] ?? ''));
+$article = getArticleForCountry((int) $country['id'], (string) ($_GET['slug'] ?? ''), $previewMode);
 if (!$article) {
     showErrorPage(404, 'Page not found.');
 }
 
 $canonicalPath = guideUrl($country['url_prefix'], $article['slug']);
-redirectToCanonical($canonicalPath);
+if (!$previewMode) {
+    redirectToCanonical($canonicalPath);
+}
 
 $adjective = countryAdjective($country);
 
@@ -46,7 +54,7 @@ $sources = parseArticleSources($article['source_list']);
 include __DIR__ . '/../includes/header.php';
 
 // Structured data (see jsonLdTag() in includes/functions.php): the article, with its dates, and the trail.
-$published = date('Y-m-d', strtotime($article['released_at']));
+$published = date('Y-m-d', strtotime($article['released_at'] ?? 'now'));
 $modified = date('Y-m-d', strtotime($article['updated_at']));
 foreach ($sourceFacts as $f) {
     if (!empty($f['last_updated']) && $f['last_updated'] > $modified) {
@@ -77,6 +85,18 @@ $breadcrumbs = schemaBreadcrumbs([
 $breadcrumbs['@id'] = absoluteUrl($canonicalPath) . '#breadcrumb';
 echo jsonLdTag([$webPage, $articleNode, $breadcrumbs, schemaWebSite(), schemaOrganization()]);
 ?>
+
+<?php if ($previewMode): ?>
+<?php // Preview banner: a daisyUI warning alert, since this view is not public (same as the fact page preview). ?>
+<div role="alert" class="alert alert-warning items-start mb-6 text-sm">
+    <?= icon('triangle-alert', 'size-5') ?>
+    <span>
+        <strong>Preview, not public.</strong>
+        Status: <?= e($article['status']) ?>. <?= $article['released_at'] ? 'Released ' . e(date('j M Y', strtotime($article['released_at']))) . '.' : 'Not released yet: the articles drip releases it once it is published and reviewed.' ?>
+        <?= empty($article['reviewed_at']) ? 'Not reviewed yet.' : 'Reviewed ' . e(date('j M Y', strtotime($article['reviewed_at']))) . '.' ?>
+    </span>
+</div>
+<?php endif; ?>
 
 <nav class="breadcrumbs text-sm mb-2 [&_a]:inline-flex [&_a]:items-center [&_a]:min-h-11" aria-label="Breadcrumb">
     <ul>

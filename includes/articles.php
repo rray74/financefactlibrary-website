@@ -39,12 +39,15 @@ function getArticles(int $countryId, bool $releasedOnly = true): array
     return $stmt->fetchAll();
 }
 
-/** One released article of a country by slug, or null (which the page turns into a 404). */
-function getArticleForCountry(int $countryId, string $slug): ?array
+/**
+ * One released article of a country by slug, or null (which the page turns into a 404). $anyStatus is for the admin
+ * preview only (public/admin/preview-guide.php): it returns the article whatever its status or release.
+ */
+function getArticleForCountry(int $countryId, string $slug, bool $anyStatus = false): ?array
 {
     $stmt = getDbConnection()->prepare(
         "SELECT * FROM article_templates
-         WHERE jurisdiction_id = :c AND slug = :s AND status = 'published' AND released_at IS NOT NULL LIMIT 1"
+         WHERE jurisdiction_id = :c AND slug = :s" . ($anyStatus ? '' : " AND status = 'published' AND released_at IS NOT NULL") . " LIMIT 1"
     );
     $stmt->execute(['c' => $countryId, 's' => $slug]);
     return $stmt->fetch() ?: null;
