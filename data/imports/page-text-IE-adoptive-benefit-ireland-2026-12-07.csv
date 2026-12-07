@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,families-and-children,adoptive-benefit-ireland,Adoptive Benefit,"What Adoptive Benefit is in Ireland, the weekly rate and the weeks paid, who qualifies, the certificates needed, how it is taxed and how to apply.","## Adoptive Benefit supports adoptive leave from work
+
+An adopting parent who is employed or self-employed, takes adoptive leave and has Pay Related Social Insurance (PRSI) cover can claim it. It is {fact:ie_ab_rate} a week for {fact:ie_ab_weeks}, counted from the date of the adoption. The full {fact:ie_ab_weeks} are paid only if adoptive leave begins on the adoption date, and starting later means losing some of the benefit. You need to tell your employer at least {fact:ie_ab_notice} ahead that you plan to take the leave.
+
+## Who qualifies
+
+Only Class A, E, H and S PRSI contributions qualify, and Class S is the self-employed one. Class H contributions, paid by the Defence Forces, give insurance cover, but no payment is made during service. Proof of the adoption is a certificate of placement. Your registered adoption agency or Tusla (the Child and Family Agency) provides it. A foreign adoption needs your Declaration of Suitability, issued by the Adoption Authority of Ireland, in its place.
+
+## Higher rate, payment and tax
+
+Applicants have the flat rate checked against the Illness Benefit rate, with dependant increases, that they would get if off sick, and the higher of the two is paid. The money goes into a current or deposit account, and a mortgage account cannot be used. An employer may keep paying you in full during adoptive leave, and may ask for the benefit to be paid to them, which you can agree to. Adoptive Benefit is taxable, but the Universal Social Charge (USC) and PRSI are not charged.
+
+## Applying
+
+Employees should apply at least {fact:ie_ab_emp} before going on leave, and self-employed people at least {fact:ie_ab_self} before. In certain cases you may apply after the adoption, but you may lose the benefit if you have not applied within {fact:ie_ab_late} of the adoption date. The form is AB1, and it goes to the Adoptive Benefit Section. If you want adoptive leave credits, your employer completes a separate form when you return to work.
+",Ireland Adoptive Benefit: {fact:ie_ab_rate} a Week,"Adoptive Benefit in Ireland pays {fact:ie_ab_rate} a week for {fact:ie_ab_weeks} to employed and self-employed adopters. See who qualifies, the certificates and how to apply.",,
