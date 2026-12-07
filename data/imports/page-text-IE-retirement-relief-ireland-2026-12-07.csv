@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,tax,capital-taxes,retirement-relief-ireland,Retirement Relief,"What Retirement Relief from Capital Gains Tax is in Ireland, who can claim it, the limits for a transfer to a child and for a disposal outside the family, and how to claim.","## A Capital Gains Tax relief for passing on a business or farm
+
+Retirement Relief eases Capital Gains Tax (CGT) on the disposal of any part of your business or farming assets, and you do not have to retire to get it. It is open to anyone aged {fact:ie_rr_age} or over. A younger person can qualify if ill health, backed by medical evidence, means they cannot keep running the farm or business, they turn {fact:ie_rr_age} within a year of the disposal, and every other condition is met. Relief can also apply to some payments under the Brexit Voluntary Permanent Cessation Scheme, for a person who owned and used a fishing vessel and its licence for fishing for at least six years and was at least 45 at the time.
+
+## Two kinds of relief
+
+The rules differ by recipient: your child, or someone from outside the family. For this purpose a child includes:
+
+- A natural child, stepchild or civil partner's child.
+- An adopted child, under the Adoption Act 2010 or recognised under it.
+- A child of a deceased child.
+- A niece or nephew who put in five or more years of full-time work in the business or farm before the disposal.
+- A foster child you supported for five or more years before their 18th birthday, with the claim backed by more than one witness.
+
+## Transfers to a child
+
+This page covers transfers from 1 January 2025. The relief depends on your age at the time and the combined value of the assets transferred. If you are aged {fact:ie_rr_age} to 69 the limit is {fact:ie_rr_child}, and from {fact:ie_rr_age_70} it falls to {fact:ie_rr_child_70}.
+
+If your child disposes of the asset within {fact:ie_rr_clawback}, the relief is clawed back, and your child pays CGT on your original disposal as well as on their own. If the assets exceed the transfer limit, a person aged {fact:ie_rr_age} or over can put off the CGT liability. If your child then disposes of the assets within {fact:ie_rr_defer}, the deferred liability falls due, in addition to the tax on their own disposal. The deferral is claimed in the CGT return for the year of the transfer.
+
+## Disposals to someone outside the family
+
+For disposals from 1 January 2025, relief is full where the market value on the date of disposal does not exceed {fact:ie_rr_out} for people aged {fact:ie_rr_age} to 69, or {fact:ie_rr_out_70} from age {fact:ie_rr_age_70}. Each figure is a lifetime limit across all such disposals. Above the threshold, marginal relief may be available, capping the CGT at half of the amount by which the market value or sale price exceeds the threshold.
+
+## Claiming
+
+Take the relief into account in your CGT calculation. You also need to give details of the gain, and of any claim for relief or deferral, in your CGT return.
+",Retirement Relief (CGT) Ireland,"Retirement Relief in Ireland cuts Capital Gains Tax when you pass on or sell a business or farm. See the age rule, the limits and how to claim.",,
