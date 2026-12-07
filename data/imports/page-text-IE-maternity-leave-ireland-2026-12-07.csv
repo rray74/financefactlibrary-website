@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+IE,work-and-benefits,pay-and-leave,maternity-leave-ireland,Maternity Leave,"What Maternity Leave is in Ireland, how many weeks you are entitled to, when it must start, how it can be postponed and who can take it in place of the mother.","## Basic and additional leave
+
+Every employee who becomes pregnant is entitled to maternity leave, including casual workers, however long they have worked for the organisation and however many hours they work. The entitlement comes from the Maternity Protection Act 1994 and the 2004 amending Act. It is {fact:ie_ml_weeks} of basic leave, followed by up to {fact:ie_ml_extra} of additional unpaid leave. The additional leave begins straight after the basic leave, Maternity Benefit does not cover it, and your employer does not have to pay you during it.
+
+## Timing
+
+At least {fact:ie_ml_before} of the leave must come before the end of the week your baby is due, and at least {fact:ie_ml_after} after the birth. You are free to start sooner. That week normally finishes on Saturday night. The leave cannot be split up and must run as a single block.
+
+## Pay and PRSI credits
+
+Maternity Benefit from the Department of Social Protection may be paid if you have enough PRSI contributions. In general, employers do not have to pay women on maternity leave, so check your contract, which may give you pay from your employer, such as a top-up to your normal pay. Maternity Benefit brings PRSI credits automatically. Credits for the unpaid additional leave are not automatic. After you go back to work, your employer has to complete a maternity leave credits application form for you.
+
+## Notice
+
+You need to give your employer at least {fact:ie_ml_notice} of written notice, together with a medical certificate confirming the pregnancy. The same notice applies if you want the additional leave.
+
+## Stillbirth and premature birth
+
+After a stillbirth you are entitled to the full leave, both basic and additional. For this purpose, a stillborn child either weighed 400 grammes or more at birth or was at 23 weeks of gestation or beyond. If your baby is born before the date you planned to start, you get {fact:ie_ml_weeks} from the day of the birth, plus extra leave equal to the weeks between the actual birth and your planned start date. Maternity Benefit is paid for that whole extended period.
+
+## If you are ill or your baby is in hospital
+
+If you become seriously ill during maternity leave and need ongoing treatment, you can postpone the leave for between 5 and 52 weeks, giving 2 weeks' notice with a medical certificate. Other illness does not postpone the leave, and sick leave does not extend it. If your baby goes into hospital, you may be able to postpone and go back to work for up to 6 months, after at least 14 weeks of leave that include the first 4 after the birth. Your employer can refuse. The rest of the leave then starts within 7 days of the baby being discharged. The two kinds of postponement cannot both be used.
+
+## If the mother or birthing parent dies
+
+Where the mother or birthing parent dies within 40 weeks of the birth, the father or partner can take maternity leave. It begins no later than 7 days after the death. If the death is within 24 weeks of the birth, the father can also take the additional leave.
+",Ireland Maternity Leave,"Maternity Leave in Ireland gives {fact:ie_ml_weeks} of basic leave plus {fact:ie_ml_extra} unpaid. See when it must start, how pay works and how it can be postponed.",,
