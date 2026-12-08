@@ -1,0 +1,54 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-the-age-pension-income-and-assets-tests-work,How the Age Pension income and assets tests work,"How Services Australia uses the income test and the assets test to decide Age Pension, what counts under each, how couples and homeowners are treated, and what can change the result.",Age Pension Income and Assets Tests Explained,"Age Pension is cut back by an income test and an assets test. See what counts, how couples and homeowners differ, and what can change the result.","Services Australia uses two tests to decide how much Age Pension you get: the income test, which looks at what you and your partner earn from every source, and the assets test, which looks at what you own. Each test has a free area or limit below which nothing is taken off the pension, a stretch where the pension is cut back, and a cut-off point beyond which no pension is paid. A single person's income is tested against a fortnightly free area of {fact:au_ap_inc_free_single}, and a single homeowner's assets against a limit of {fact:au_ap_full_single_home} for a full pension.
+
+## How do the two tests fit together?
+
+Both tests are part of the assessment, and the assets test affects how much you get as well as whether you qualify. For a couple, both partners' income and assets have to be provided. The Department of Social Services adjusts payment rates every 20 March and 20 September, and the asset limits and cut-off points go through a review in March, July and September, so the figures in the tables below can change more than once a year. The [Age Pension](/au/super-and-retirement/retirement/age-pension/) page has the payment rates.
+
+## How does the income test work?
+
+Your income from all sources counts, along with your partner's, and that includes what your financial assets produce. If you or your partner work, the pay must be reported, though payslips are needed only if Services Australia asks.
+
+| Per fortnight | Single | Couple |
+|---|---|---|
+| Free area | {fact:au_ap_inc_free_single} | {fact:au_ap_inc_free_couple}, combined |
+| Pension reduction for each $1 above the free area | {fact:au_ap_inc_taper_single} | {fact:au_ap_inc_taper_couple} off each person's pension |
+| Cut-off point, above which nothing is paid | {fact:au_ap_inc_cut_single} | {fact:au_ap_inc_cut_couple}, combined, for a couple living together |
+
+Take a single pensioner whose income is above the free area. Their pension falls by the table's cut for each dollar over the free area, and it reaches nil in a fortnight when income passes the cut-off. The table shows the standard rules that apply to most pensioners. Rent Assistance or the Work Bonus can raise the cut-off point, and living outside Australia can lower it.
+
+## What is deeming?
+
+Savings, shares and super do not pay a fixed amount of income, so Services Australia works out what they are taken to earn, using deeming rules. That figure is added to your other income before the income test is applied. It means the income test counts what your financial assets are deemed to produce, not only the interest or dividends actually paid.
+
+## What counts in the assets test?
+
+Property or possessions that you or your partner own in full, own in part or hold an interest in all count. Assets held overseas are included, and so are debts owed to you. Your situation sets the limit: whether you are single or in a couple, and whether you own your home.
+
+| Who | Assets limit, full pension | Assets cut-off, part pension |
+|---|---|---|
+| Single homeowner | {fact:au_ap_full_single_home} | {fact:au_ap_cut_single_home} |
+| Single non-homeowner | {fact:au_ap_full_single_rent} | {fact:au_ap_cut_single_rent} |
+| Couple who own their home, combined | {fact:au_ap_full_couple_home} | {fact:au_ap_cut_couple_home} |
+| Couple who do not own their home, combined | {fact:au_ap_full_couple_rent} | {fact:au_ap_cut_couple_rent} |
+
+For a couple the amounts are shared: it is the two partners' assets added together that is tested, not each partner's. Above the full-pension limit the pension reduces, and a part pension ends once assets pass the cut-off. Receiving Rent Assistance raises the cut-off. The [Age Pension Income and Assets Tests](/au/super-and-retirement/retirement/age-pension-income-and-assets-tests/) page lists these figures on their own.
+
+## What can change the result?
+
+- **Transitional rates.** Some people who were receiving a part pension on 19 September 2009 are on a transitional rate, with its own reduction rates and cut-off points under both tests.
+- **Work Bonus.** It lets an eligible pensioner earn more from work before the pension is affected.
+- **Permanent blindness.** The income test is not used for a pensioner who is permanently blind, with two exceptions: they receive Rent Assistance, or their partner gets a payment and is not blind.
+- **Living overseas.** Income and assets from outside Australia can affect the rate, and a person who does not live in Australia can have a lower income cut-off.
+
+## What help is there if assets reduce the pension?
+
+A person in severe financial hardship because of their assets, who gets no pension or only a small part pension, can apply for asset hardship provisions. The Home Equity Access Scheme is another option.
+
+## What this guide doesn't cover
+
+It leaves out the Age Pension age and residence rules, how the payment is claimed and paid, and the transitional-rate figures. Concessions linked to the pension, such as the [Pensioner Concession Card](/au/work-and-benefits/government-payments/pensioner-concession-card/), have their own pages.
+","Services Australia: Income test for Age Pension | https://www.servicesaustralia.gov.au/income-test-for-age-pension
+Services Australia: Assets test for Age Pension | https://www.servicesaustralia.gov.au/assets-test-for-age-pension
+Services Australia: How much Age Pension you can get | https://www.servicesaustralia.gov.au/how-much-age-pension-you-can-get
+Services Australia: Deeming | https://www.servicesaustralia.gov.au/deeming",/au/super-and-retirement/retirement/age-pension/|/au/super-and-retirement/retirement/age-pension-income-and-assets-tests/|/au/work-and-benefits/government-payments/pensioner-concession-card/,published
