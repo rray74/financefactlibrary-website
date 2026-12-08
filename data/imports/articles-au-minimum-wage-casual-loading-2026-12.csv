@@ -1,0 +1,42 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,minimum-wage-and-casual-loading,Minimum wage and casual loading: what a casual employee is paid,"How casual pay works in Australia: which minimum wage applies, how casual loading is added, what juniors and apprentices are paid, and what casual employees do and don't get.",Casual Minimum Wage and Loading Explained,"Casual employees get a loading on top of their base rate. See which minimum wage applies, how awards differ and what casuals get under the NES.","What a casual is paid depends on the instrument covering the job. If no award or enterprise agreement covers the job, the minimum is the National Minimum Wage of {fact:au_min_wage_hourly} an hour plus a {fact:au_casual_loading_nmw} casual loading. If an award or agreement does apply, it sets the minimum rate and its own casual loading, and those can be higher than the national figures. The first step is therefore to find out which one covers the job.
+
+## Which minimum wage applies to a casual?
+
+For most employees, the minimum wage comes from the award for their industry or occupation. The National Minimum Wage is the fallback for employees who are covered by neither an award nor a registered agreement. A casual in that position gets the {fact:au_min_wage_hourly} hourly rate with the {fact:au_casual_loading_nmw} loading added, before tax. See the [Minimum Wage](/au/work-and-benefits/pay-and-leave/minimum-wage-australia/) page for the weekly figure and the figures for each year.
+
+An employee covered by an enterprise agreement checks the agreement for pay rates, and an employee under an award uses the award. The Fair Work Ombudsman's Pay and Conditions Tool and its pay guides show the rates for each classification, including casual ones. No one can agree to be paid less than the rate that applies to the job.
+
+## How does casual loading work?
+
+The loading raises a casual's pay above the rate a permanent employee gets. An award or agreement may state it as a percentage added to the ordinary rate, or give casuals a separate rate of their own, so the amount depends on the instrument. The figure above is the loading for award and agreement free casuals only.
+
+Most paid leave, notice of termination and redundancy pay are not available to casuals, however regular their work or however long it lasts. The [Annual Leave](/au/work-and-benefits/pay-and-leave/annual-leave-australia/) page covers the paid leave that permanent employees receive. Long service leave is different: in certain states and territories, casuals with long service can qualify for it.
+
+## Are juniors, apprentices and trainees paid differently?
+
+They can be. Many awards set junior rates for employees under 21 as a percentage of the adult rate, and the percentage usually follows the employee's age, so it rises each year. Not every award has junior rates, and where there are none, juniors are paid the same as adults in the same classification. Junior employees who are award and agreement free receive a percentage of the National Minimum Wage. Lower rates can also apply to apprentices, trainees and employees with disability whose condition affects their productivity.
+
+## Who counts as a casual employee?
+
+Someone is a casual employee when, at the start, the job carries no firm advance commitment to continuing work and they are entitled to casual loading or a casual rate. A regular pattern of work does not, alone, make someone permanent. The test looks at the real working relationship, for example whether the employer can choose to offer work and the employee can choose to accept it. The [Casual Employment](/au/work-and-benefits/pay-and-leave/casual-employment-australia/) page covers the definition in more detail.
+
+## What else do casuals get?
+
+Under the National Employment Standards, casuals can ask for a pathway to permanent work, and are covered by:
+
+- 2 days of unpaid carer's leave on each occasion
+- 2 days of unpaid compassionate leave on each occasion
+- paid family and domestic violence leave, which has its own yearly limit
+- unpaid community service leave.
+
+The pathway is called employee choice. A casual who has been employed for {fact:au_cas_choice} ({fact:au_cas_choice_small} at a small business) can give written notice if they believe they no longer meet the definition of casual. The employer then has {fact:au_cas_reply} to reply in writing, and can refuse only for certain reasons.
+
+## What this guide doesn't cover
+
+It leaves out the actual rates in individual awards, penalty rates, allowances, how tax applies to a casual's pay and what happens when a casual becomes permanent. The [Minimum Wage](/au/work-and-benefits/pay-and-leave/minimum-wage-australia/) page holds the national figures.
+","Fair Work Ombudsman: Minimum wages | https://www.fairwork.gov.au/minimum-wages
+Fair Work Ombudsman: Minimum wages fact sheet | https://www.fairwork.gov.au/tools-and-resources/fact-sheets/minimum-workplace-entitlements/minimum-wages
+Fair Work Ombudsman: Casual employees | https://www.fairwork.gov.au/employee-entitlements/types-of-employees/casual-part-time-and-full-time/casual-employees
+Fair Work Ombudsman: Employee choice (casual employment) | https://www.fairwork.gov.au/employeechoice
+Fair Work Ombudsman: Junior pay rates | https://www.fairwork.gov.au/pay-and-wages/minimum-wages/junior-pay-rates",/au/work-and-benefits/pay-and-leave/minimum-wage-australia/|/au/work-and-benefits/pay-and-leave/casual-employment-australia/|/au/work-and-benefits/pay-and-leave/annual-leave-australia/,published
