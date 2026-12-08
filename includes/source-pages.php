@@ -63,10 +63,12 @@ function fetchOverHttp(string $url, bool $browserHeaders): array
  * removed, entities decoded, whitespace collapsed, and thousands
  * separators taken out of numbers so "£12,570" reads as "£12570".
  *
+ * A page that comes back with almost no text is asked for once more after 3 seconds (see the end of the function).
+ *
  * For testing without internet access, set FF_TEST_FETCH_DIR to a folder
  * of saved pages named md5(url).html.
  */
-function fetchPageText(string $url): string
+function fetchPageText(string $url, bool $isRetry = false): string
 {
     $testDir = getenv('FF_TEST_FETCH_DIR');
     if ($testDir) {
@@ -116,6 +118,13 @@ function fetchPageText(string $url): string
     } while ($text !== $before);
 
     if (strlen(trim($text)) < 200) {
+        // tenancy.govt.nz answered 35 requests in a row with a page that had no text at 07:32 to 07:48 on
+        // 8 Dec 2026, and the same pages read fine minutes later. So try once more after a short pause
+        // before calling it a failure. (Not in test mode, where the saved page cannot change.)
+        if (!$isRetry && !$testDir) {
+            sleep(3);
+            return fetchPageText($url, true);
+        }
         throw new RuntimeException('page came back almost empty');
     }
 

@@ -699,6 +699,7 @@ function factWaitingUntil(array $fact, ?string $today = null): ?array
 /**
  * Published facts whose most recent check failed, split into those a person should look at now and
  * those that are only waiting for new data (factWaitingUntil()). Worked out once per request.
+ * A figure whose source page could not be read is included only after two failed reads in a row.
  *
  * @return array{look: array, waiting: array} waiting rows carry waiting_until and waiting_text.
  */
@@ -718,7 +719,13 @@ function loadAttentionFacts(): array
          JOIN fact_checks fc ON fc.id = latest.latest_id
          LEFT JOIN sources src ON src.id = f.source_id
          LEFT JOIN jurisdictions j ON j.id = f.jurisdiction_id
-         WHERE f.status = 'published' AND fc.result IN ('not_found', 'source_error')
+         -- The check before the latest one, so a single failed read can be told from a repeated one.
+         LEFT JOIN fact_checks prev ON prev.id = (SELECT MAX(p.id) FROM fact_checks p WHERE p.fact_id = f.id AND p.id < fc.id)
+         WHERE f.status = 'published'
+           AND (fc.result = 'not_found'
+                -- A page that could not be read is listed only once it has failed twice running (added 8 Dec 2026):
+                -- one bad read put 35 New Zealand figures on the list for a day although the pages were fine.
+                OR (fc.result = 'source_error' AND prev.result IN ('not_found', 'source_error')))
          ORDER BY fc.result DESC, src.publisher, f.label"
     )->fetchAll();
 

@@ -284,6 +284,16 @@ try {
                 }
             }
 
+            // A small whole number of weeks, months, years or days is often written in words on Irish and
+            // other government pages ("six months", "within five working days"): 6 Irish figures went to
+            // "Needs a look" on 8 Dec 2026 for that. Look for the words next to the unit too.
+            if ($found === null) {
+                $wordPattern = numberWordPattern($fact);
+                if ($wordPattern !== null && preg_match($wordPattern, $text, $wordMatch)) {
+                    $found = $wordMatch[0];
+                }
+            }
+
             if ($found !== null) {
                 echo "  ✓  {$fact['fact_key']}: found $found\n";
                 $counts['found']++;
@@ -426,6 +436,32 @@ function normaliseRandAmounts(string $text): string
     ) ?? $text;
     // A decimal comma with one or two digits after it: R16,62 -> R16.62.
     return preg_replace('/\b(R\s?\d+),(\d{1,2})(?!\d)/u', '$1.$2', $text) ?? $text;
+}
+
+/**
+ * A pattern for a small whole number written in words next to its unit, for a figure like 6 months:
+ * "six months", "Six month", "six-month". Only for whole numbers one to twelve and only for units of
+ * time (days, weeks, months, years, working days, hours, minutes), so a word like "sixty" or a "six"
+ * about something else cannot match. Returns null when the figure is not of that kind. Case is ignored.
+ */
+function numberWordPattern(array $fact): ?string
+{
+    if ($fact['value_numeric'] === null || in_array($fact['value_type'], ['text', 'date'], true)) {
+        return null;
+    }
+    $number = (float) $fact['value_numeric'];
+    if ($number != floor($number) || $number < 1 || $number > 12) {
+        return null;
+    }
+    $words = [1 => 'one', 2 => 'two', 3 => 'three', 4 => 'four', 5 => 'five', 6 => 'six', 7 => 'seven',
+        8 => 'eight', 9 => 'nine', 10 => 'ten', 11 => 'eleven', 12 => 'twelve'];
+    $unit = strtolower(trim((string) ($fact['unit'] ?? '')));
+    if (!preg_match('/^(working days?|days?|weeks?|months?|years?|hours?|minutes?)$/', $unit)) {
+        return null;
+    }
+    // Singular or plural of the unit, so "one year" and "two years" both match a figure stored either way.
+    $base = preg_replace('/s$/', '', $unit);
+    return '/\b' . $words[(int) $number] . '[\s-]+' . preg_quote($base, '/') . 's?\b/i';
 }
 
 /**
