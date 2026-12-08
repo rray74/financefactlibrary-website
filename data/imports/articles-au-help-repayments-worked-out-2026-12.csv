@@ -1,0 +1,53 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-help-repayments-are-worked-out,How HELP repayments are worked out,"How a compulsory HELP repayment is calculated from repayment income, how the repayment bands work, what counts as repayment income and how the money is collected through your pay.",How HELP Loan Repayments Are Calculated,"HELP repayments are worked out from repayment income, not taxable income alone. See how the bands work, what counts and how repayments are collected.","HELP repayments are worked out from your repayment income, which is a wider measure than taxable income. Nothing is repaid compulsorily while it is {fact:au_help_min_repayment_income} or less for {tax_year}. Above that, each dollar over the minimum is charged at {fact:au_help_rate_first_band}, then {fact:au_help_rate_second_band} in the next band, and a single rate of {fact:au_help_rate_top} of the whole amount once income passes the top threshold. The ATO works the amount out when you lodge your tax return.
+
+## When does a compulsory repayment apply?
+
+A repayment is due for an income year when you hold a study or training loan at the time you lodge and your repayment income is above the minimum. You do not report the loan on your return. The ATO matches it and puts the amount on your notice of assessment. This can happen even for a return covering a year before you started studying. The same thresholds and rates cover HELP and the other study and training loans, and the compulsory repayments pay off HELP first.
+
+## How is the repayment calculated?
+
+The amount depends on where your repayment income falls among three bands. The thresholds and rates are set for each financial year, and the table follows the {tax_year} figures.
+
+| Repayment income | Compulsory repayment |
+|---|---|
+| Up to {fact:au_help_min_repayment_income} | Nil |
+| Above {fact:au_help_min_repayment_income} and up to {fact:au_help_first_band_upper} | {fact:au_help_rate_first_band} of the amount over {fact:au_help_min_repayment_income} |
+| Above {fact:au_help_first_band_upper} and up to {fact:au_help_second_band_upper} | {fact:au_help_first_band_amount}, plus {fact:au_help_rate_second_band} of the amount over {fact:au_help_first_band_upper} |
+| Above {fact:au_help_second_band_upper} | {fact:au_help_rate_top} of your whole repayment income |
+
+Only the third row works differently from the rest. In the first two bands the percentage applies to the slice of income above a threshold. In the top band it applies to everything, including the income below the threshold. These marginal rates replaced the older system, in which a single rate that rose in steps applied to the whole of repayment income.
+
+To check a result by hand, subtract the threshold at the bottom of your band from your repayment income, apply the band's percentage, then add the fixed amount if your band has one. Your [HELP Loan Repayments](/au/tax/study-loans/help-loan-repayments/) page lists the thresholds and the ATO has a repayment calculator.
+
+## What counts as repayment income?
+
+Start with your taxable income, leaving out any first home super saver amount released to you that is assessable. Then add:
+
+- reportable fringe benefits, whether or not your employer is exempt
+- any net investment loss, rental losses included
+- reportable super contributions
+- exempt foreign employment income.
+
+Repayment income can therefore be higher than the figure on which your income tax is charged. See [Income Tax Rates](/au/tax/income-tax/income-tax-rates-australia/) for how taxable income is taxed.
+
+## How are repayments collected during the year?
+
+Your repayment is made through the tax system. If you tell your employer about your loan, using your tax file number declaration or a withholding declaration, they withhold an extra amount from your pay under pay as you go (PAYG). That money goes to the ATO as part of normal withholding, but it does not reduce your loan after each payday. It is applied only after you lodge, once the repayment has been worked out.
+
+Employers withhold according to what they expect you to earn from them. If you work more than one job or have other income, your real repayment income may be higher than they assume, and the shortfall can fall due as a lump sum when your return is assessed.
+
+## What people often get wrong
+
+- **A spouse's income does not count.** The repayment is based on your own income. Where you have a spouse or dependants and your family's low income cuts or removes your Medicare levy, no compulsory repayment is due. The [Medicare Levy](/au/tax/income-tax/medicare-levy/) page explains the levy.
+- **A voluntary repayment is extra.** You can make one at any time, and it is not refundable. A compulsory repayment can still be due if some debt remains and your repayment income is over the minimum.
+- **Timing can matter.** To clear the whole balance, the ATO says to pay it before you lodge, so a compulsory repayment does not appear on your assessment. A payment made before indexation is applied on 1 June can also reduce the amount indexed, but it must reach and be processed by the ATO in time.
+
+## What this guide doesn't cover
+
+It leaves out how indexation changes your balance, the overseas levy and obligations for people living abroad, deferring a repayment, and the types of loan. The [HELP Loan Repayments](/au/tax/study-loans/help-loan-repayments/) page has the figures.
+","ATO: Study and training support loans | https://www.ato.gov.au/individuals-and-families/study-and-training-support-loans
+ATO: Study and training loan repayment thresholds and rates | https://www.ato.gov.au/tax-rates-and-codes/study-and-training-support-loans-rates-and-repayment-thresholds
+ATO: Compulsory repayments | https://www.ato.gov.au/individuals-and-families/study-and-training-support-loans/compulsory-repayments
+ATO: Voluntary repayments | https://www.ato.gov.au/individuals-and-families/study-and-training-support-loans/voluntary-repayments
+ATO: Paying tax on multiple sources of income | https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/tax-free-threshold/paying-tax-on-multiple-sources-of-income",/au/tax/study-loans/help-loan-repayments/|/au/tax/income-tax/income-tax-rates-australia/|/au/tax/income-tax/medicare-levy/,published
