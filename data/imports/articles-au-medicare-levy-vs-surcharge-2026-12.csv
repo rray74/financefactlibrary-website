@@ -1,0 +1,82 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,medicare-levy-vs-medicare-levy-surcharge,Medicare levy vs Medicare levy surcharge: what's the difference?,"How the Medicare levy and the Medicare levy surcharge differ: who pays each, what income each is based on, and how private hospital cover, reductions and exemptions change the result.",Medicare Levy vs Surcharge: The Difference,"The Medicare levy is charged on taxable income. The surcharge is extra, for higher earners without private hospital cover. See how each is worked out.","The Medicare levy is a charge of {fact:au_medicare_levy_rate} of taxable income, paid on top of income tax to help fund Medicare. The Medicare levy surcharge (MLS) is a separate, additional charge of {fact:au_mls_rate_t1}, {fact:au_mls_rate_t2} or {fact:au_mls_rate_t3} that applies only to people whose income is above a threshold and who do not hold an appropriate level of private patient hospital cover. The levy depends on income alone, while the surcharge depends on income and on health cover. Paying one does not settle the other.
+
+| Point | Medicare levy | Medicare levy surcharge |
+|---|---|---|
+| What it is | An amount paid in addition to income tax | A separate charge, paid in addition to the Medicare levy |
+| Rate | {fact:au_medicare_levy_rate} | One of three rates, set by income tier |
+| Income it is based on | Taxable income | Income for MLS purposes, which is wider than taxable income |
+| Does private hospital cover change it? | No | Yes: appropriate cover for you, your spouse and your dependants means no surcharge |
+| Can it be reduced or waived? | Yes, through a reduction or an exemption | Not charged below the base income threshold or when you hold appropriate cover |
+| When it is worked out | When you lodge your tax return | When your tax return is processed |
+
+## What is the Medicare levy?
+
+The levy is {fact:au_medicare_levy_rate} of your taxable income, which is your assessable income minus allowable deductions. It helps pay for Australia's public health system. The ATO works it out when you lodge your tax return. An employer's pay-as-you-go withholding generally includes a portion for the levy, so it is collected through the year. The [Medicare Levy](/au/tax/income-tax/medicare-levy/) page covers the rate on its own, and the [Income Tax Rates](/au/tax/income-tax/income-tax-rates-australia/) page shows the tax it is added to.
+
+## What is the Medicare levy surcharge?
+
+The surcharge is an extra charge for people who earn above a set income and who, along with their spouse and dependants, do not have an appropriate level of private patient hospital cover. If you do hold appropriate cover for everyone in your family, you do not pay it. The [Medicare Levy Surcharge](/au/tax/income-tax/medicare-levy-surcharge/) page lists the thresholds and rates.
+
+The rate is applied to your whole income for MLS purposes, not only to the part above the threshold. As an ATO example shows, a single person with income for MLS purposes inside the first tier pays the first-tier rate on the full amount.
+
+## How are the thresholds and tiers set?
+
+Singles and families have different thresholds. For {tax_year}, a single person pays no surcharge at or below {fact:au_mls_single_base}, and a family pays none at or below {fact:au_mls_family_base}. The family threshold goes up by {fact:au_mls_child_increase} for every dependent child except the first.
+
+| Tier | Single income | Family income | Surcharge rate |
+|---|---|---|---|
+| Base | Up to {fact:au_mls_single_base} | Up to {fact:au_mls_family_base} | None |
+| Tier 1 | Up to {fact:au_mls_single_t1_top} | Up to {fact:au_mls_family_t1_top} | {fact:au_mls_rate_t1} |
+| Tier 2 | Up to {fact:au_mls_single_t2_top} | Up to {fact:au_mls_family_t2_top} | {fact:au_mls_rate_t2} |
+| Tier 3 | Above that | Above that | {fact:au_mls_rate_t3} |
+
+Each tier starts just above the one before it. For a person with a spouse, the test uses both partners' income added together.
+
+## What counts as income for the surcharge?
+
+Income for MLS purposes starts from taxable income, then adds extra items, so it can be higher than the figure on your return. The extra items are:
+
+- reportable fringe benefits
+- losses on investments, covering both financial investments and rental properties, added back in as a total
+- super contributions that are reportable, whether made by an employer or claimed as a deduction by you.
+
+The levy, by contrast, uses taxable income only.
+
+## Who does not have to pay the levy?
+
+A reduction or an exemption can cut or remove the Medicare levy. The ATO says you consider your eligibility for each separately.
+
+- **Reduction.** A single person whose taxable income falls between a lower and an upper threshold pays a reduced levy, and a family can qualify through family taxable income. Both thresholds are set by the ATO, and the ATO calculates the reduction when you lodge.
+- **Medical exemption.** A full or half exemption can apply to a blind pensioner, or to someone entitled to full free medical treatment under Defence Force arrangements or with a Veterans' Affairs Gold Card. Whether it is full or half depends on your dependants.
+- **Foreign residents.** A foreign resident for tax purposes can claim a full exemption for the period, provided that any dependants are also exempt.
+- **Not entitled to Medicare benefits.** A temporary resident for Medicare purposes with a Medicare Entitlement Statement from Services Australia can claim a full exemption for the period, if any dependants are exempt too. Having the statement alone is not enough: a spouse who is entitled to Medicare benefits stops the exemption.
+
+Exemptions are claimed in your tax return.
+
+## What counts as appropriate private health cover?
+
+For the surcharge, cover has to be private patient hospital cover, paid for directly with a registered health insurer. Policies must have an excess no higher than the ATO's limit, which is lower for a single person than for a couple or family. 'Extras' cover for dental, optical or physiotherapy does not count, and neither do travel insurance or cover from an overseas fund.
+
+If you cancel your hospital cover while travelling overseas, you may become liable for the surcharge for that time.
+
+## What people often get wrong
+
+- **Private cover does not remove the Medicare levy.** It only prevents the surcharge.
+- **The surcharge is not in the tax your employer withholds.** The ATO adds it to your liability when it processes your return, so it can reduce a refund or add to a tax bill. It shows with the levy as one amount on your notice of assessment.
+- **A change in the year can trigger it.** Taking a spouse, a separation, a change in dependants, income or cover can make you liable for part of the year, counted by the days that each situation applied.
+- **A spouse's income can matter.** Where a spouse is in the picture for the full year, the ATO does not charge the surcharge if your own income for MLS purposes is below a low set figure, even though your family income is above the family threshold.
+
+## What this guide doesn't cover
+
+This guide leaves out the actual low-income reduction thresholds, how the ATO defines a family and a dependant for MLS purposes, lump sum payments in arrears, and private health insurance rebates or loadings. The [Medicare Levy Surcharge](/au/tax/income-tax/medicare-levy-surcharge/) page has the surcharge figures.
+","ATO: Medicare levy | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy
+ATO: What is the Medicare levy? | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/what-is-the-medicare-levy
+ATO: Medicare levy exemption | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-exemption
+ATO: Medical exemption from Medicare levy | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-exemption/medical-exemption-from-medicare-levy
+ATO: Foreign residents Medicare levy exemption | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-exemption/foreign-residents-medicare-levy-exemption
+ATO: Not entitled to Medicare benefits | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-exemption/not-entitled-to-medicare-benefits
+ATO: Medicare levy reduction for low-income earners | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-reduction/medicare-levy-reduction-for-low-income-earners
+ATO: Paying the Medicare levy surcharge | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy-surcharge/paying-the-medicare-levy-surcharge
+ATO: Appropriate level of private patient hospital cover | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy-surcharge/paying-the-medicare-levy-surcharge/appropriate-level-of-private-patient-hospital-cover
+ATO: Medicare levy surcharge income, thresholds and rates | https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy-surcharge/medicare-levy-surcharge-income-thresholds-and-rates",/au/tax/income-tax/medicare-levy/|/au/tax/income-tax/medicare-levy-surcharge/|/au/tax/income-tax/income-tax-rates-australia/,published
