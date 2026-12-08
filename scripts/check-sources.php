@@ -184,11 +184,14 @@ try {
             echo '  SOURCE ERROR: ' . $e->getMessage() . "\n\n";
             $failures[] = 'source unavailable: ' . $source['url'] . ' (' . $e->getMessage() . ')';
             $counts['source_errors']++;
+            // A firewall block is recorded as 'blocked' (in observed_value) so it can be listed apart from a
+            // page that simply could not be read (see loadAttentionFacts() in includes/functions.php).
+            $observed = $e instanceof SourceBlockedException ? 'blocked' : null;
             if (!$dryRun) {
                 $pdo->prepare('UPDATE sources SET last_fetched_at = NOW(), last_fetch_status = :s WHERE id = :id')
                     ->execute(['s' => substr('error: ' . $e->getMessage(), 0, 30), 'id' => $source['id']]);
                 foreach ($facts as $fact) {
-                    recordCheck($pdo, $fact, 'source_error', null);
+                    recordCheck($pdo, $fact, 'source_error', $observed);
                 }
             }
             continue;

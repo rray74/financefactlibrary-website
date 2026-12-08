@@ -31,6 +31,16 @@ const SOURCE_BROWSER_HEADERS = [
 ];
 
 /**
+ * Thrown when a site's firewall answered with its block page instead of the real page (Incapsula, the
+ * service in front of tenancy.govt.nz, did this to the server from 8 Dec 2026). It is told apart from an
+ * ordinary failed read so the source check can record it as "blocked": retrying does not help, and a
+ * block can last days, so it is not worth an alert straight away (see loadAttentionFacts()).
+ */
+class SourceBlockedException extends RuntimeException
+{
+}
+
+/**
  * One download. Returns [body or false, HTTP status (0 if none), curl's error text].
  * The user agent names this site; $browserHeaders adds SOURCE_BROWSER_HEADERS.
  */
@@ -84,6 +94,17 @@ function fetchPageText(string $url, bool $isRetry = false): string
         static $needsBrowserHeaders = [];
         $host = strtolower((string) parse_url($url, PHP_URL_HOST));
 
+        // Wait at least 2 seconds between requests to the same site, so a run that reads many pages from
+        // one site (19 from tenancy.govt.nz) does not look like a burst to its firewall.
+        static $lastRequestAt = [];
+        if (isset($lastRequestAt[$host])) {
+            $wait = 2.0 - (microtime(true) - $lastRequestAt[$host]);
+            if ($wait > 0) {
+                usleep((int) ($wait * 1000000));
+            }
+        }
+        $lastRequestAt[$host] = microtime(true);
+
         [$html, $status, $error] = fetchOverHttp($url, isset($needsBrowserHeaders[$host]));
 
         // Refused outright (403), or no proper answer at all (status 0: for example the
@@ -102,6 +123,12 @@ function fetchPageText(string $url, bool $isRetry = false): string
 
         if ($html === false || $status !== 200) {
             throw new RuntimeException("HTTP $status $error");
+        }
+        // A firewall's block page is a short 200 answer that names the firewall (Incapsula says "Request
+        // unsuccessful. Incapsula incident ID: ...", or sends a small page that loads /_Incapsula_Resource).
+        if (strlen($html) < 3000 && stripos($html, 'Incapsula') !== false) {
+            $lastRequestAt[$host] = microtime(true);
+            throw new SourceBlockedException("blocked by the site's firewall (Incapsula)");
         }
     }
 

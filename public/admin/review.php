@@ -239,7 +239,9 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                     </td>
                     <td class="tabular-nums font-semibold"><?= e(formatFactValue($fact)) ?></td>
                     <td class="text-xs">
-                        <?php if ($fact['check_result'] === 'source_error'): ?>
+                        <?php if ($fact['check_result'] === 'source_error' && $fact['check_note'] === 'blocked'): ?>
+                        The source site's firewall has blocked our automatic check for <?= (int) ($fact['blocked_days'] ?? 0) ?> days. Read it by hand
+                        <?php elseif ($fact['check_result'] === 'source_error'): ?>
                         Source page could not be opened
                         <?php elseif ($fact['check_note'] === 'tax_year_ended'): ?>
                         <?php // Year-specific figures need the new year's value, and often a new source page. ?>
@@ -287,6 +289,64 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
             </tbody>
         </table>
     </div>
+</section>
+<?php endif; ?>
+
+<?php // Figures whose source's firewall has blocked our automatic check for less than ADMIN_BLOCKED_DAYS (getFactsBlocked()). ?>
+<?php $blockedFacts = getFactsBlocked(); ?>
+<?php if (!empty($blockedFacts)): ?>
+<section class="mb-12">
+    <details class="collapse collapse-arrow border border-base-300 bg-base-100">
+        <summary class="collapse-title font-display text-xl font-semibold">
+            Couldn't be checked (<?= count($blockedFacts) ?>)
+        </summary>
+        <div class="collapse-content">
+            <p class="opacity-80 max-w-xl mb-4">
+                The source site's firewall is blocking our automatic check, so these figures could not be
+                compared with their pages. They are not counted under Needs a look or emailed until the
+                block has lasted <?= (int) ADMIN_BLOCKED_DAYS ?> days. A block usually lifts by itself; the figure can be read by hand
+                from a browser in the meantime.
+            </p>
+            <div class="overflow-x-auto rounded-box border border-base-300">
+                <table class="table table-sm">
+                    <thead>
+                        <tr class="text-left font-mono text-xs uppercase tracking-wide">
+                            <th>Fact</th>
+                            <th>Current value</th>
+                            <th>Blocked for</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <?php foreach ($blockedFacts as $fact): ?>
+                        <tr class="align-top">
+                            <td>
+                                <?= $subjectFlag($fact['primary_subject_id']) ?><a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" target="_blank" class="link link-hover">
+                                    <?= e($fact['label']) ?>
+                                </a>
+                                <span class="block font-mono text-xs opacity-70"><?= e($fact['fact_key']) ?></span>
+                                <?php if ($fact['source_url']): ?>
+                                <a href="<?= e($fact['source_url']) ?>" target="_blank" rel="noopener"
+                                    class="block text-xs link"><?= e($fact['source_name'] ?? 'Source') ?> &#8599;</a>
+                                <?php endif; ?>
+                            </td>
+                            <td class="tabular-nums font-semibold"><?= e(formatFactValue($fact)) ?></td>
+                            <td class="whitespace-nowrap"><?= (int) $fact['blocked_days'] ?> days</td>
+                            <td>
+                                <form method="post">
+                                    <input type="hidden" name="csrf_token" value="<?= e($_SESSION['csrf_token']) ?>">
+                                    <input type="hidden" name="fact_id" value="<?= (int) $fact['id'] ?>">
+                                    <input type="hidden" name="action" value="verify">
+                                    <button type="submit" class="btn btn-xs btn-outline"><?= icon('circle-check', 'size-3.5') ?>Still correct</button>
+                                </form>
+                            </td>
+                        </tr>
+                        <?php endforeach; ?>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </details>
 </section>
 <?php endif; ?>
 

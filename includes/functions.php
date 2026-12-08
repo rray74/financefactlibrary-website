@@ -650,6 +650,12 @@ function getFactsDueForReview(): array
 const ADMIN_WAITING_LAG_DAYS = 30;
 
 /**
+ * Days a source's firewall can block our automatic check before the figure is counted under "Needs a look"
+ * (until then it is listed under "Couldn't be checked" on the Review page, and not emailed).
+ */
+const ADMIN_BLOCKED_DAYS = 14;
+
+/**
  * Is a flagged figure just waiting for new data? Returns null if it needs a person now, or
  * ['until' => 'Y-m-d', 'text' => '...'] if it can wait until that day (added 6 Dec 2026).
  * Two cases, and both go back on the "Needs a look" count once their day passes:
@@ -699,7 +705,8 @@ function factWaitingUntil(array $fact, ?string $today = null): ?array
 /**
  * Published facts whose most recent check failed, split into those a person should look at now and
  * those that are only waiting for new data (factWaitingUntil()). Worked out once per request.
- * A figure whose source page could not be read is included only after two failed reads in a row.
+ * A figure whose source page could not be read is included only after two failed reads in a row, and one whose
+ * source's firewall blocks us only after ADMIN_BLOCKED_DAYS days (see getFactsBlocked()).
  *
  * @return array{look: array, waiting: array} waiting rows carry waiting_until and waiting_text.
  */
@@ -725,14 +732,42 @@ function loadAttentionFacts(): array
            AND (fc.result = 'not_found'
                 -- A page that could not be read is listed only once it has failed twice running (added 8 Dec 2026):
                 -- one bad read put 35 New Zealand figures on the list for a day although the pages were fine.
-                OR (fc.result = 'source_error' AND prev.result IN ('not_found', 'source_error')))
+                OR (fc.result = 'source_error' AND prev.result IN ('not_found', 'source_error'))
+                -- A firewall block (observed_value 'blocked') is always fetched here; it is sorted into the
+                -- 'blocked' group below until it has lasted ADMIN_BLOCKED_DAYS.
+                OR (fc.result = 'source_error' AND fc.observed_value = 'blocked'))
          ORDER BY fc.result DESC, src.publisher, f.label"
     )->fetchAll();
 
-    $split = ['look' => [], 'waiting' => []];
+    // How long each blocked figure has been blocked: from its first block after its last good or other result.
+    $blockedSince = [];
+    $blockedIds = array_column(array_filter($rows, fn($r) => $r['check_result'] === 'source_error' && $r['check_note'] === 'blocked'), 'id');
+    if ($blockedIds) {
+        $in = implode(',', array_map('intval', $blockedIds));
+        foreach (getDbConnection()->query(
+            "SELECT c.fact_id, MIN(c.checked_at) AS since
+             FROM fact_checks c
+             WHERE c.fact_id IN ($in)
+               AND c.id > COALESCE((SELECT MAX(o.id) FROM fact_checks o WHERE o.fact_id = c.fact_id
+                                    AND NOT (o.result = 'source_error' AND o.observed_value = 'blocked')), 0)
+             GROUP BY c.fact_id"
+        )->fetchAll() as $b) {
+            $blockedSince[(int) $b['fact_id']] = $b['since'];
+        }
+    }
+
+    $split = ['look' => [], 'waiting' => [], 'blocked' => []];
     foreach ($rows as $row) {
         $wait = factWaitingUntil($row);
-        if ($wait === null) {
+        $isBlocked = $row['check_result'] === 'source_error' && $row['check_note'] === 'blocked';
+        if ($isBlocked) {
+            $since = $blockedSince[(int) $row['id']] ?? $row['checked_at'];
+            $row['blocked_days'] = (int) floor((time() - strtotime($since)) / 86400);
+        }
+        if ($wait === null && $isBlocked && $row['blocked_days'] < ADMIN_BLOCKED_DAYS) {
+            // Blocked by the source's firewall for less than ADMIN_BLOCKED_DAYS: listed apart, not counted.
+            $split['blocked'][] = $row;
+        } elseif ($wait === null) {
             $split['look'][] = $row;
         } else {
             $row['waiting_until'] = $wait['until'];
@@ -755,6 +790,12 @@ function loadAttentionFacts(): array
 function getFactsNeedingAttention(): array
 {
     return loadAttentionFacts()['look'];
+}
+
+/** Figures whose source's firewall has blocked our check for fewer than ADMIN_BLOCKED_DAYS. Not counted as needing a look. */
+function getFactsBlocked(): array
+{
+    return loadAttentionFacts()['blocked'];
 }
 
 /** Flagged figures that are only waiting for new data (factWaitingUntil()), soonest first. Not counted as needing a look. */
