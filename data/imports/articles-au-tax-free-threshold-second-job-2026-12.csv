@@ -1,0 +1,50 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,tax-free-threshold-second-job-or-part-year,"Tax-free threshold: second job, changing jobs and part of the year","How the tax-free threshold works if you have more than one payer, change jobs or are an Australian resident for only part of the income year, and what happens if it is claimed twice.","Tax-Free Threshold: Second Job, Part Year","With a second job you generally claim the tax-free threshold from one payer only. See how claiming twice, changing jobs and part-year residency work.","The tax-free threshold lets an Australian resident for tax purposes earn the first {fact:au_tax_free_threshold} of income in an income year without paying tax. With more than one payer, you generally claim it from only one of them, and the usual choice is the payer who pays you the most. If you are a resident for only part of the year, you get a part-year threshold made up of a flat {fact:au_part_year_threshold_flat} plus up to {fact:au_part_year_threshold_extra_max}, depending on the number of months you were in Australia.
+
+## Why does a second job change how you claim it?
+
+The threshold belongs to you, not to each job. All your income counts towards it, whether it comes from an employer, a government agency such as Centrelink or work under an Australian business number (ABN). Each payer, though, can only see what it pays you. You tell a payer whether to apply the threshold on your tax file number (TFN) declaration, and if every payer applies it, the threshold is in effect counted more than once.
+
+## Which payer should apply the threshold?
+
+Where you have more than one payer at the same time, the threshold generally goes with the one paying you the highest salary or wage. The same applies if your income is a job plus a taxable pension or government allowance, or a job plus work you do under an ABN.
+
+Your other payers then withhold tax at the higher 'no tax-free threshold' rate. If you expect to earn above the threshold from all sources combined, the ATO says to ask the other payers to withhold at that rate, and a PAYG withholding variation application is another route to higher withholding. The aim is to make what is withheld during the year closer to what you owe at the end of it.
+
+## What happens if you claim it from two payers?
+
+If your total income from all payers is above the threshold and you have applied it with more than one of them, too little tax is likely to have been withheld. The shortfall comes out as a tax bill, due as a lump sum after your return is assessed. The ATO calls claiming it from several employers a common mistake.
+
+To stop applying it with a payer, you give that payer a withholding declaration. You can also ask a payer to withhold extra tax under a written agreement. Income from your own sole trader work or an online platform is different again: nobody withholds from it, so the ATO points to pay as you go (PAYG) instalments for prepaying that tax.
+
+## When can you claim it from every payer?
+
+You can apply it with each payer only if you are certain your income from all of them for the income year will be at or below {fact:au_tax_free_threshold}. If your income then rises above that figure, you need to give one of your employers a withholding declaration, so that payer stops applying the threshold.
+
+## What if you change jobs during the year?
+
+When one job ends and another begins, the old payer stops paying you, so it no longer applies the threshold. The payer you move to can apply it even if the previous one did. You choose by completing a TFN declaration for that employer. The ATO works out your total tax once you lodge your return, with every payer's income together.
+
+## How does the part-year threshold work?
+
+Someone who holds Australian tax residency for just part of an income year gets a reduced, part-year threshold in place of the full one. It is built from two parts:
+
+| Part | How it is set |
+|---|---|
+| Flat amount | {fact:au_part_year_threshold_flat} |
+| Additional amount | Up to {fact:au_part_year_threshold_extra_max}, in proportion to the months you were in Australia, counting the month you arrived |
+
+A person who is a non-resident for the whole year cannot claim the threshold, so tax applies to every dollar of Australian income. Tax residency is its own test and does not follow immigration status. You can be a resident for tax purposes without being a citizen or permanent resident, and you can hold a visa without being a resident.
+
+## Does withholding settle your final tax?
+
+No. During the year a payer only withholds an estimate. After the income year the ATO assesses all your income against all the tax withheld. If too much was withheld you receive a refund, and if too little you get a bill. The [Income Tax Rates](/au/tax/income-tax/income-tax-rates-australia/) page shows the rates your total taxable income is assessed at, and the [Medicare Levy](/au/tax/income-tax/medicare-levy/) page covers the levy that is added.
+
+## What this guide doesn't cover
+
+It leaves out the residency tests, working holiday makers, the newcomer rules and the way a study loan repayment is withheld across several jobs. The [Tax-Free Threshold](/au/tax/income-tax/tax-free-threshold/) page has the threshold figures on their own.
+","ATO: Tax-free threshold | https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/tax-free-threshold
+ATO: How to claim the tax-free threshold | https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/tax-free-threshold/how-to-claim-the-tax-free-threshold
+ATO: Multiple jobs or change of job | https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/working-as-an-employee/tax-free-threshold/multiple-jobs-or-change-of-job
+ATO: Paying tax on multiple sources of income | https://www.ato.gov.au/individuals-and-families/jobs-and-employment-types/tax-free-threshold/paying-tax-on-multiple-sources-of-income
+ATO: Your tax residency | https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/your-tax-residency",/au/tax/income-tax/tax-free-threshold/|/au/tax/income-tax/income-tax-rates-australia/|/au/tax/income-tax/medicare-levy/,published
