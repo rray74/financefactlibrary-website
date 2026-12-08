@@ -50,6 +50,27 @@ Reserve: Carer's Allowance (earnings limit, carer premium, underlying entitlemen
 
 Rules for drafting these: read every figure live from the official page (search summaries disagreed on the Carer's Allowance earnings limit and the student loan thresholds, so none is used). Every figure is a `{fact:key}` placeholder pointing at an existing published fact; add missing facts by CSV first. A claim in one search source that tax rates on savings income rise in April 2027 is unverified: check GOV.UK before it goes in, and probably leave it out. Tenancy deposits: England only, say so. Premium Bonds: no dated claims.
 
+## First batch: Australia (5), approved by Richard 8 Dec 2026
+
+Topics came from the published AU pages (7 of 45 on 8 Dec) and faint Search Console signals (AU queries had 0 clicks and under 20 impressions each). All five are written, approved, pushed and imported on the server with `--reviewed` on 8 Dec 2026. Source rule: the AU sources allowed are ato.gov.au, servicesaustralia.gov.au and fairwork.gov.au (and the other national bodies in `FACT_SOURCE_ALLOWLIST`); moneysmart.gov.au and dss.gov.au are not allowed.
+
+| # | Article (slug) | CSV | Links to (P published, D draft on 8 Dec) | State |
+|---|---|---|---|---|
+| 1 | Medicare levy vs Medicare levy surcharge (`medicare-levy-vs-medicare-levy-surcharge`) | `articles-au-medicare-levy-vs-surcharge-2026-12.csv` | Medicare levy P, Medicare levy surcharge P, Income tax rates P | Queued, first in line |
+| 2 | Tax-free threshold: second job, changing jobs and part of the year (`tax-free-threshold-second-job-or-part-year`) | `articles-au-tax-free-threshold-second-job-2026-12.csv` | Tax-free threshold P, Income tax rates P, Medicare levy P | Queued |
+| 3 | How HELP repayments are worked out (`how-help-repayments-are-worked-out`) | `articles-au-help-repayments-worked-out-2026-12.csv` | HELP loan repayments P, Income tax rates P, Medicare levy P | Queued |
+| 4 | Minimum wage and casual loading (`minimum-wage-and-casual-loading`) | `articles-au-minimum-wage-casual-loading-2026-12.csv` | Minimum wage P, Casual employment D, Annual leave D | Held: only 1 published page; releases once Casual employment or Annual leave is out |
+| 5 | How the Age Pension income and assets tests work (`how-the-age-pension-income-and-assets-tests-work`) | `articles-au-age-pension-income-assets-tests-2026-12.csv` | Age Pension P, Age Pension income and assets tests D, Pensioner Concession Card D | Held: same reason |
+
+Added fact: `au_casual_loading_nmw` (25% casual loading for award and agreement free casuals, Fair Work Ombudsman minimum wages fact sheet), owned by the Casual Employment page (`au-casual-loading-nmw-2026-12.csv`).
+
+Things learned:
+- **Unsourceable claims are left out.** The Age Pension article does not say that the lower of the two tests decides the rate, or that the home is not counted: no readable allowed page states either (Services Australia's asset types pages are hub pages or HTTP errors, its PDFs can't be read, DSS and MoneySmart don't say it). Add them if a readable official page turns up.
+- **ATO and Services Australia pages are unstable.** They returned an "unavailable" notice or HTTP 403 or 0 for stretches on 8 Dec, from the Mac and the server. Retry, or use the address a card already cites (the old `/jobs-and-employment-types/tax-free-threshold/...` path worked when the newer one did not).
+- **Don't re-use the ATO's or Fair Work's wording for a rule**: the near-copy check scores 60 to 70% on sentences that restate a rule. Restate in different order, and don't type dollar results that depend on a changing rate.
+- `scripts/export-page-text.php` writes a dated CSV into `data/imports/` even when only reading a page: delete it afterwards.
+- Reserves: how marginal tax rates work (overlaps Income tax rates); First Home Super Saver Scheme vs 5% Deposit Scheme; super contribution caps and carry-forward.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
