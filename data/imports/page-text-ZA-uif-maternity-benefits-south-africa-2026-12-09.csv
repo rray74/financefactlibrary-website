@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,government-payments,uif-maternity-benefits-south-africa,UIF Maternity Benefits,"How maternity benefits from the Unemployment Insurance Fund (UIF) work in South Africa: who can claim, how long the benefits last, how to claim and whether tax is payable.","## Who can claim
+
+An employed female UIF contributor can apply once she goes on maternity leave, provided what she receives is less than her normal wages. Nobody can claim who gets Compensation Fund benefits for a work injury or disease, who gets benefits from another unemployment fund, or whom the UIF has suspended from claiming for fraud.
+
+## How long
+
+The Department of Employment and Labour's guide gives {fact:za_uifm_weeks} of benefit. A miscarriage in the third trimester or a stillbirth gives {fact:za_uifm_loss}. The guide says to apply as soon as the leave begins.
+
+## Claiming
+
+The application forms and supporting documents go to a labour centre, and payment is made into the worker's bank account. An overpayment has to be repaid.
+
+## Tax
+
+According to the guide, the benefits are not taxed.
+
+## The age of the guide
+
+The guide page behind this summary was last modified in 2013, so check the Department's current guidance before relying on it.
+",UIF Maternity Benefits South Africa,"Workers on maternity leave in South Africa can claim UIF maternity benefits for {fact:za_uifm_weeks}. See who can claim, how to apply and if they are taxed.",,
