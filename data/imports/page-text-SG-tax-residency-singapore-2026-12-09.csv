@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,income-tax,tax-residency-singapore,"Tax Residency and Non-Resident Tax","Who counts as a tax resident in Singapore, how foreigners qualify by days or years of stay, and how non-residents are taxed on employment and other income.","## Tax follows residency
+
+Everything earned in Singapore is taxable, and the amount owed turns on your status as a tax resident or non-resident. Each calendar year's income is taxed in the following Year of Assessment (income earned in 2025, for example, is assessed in the Year of Assessment 2026).
+
+## Who is a tax resident
+
+Citizens and Permanent Residents are tax residents if Singapore is where they normally live, leaving aside temporary absences. A foreigner is a tax resident for a year if any of these apply:
+
+- Their time in Singapore, living or working, reached {fact:sg_res_days} in the calendar year before.
+- They stayed or worked there across {fact:sg_res_years} in a row, in which case they count as a resident for all of them, even if the first and third years were under {fact:sg_res_days}.
+- They worked in Singapore across two calendar years and their total stay, including time in Singapore just before and after the job, was at least {fact:sg_res_days}. This route is for foreign employees who came to Singapore from 1 January 2007, and directors, public entertainers and professionals cannot use it.
+
+A foreigner on a work pass valid for {fact:sg_res_pass} or more is also treated as a resident, though the status is reviewed against the residency rules at tax clearance when the job ends. Stays shorter than {fact:sg_res_days} otherwise make someone a non-resident.
+
+Days of employment include weekends and public holidays. Temporary absences, such as holiday leave, and absences incidental to the job, such as business trips, still count towards the total.
+
+## How residents are taxed
+
+Residents are taxed on what they earn in Singapore. Income from abroad that is brought in is exempt, unless it arrives through a partnership in Singapore. A resident can claim deductions for expenses and donations, and personal reliefs, and pays tax at progressive rates.
+
+## How non-residents are taxed
+
+Non-residents are also taxed on everything earned in Singapore. They may deduct expenses and donations but get no personal reliefs. On employment income, the tax is the greater of a flat {fact:sg_nr_emp} and what the progressive resident rates would produce. Other income, including director's fees and consultant's fees, is as a rule taxed at {fact:sg_nr_other}.
+
+## Short-term employment can be exempt
+
+Pay from a short spell of work in Singapore, no longer than {fact:sg_nr_short} in the year, is exempt for a non-resident. The exemption does not apply to directors, public entertainers or professionals, who include foreign experts, speakers, consultants, trainers and coaches. It also does not apply where absences from Singapore are incidental to the Singapore job, in which case all the income, including pay for work done abroad, is taxable in Singapore.
+","Singapore Tax Residency: {fact:sg_res_days}","A foreigner who stays or works in Singapore for {fact:sg_res_days} in a year is a tax resident. See the other ways to qualify and the flat rates for non-residents.",,
