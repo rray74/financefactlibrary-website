@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,travel-taxes,international-air-travel-tax-south-africa,Tax on International Air Travel,"How the tax on international air travel works in South Africa: the amount per passenger, which flights it covers, who collects it and when it is paid to SARS.","## What it is
+
+Air Passenger Tax is paid by travellers leaving South Africa by air. SARS says it supports air travel infrastructure. Only international departures are covered, so domestic flights are not, and charter flights are included. It is provided for in section 47B of the Customs and Excise Act, 1964.
+
+## The amounts
+
+SARS's table of tax rates sets two amounts per passenger:
+
+- {fact:za_apt_intl} on international flights in general
+- {fact:za_apt_beln} on flights to Botswana, eSwatini, Lesotho and Namibia
+
+## Who collects it
+
+The airline collects the tax from the passenger and passes it on to SARS. Operators, their appointed agents and charter operators account to SARS monthly, once passenger manifests are reconciled. Payment is due {fact:za_apt_days} after the month ends, or by the business day before if that date is not a business day. Late payment can attract interest and penalties. Airlines that carry only cargo must register but pay no tax.
+
+## Registering
+
+To register, operators, agents and charter companies go to the OR Tambo International Airport branch office of Customs and Excise. They then join SARS eFiling for the monthly APT201 return and payments.
+",International Air Travel Tax,South Africa charges Air Passenger Tax of {fact:za_apt_intl} per passenger on most international flights and {fact:za_apt_beln} to some neighbours. See who collects it and when.,,
