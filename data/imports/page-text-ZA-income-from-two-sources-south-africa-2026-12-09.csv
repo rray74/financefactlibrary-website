@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,income-from-two-sources-south-africa,Income from Two Sources,"Why tax deducted by two employers may not be enough in South Africa, the PAYE percentages SARS suggests employers deduct, and the other way to cover the shortfall.","## Why two employers can leave tax to pay
+
+South African tax adds all of a person's income into one sum and applies the progressive rate table to the total on assessment. With one employer, the PAYE deducted over the year should match the tax on assessment. With two, each deducts the right PAYE only on the salary it pays. Added together and run through the rate table, the total can come to more than the PAYE deducted, leaving extra tax to pay on assessment.
+
+## Option 1: a higher percentage from every employer
+
+SARS's first suggestion is to estimate your total taxable income for the year by adding the salaries, look up the recommended percentage for that combined income in SARS's table, and ask each employer to deduct at least that percentage. Every employer should use the same percentage. The table is only an estimate, so the PAYE can still come out too high or too low.
+
+For a person under 65, the table recommends 0% for combined taxable income up to {fact:za_thr_under65}. Above that, the recommended percentage is:
+
+- {fact:za_two_u65_1} for combined taxable income of R99,001 to R153,250
+- {fact:za_two_u65_2} for R153,251 to R171,300
+- {fact:za_two_u65_3} for R171,301 to R245,100
+- {fact:za_two_u65_4} for R245,101 to R383,100
+- {fact:za_two_u65_5} for R383,101 to R530,200
+- {fact:za_two_u65_6} for R530,201 to R695,800
+- {fact:za_two_u65_7} for R695,801 to R887,000
+- {fact:za_two_u65_8} for R887,001 to R1,878,600
+- {fact:za_two_u65_9} for R1,878,601 to R10,000,000
+- {fact:za_two_u65_10} for anything above R10,000,000
+
+The same table gives lower percentages for people aged 65 to 74 and for those aged 75 and over.
+
+## Option 2: extra PAYE from one employer or pension fund
+
+SARS's second suggestion is to ask one or more employers or pension funds to withhold more PAYE. It is a little harder. You estimate total taxable income from all salaries and pensions, work out the income tax on it from the rate table less the rebate, and subtract the PAYE all employers and pension funds are expected to deduct. That shortfall is then recovered through additional monthly deductions across the remaining months. SARS notes that you may want help from SARS, a tax practitioner or a payroll department.
+",Income from Two Sources South Africa,"Two employers in South Africa each deduct PAYE on their own pay. See why that can leave tax to pay and the percentages SARS suggests, from {fact:za_two_u65_1}.",,
