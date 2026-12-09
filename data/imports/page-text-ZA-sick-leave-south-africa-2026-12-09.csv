@@ -1,0 +1,13 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,pay-and-leave,sick-leave-south-africa,Sick Leave,"How sick leave works in South Africa under the Basic Conditions of Employment Act: how many paid days a worker gets, the first six months of employment, and when proof of illness can be asked for.","## Paid sick days
+
+Over a {fact:za_sl_cycle} cycle, a worker can take paid sick leave equal to the days they normally work in {fact:za_sl_weeks}. In the first 6 months of a job the entitlement builds more slowly, at one paid day for each {fact:za_sl_first} worked.
+
+## Proof of illness
+
+An employer can ask for proof before paying. A medical certificate may be required when an absence runs longer than {fact:za_sl_cert} in a row, or when the worker is often away, which the Department defines as more than twice in 8 weeks.
+
+## Who is outside the rules
+
+People who work under 24 hours a month, people receiving compensation for an occupational injury or disease, and leave given beyond the Act's minimum are all outside these rules. Only a few groups fall outside the Act: the Defence Force, the intelligence agency, the Secret Service and unpaid charity volunteers.
+",Sick Leave in South Africa,"Paid sick leave in South Africa equals the days a worker normally works in {fact:za_sl_weeks}, over {fact:za_sl_cycle}. See the first six months and the certificate rule.",,
