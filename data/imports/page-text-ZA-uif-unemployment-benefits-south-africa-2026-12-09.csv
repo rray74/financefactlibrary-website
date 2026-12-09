@@ -1,0 +1,15 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,government-payments,uif-unemployment-benefits-south-africa,UIF Unemployment Benefits,"Who can claim unemployment benefits from the Unemployment Insurance Fund (UIF) in South Africa, who cannot, and how soon after losing work you must apply.","## Who can claim
+
+A contributor whose employer ends their employment can apply to the Unemployment Insurance Fund (UIF) for benefits, but only if contributions were paid while they worked. The employee's share is {fact:za_uif_emp} of pay, up to the earnings ceiling.
+
+Resigning, being suspended or absconding rules out a claim. The one exception is a resignation that the Commission for Conciliation, Mediation and Arbitration (CCMA) regards as constructive dismissal, which can still support a claim.
+
+## The steps
+
+Register as a work seeker. Then apply promptly once you are out of work, and no later than {fact:za_uifu_months} after your employment ended.
+
+## What the page leaves out
+
+The government's service page points to the Department of Employment and Labour and the Unemployment Insurance Act, 2001 (Act 63 of 2001) for the rules, and to the UIF for how to claim. It does not say how much the benefits pay or for how long.
+",UIF Unemployment Benefits South Africa,You can claim UIF unemployment benefits in South Africa if your employer ended your service. Apply within {fact:za_uifu_months} and register as a work seeker.,,
