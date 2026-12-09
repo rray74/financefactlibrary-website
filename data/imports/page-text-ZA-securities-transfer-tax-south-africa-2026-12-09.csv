@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,investment-taxes,securities-transfer-tax-south-africa,Securities Transfer Tax,"How Securities Transfer Tax works in South Africa: what counts as a security, the rate, who is liable to pay it and when it is due for listed and unlisted shares.","## What is taxed
+
+The tax applies whenever a security changes hands. Securities are company shares and depository receipts, plus members' interests in close corporations. It reaches securities issued by South African companies and close corporations, and those of foreign companies listed on an exchange. Moving securities from a member's restricted stock accounts into its general restricted stock account is covered too. The tax started on 1 July 2008.
+
+## The rate
+
+The rate is {fact:za_stt_rate}, for listed and unlisted securities alike.
+
+## Who must pay
+
+Liability depends on how the transfer is made.
+
+- Listed securities moved through a member or participant: the member or participant is the one liable, and it may pass the cost on to the buyer.
+- Other transfers of listed securities: the person receiving the security owes the tax and pays through the member or participant that keeps the security in custody. Where there is none, payment goes through the issuing company.
+- Unlisted securities: the issuing company owes the tax and may recover it from the recipient, who has to notify the company of the transfer within {fact:za_stt_inform_days}.
+
+## Declaring and paying
+
+Every transfer needs an electronic declaration on SARS's e-STT system, which is also the only way to pay. For listed securities, payment is due by the 14th of the following month. For unlisted securities, it is due within {fact:za_stt_unlisted_months} of the end of the month of the transfer. Late or short payment attracts interest, and a {fact:za_stt_penalty} penalty applies to an unpaid amount or to a missing or wrong declaration.
+",Securities Transfer Tax South Africa,"Securities Transfer Tax in South Africa is charged at {fact:za_stt_rate} on transfers of shares. See what counts as a security, who must pay and when it is due.",,
