@@ -1,7 +1,7 @@
 jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
 SG,work-and-benefits,pay,paying-salary-singapore,"When Salary Must Be Paid","When salary and overtime must be paid in Singapore, when final pay is due after resigning or dismissal, how salary is paid and what to do if it is late.","## Salary is due at least monthly
 
-Where the Employment Act applies, wages must be paid monthly at the least, and weekly or fortnightly payment is also allowed. The deadline is {fact:sg_pay_days} after the salary period ends, with {fact:sg_pay_ot} allowed for overtime pay. Singapore has no minimum wage, so pay is for the employer and the employee, or their union, to negotiate.
+Where the Employment Act applies, wages must be paid monthly at the least, and an employer may choose shorter intervals. The deadline is {fact:sg_pay_days} after the salary period ends, with {fact:sg_pay_ot} allowed for overtime pay. Singapore has no minimum wage, so pay is for the employer and the employee, or their union, to negotiate.
 
 ## What counts as salary
 
