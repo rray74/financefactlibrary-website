@@ -86,6 +86,21 @@ $metaDescription = 'Rates, thresholds and figures that matter for ' . $countryAd
     . ' personal finance, checked against primary sources and dated.';
 $categories = getCategoriesForCountry((int) $country['id']);
 
+// A country with nothing published yet (just switched on, mid-drip) is kept out of search results until it has a page.
+// sitemap.php already leaves its home out by the same rule (a listing page appears only once it holds a published
+// subject), and category.php and subcategory.php do the same, so this page now says noindex too. check-site.php
+// failed every new country's home ("linked from a country home, not in the sitemap, and not marked noindex") until
+// its first page published. It indexes itself as soon as one page goes live.
+$noindex = true;
+foreach ($categories as $cat) {
+    foreach (getSubcategoriesByCategoryId((int) $cat['id']) as $sc) {
+        if (getSubjectsBySubcategoryId((int) $sc['id'])) {
+            $noindex = false;
+            break 2;
+        }
+    }
+}
+
 // Feed discovery for the country's Recent changes feed (see header.php), and the link to the page itself below.
 $feedUrl = changesFeedUrl($country['url_prefix']);
 $feedTitle = SITE_NAME . ': ' . $countryAdjective . ' figure changes';
