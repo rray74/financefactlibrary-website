@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,cpf,cpf-wage-ceilings-singapore,"CPF Wage Ceilings","What counts as wages for CPF in Singapore, how Ordinary Wages and Additional Wages differ, and the monthly and yearly ceilings that cap the wages on which contributions are paid.","## Only wages count, and a ceiling caps them
+
+What is due to an employee in a calendar month, Ordinary Wages plus Additional Wages (together called Total Wages), is the base for CPF contributions. Two ceilings limit the amount: a monthly ceiling on Ordinary Wages and a yearly ceiling on total wages, which works through the Additional Wage ceiling.
+
+## What counts as wages
+
+Under the CPF Act, a payment is wages when it is money paid for someone's employment, and a bonus due or granted to them is included. Basic pay, overtime pay, bonuses, allowances such as meal and transport allowances, commissions and cash incentives all count.
+
+Three kinds of payment do not: termination benefits, such as retrenchment benefit, which are not given for work done; reimbursements for spending on the employer's behalf, up to the amount spent; and non-cash benefits or gifts in kind, such as a commemorative watch.
+
+## Ordinary Wages and Additional Wages
+
+Wages are Ordinary Wages for a month if they are given for work in that month and are payable by the {fact:sg_cpf_ow_due} of the next month, as a monthly salary is. All other wages are Additional Wages, such as an annual performance bonus.
+
+## The Ordinary Wage ceiling
+
+For every employee, the monthly limit on Ordinary Wages that attract contributions is {fact:sg_cpf_ow_ceiling}. An employee whose Ordinary Wages for a month are higher is charged contributions on the ceiling amount only.
+
+## The Additional Wage ceiling
+
+A separate yearly limit applies to Additional Wages, counted for each employee and each employer. It is worked out as the annual salary ceiling of {fact:sg_cpf_annual_ceiling} less the Ordinary Wages subject to CPF for the year.
+","Singapore CPF Wage Ceiling: {fact:sg_cpf_ow_ceiling}","CPF contributions in Singapore are paid on Ordinary Wages up to {fact:sg_cpf_ow_ceiling} a month. See what counts as wages and how the Additional Wage ceiling works.",,
