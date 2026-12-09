@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,pay,progressive-wage-model-cleaning-singapore,"Progressive Wage Model for Cleaners","The minimum monthly wages for cleaners under the Progressive Wage Model in Singapore, which jobs and workers it covers, and the bonus and training that go with it.","## There is no minimum wage, but cleaners have required wages
+
+Singapore has no national minimum wage. The Progressive Wage Model (PWM) makes certain monthly basic wages mandatory for cleaners who are Singapore citizens or Permanent Residents, with higher pay at each step up in job level. It was developed by the Tripartite Cluster for Cleaners and falls under the Cleaning Business Licence scheme run by the National Environment Agency, so a cleaning company has to meet it to get or renew its licence.
+
+## Who it covers
+
+The requirements apply to citizen and Permanent Resident cleaners employed by licensed cleaning businesses, and to those employed in-house by firms that hire foreign workers. Foreign cleaners are outside the requirement, although employers are encouraged to apply the same principles to them. The model has three groups of jobs, each with its own job levels:
+
+- **Group 1** is cleaning at offices and commercial sites, for example schools, hospitals and condominiums.
+- **Group 2** is cleaning in places that serve food and drink, for example hawker centres and restaurants.
+- **Group 3** is conservancy work for town councils and public cleansing.
+
+## What the wages cover
+
+The wages on this page are for full-time cleaners working {fact:sg_pwm_hours_low} to {fact:sg_pwm_hours_high} a week, and part-time wages are pro-rated. Each year, on 1 July, the required wage steps up to the next amount on a published schedule. The General Cleaner and Indoor Cleaner level is the lowest, and the Supervisor level is above the multi-skilled level. The food and beverage group adds a Table-top Cleaner level between the lowest two. Conservancy has driver levels at the top.
+
+## Bonus and training
+
+A yearly PWM Bonus is also due to eligible cleaners, outsourced or in-house, and it must be worth no less than {fact:sg_pwm_bonus} of basic monthly wages. Cleaners who are citizens or Permanent Residents must also meet training requirements. Outsourced cleaners must complete a workplace safety and health module plus a core Workforce Skills Qualification module. In-house staff can meet the requirement with one WSQ course or with one training programme run by the employer.
+
+## Checking your pay
+
+Employees can look up their salary details and whether they are paid the correct wage on the Progressive Wage Portal.
+","Singapore Cleaner Progressive Wage","Full-time general cleaners must be paid at least {fact:sg_pwm_general} a month under the Progressive Wage Model. See other levels, the bonus and who is covered.",,
