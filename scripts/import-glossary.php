@@ -212,8 +212,10 @@ foreach ($rows as $row) {
     // ---- Write ----
     $pdo->beginTransaction();
     try {
-        // Changed text is no longer reviewed; --reviewed stamps what this run writes.
-        $reviewedSql = $stampReviewed && ($changed || $current === null) ? 'NOW()' : ($changed ? 'NULL' : 'reviewed_at');
+        // Changed text is no longer reviewed; --reviewed stamps what this run writes. It also stamps an UNCHANGED term that
+        // has never been reviewed (the normal route: import unreviewed, read it, then run again with --reviewed), and
+        // never overwrites a date that is already there.
+        $reviewedSql = $stampReviewed && ($changed || $current === null || empty($current['reviewed_at'])) ? 'NOW()' : ($changed ? 'NULL' : 'reviewed_at');
         if ($current === null) {
             $stmt = $pdo->prepare(
                 'INSERT INTO glossary_terms (jurisdiction_id, term, slug, aliases, short_definition, body, source_url,
