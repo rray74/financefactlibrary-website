@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,tax-filing,income-tax-filing-singapore,"Filing an Income Tax Return","Who has to file an income tax return in Singapore, how the No-Filing Service and the Auto-Inclusion Scheme work, the filing deadline and how to change a tax bill.","## You file if IRAS tells you to
+
+If IRAS contacts you by letter, form or SMS and asks you to file, you have to. That holds no matter how little you earned last year and even if your employer is in the Auto-Inclusion Scheme. A non-resident with any Singapore income in the year before must file, whatever the sum. The Filing Checker on IRAS's site lets you test whether you need to file when you have not had a notification. Returns are filed on the myTax Portal with a Singpass or Singpass Foreign user Account, or on paper.
+
+## Key dates
+
+Filing runs from {fact:sg_file_start} to {fact:sg_file_due}. Applying on the myTax Portal can win you up to {fact:sg_file_ext} more. If you change your mind after filing, you can re-file once, by the same deadline.
+
+## The No-Filing Service
+
+Some people are told they are on the No-Filing Service (NFS). They do not need to file. IRAS fills in their return from the income information it holds and from the reliefs claimed in the previous Year of Assessment, and they can preview and verify it by the deadline. If something is wrong or missing, such as rental income, they can file a return instead. No extension is given to those on the NFS.
+
+Self-employed people can also be pre-filled: those with commission income of {fact:sg_file_sep} or less, and those who earn driving income as a private hire car or taxi driver. Partnership income, other income IRAS does not pre-fill, or employment expenses claimed the year before all rule a person out.
+
+## The Auto-Inclusion Scheme
+
+Employers in the Auto-Inclusion Scheme (AIS) send their employees' income information to IRAS by {fact:sg_file_aisdate} each year, and it is pre-filled in the return. You can check whether your employer takes part with the AIS Organisation Search. An employee still has to file if notified, or if they have other income to declare or reliefs to claim. When the pre-filled details are missing from the return, tick the option saying your employer will send them when e-filing, or put 0 for employment income and deductions made through salary on a paper return.
+
+## After your tax bill arrives
+
+The Notice of Assessment is the tax bill. If you were not told to file, it is based on the income your employer reported, the reliefs approved in the previous assessment year and other information IRAS holds. If anything in it is wrong, use the Amend Tax Bill service within {fact:sg_file_amend} of the date on the bill. Checking that the bill is right is down to you.
+","Singapore Income Tax Filing: {fact:sg_file_due}","The Singapore individual income tax filing deadline is {fact:sg_file_due}, with filing open from {fact:sg_file_start}. See who must file, the No-Filing Service and extensions.",,
