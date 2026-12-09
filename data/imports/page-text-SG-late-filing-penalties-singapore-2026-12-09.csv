@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,tax-filing,late-filing-penalties-singapore,"Late or Non-Filing of Income Tax Returns","What IRAS can do when an individual income tax return is filed late or not at all in Singapore: estimated tax, composition offers, court action and the appeal route.","## Late or no filing is an offence
+
+Missing the due date for an income tax return, or never filing one, breaks the law. To recover the position, IRAS can raise an estimate of the tax, offer to settle the offence by composition, or call the person to court. A person told to file must do so even when they earned nothing, and even when their employer has sent their income to IRAS, unless they have been told they are on the No-Filing Service. Someone notified after the usual deadline must file by the date in the notification.
+
+## An estimated tax bill
+
+IRAS can raise an estimated Notice of Assessment from earlier years' income or other information, and it may assume that the income has gone up. The estimated tax is payable within {fact:sg_late_pay} of the notice, even if the person is objecting, and late payment brings penalties. The person should file the return, and any documents such as a certified Statement of Accounts, at once. Tax paid in excess of what the return shows is refunded.
+
+## Composition
+
+In place of prosecution, IRAS may offer a composition amount of up to {fact:sg_late_comp} for each offence, set according to the person's past compliance. To avoid prosecution, the person pays it and files the overdue return by the date given. GIRO cannot be used, and the payment settles any unpaid tax. Court action can still follow if the return is not filed after paying.
+
+To ask for the composition amount to be waived, use the Appeal for Penalty Waiver service on the myTax Portal. Appeals are considered only if the overdue returns were filed by the date in the offer and the person filed on time for the past 2 years.
+
+## Court action
+
+A Notice to Attend Court or a summons may be issued if the return or the composition payment has not arrived by its due date. Filing the outstanding return and paying the composition amount by the deadline in the notice avoids attending. To ask for more time, the person must attend court on the date given and request a postponement. Missing the hearing can lead to further action, which may include a warrant of arrest. A conviction can bring a fine of up to {fact:sg_late_fine} for each offence, and the return must still be filed.
+
+## Two or more years of missing returns
+
+Where returns for {fact:sg_late_years} or more are missing, a conviction can mean a penalty of twice the tax assessed plus a fine of up to {fact:sg_late_fine} for each offence. Someone who does not pay what the court orders can be jailed for as long as {fact:sg_late_jail}.
+","Singapore Late Tax Filing Penalties","Not filing a Singapore tax return on time is an offence. See estimated bills, the {fact:sg_late_comp} composition limit, court fines and how appeals work.",,
