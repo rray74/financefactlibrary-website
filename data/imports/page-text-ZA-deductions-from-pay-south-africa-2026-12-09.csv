@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,pay-and-leave,deductions-from-pay-south-africa,Deductions from Pay,"When an employer in South Africa can deduct money from a worker's pay: the conditions, the limit on deductions for damage or loss, and how quickly fund contributions must be paid over.","## When pay can be reduced
+
+Under section 34 of the Basic Conditions of Employment Act, an employer may take money from pay only where the worker has agreed in writing to a debt being deducted, or where the deduction is made under a collective agreement, a law, a court order or an arbitration award. The Department of Employment and Labour gives UIF contributions as an example of a law.
+
+## Damage or loss
+
+For loss or damage that the worker caused, all of the following must be met:
+
+- a fair procedure, which includes letting the worker argue against the deduction
+- the worker's written consent
+- a ceiling of {fact:za_ded_pct} of net pay
+
+## Benefit funds
+
+Money taken from pay for benefit funds, and the employer's own contributions to them, must reach the fund within {fact:za_ded_days}. The funds include pension, provident, retirement and medical aid funds.
+
+## Who is covered
+
+Workers who work under 24 hours a month are outside the deductions rules. Only a few groups fall outside the Act: the Defence Force, the intelligence agency, the Secret Service and unpaid charity volunteers.
+",Deductions from Pay in South Africa,An employer in South Africa can deduct from pay only if the worker agrees in writing or the law requires it. See the {fact:za_ded_pct} limit for damage and loss.,,
