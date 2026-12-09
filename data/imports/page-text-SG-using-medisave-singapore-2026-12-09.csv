@@ -1,0 +1,35 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,cpf,using-medisave-singapore,"Using MediSave","What MediSave can pay for in Singapore, whose MediSave can be used, which insurance premiums it covers and the daily and yearly limits for rehabilitation and palliative care.","## MediSave is a healthcare savings account
+
+MediSave is the part of CPF kept for healthcare costs. It holds money to pay for medical costs over a lifetime, especially in retirement. The Basic Healthcare Sum is the most a MediSave account can hold. It is adjusted every year until the account holder is 65, and fixed from then on.
+
+## Whose MediSave you can use
+
+MediSave is not only for the account holder. It can also pay for a spouse, a child, a parent, a grandparent or a sibling. Nationality does not matter for a spouse, child or parent, but a grandparent or sibling must be a Singapore Citizen or Permanent Resident. MediSave can be used at all public healthcare institutions and at participating medical institutions, such as private hospitals, GP clinics and specialist clinics.
+
+## What it can pay for
+
+- **Outpatient care:** only selected treatments, among them chronic disease management, vaccinations, screenings and CT or MRI scans.
+- **Hospital stays and day surgery.**
+- **Insurance premiums:** MediShield Life, Integrated Shield Plans, ElderShield and CareShield Life.
+- **Long-term disability care:** MediSave Care pays a monthly cash amount to people with severe disabilities, as a separate scheme.
+
+## Rehabilitation
+
+Rehabilitative care is paid by the day, and some settings also have a yearly cap.
+
+| Where the care is given | Paid each day | Yearly cap |
+|---|---|---|
+| Community hospital, as an inpatient | {fact:sg_ms_community} | - |
+| Convalescent hospital, as an inpatient | {fact:sg_ms_conv} | {fact:sg_ms_conv_yr} |
+| Day rehabilitation centre, for each service | {fact:sg_ms_dayrehab} | {fact:sg_ms_dayrehab_yr} |
+| Day hospital, as an outpatient | {fact:sg_ms_dayhosp} | {fact:sg_ms_dayhosp_yr} |
+
+## Palliative care
+
+A stay in an approved inpatient hospice is covered for palliative care: up to {fact:sg_ms_pall_gen} a day for general care, rising to {fact:sg_ms_pall_spec} a day where the care is specialised. It can also pay for home palliative care and day hospice care. A terminally ill patient has no limit on withdrawals from their own MediSave for the bill. A family member's MediSave can be used too, up to {fact:sg_ms_family} for each patient over a lifetime.
+
+## Paying and claiming
+
+To use MediSave, tell the medical institution you want to, then follow its process. If you have paid already, you can claim reimbursement afterwards.
+","Singapore MediSave: What It Pays For","MediSave pays for hospital stays, selected outpatient care, premiums and hospice care, within limits. See whose MediSave you can use and the daily limits.",,
