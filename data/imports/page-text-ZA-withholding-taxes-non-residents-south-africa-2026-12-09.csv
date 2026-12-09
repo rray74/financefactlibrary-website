@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,international-tax,withholding-taxes-non-residents-south-africa,Withholding Taxes on Royalties and Foreign Entertainers,"How South Africa taxes royalties paid to foreign persons and the earnings of foreign entertainers and sportspersons: the rates, the exemptions, and what the payer must do.","## Royalties paid abroad
+
+A royalty paid from a South African source to a foreign person is subject to Withholding Tax on Royalties. The foreign person owes the tax, but whoever pays the royalty has to withhold it. It is a final tax at {fact:za_wt_royalty}.
+
+A royalty here means an amount received or accrued for using, or having the right to use, intellectual property, for passing on scientific, technical, industrial or commercial knowledge, or for help or services linked to applying that knowledge.
+
+## What the payer does
+
+After withholding, the payer sends SARS a WTR01 return with proof of payment, by email. SARS gives separate addresses for large business, other taxpayers and tax practitioners.
+
+## Exemptions and reduced rates
+
+To get an exemption or a lower rate, the foreign person gives the payer a completed Withholding Tax on Royalties Declaration (WTRD) before the royalty is paid. Without it, neither applies. The payer keeps the declaration for {fact:za_wt_keep_years}, as SARS may ask for it.
+
+- An individual who spent over {fact:za_wt_days} in the country in the twelve months before payment is exempt.
+- A royalty on property effectively connected to the person's permanent establishment in South Africa is exempt, where the person is registered as a taxpayer.
+- A reduced rate may be available under a double taxation agreement between South Africa and the person's country of residence.
+
+For some royalties paid by a headquarter company, no declaration is needed to claim an exemption.
+
+## Foreign entertainers and sportspersons
+
+Non-residents who perform in South Africa as entertainers or sportspersons face a final tax of {fact:za_wt_entertainer} on the gross amounts payable to them.
+",Non-Resident Withholding Taxes,South Africa charges {fact:za_wt_royalty} withholding tax on royalties paid to foreign persons and {fact:za_wt_entertainer} on foreign entertainers. See the exemptions and what the payer does.,,
