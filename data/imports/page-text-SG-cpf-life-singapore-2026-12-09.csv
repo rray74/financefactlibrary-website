@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,cpf,cpf-life-singapore,"CPF LIFE","How CPF LIFE gives monthly payouts for life in Singapore, who is included, the three plans, when payouts start and how deferring them increases the amount.","## A lifelong monthly income from your CPF savings
+
+CPF LIFE, short for CPF Lifelong Income For the Elderly, is a national annuity scheme run by the CPF Board. An annuity pays a regular income, and CPF LIFE pays it for as long as you live, however long that is. Savings in the scheme are guaranteed by the Singapore Government. It is an insurance product, which protects against outliving your savings, rather than an investment product.
+
+## Who is included
+
+Inclusion happens without any action if three things are true: you are a Singapore Citizen or Permanent Resident, your birth year is {fact:sg_life_birth} or later, and your retirement savings are at least {fact:sg_life_min} when payouts begin. Those included are told before they turn {fact:sg_life_start}. Anyone who is not included receives monthly payouts that stop when their savings run out.
+
+Someone left out of automatic inclusion can opt in, if they are a citizen or Permanent Resident. Enrolment is open when payouts are due to begin, from age {fact:sg_life_start} up to one month before turning {fact:sg_life_enrol}. A member can instead be exempt if they have a pension or private annuity paying the same monthly amount as CPF LIFE or more.
+
+## Three plans, with different payout patterns
+
+- **Escalating Plan:** the first payouts are smaller, then rise {fact:sg_life_escal} a year throughout life.
+- **Standard Plan:** payouts stay level, so they buy less as prices rise.
+- **Basic Plan:** low payouts at first, which drop further when CPF balances go under {fact:sg_life_min}.
+
+All three pay for life. When a member dies, any premium balance and remaining CPF savings go to their loved ones. Anyone still on one of the older plans (Plus, Balanced, Basic or Income) can apply to move to the Escalating or Standard Plan.
+
+## Deferring and boosting payouts
+
+Payouts can be put off until as late as age {fact:sg_life_defer_age}, including after they have started. Each year of deferral raises them by up to {fact:sg_life_defer_yr}, which is up to {fact:sg_life_defer_tot} in all. A member already in the scheme can also increase their payouts by raising their CPF LIFE premiums, which first needs a cash top-up or CPF transfer into the Retirement Account.
+","Singapore CPF LIFE: Lifelong Payouts","CPF LIFE pays a monthly income for life from age {fact:sg_life_start}. See who is included, the Escalating, Standard and Basic plans, and how deferring raises payouts.",,
