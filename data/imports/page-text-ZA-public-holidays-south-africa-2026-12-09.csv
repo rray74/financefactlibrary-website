@@ -1,0 +1,30 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,pay-and-leave,public-holidays-south-africa,Public Holidays,"The public holidays in South Africa, how many there are, the dates that are fixed, and what happens when one falls on a Sunday.","## How many there are
+
+The Public Holidays Act, 1994 sets {fact:za_ph_count} for South Africa. If one lands on a Sunday, the Monday that follows is also a public holiday.
+
+## The holidays
+
+- 1 January: New Year's Day
+- 21 March: Human Rights Day
+- Good Friday
+- Family Day
+- 27 April: Freedom Day
+- 1 May: Workers' Day
+- 16 June: Youth Day
+- 9 August: National Women's Day
+- 24 September: Heritage Day
+- 16 December: Day of Reconciliation
+- 25 December: Christmas Day
+- 26 December: Day of Goodwill
+
+Good Friday and Easter Sunday follow the church calendar's moon-based calculation, so their dates move each year, between late March and late April. The government's list gives Good Friday as 3 April 2026 and 26 March 2027, and Family Day as 6 April 2026 and 29 March 2027.
+
+## When a holiday falls on a Sunday
+
+The government's list shows two examples. National Women's Day fell on Sunday 9 August 2026, so Monday 10 August 2026 was also a public holiday. Human Rights Day falls on Sunday 21 March 2027, so Monday 22 March 2027 is observed.
+
+## Public holidays and annual leave
+
+The Department of Employment and Labour says a public holiday cannot be counted as annual leave.
+",Public Holidays in South Africa,"South Africa has {fact:za_ph_count}. See the date of each holiday, how Good Friday is set, what happens when one falls on a Sunday and the leave rule.",,
