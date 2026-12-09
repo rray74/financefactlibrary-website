@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,government-payments,uif-illness-adoption-dependants-benefits-south-africa,"UIF Illness, Adoption and Dependants Benefits","What the Unemployment Insurance Fund (UIF) pays in South Africa when a contributor is ill, adopts a child or dies: who can claim each benefit and the time limits.","## Illness benefits
+
+An employed contributor who cannot work because of illness can apply at the nearest labour centre. To qualify, what they receive while off sick must be less than their usual wages.
+
+## Adoption benefits
+
+A contributor who has legally adopted a child under {fact:za_uifo_adopt_age} can claim adoption benefits. They must take leave or stop work to look after the child, and receive less than their usual pay during that time. The rules are in section 28 of the Unemployment Insurance Act, 2001.
+
+## Dependants benefits
+
+When a contributor dies, their spouse, life partner, guardian or child can claim dependants benefits, applying within {fact:za_uifo_dep_months} of the death. Where no spouse or life partner survives, dependent children below {fact:za_uifo_dep_age} qualify. The rules are in section 31 of the Act.
+
+## What the pages leave out
+
+The government's service pages for these benefits do not say how much each pays or for how long. They point to the UIF and the Department of Employment and Labour for how to claim.
+","UIF Illness, Adoption, Dependants","The UIF pays illness, adoption and dependants benefits in South Africa. See who qualifies, the adoption age limit and the dependants deadline.",,
