@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,ending-employment,retrenchment-singapore,"Retrenchment Benefits and Notification","What counts as a retrenchment in Singapore, who can expect retrenchment benefit and what the norm is, and when an employer must tell the Ministry of Manpower.","## What counts as a retrenchment
+
+A retrenchment is a dismissal because the job is redundant or because the employer has reorganised its business or work. It covers permanent employees and contract workers whose full contract term is at least {fact:sg_retr_contract}. Where an employer ends a contract and does not expect to refill the post soon, retrenchment is presumed.
+
+## Retrenchment benefit is for people with enough service
+
+Retrenchment benefit compensates an employee for losing the job. Employees with {fact:sg_retr_service} or more of service are eligible, and those with less can be given an ex-gratia payment, which is a goodwill sum with no obligation behind it.
+
+The amount comes from the employment contract or, in a unionised company, the collective agreement. Where neither sets it, the employee or union and the employer negotiate it. Practice runs from {fact:sg_retr_norm_low} up to {fact:sg_retr_norm_high} for every year worked, and where it falls in that range depends on how the company is doing and on its industry. A collective agreement with a union can name its own amount, and the norm for those is {fact:sg_retr_norm_high} per year worked. A retrenchment that comes shortly after a pay cut is calculated on the pay before the cut. Neither the employee nor the employer pays CPF contributions on retrenchment benefit.
+
+## Notice and final pay
+
+The employee's notice is whatever the contract of service says for ending employment. Employers are encouraged to give more notice where they can. On the last day of work, the employer must pay everything owed, including notice pay and unused annual leave.
+
+## Employers must tell MOM
+
+An employer with a Singapore-registered business and at least {fact:sg_mrn_staff} must notify the Ministry of Manpower (MOM) after retrenching any employee. The notice is due within {fact:sg_mrn_days} of telling the affected employee. Smaller employers are encouraged to notify but are not required to. An employer can also send an early alert while still planning, which leads to advice and a referral to help the employees find other work or training. It does not replace the notification itself.
+
+## Before retrenching
+
+MOM expects employers to retrench responsibly and fairly. That includes consulting the union where there is one, choosing employees by their ability to contribute to the business rather than by discrimination, and treating them with dignity.
+","Singapore Retrenchment Benefit and Notice","Employees with {fact:sg_retr_service} of service can expect retrenchment benefit. See the norm for the amount and when employers must notify MOM of a retrenchment.",,
