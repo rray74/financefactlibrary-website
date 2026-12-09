@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,cpf,cpf-top-ups-tax-relief-singapore,"CPF Top-Ups and Tax Relief","How cash top-ups and CPF transfers boost retirement savings in Singapore, who can receive them, the tax relief limits for givers and how the matching grant works.","## Two ways to add to retirement savings
+
+A member can add to their own or a loved one's Special Account or Retirement Account in two ways: a cash top-up, and a CPF transfer from the Ordinary Account. Both raise the savings that later fund monthly payouts, and both earn interest on the balance. Top-ups are irreversible and set aside for monthly payouts, so the money cannot be taken out for another purpose. A member aged 55 or more can fill the Retirement Account as far as that year's Enhanced Retirement Sum, which goes up every January.
+
+## Tax relief for cash top-ups
+
+The giver gets the relief, not the recipient. In each calendar year a giver can get up to {fact:sg_topup_self} of relief for cash top-ups to their own account and up to {fact:sg_topup_family} for top-ups to loved ones, so {fact:sg_topup_total} in all. The recipient's age and CPF balances set how much they can take in, and that in turn limits the relief. The Retirement Dashboard shows a member's limits.
+
+- **Loved ones** covers a spouse, brothers and sisters, and older relatives: parents and grandparents, on either side of the marriage.
+- **Employees and platform workers:** an employer who makes a cash top-up for them can deduct it as a business expense, and the worker may get relief of up to {fact:sg_topup_self}.
+- **Anyone else, such as a friend:** a top-up is welcome but gets no tax relief.
+
+Relief applies only to top-ups made before the end of the year in question, so a top-up made by 31 December counts for that year.
+
+## The matching grant removes the relief
+
+Eligible members of the Matched Retirement Savings Scheme get a Government matching grant on cash top-ups they receive, up to {fact:sg_topup_match} a year and {fact:sg_topup_match_life} over a lifetime. Where a top-up earns the grant, it is left out of the tax relief.
+
+## CPF transfers
+
+A transfer moves Ordinary Account savings into the Special Account, for a member below 55, or the Retirement Account, for a member aged 55 or above. Members can also transfer to loved ones, after first setting aside enough for their own retirement. A transfer earns no tax relief and does not attract the matching grant.
+","Singapore CPF Top-Up Tax Relief","Cash top-ups to your own or a loved one's CPF can earn tax relief of up to {fact:sg_topup_total} a year. See who can receive a top-up and how the matching grant works.",,
