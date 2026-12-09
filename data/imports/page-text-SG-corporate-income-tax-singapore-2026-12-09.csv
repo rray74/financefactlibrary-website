@@ -17,5 +17,5 @@ To qualify, the company has to be set up in Singapore and be tax resident there 
 
 ## Partial tax exemption for all companies
 
-The partial tax exemption is open to any company, a company limited by guarantee included, once it is not using the start-up exemption. That means it is available from a company's fourth year. It exempts {fact:sg_cit_su_high} of the first {fact:sg_cit_pte_first} of normal chargeable income and {fact:sg_cit_low} of the next {fact:sg_cit_pte_next}. Claims for both schemes are made in the company's tax filings: the estimated chargeable income filing and the return itself.
+The partial tax exemption is open to every company, a company limited by guarantee included, except one that is claiming the start-up exemption. It exempts {fact:sg_cit_su_high} of the first {fact:sg_cit_pte_first} of normal chargeable income and {fact:sg_cit_low} of the next {fact:sg_cit_pte_next}. Claims for both schemes are made in the company's tax filings: the estimated chargeable income filing and the return itself.
 ","Singapore Corporate Tax Rate: {fact:sg_cit_rate}","Companies in Singapore pay a flat {fact:sg_cit_rate} corporate income tax. See the 2026 assessment rebate, the start-up exemption and the partial exemption.",,

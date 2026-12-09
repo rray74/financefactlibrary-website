@@ -21,4 +21,8 @@ Citizens aged {fact:sg_gstv_ms_age} and over who live in Singapore, meet the sam
 ## Signing up and getting paid
 
 Someone who signed up for an earlier government payout is paid automatically. Others sign up through the GSTV e-services with Singpass, and can check their eligibility there. Cash goes by PayNow if the NRIC is linked to it, otherwise by bank crediting to an account the Government holds for the person, and by GovCash if they have no bank account. MediSave top-ups are credited automatically.
+
+## If you think the outcome is wrong
+
+Someone who owns more than one property but has a very low income and is in financial difficulty can ask for the voucher to be considered case by case. They log in to the GSTV e-services with Singpass, explain their circumstances and attach supporting documents, and a Social Service Office can also advise. If eligibility cannot be assessed because Assessable Income is unavailable, for example because tax returns have not been filed, the person first files with IRAS and then contacts the GSTV team through the e-services.
 ","Singapore GST Voucher: Up to {fact:sg_gstv_cash_high}","The GST Voucher pays Singapore Citizens up to {fact:sg_gstv_cash_high} in cash each August. See the income and home value limits, the MediSave top-up and how to sign up.",,

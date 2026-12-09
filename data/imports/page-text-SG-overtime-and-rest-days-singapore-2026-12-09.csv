@@ -9,7 +9,7 @@ Overtime is any work beyond the normal hours, leaving out breaks. In a typical a
 
 ## How overtime is paid
 
-Each overtime hour earns a minimum of {fact:sg_ot_rate} the hourly basic rate, and the pay is due fortnightly after the salary period closes (14 days). For a monthly-rated employee, the hourly basic rate comes from a year of monthly pay spread across 52 weeks of normal weekly hours. For a non-workman, the rate used is capped at the salary limit above.
+For every hour of overtime the employer owes at least {fact:sg_ot_rate} the hourly basic rate, with the deadline for paying it set at 14 days after the salary period ends. For a monthly-rated employee, the hourly basic rate comes from a year of monthly pay spread across 52 weeks of normal weekly hours. For a non-workman, the rate used is capped at the salary limit above.
 
 ## Limits on hours
 

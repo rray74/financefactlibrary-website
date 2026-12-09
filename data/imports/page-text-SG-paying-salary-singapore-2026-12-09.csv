@@ -13,7 +13,7 @@ Salary means pay for work under a contract of service, including allowances. Sev
 |---|---|
 | Resignation after working out the notice | Final day of employment |
 | Resignation without serving notice | Within {fact:sg_pay_noserve} after the last day |
-| Dismissal for misconduct, or any other ending by the employer | On the last day, or where that is impossible, within {fact:sg_pay_misconduct} |
+| Dismissal for misconduct, or termination of the contract by the employer | On the last day, or where that is impossible, within {fact:sg_pay_misconduct} of the dismissal or termination |
 
 Where pay includes commission, the contract and the employer's existing practice decide how and when it is paid.
 

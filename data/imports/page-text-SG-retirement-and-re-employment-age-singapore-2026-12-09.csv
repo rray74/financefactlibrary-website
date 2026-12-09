@@ -18,9 +18,9 @@ The first re-employment contract starts on the day the employee turns 64, lasts 
 
 The employer can pass the re-employment duty to another employer, but only if that employer agrees and so does the employee. The employee is free to decline the other employer's offer and then still gets an Employment Assistance Payment (EAP) from the first employer.
 
-The EAP is a one-off payment of {fact:sg_eap_months}, never below {fact:sg_eap_min} and never above {fact:sg_eap_max}. It is a last resort, offered only after the employer has reviewed all the options within the organisation, and it is meant to support the employee while they look for another job. Where an employee has already been re-employed for 30 months or more since 64, the payment considered is lower, at {fact:sg_eap_low_months}. For part-time re-employment, the minimum and maximum can be pro-rated by weekly hours.
+The EAP is a one-off payment of {fact:sg_eap_months}, never below {fact:sg_eap_min} and never above {fact:sg_eap_max}. It is a last resort, offered only after the employer has reviewed all the options within the organisation, and it is meant to support the employee while they look for another job. Where an employee has already been re-employed for 30 months or more since 64, the payment considered is lower, at {fact:sg_eap_low_months}, with a minimum of {fact:sg_eap_low_min} and a maximum of {fact:sg_eap_low_max}. For part-time re-employment, the minimum and maximum can be pro-rated by weekly hours.
 
 ## Disputes
 
-A disagreement over re-employment can be taken up through the route MOM sets out on its re-employment page.
+An employee who is not offered re-employment and disputes the employer's reasons can notify the Commissioner for Labour online within 1 month after the last day of employment. An employee who thinks the terms offered, or the Employment Assistance Payment, are unreasonable can approach the Tripartite Alliance for Dispute Management (TADM) for advice within 6 months after the last day of employment.
 ","Singapore Retirement and Re-employment Age","The minimum retirement age in Singapore is {fact:sg_ret_age}, with re-employment offered up to {fact:sg_reemp_age}. See who qualifies and the payment if no job is offered.",,

@@ -19,5 +19,5 @@ Employers in the Auto-Inclusion Scheme (AIS) send their employees' income inform
 
 ## After your tax bill arrives
 
-The Notice of Assessment is the tax bill. If you were not told to file, it is based on the income your employer reported, the reliefs approved in the previous assessment year and other information IRAS holds. If anything in it is wrong, use the Amend Tax Bill service within {fact:sg_file_amend} of the date on the bill. Checking that the bill is right is down to you.
+The Notice of Assessment is the tax bill. If you were not told to file, it is based on the income your employer reported, the reliefs approved in the previous assessment year and other information IRAS holds. If anything in it is wrong, use the Amend Tax Bill service within {fact:sg_file_amend} of the date on the bill. The service can be used once. You have a legal duty to tell IRAS about anything inaccurate in your income or reliefs, so checking the bill is down to you.
 ","Singapore Income Tax Filing: {fact:sg_file_due}","The Singapore individual income tax filing deadline is {fact:sg_file_due}, with filing open from {fact:sg_file_start}. See who must file, the No-Filing Service and extensions.",,

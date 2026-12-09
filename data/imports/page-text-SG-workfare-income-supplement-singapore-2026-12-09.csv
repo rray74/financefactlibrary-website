@@ -17,9 +17,9 @@ People with disabilities, workers on ComCare Short-to-Medium-Term Assistance and
 
 ## How much an employee can get
 
-The most paid in a year depends on age: {fact:sg_wis_30} at 30 to 34, {fact:sg_wis_35} at 35 to 44, {fact:sg_wis_45} at 45 to 59 and {fact:sg_wis_60} at 60 and above, for the work year 2025. The actual payment depends on income as well, and CPF has an online calculator for an estimate.
+The most paid in a year depends on age: {fact:sg_wis_30} at 30 to 34, {fact:sg_wis_35} at 35 to 44, {fact:sg_wis_45} at 45 to 59 and {fact:sg_wis_60} at 60 and above, for the work year 2025. Persons with disabilities get the same maximum as those aged 60 and above, whatever their age. The actual payment depends on income as well, and CPF has an online calculator for an estimate.
 
 ## How it is paid
 
-{fact:sg_wis_cash} of each payment is cash and {fact:sg_wis_cpf} goes into CPF. The cash goes to a PayNow-linked bank account or the account registered for Government benefits, or by GovCash if there is none. An employee is paid monthly for the work done, about two months after the month worked, and there is nothing to apply for: eligibility is assessed from the income your employer declares for CPF.
+{fact:sg_wis_cash} of each payment is cash and {fact:sg_wis_cpf} goes into CPF. The cash goes to a PayNow-linked bank account or the account registered for Government benefits, or by GovCash if there is none. An employee is paid monthly for the work done, at the end of the second month after the month worked, or in the first week of the third month if paid by GovCash. There is nothing to apply for: eligibility is assessed from the income your employer declares for CPF, which means the employer must be making CPF contributions. If an employer is not contributing, ask them to explain the gap, and if the answer is not satisfactory, a report can be lodged with the CPF Board.
 ","Singapore Workfare Income Supplement","The Workfare Income Supplement tops up pay and CPF savings for lower-income employees, up to {fact:sg_wis_60} a year. See the income, age and property conditions.",,

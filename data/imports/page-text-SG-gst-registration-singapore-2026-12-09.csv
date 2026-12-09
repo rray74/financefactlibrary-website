@@ -1,7 +1,7 @@
 jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
 SG,tax,consumption-tax,gst-registration-singapore,"GST Registration","When a business in Singapore must register for GST, how the turnover tests work, what counts as taxable turnover, the deadlines to apply and the exceptions.","## Two tests decide whether registration is compulsory
 
-A business must register for Goods and Services Tax (GST) when its taxable turnover is above {fact:sg_gstreg_threshold}. The Inland Revenue Authority of Singapore (IRAS) applies the limit in two ways, and a business is caught by whichever applies first. The retrospective view measures the past calendar year, and the prospective view measures the coming 12 months. A business below the limit may still register voluntarily after careful thought.
+A business must register for Goods and Services Tax (GST) when its taxable turnover is above {fact:sg_gstreg_threshold}. The Inland Revenue Authority of Singapore (IRAS) applies the limit in two ways. The retrospective view measures the past calendar year, and the prospective view measures the coming 12 months. A business below the limit may still register voluntarily after careful thought.
 
 ## What counts as taxable turnover
 
@@ -21,9 +21,9 @@ Registration is not needed where the business earns all or most of its taxable t
 
 ## Turnover of related businesses
 
-Where the same partners own several businesses, IRAS adds their turnover together when testing the limit.
+IRAS adds together the turnover of partnerships that have the same partners. A business run with different partners is tested separately.
 
 ## Registering late
 
-A business that should have registered but did not must pay GST on its sales from the date registration should have taken effect, even if it did not charge customers. Late notification can bring a fine of as much as {fact:sg_gstreg_fine}, plus {fact:sg_gstreg_penalty} on top of the GST owed.
+A business that should have registered but did not must pay GST on its sales from the date registration should have taken effect, even if it did not charge customers. Late notification can bring a fine of as much as {fact:sg_gstreg_fine}, plus {fact:sg_gstreg_penalty} on top of the GST owed. A business that applies and discloses that it is late will generally have the fine and penalties waived, but it must still pay the GST on past sales, and IRAS may allow that to be paid in instalments if it is hard to pay at once.
 ","Singapore GST Registration: {fact:sg_gstreg_threshold}","A business in Singapore must register for GST when its taxable turnover is over {fact:sg_gstreg_threshold}. See the two tests, the deadlines to apply and the exceptions.",,
