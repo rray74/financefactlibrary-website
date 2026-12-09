@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,income-tax,rental-income-tax-singapore,"Tax on Rental Income","How rental income from property is taxed in Singapore, what counts as rent, which expenses can be deducted, how joint owners are taxed and what happens to rental losses.","## Rent is income, and property tax is a different tax
+
+Letting property produces rental income, which covers the full rent and the payments connected with it. That includes the rent, maintenance charges and rent for furniture and fittings. A forfeited rental deposit is generally part of gross rent, and so is an amount recovered from insurance on the rented property. Renting out a room while you live in the home is also taxable, and the allowable expenses are split by the number of rooms let.
+
+What is taxed is the net rent, once allowable expenses have come off. Property tax is separate: it is charged on owning a property, whether it is lived in, let or empty, while income tax is charged on what you earn from it.
+
+## Taxed from the date the rent is due
+
+The date that matters is when the rent falls due to the owner, whatever day it is actually paid. Rent for the last quarter of a year that is paid in January is therefore declared for the year it was due. A sole owner is taxed on all of the rent, even when someone else collects it. Joint owners are each taxed on their legal share, whoever receives the rent or paid for the property, and any loss is shared the same way.
+
+## Two ways to claim expenses
+
+Only expenses incurred to produce the rent, during the tenancy, can be deducted. For tenanted residential property, the tax form is pre-filled with deemed expenses of {fact:sg_rent_deemed} of gross rent. You can still claim interest on the loan used to buy the property on top, and you do not need to keep records of the other expenses. Instead, you can claim your actual expenses, keeping the supporting documents for {fact:sg_rent_records}.
+
+Allowable expenses include interest on the loan for the property, property tax for the rental period, fire insurance premiums, repairs to restore the property, maintenance charges, management fees and the cost of getting a tenant, such as agent's commission, advertising, legal fees and stamp duty. The cost of securing a tenant is not deductible for a lease longer than {fact:sg_rent_lease}, for a lease that comes with a sale of a business, or for a sale and leaseback. Repaying the loan principal, capital improvements, renovation, initial repairs, the capital sum assured on the property and penalties for late payment are not deductible. Costs of repairs, insurance, maintenance and property tax during a vacancy can be deducted if reasonable efforts were made to find a tenant.
+
+## Rental losses
+
+A rental loss cannot be carried forward and cannot be set against other income, such as employment income. As an administrative concession, the loss on one property can be set against the rental profit on another in the same year, provided all the rented properties were let at market rates.
+
+## Reporting
+
+IRAS pre-fills rental details from the previous year's return or e-Stamping records, and the taxpayer must correct them if the real rent was different or the property was not rented. Leaving out rental income can bring penalties, which IRAS may waive if the omission is disclosed voluntarily within {fact:sg_rent_grace} of the statutory filing date.
+","Singapore Rental Income Tax","Net rental income in Singapore is taxed, and residential landlords can deduct {fact:sg_rent_deemed} of gross rent as expenses. See what counts and how losses work.",,
