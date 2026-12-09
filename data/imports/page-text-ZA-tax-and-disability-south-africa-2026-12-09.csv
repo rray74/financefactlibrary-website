@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,tax-and-disability-south-africa,Tax Benefits for People with a Disability,"The tax benefits for a person with a disability in South Africa: who qualifies, the ITR-DD form, what can be claimed, and how disability is defined for tax purposes.","## How disability is defined for tax
+
+For tax purposes, a person has a disability when their ability to function or do daily activities is limited to a moderate or severe degree. Physical, sensory, communication, intellectual and mental impairments can all give rise to one. SARS warns that this can differ from the World Health Organisation's definition. The limitation only counts if it has lasted, or is expected to last, more than {fact:za_dis_year}, and a registered medical practitioner trained to diagnose it has diagnosed it.
+
+## The ITR-DD form
+
+As proof, keep the ITR-DD (Confirmation of Diagnosis of Disability) form. You fill in Part A. The medical practitioner fills in Parts B, C and D, including whether the person has a moderate to severe disability under the form's criteria. The form is not sent in with your return, and SARS asks for it only if there is an audit or inspection.
+
+## What can be claimed
+
+If you, your spouse or your child has a disability confirmed on an ITR-DD, you can claim {fact:za_amtc_senior} of the qualifying medical expenses you paid and cannot recover in the tax year, disability related costs included. A further {fact:za_amtc_senior} can be claimed on medical scheme or qualifying foreign fund fees that go beyond {fact:za_dis_times} your medical scheme fees tax credit. Membership of a registered medical scheme may separately earn the medical scheme fees tax credit.
+
+For a dependant who is not a spouse or child, such as a parent or sibling, qualifying medical expenses for a physical impairment or disability can still be claimed, but a further limit applies.
+
+## Physical impairment
+
+A physical impairment means a limitation, after the best correction with therapy, medication and devices, that is less than moderate to severe. In that case you can claim certain qualifying medical expenses and the expenses on SARS's list of physical impairment and disability expenses, provided they result from the impairment. Claims are made on the income tax return (ITR12).
+",Tax and Disability in South Africa,"South Africa lets you claim {fact:za_amtc_senior} of qualifying medical expenses if you, your spouse or child has a disability. See the ITR-DD form and the definition.",,
