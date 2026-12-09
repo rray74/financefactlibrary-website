@@ -1,0 +1,255 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+US,Adjusted Gross Income,,AGI,"The figure left after subtracting specific adjustments, listed on Schedule 1, from all of a person's income. It comes before either kind of deduction.","Adjusted gross income, or AGI, is a running total on a federal return. It begins with everything a person earned or received that counts as income, such as pay, interest, dividends, gains from selling investments, self-employed profit, and retirement payouts. Specific adjustments are then taken off, for example deductible IRA or HSA contributions, educator expenses, and half of self-employment tax.
+
+## Where AGI is used
+
+AGI is worked out before the standard deduction or itemized deductions are applied. The IRS points to two common uses: confirming a taxpayer's identity when a return is filed electronically, and testing eligibility for credits and other benefits. Tax software calculates it automatically.",https://www.irs.gov/e-file-providers/definition-of-adjusted-gross-income,Internal Revenue Service,auto,published,/us/tax/income-tax/standard-deduction-united-states/|/us/savings-and-investments/retirement-accounts/savers-credit/|/us/tax/capital-gains/net-investment-income-tax/,modified-adjusted-gross-income|standard-deduction|itemized-deductions
+US,Modified Adjusted Gross Income,,MAGI,Adjusted gross income plus certain items added back. Each tax rule that uses it lists its own add-backs.,"Modified adjusted gross income (MAGI) starts from adjusted gross income and adds back certain items. No single definition applies everywhere: the rule that uses the term says which items to add.
+
+## MAGI for the net investment income tax
+
+Under that tax, the IRS treats MAGI as AGI plus the foreign earned income exclusion, with an adjustment for deductions tied to the excluded income. A person who excluded no foreign earnings will normally find that MAGI and AGI match.",https://www.irs.gov/taxtopics/tc559,Internal Revenue Service,auto,published,/us/tax/capital-gains/net-investment-income-tax/|/us/tax/income-tax/foreign-earned-income-exclusion/,adjusted-gross-income|net-investment-income-tax|foreign-earned-income-exclusion
+US,Standard Deduction,,,"A fixed amount subtracted from income before tax is figured, available in place of listing individual deductions.","The standard deduction is a set amount that lowers taxable income without the taxpayer having to list any expenses. It combines a basic amount with extra amounts for being 65 or older or blind.
+
+## What sets the amount
+
+Inflation adjustments change it from year to year. It also differs by filing status, and it is smaller or restricted when someone else can claim the taxpayer as a dependent. A few taxpayers are barred from using it. Everyone else chooses between it and itemizing.",https://www.irs.gov/taxtopics/tc551,Internal Revenue Service,auto,published,/us/tax/income-tax/standard-deduction-united-states/|/us/tax/income-tax/income-tax-rates-united-states/,itemized-deductions|adjusted-gross-income
+US,Itemized Deductions,,Schedule A,"Individual expenses and losses that Schedule A of Form 1040 lets a taxpayer subtract, chosen instead of the standard deduction.","Instead of the standard deduction, a taxpayer can list eligible costs on Schedule A of Form 1040. Examples are state and local income or sales tax and property tax paid, with dollar caps on some items.
+
+## When itemizing applies
+
+Itemizing makes sense when the allowable total is higher than the standard deduction. Some taxpayers have no choice because the standard deduction is unavailable to them, and others look at itemizing when their standard deduction is restricted since another person claims them as a dependent.",https://www.irs.gov/taxtopics/tc501,Internal Revenue Service,exact,published,/us/tax/income-tax/standard-deduction-united-states/|/us/mortgages-and-property/tax-for-homeowners/mortgage-interest-deduction/|/us/tax/income-tax/charitable-contribution-deduction/|/us/tax/income-tax/medical-expense-deduction/,standard-deduction|adjusted-gross-income
+US,Capital Gain,,capital gains|capital loss|capital losses,The profit made when a capital asset is sold for more than its adjusted basis. Selling for less produces a capital loss.,"Under the tax code, most things a person owns for personal enjoyment or as an investment are capital assets. A house, furnishings, shares, and bonds are all examples. Comparing the sale price with the asset's adjusted basis shows a gain if the price is higher and a loss if it is lower.
+
+## Length of ownership
+
+Each gain or loss is sorted as short-term or long-term by how long the asset was owned. Holding it longer than a year makes it long-term, while a year or less makes it short-term. Special rules cover assets received as gifts or inheritances.
+
+## Personal property
+
+A loss on something kept for personal use, such as a car or a home, cannot be deducted.",https://www.irs.gov/taxtopics/tc409,Internal Revenue Service,auto,published,/us/tax/capital-gains/capital-gains-tax-united-states/|/us/mortgages-and-property/selling-a-home/home-sale-gain-exclusion/|/us/tax/capital-gains/net-investment-income-tax/,basis|net-investment-income-tax
+US,Basis,,cost basis|adjusted basis,"What a person paid for an asset, used as the starting point for working out gain, loss, and depreciation when it is sold or written down.","Basis is the tax measure of an owner's investment in property. Usually it equals the purchase cost, whether paid in cash, by taking on debt, or with other property or services. Sales tax and similar costs of buying are added to it.
+
+## Why it matters
+
+The IRS relies on basis when it works out depreciation, amortization, depletion, losses from casualties, and any profit or loss when property is sold or swapped. For some assets, such as inherited or gifted property, basis comes from something other than the price paid.",https://www.irs.gov/taxtopics/tc703,Internal Revenue Service,off,published,/us/tax/capital-gains/capital-gains-tax-united-states/|/us/mortgages-and-property/selling-a-home/home-sale-gain-exclusion/,capital-gain
+US,Estimated Tax,,estimated taxes|estimated tax payments,"Tax paid in installments during the year on income that no employer withholds from, such as self-employment profit.","Federal income tax is collected as income arrives rather than in one sum at year end. Employees mostly pay through paycheck withholding, while others send in estimated tax, or do both.
+
+## Falling short
+
+Paying too little during the year can bring an underpayment penalty. According to the IRS, the penalty is generally avoided when the balance due is small, or when payments reach a required share of the current year's tax or of the prior year's tax, whichever is lower. Payments are normally made in four installments, using Form 1040-ES.",https://www.irs.gov/taxtopics/tc306,Internal Revenue Service,auto,published,/us/tax/filing-and-paying/estimated-tax-payments/|/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/tax/filing-and-paying/late-filing-and-payment-penalties/,self-employment-tax|backup-withholding
+US,Backup Withholding,,,"Tax that a payer holds back from certain payments, such as interest and dividends, when the recipient's taxpayer ID is missing or wrong or income went unreported.","A payer must hold back tax under backup withholding in some situations, even for payments that are normally paid in full. Two situations can trigger it: the recipient did not supply a correct taxpayer identification number (TIN) when asked, or interest or dividend income went unreported.
+
+## Which payments
+
+Most payments reported on a Form 1099 can be affected, among them interest (1099-INT), dividends (1099-DIV), and some government payments (1099-G). The form identifies the recipient by name and by TIN (a Social Security number, employer ID number, or individual taxpayer ID number) and records any tax that was held back.",https://www.irs.gov/taxtopics/tc307,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/backup-withholding/|/us/tax/filing-and-paying/estimated-tax-payments/,estimated-tax|form-w-2
+US,Self-Employment Tax,,SE tax,The Social Security and Medicare tax that people pay on their own business earnings. It is charged on top of income tax.,"People who work for themselves cover both the employer and employee shares of Social Security and Medicare through this tax. The IRS counts sole proprietors, independent contractors, partners, and members of LLCs taxed as partnerships.
+
+## How it applies
+
+The tax usually applies once net earnings from self-employment pass a small minimum. Only a portion of net earnings is taxed, and net earnings are business income less ordinary and necessary expenses. Receiving Social Security benefits does not remove the obligation. Earnings above an annual ceiling no longer face the Social Security part, and that ceiling is reset each year.",https://www.irs.gov/taxtopics/tc554,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/tax/filing-and-paying/estimated-tax-payments/|/us/tax/payroll-taxes/fica-payroll-tax/,federal-insurance-contributions-act-tax|estimated-tax|contribution-and-benefit-base
+US,Federal Insurance Contributions Act Tax,,FICA|FICA tax,"The payroll tax that pays for Social Security and Medicare, split into a Social Security part and a Medicare part and paid by employers and employees.","FICA stands for the Federal Insurance Contributions Act. The law creates two payroll taxes with separate rates: a Social Security tax for retirement, survivor, and disability benefits, and a Medicare tax for hospital insurance. Both employers and employees contribute.
+
+## Extra Medicare tax
+
+High earners owe an Additional Medicare Tax on wages above a threshold. The employer starts withholding it in the pay period when wages for the calendar year cross that line, whatever the employee's filing status.",https://www.irs.gov/taxtopics/tc751,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/fica-payroll-tax/|/us/tax/payroll-taxes/self-employment-tax-united-states/,self-employment-tax|contribution-and-benefit-base|form-w-2
+US,Net Investment Income Tax,,NIIT,"A surtax on investment income that applies to individuals, estates, and trusts above certain income thresholds.","The NIIT targets investment earnings of higher-income taxpayers. For individuals, it is charged on whichever is smaller: their net investment income, or the amount their modified adjusted gross income goes over a threshold tied to filing status.
+
+## Covered income
+
+Net investment income generally takes in interest, dividends, capital gains, and rental and royalty income, among other items. Estates and trusts are taxed on undistributed net investment income to the extent their adjusted gross income passes the point where the top bracket starts.",https://www.irs.gov/taxtopics/tc559,Internal Revenue Service,auto,published,/us/tax/capital-gains/net-investment-income-tax/|/us/tax/capital-gains/capital-gains-tax-united-states/,modified-adjusted-gross-income|capital-gain
+US,Alternative Minimum Tax,,AMT,"A parallel tax calculation that trims certain tax breaks for people with high economic income, guaranteeing a minimum tax bill.","The AMT is a second way of computing tax. It exists so that taxpayers with large incomes cannot use tax breaks to pay very little.
+
+## The calculation
+
+The first step is a tentative minimum tax, computed on its own track apart from the regular tax. Some exclusions and deductions are cut back, an exemption is taken off, AMT rates are applied, and the AMT foreign tax credit is subtracted. Only if the result is greater than regular tax does the taxpayer owe the difference, which is the AMT. Congress sets the exemption amounts and rates.",https://www.irs.gov/taxtopics/tc556,Internal Revenue Service,auto,published,/us/tax/income-tax/alternative-minimum-tax/|/us/tax/income-tax/income-tax-rates-united-states/,adjusted-gross-income|itemized-deductions
+US,Qualified Business Income Deduction,,QBI deduction|Section 199A deduction,"A deduction for owners of pass-through businesses, such as sole proprietors, partnerships, and S corporations, based on the business's qualified income.","The QBI deduction, also known as Section 199A, lets eligible owners of sole proprietorships, partnerships, S corporations, and certain trusts and estates subtract part of their business profit from taxable income. It has been available since tax years beginning after December 31, 2017.
+
+## Scope
+
+Besides qualified business income, the deduction can reach qualified real estate investment trust (REIT) dividends and income from publicly traded partnerships. A limit based on taxable income can reduce it.",https://www.irs.gov/newsroom/qualified-business-income-deduction,Internal Revenue Service,auto,published,/us/tax/income-tax/qualified-business-income-deduction/|/us/tax/payroll-taxes/self-employment-tax-united-states/,self-employment-tax|standard-deduction
+US,Form W-4,,W-4,The form an employee gives an employer to set how much federal income tax comes out of each paycheck.,"Form W-4 is the Employee's Withholding Certificate. The answers on it tell the employer how much federal income tax to withhold from pay. The IRS suggests filling out a fresh one every year and whenever circumstances change.
+
+## Link to the tax year
+
+Withholding is one of two ways to pay as income comes in, the other being estimated payments. After year end, the employer reports the total withheld on Form W-2.",https://www.irs.gov/forms-pubs/about-form-w-4,Internal Revenue Service,exact,published,/us/tax/filing-and-paying/estimated-tax-payments/|/us/tax/payroll-taxes/fica-payroll-tax/,form-w-2|estimated-tax
+US,Form W-2,,W-2,"The Wage and Tax Statement that an employer prepares for each worker, showing pay and the taxes taken out of it.","Employers in a trade or business must file a Form W-2 for an employee in several cases, and one of them is when income, Social Security, or Medicare tax was taken out of the employee's pay. Noncash payments for services count as pay too.
+
+## What the form shows
+
+Form W-2 lists the employee's earnings for the year and the amounts withheld, including Social Security and Medicare tax. Employees use it when they prepare their returns.",https://www.irs.gov/forms-pubs/about-form-w-2,Internal Revenue Service,exact,published,/us/tax/payroll-taxes/fica-payroll-tax/|/us/work-and-benefits/tax-credits/earned-income-tax-credit/,form-w-4|federal-insurance-contributions-act-tax
+US,Traditional IRA,,traditional IRAs,A personal retirement account in which contributions can be deductible and growth is generally not taxed until money comes out.,"A traditional IRA is an individual retirement account with built-in tax advantages. Depending on filing status and income, the contributions can be deducted in full or in part.
+
+## Tax treatment
+
+Earnings and gains inside the account are generally untaxed until the owner takes a distribution. IRS Publications 590-A and 590-B cover opening an account, making contributions, moving money in and out, inherited IRAs, and taking distributions.",https://www.irs.gov/retirement-plans/traditional-iras,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/,roth-ira|required-minimum-distribution|early-distribution
+US,Roth IRA,,Roth IRAs,"A personal retirement account funded with contributions that cannot be deducted, whose qualified withdrawals come out tax-free.","A Roth IRA follows the traditional IRA rules, except where the IRS says otherwise. A contribution is not deductible, but a distribution that meets the qualified requirements is not taxed.
+
+## Contributions and withdrawals
+
+Contributions can continue past age 70 and a half, and the owner can leave the money in the account for life. The owner is not subject to required minimum distributions during their lifetime, whereas beneficiaries who inherit a Roth IRA are.",https://www.irs.gov/retirement-plans/roth-iras,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/|/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/,traditional-ira|required-minimum-distribution
+US,401(k) Plan,,401(k)|401k|401(k) plans,"A workplace retirement plan where employees direct part of their pay into the plan, and employers can add contributions.","In a 401(k) plan, an employee chooses to divert part of their salary into a retirement account. These diversions are called elective deferrals.
+
+## Two limits
+
+Each year there is a cap on what an employee can defer and a separate overall cap on everything going into a participant's account. The overall cap counts the employee's deferrals (excluding catch-up amounts) along with employer matches, employer nonelective contributions, and reallocated forfeitures. Both caps move with the cost of living.",https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/simple-ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/,catch-up-contribution|required-minimum-distribution|roth-ira
+US,Catch-Up Contribution,,catch-up contributions,An additional amount that older savers may put into certain workplace plans beyond the standard limit.,"Workers who reach age 50 by the end of a calendar year may contribute extra to certain plans each year. Eligible plans include most 401(k) plans (not SIMPLE 401(k) plans), 403(b) plans, SARSEP plans, and governmental 457(b) plans.
+
+## Mechanics
+
+Deferrals count as catch-up only once they pass the regular limit or the plan's own cap. Under SECURE 2.0, savers whose 60th, 61st, 62nd, or 63rd birthday falls in a calendar year may have a bigger allowance in some plans.",https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/simple-ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/,401-k-plan|simple-ira
+US,Required Minimum Distribution,,RMD|RMDs|required minimum distributions,The smallest amount an account owner must take out of a retirement account each year after reaching a set age.,"Tax-deferred retirement savings cannot sit untouched forever. Once an owner reaches a set age, withdrawals must begin from IRAs, SIMPLE IRAs, SEP IRAs, and workplace plan accounts. The required minimum distribution, or RMD, is the least that must come out each year, and an owner may take more.
+
+## Roth accounts and tax
+
+Roth IRAs and designated Roth accounts in 401(k) or 403(b) plans carry no RMD during the owner's life, but heirs who inherit them must follow the rules. Withdrawals count as taxable income, apart from amounts already taxed (basis) or eligible for tax-free treatment.",https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/required-minimum-distributions/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/401k-contribution-limit/,traditional-ira|roth-ira|401-k-plan
+US,SIMPLE IRA,,SIMPLE IRAs|Savings Incentive Match Plan for Employees,"A small-employer retirement plan, the Savings Incentive Match Plan for Employees, funded by both workers and the employer through IRAs.","A SIMPLE IRA is built from traditional IRAs opened for each employee, with contributions from the employee and the employer. The IRS suggests it for a small business starting its first retirement plan.
+
+## Eligibility and costs
+
+Generally, a business with no more than 100 employees can adopt one. Setup and running costs are lower than for a traditional company retirement plan.",https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/simple-ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/401k-contribution-limit/,catch-up-contribution|traditional-ira
+US,Retirement Savings Contributions Credit,,Saver's Credit|Savers Credit,"A tax credit, called the Saver's Credit, for putting money into an IRA, a workplace retirement plan, or an ABLE account.","The Retirement Savings Contributions Credit, usually called the Saver's Credit, rewards eligible savings in an IRA or workplace plan. A designated beneficiary of an Achieving a Better Life Experience (ABLE) account can earn it too.
+
+## Who qualifies
+
+Applicants must be at least 18, must not be a dependent on another return, and must not be a student. A student, for this purpose, is someone enrolled full time for at least part of five calendar months in the tax year.",https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-savers-credit,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/savers-credit/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/401k-contribution-limit/,traditional-ira|roth-ira|401-k-plan
+US,Early Distribution,,early distributions|early withdrawal,"Money taken from a traditional or Roth IRA before the owner reaches the minimum age, which can trigger an extra tax.","An early distribution is typically a withdrawal from an IRA before the owner turns 59 and a half. An additional tax exists to deter using IRA savings for non-retirement purposes, unless an exception fits.
+
+## Details of the extra tax
+
+The additional tax falls on the taxable portion of the withdrawal and comes on top of ordinary income tax. Rolling money over or transferring it to another IRA or qualified plan avoids it, as long as the one-rollover-per-year limit for IRA-to-IRA rollovers is respected. Exceptions include withdrawals that stay within certain unreimbursed medical costs.",https://www.irs.gov/taxtopics/tc557,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/,traditional-ira|roth-ira
+US,Health Savings Account,,HSA|HSAs|health savings accounts,"A tax-exempt account opened with a qualified trustee to cover medical costs, usually paired with qualifying health coverage.","An HSA is set up as a trust or custodial account and is managed by an approved HSA trustee. Its holder uses it to pay or reimburse eligible medical expenses. Generally it works alongside qualifying health coverage.
+
+## Portability
+
+The account belongs to the holder, so a job change or leaving work does not end it. IRS Publication 969 covers eligibility, contribution limits, distributions, and reporting.",https://www.irs.gov/publications/p969,Internal Revenue Service,auto,published,/us/savings-and-investments/health-accounts/hsa-contribution-limits/|/us/tax/income-tax/medical-expense-deduction/,itemized-deductions|adjusted-gross-income
+US,Earned Income Tax Credit,,EITC|Earned Income Credit,"A credit for workers with low to moderate earnings, which lowers the tax owed and may raise the refund.","The EITC is aimed at working people and families with lower to moderate incomes. A qualifying taxpayer subtracts it from the tax bill, and it may add to the refund.
+
+## Factors in the amount
+
+Having children or other dependents, or being disabled, can change the size of the credit. Special rules apply to military members and clergy. Federal law holds back refunds for returns that claim it until mid-February.",https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit,Internal Revenue Service,auto,published,/us/work-and-benefits/tax-credits/earned-income-tax-credit/|/us/work-and-benefits/tax-credits/child-tax-credit/,child-tax-credit|adjusted-gross-income
+US,Child Tax Credit,,CTC,"A non-refundable credit for taxpayers who have a qualifying child, which cuts the amount of tax they owe.","A family with a qualifying child can use the CTC to reduce its tax. It is non-refundable, so it can lower tax to zero but does not create a refund by itself. A person may claim it even without a usual filing obligation.
+
+## Related credits
+
+A refundable portion, the Additional Child Tax Credit, can produce a refund. Dependents who do not qualify for the CTC may qualify for the non-refundable Credit for Other Dependents. Social Security numbers are required for the claimant, a spouse on a joint return, and every qualifying child. The numbers must allow work in the United States and must have been issued by the return's due date.",https://www.irs.gov/credits-deductions/individuals/child-tax-credit,Internal Revenue Service,auto,published,/us/work-and-benefits/tax-credits/child-tax-credit/|/us/work-and-benefits/tax-credits/earned-income-tax-credit/,additional-child-tax-credit|earned-income-tax-credit
+US,Additional Child Tax Credit,,ACTC,"The refundable section of the Child Tax Credit, paid out as a refund when the credit exceeds a taxpayer's tax bill.","The ACTC covers the refundable portion of the Child Tax Credit. When a family's Child Tax Credit is bigger than the tax it owes, the ACTC can pay the remainder as a refund.
+
+## Why the difference matters
+
+A refundable credit can pay more than the tax owed, while a non-refundable one cannot. The main Child Tax Credit is non-refundable.",https://www.irs.gov/credits-deductions/individuals/child-tax-credit,Internal Revenue Service,auto,published,/us/work-and-benefits/tax-credits/child-tax-credit/|/us/work-and-benefits/tax-credits/earned-income-tax-credit/,child-tax-credit|earned-income-tax-credit
+US,American Opportunity Tax Credit,,AOTC,One of two federal education credits. It is partly refundable and is claimed once per qualifying student.,"The IRS lists two education credits: the American Opportunity Tax Credit and the Lifetime Learning Credit. The first is partially refundable, while the second is non-refundable.
+
+## Choosing one
+
+For any one qualifying student, a taxpayer picks a single credit. The IRS education credits page explains eligibility and the steps to claim.",https://www.irs.gov/credits-deductions/individuals/education-credits-aotc-llc,Internal Revenue Service,auto,published,/us/work-and-benefits/tax-credits/education-tax-credits/|/us/work-and-benefits/tax-credits/earned-income-tax-credit/,child-tax-credit
+US,Gift Tax,,,A federal tax on giving property to someone else. It covers every kind of property.,"Gift tax covers property of any type that is given away. Gifts are reported on Form 709, and some nonresidents use Form 709-NA.
+
+## Residency
+
+Who must file turns on citizenship and residency. For this tax, residency is basically domicile. So the same person can be treated as a resident for income tax and as a nonresident under the gift tax. The IRS page lays out filing rules for citizens, residents, green card holders, and nonresidents.",https://www.irs.gov/businesses/small-businesses-self-employed/gift-tax,Internal Revenue Service,auto,published,/us/tax/estate-and-gift-tax/estate-and-gift-tax-united-states/,basis|capital-gain
+US,Foreign Earned Income Exclusion,,FEIE,A tax benefit that allows qualifying people who earn money abroad to leave part of that income out of taxable income.,"To qualify, someone needs earnings from work performed abroad, a tax home in a foreign country, and status as a US citizen or resident who satisfies a residence or physical presence test. Two companion benefits cover housing costs abroad, one an exclusion and one a deduction.
+
+## Self-employed workers
+
+The exclusion can be claimed on self-employment earnings from abroad. Self-employed people may instead be able to take the housing deduction in place of the housing exclusion.",https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion,Internal Revenue Service,auto,published,/us/tax/income-tax/foreign-earned-income-exclusion/|/us/tax/capital-gains/net-investment-income-tax/,modified-adjusted-gross-income|self-employment-tax
+US,Standard Mileage Rate,,standard mileage rates,"A cents-per-mile rate that stands in for actual costs when deducting car use for business, charity, medical care, or a military move.","Driving for business, charity, medical care, or a military move can produce a deduction based on mileage. The IRS sets a rate in cents per mile instead of requiring a tally of actual car costs.
+
+## Separate rates
+
+Each purpose has its own rate, and rates can be revised partway through a year. The IRS page also lists the rates for earlier years.",https://www.irs.gov/tax-professionals/standard-mileage-rates,Internal Revenue Service,auto,published,/us/tax/income-tax/standard-mileage-rates/|/us/tax/income-tax/charitable-contribution-deduction/|/us/tax/income-tax/medical-expense-deduction/,itemized-deductions|self-employment-tax
+US,Full Retirement Age,,FRA,"The age when a Social Security retirement benefit is payable in full, which varies with a person's birth year.","Claiming can begin at 62, but the complete benefit is paid only at full retirement age. Starting earlier lowers the monthly amount by a small percentage for every month claimed ahead of that age.
+
+## Birth year
+
+The SSA provides a chart where a person picks their year of birth to see the reduction for claiming from 62 until full retirement age. Waiting past it, as late as 70, raises the benefit.",https://www.ssa.gov/benefits/retirement/planner/agereduction.html,Social Security Administration,exact,published,/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/|/us/social-security-and-retirement/retirement-benefits/social-security-earnings-test/|/us/social-security-and-retirement/benefit-adjustments/social-security-cola/,delayed-retirement-credit|retirement-earnings-test
+US,Delayed Retirement Credit,,delayed retirement credits,"An extra amount added to a Social Security retirement benefit for each month a person waits past full retirement age, until age 70.","A person who holds off claiming retirement benefits after reaching full retirement age, up to age 70, builds up delayed retirement credits that enlarge the monthly benefit.
+
+## Timing of the increase
+
+Someone who starts benefits before 70 may see part of the credits applied only in the following January. The SSA also notes that delaying retirement benefits does not mean delaying Medicare: signing up at 65 can avoid later delays and higher costs.",https://www.ssa.gov/benefits/retirement/planner/delayret.html,Social Security Administration,auto,published,/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/|/us/social-security-and-retirement/retirement-benefits/social-security-earnings-test/|/us/social-security-and-retirement/retirement-benefits/taxation-of-social-security-benefits/,full-retirement-age|retirement-earnings-test
+US,Cost-of-Living Adjustment,,COLA,"An increase in Social Security benefits meant to follow changes in living costs, calculated by a formula written into law.","A COLA changes Social Security payments to reflect the cost of living. Congress wrote the formula into the Social Security Act, so the agency has no discretion over it.
+
+## Finding the amount
+
+The SSA's Office of the Chief Actuary posts each COLA together with a historical series. The live amount appears on the fact page for Social Security's cost-of-living adjustment.",https://www.ssa.gov/oact/cola/latestCOLA.html,Social Security Administration,exact,published,/us/social-security-and-retirement/benefit-adjustments/social-security-cola/|/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/,full-retirement-age|contribution-and-benefit-base
+US,Contribution and Benefit Base,,taxable maximum|Social Security wage base|wage base,"The yearly ceiling on earnings that are taxed for Social Security and counted in figuring benefits, often called the taxable maximum.","Each year there is a cap on the earnings that Social Security taxes and credits. The name for that cap is the contribution and benefit base, and many people call it the taxable maximum.
+
+## Medicare history
+
+The SSA notes that for a period running from the mid-1960s to 1990, Medicare's Hospital Insurance cap matched the one for the old-age, survivors, and disability program.",https://www.ssa.gov/oact/cola/cbb.html,Social Security Administration,auto,published,/us/tax/payroll-taxes/fica-payroll-tax/|/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/social-security-and-retirement/benefit-adjustments/social-security-cola/,federal-insurance-contributions-act-tax|self-employment-tax
+US,Retirement Earnings Test,,earnings test|Social Security earnings test,A rule that holds back some retirement benefits from people who claim before full retirement age while earning above a yearly limit.,"When a person collects benefits ahead of full retirement age and keeps working, the earnings test can cut payments. Benefits are withheld at a fixed ratio for each dollar earned above a lower yearly exempt amount.
+
+## The year of full retirement age
+
+In the months before reaching full retirement age that year, a higher exempt amount and a different withholding ratio apply. The exempt amounts are reset annually and appear on the SSA's page.",https://www.ssa.gov/oact/cola/rtea.html,Social Security Administration,auto,published,/us/social-security-and-retirement/retirement-benefits/social-security-earnings-test/|/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/,full-retirement-age|delayed-retirement-credit
+US,Substantial Gainful Activity,,SGA,An earnings level the Social Security Administration uses in deciding whether a worker with a disability can qualify for benefits.,"SGA is the earnings benchmark in the SSA's disability decisions. Two versions exist: one for people who are statutorily blind, set by the Social Security Act and higher, and one for everyone else, set by regulation and lower.
+
+## How it changes
+
+Movements in the national average wage index move both amounts over time.",https://www.ssa.gov/oact/cola/sga.html,Social Security Administration,exact,published,/us/social-security-and-retirement/disability-benefits/social-security-disability-sga/|/us/social-security-and-retirement/disability-benefits/supplemental-security-income/,social-security-disability-insurance|supplemental-security-income
+US,Supplemental Security Income,,SSI,"A federal program that pays people with very limited income and resources who are disabled, blind, or older.","SSI helps children and adults who have little income and few resources and who are disabled, blind, or elderly. The age threshold is 65.
+
+## Payment amounts and reporting
+
+How much a person receives hinges on their income, living arrangements, belongings, and other circumstances. Every month, recipients tell the SSA about earnings, other income, and any change in assets or where they live.",https://www.ssa.gov/ssi,Social Security Administration,exact,published,/us/social-security-and-retirement/disability-benefits/supplemental-security-income/|/us/social-security-and-retirement/disability-benefits/social-security-disability-sga/,social-security-disability-insurance|substantial-gainful-activity
+US,Social Security Disability Insurance,,SSDI|Disability,"Social Security's insurance for workers whose disability prevents or restricts working, paid monthly.","SSDI, which the SSA often just calls Disability, pays a monthly benefit to a worker whose condition limits or ends the ability to work.
+
+## Eligibility and upkeep
+
+A person needs a disability or blindness plus enough work history. The SSA also explains how to try working again, what to report during benefits, and what happens at a review.",https://www.ssa.gov/benefits/disability/,Social Security Administration,exact,published,/us/social-security-and-retirement/disability-benefits/social-security-disability-sga/|/us/social-security-and-retirement/disability-benefits/supplemental-security-income/,quarter-of-coverage|substantial-gainful-activity
+US,Quarter of Coverage,,quarters of coverage|work credits,"A credit toward Social Security eligibility, earned through a set amount of covered earnings in a year.","A quarter of coverage, sometimes called a work credit, measures how much covered work a person has. In earlier years credits were tied to each calendar quarter's wages. Since employers began reporting annually in 1978, credits are earned from total yearly wages and self-employment income, to a maximum of four per year.
+
+## Yearly change
+
+The earnings needed for one credit rise automatically as the national average wage index moves.",https://www.ssa.gov/oact/cola/QC.html,Social Security Administration,auto,published,/us/social-security-and-retirement/disability-benefits/social-security-disability-sga/|/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/|/us/social-security-and-retirement/disability-benefits/supplemental-security-income/,social-security-disability-insurance|full-retirement-age
+US,Initial Enrollment Period,,,The window when a person first becomes able to enroll in Medicare Part B and premium Part A.,"The Initial Enrollment Period opens when a person first qualifies to enroll in Part B and premium Part A. Outside it, enrollment is possible only in the other designated periods.
+
+## Later options
+
+Some circumstances allow enrolling after this window without a late enrollment penalty, in what Medicare calls a Special Enrollment Period.",https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start,Medicare.gov,auto,published,/us/social-security-and-retirement/medicare/medicare-enrollment-periods/|/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/,late-enrollment-penalty|medicare-part-b
+US,Medicare Part B,,Part B|Medical Insurance,"The portion of Medicare that pays for medical insurance, charged through a monthly premium that rises with income for some people.","Part B is Medicare's Medical Insurance. Medicare's costs page lists what a member pays, including a monthly premium that can be higher for people with higher incomes.
+
+## Premium
+
+The premium is due every month whether or not any services were used. Medicare's page explains which members pay more because of income. The live premium amount is on the fact page.",https://www.medicare.gov/basics/costs/medicare-costs,Medicare.gov,exact,published,/us/social-security-and-retirement/medicare/medicare-part-b-premium/|/us/social-security-and-retirement/medicare/medicare-enrollment-periods/|/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/,initial-enrollment-period|late-enrollment-penalty|medicare-part-d
+US,Medicare Part D,,Part D|Medicare drug coverage,"Medicare's prescription drug benefit. Premiums depend on the plan chosen, and some members pay extra based on income.","Part D is the Medicare benefit for prescription drugs. Because private plans offer it, the monthly premium differs from plan to plan, and no single amount applies.
+
+## Income and Part D
+
+Medicare's costs page says which members pay a higher Part D premium based on income. Part D costs are on the Part D fact page.",https://www.medicare.gov/basics/costs/medicare-costs,Medicare.gov,exact,published,/us/social-security-and-retirement/medicare/medicare-part-d-costs/|/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/,medicare-part-b|late-enrollment-penalty
+US,Late Enrollment Penalty,,,"An added charge on a Medicare premium for people who joined later than they could have, without a qualifying exception.","When a person delays joining Medicare past their first eligibility and has no exception, a late enrollment penalty is added to the premium. A person with a Special Enrollment Period, or who joins a Medicare Savings Program, generally avoids the Part B charge.
+
+## How the Part B penalty grows
+
+The Part B penalty builds with each full year of delay after first becoming eligible. It is added to the standard monthly Part B premium, and Medicare's page works through examples.",https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties,Medicare.gov,auto,published,/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/|/us/social-security-and-retirement/medicare/medicare-enrollment-periods/|/us/social-security-and-retirement/medicare/medicare-part-b-premium/,initial-enrollment-period|medicare-part-b
+US,Federal Funds Rate,,,The central bank interest rate that the Federal Reserve's policymaking committee aims to keep within a chosen target range.,"Each rate decision comes from the FOMC, the Federal Open Market Committee, which fixes a target band for this rate. The Federal Reserve then adjusts the settings of its policy tools so that the rate stays in that range, as its reserve balances page explains.
+
+## Changes
+
+The range moves only when the FOMC votes to change it. Meetings follow a published calendar. The live range is on the federal funds rate fact page.",https://www.federalreserve.gov/monetarypolicy/reserve-balances.htm,Board of Governors of the Federal Reserve System,auto,published,/us/savings-and-investments/interest-rates/federal-funds-rate/,federal-open-market-committee
+US,Federal Open Market Committee,,FOMC,The Federal Reserve group that directs open market operations and picks the target range for the federal funds rate.,"Twelve people sit on the FOMC. Seven are the Governors of the Federal Reserve Board. Another is the president of the New York Reserve Bank. The last four are presidents of other Reserve Banks, chosen in rotation for one-year terms.
+
+## Division of duties
+
+The Board decides the discount rate and reserve requirements, while open market operations belong to the FOMC. It publishes a calendar of its meetings.",https://www.federalreserve.gov/monetarypolicy/fomc.htm,Board of Governors of the Federal Reserve System,exact,published,/us/savings-and-investments/interest-rates/federal-funds-rate/,federal-funds-rate
+US,Standard Maximum Deposit Insurance Amount,,SMDIA|FDIC insurance,"The FDIC's coverage ceiling, applied separately to each depositor, each insured bank, and each ownership category of account.","FDIC insurance has a ceiling known as the standard maximum deposit insurance amount. It is applied per depositor, per insured bank, and per ownership category, so one person's total protection can exceed it across different categories or banks.
+
+## Learning the categories
+
+The FDIC's Your Insured Deposits guide explains coverage for the usual account ownership categories. The FDIC also says no depositor has lost insured money since it began operating in the 1930s. The live limit is on the deposit insurance fact page.",https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits,Federal Deposit Insurance Corporation,auto,published,/us/savings-and-investments/deposit-protection/fdic-deposit-insurance/,federal-funds-rate
+US,Conforming Loan Limit,,conforming loan limits|conforming loan,"The cap, set by the Federal Housing Finance Agency, on the size of a single-family mortgage that qualifies as conforming.","FHFA decides the conforming loan limit. A national baseline applies to mortgages on one-unit single-family homes, and certain high-cost areas get higher caps.
+
+## How limits are set
+
+Congress raised the caps in some high-cost areas from 2008 onward. Each year FHFA announces the limits using a formula from the Housing and Economic Recovery Act (HERA). Current limits are on the conforming loan limits fact page.",https://www.fhfa.gov/data/conforming-loan-limit,Federal Housing Finance Agency,auto,published,/us/mortgages-and-property/loan-limits/conforming-loan-limits/|/us/mortgages-and-property/tax-for-homeowners/mortgage-interest-deduction/,standard-maximum-deposit-insurance-amount
+US,Fair Labor Standards Act,,FLSA,"The federal law behind minimum wage and overtime rules, enforced by the Department of Labor's Wage and Hour Division.","The Wage and Hour Division of the Department of Labor enforces the FLSA. Among other things, the law sets the federal minimum wage and the overtime rules.
+
+## Overtime
+
+Workers the Act covers, unless exempt, earn overtime when their hours in a workweek pass a set number. The overtime rate must be at least one and a half times the regular rate. The Division's page links to the law, regulations, and training presentations.",https://www.dol.gov/agencies/whd/flsa,Department of Labor,auto,published,/us/work-and-benefits/pay-and-leave/minimum-wage-united-states/|/us/work-and-benefits/pay-and-leave/overtime-pay-united-states/,family-and-medical-leave-act
+US,Family and Medical Leave Act,,FMLA,A federal law giving eligible workers time off for specified family and medical reasons.,"The Department of Labor's Wage and Hour Division administers the FMLA, which allows eligible workers to take leave for certain qualifying reasons.
+
+## Flexible leave
+
+When medically needed, or for a qualifying exigency, leave can be taken in separate blocks or with fewer hours each week. Bonding with a new child can follow the same pattern if the worker and employer agree.",https://www.dol.gov/agencies/whd/fmla,Department of Labor,auto,published,/us/work-and-benefits/pay-and-leave/family-and-medical-leave-act/|/us/work-and-benefits/pay-and-leave/minimum-wage-united-states/,fair-labor-standards-act
