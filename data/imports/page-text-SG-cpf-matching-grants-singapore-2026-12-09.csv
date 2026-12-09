@@ -1,0 +1,33 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,cpf,cpf-matching-grants-singapore,"CPF Matching Grants: MRSS and MMSS","How the Matched Retirement Savings Scheme and the Matched MediSave Scheme add Government grants to cash top-ups in Singapore, who can qualify and the limits on each grant.","## The Government matches cash top-ups dollar for dollar
+
+Two schemes give eligible CPF members a Government grant equal to the cash top-ups they receive. The Matched Retirement Savings Scheme (MRSS) covers top-ups to the Special or Retirement Account, and the Matched MediSave Scheme (MMSS) covers top-ups to the MediSave Account. Anyone can make the top-up, including a family member, and the grant goes to the person who receives it.
+
+## The retirement savings grant
+
+The MRSS grant is up to {fact:sg_topup_match} a year and up to {fact:sg_topup_match_life} over a member's lifetime. It is meant for members with lower retirement savings. A cash top-up that earns the grant is not eligible for tax relief, although cash top-ups that do not earn it still can be.
+
+A member qualifies if all of these are true:
+
+- They are a Singapore Citizen living in Singapore.
+- They are {fact:sg_mrss_age} or over at the end of the year, or younger with a disability verified by the Ministry of Social and Family Development.
+- They have less than {fact:sg_mrss_ra} in their Retirement Account. If the account has not been created, their Special and Ordinary Account savings are counted instead.
+- Their average monthly income is no more than {fact:sg_mrss_income}.
+- The Annual Value of their home is no more than {fact:sg_mrss_av}.
+- They own no more than one property.
+
+## The MediSave grant
+
+The MMSS is a pilot that complements the MRSS and helps people with less in their MediSave Account to save for healthcare. It matches cash top-ups to the MediSave Account by up to {fact:sg_mmss_grant} a year. What it buys: premiums for approved healthcare insurance (MediShield Life and CareShield Life are two) and approved medical treatment.
+
+A member qualifies if all of these are true:
+
+- They are a Singapore Citizen aged from {fact:sg_mmss_age_low} to {fact:sg_mmss_age_high}.
+- They have less than {fact:sg_mmss_ma} in their MediSave Account.
+- Their average monthly income and their home's Annual Value are within the same limits as for the MRSS, and they own no more than one property.
+- If they are self-employed, they have settled their MediSave contributions payable or are on a monthly instalment plan.
+
+## Finding out
+
+CPF notifies members who are eligible, and a member can also check on their Retirement Dashboard. Eligibility is assessed each year.
+","Singapore CPF Matching Grants","The Government matches cash top-ups to eligible members' CPF, up to {fact:sg_topup_match} a year for retirement savings and {fact:sg_mmss_grant} for MediSave. See who qualifies.",,
