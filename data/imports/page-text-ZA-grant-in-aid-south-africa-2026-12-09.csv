@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,government-payments,grant-in-aid-south-africa,Grant-in-Aid,"What the Grant-in-Aid is in South Africa: an extra grant for people who already get a social grant but need full-time care from someone else, and who can get it.","## What it is
+
+A person who lives on a social grant but cannot look after themselves can get a further grant to pay whoever cares for them full time. The Grant-in-Aid is {fact:za_sg_aid} a month, and is paid together with the main grant.
+
+## Who qualifies
+
+Applicants must meet all of these conditions:
+
+- they already receive a Disability Grant, a War Veterans Grant or an Older Persons Grant
+- a physical or mental disability stops them looking after themselves, so they need full-time care from someone else
+- they are not in an institution that receives a State subsidy for their care or housing
+
+## How the grant is paid
+
+Grants are paid in cash at a designated pay point on a set day, or by deposit into a bank or Postbank account. A bank fee may apply to deposits. A person who cannot collect in person has two options: a procurator appointed at the SASSA office, or an agent holding power of attorney.
+",Grant-in-Aid in South Africa,The Grant-in-Aid in South Africa pays {fact:za_sg_aid} a month on top of another grant if you need full-time care. See who qualifies and how it is paid.,,
