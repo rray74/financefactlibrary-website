@@ -1,0 +1,32 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,ending-employment,notice-period-singapore,"Notice Period","How long the notice period is in Singapore when a contract does not set one, how the days are counted and what happens to leave, sick days and CPF during notice.","## The contract sets the notice period
+
+Where the contract names a notice period, resigning means working through it or handing your employer a payment equal to the pay you would have earned in that time (salary in lieu of notice). One length applies to employer and employee alike. You and your employer can agree in writing to waive it. Notice from either side must be in writing, such as a letter or an email, and neither of you has to give a reason.
+
+## When the contract is silent
+
+The notice depends on how long the employee has served:
+
+- under 26 weeks: {fact:sg_np_short}
+- 26 weeks to under 2 years: {fact:sg_np_26w}
+- 2 years to under 5 years: {fact:sg_np_2y}
+- 5 years or more: {fact:sg_np_5y}
+
+## How the days are counted
+
+Counting starts on the day notice is given, and every calendar day after it counts, whether or not it is a working day. In the case of one month's notice, the last day is the day before the same date next month, or the end of a short month such as February when that date does not exist.
+
+## Leave and other absences during notice
+
+- **Annual leave:** with your employer's approval you can use it during the notice period, and you are still paid for the full period. A dismissal for misconduct forfeits any leave left.
+- **Offsetting notice with leave:** if your employer agrees, you can use leave in place of part of the notice and finish earlier. You are paid only up to your earlier last day, and the leave used is not paid out.
+- **Unpaid leave:** the notice can be extended for it only with your agreement.
+- **Sick leave:** for an employee covered by the Employment Act, days off sick, paid or unpaid, sit inside the notice period. The employer may not lengthen it or claim that notice was short.
+- **Reservist training:** it does not count towards the notice, so the period is extended by its length.
+
+You remain an employee until the last day, so check your contract before taking up another job during the notice period.
+
+## CPF during notice
+
+Both you and your employer pay CPF contributions on the salary you earn while serving notice. A payment in lieu of notice carries no CPF contributions.
+","Singapore Notice Period: Up to {fact:sg_np_5y}","With no notice period in the contract, it is {fact:sg_np_short} for under 26 weeks of service, rising to {fact:sg_np_5y} from 5 years. See how it is counted and paid.",,
