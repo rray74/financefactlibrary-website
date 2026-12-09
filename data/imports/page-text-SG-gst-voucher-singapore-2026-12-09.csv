@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,government-support,gst-voucher-singapore,"GST Voucher","Who gets the GST Voucher in Singapore, the income and home value limits for the cash and MediSave payments, how much is paid and how people sign up.","## Help with the cost of GST for lower- and middle-income citizens
+
+The permanent GST Voucher (GSTV) scheme gives Singapore citizens in lower- and middle-income households support towards the GST they pay. Singapore does not exempt basic necessities from GST. Instead, it collects the tax from everyone, including higher earners, foreigners and tourists, and then supports citizens through the voucher. The scheme has four parts: Cash for immediate needs, MediSave top-ups for seniors, U-Save rebates for utilities bills, and a rebate on Service and Conservancy Charges. Cash and MediSave are paid in August each year, and the two rebates are paid for HDB households each quarter.
+
+## Who gets GSTV – Cash
+
+A citizen qualifies when all of these are true:
+
+- They live in Singapore and are aged {fact:sg_gstv_age} or over in the payout year. Someone who also holds foreign citizenship is not eligible.
+- Their Assessable Income, which is their total income after allowable expenses and approved donations, including employment, trade and rental income, is no more than {fact:sg_gstv_income}. It is judged on the Year of Assessment before the payout.
+- The Annual Value of their home, as shown on their NRIC at the end of the previous year, is no more than {fact:sg_gstv_av}. This is the estimated gross yearly rent if the property were let, not the rent actually received.
+- They do not own more than one property.
+
+The payout is {fact:sg_gstv_cash_high} when the Annual Value is up to {fact:sg_gstv_av_low} and {fact:sg_gstv_cash_low} when it is higher, up to the limit.
+
+## GSTV – MediSave for seniors
+
+Citizens aged {fact:sg_gstv_ms_age} and over who live in Singapore, meet the same Annual Value limit and do not own more than one property receive a top-up to their CPF MediSave account. There is no income test. The amount rises with age: {fact:sg_gstv_ms_65} for those aged 65 to 74, {fact:sg_gstv_ms_75} for 75 to 84 and {fact:sg_gstv_ms_85} for 85 and above, where the Annual Value is up to {fact:sg_gstv_av_low}. The amounts are lower for homes above that value.
+
+## Signing up and getting paid
+
+Someone who signed up for an earlier government payout is paid automatically. Others sign up through the GSTV e-services with Singpass, and can check their eligibility there. Cash goes by PayNow if the NRIC is linked to it, otherwise by bank crediting to an account the Government holds for the person, and by GovCash if they have no bank account. MediSave top-ups are credited automatically.
+
+## What may change
+
+The income limit and the payout amounts are set for each payout year, so they can differ from one year to the next.
+","Singapore GST Voucher: Up to {fact:sg_gstv_cash_high}","The GST Voucher pays Singapore citizens up to {fact:sg_gstv_cash_high} in cash each August. See the income and home value limits, the MediSave top-up and how to sign up.",,
