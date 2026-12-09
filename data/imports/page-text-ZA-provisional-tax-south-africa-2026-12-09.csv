@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,provisional-tax-south-africa,Provisional Tax,"How provisional tax works in South Africa: who counts as a provisional taxpayer, the two payments in a tax year, the optional third payment and the limits that keep small amounts of other income out.","## Income tax paid in advance
+
+Despite its name, provisional tax is the same income tax as any other. It is collected in instalments during the year instead of in one lump at the end, using the taxpayer's own estimate of taxable income. When SARS assesses the year, it offsets the instalments against the tax due. The aim is to avoid a large debt on assessment.
+
+## Who is a provisional taxpayer
+
+What matters is where the income comes from. A person with income other than remuneration is a provisional taxpayer, so an employee whose salary is their only income normally falls outside the system. Three groups are in regardless: companies, people paid by an employer that is not registered for employees' tax, and anyone SARS names as one.
+
+Some people are excluded. A natural person who runs no business is outside the system if their taxable income will stay within the tax threshold for their age. The same applies if it comes only from interest, foreign dividends, rent from fixed property and pay from an unregistered employer, and totals no more than {fact:za_pt_other_limit}. Receiving income that is exempt from tax does not put a person into the system. SARS's examples are interest of less than {fact:za_int_under65} for a person under 65 or {fact:za_int_65} for a person aged 65 or older, and an exempt amount from a Tax-Free Savings Account.
+
+## When the payments fall due
+
+Two payments are compulsory in a tax year, and a third is optional.
+
+- The first falls due {fact:za_pt_first_months} into the tax year. For a year that begins on 1 March, that is 31 August, or the last business day before it if it lands on a weekend or public holiday. The amount is half of the year's estimated tax, less employees' tax for the period, allowable foreign tax credits, and any rebates or medical tax credits.
+- The second is due by the last business day of the tax year, which is the last business day of February. It covers the full-year estimate, minus the same deductions for the whole year and minus the first payment.
+- The third is voluntary and is paid after the year ends but before SARS assesses it. A company with a February year-end, or any person who is not a company, has until the last business day of September. Other taxpayers have six months from the year-end.
+
+## Estimates and returns
+
+Working out whether you are liable is up to you, because there is no registration or deregistration. You ask for the IRP6 return on SARS eFiling and submit it there. A taxpayer who has not sent the final return {fact:za_pt_return_months} after the year ends is treated as having estimated nil taxable income. SARS can raise an estimate it does not accept, and can make its own if none is sent. Paying too little or underestimating taxable income can bring penalties and interest.
+",Provisional Tax in South Africa,"Provisional tax in South Africa is a way of paying income tax in advance. See who must pay, when payments are due and the {fact:za_pt_other_limit} limit on other income.",,
