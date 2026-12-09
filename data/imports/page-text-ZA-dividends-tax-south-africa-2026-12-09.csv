@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,investment-taxes,dividends-tax-south-africa,Dividends Tax,"How Dividends Tax works in South Africa: who pays it, who withholds it, the rate, the exemptions and reduced rates, and when the tax is due to SARS.","## Who is taxed
+
+The shareholder bears Dividends Tax, not the company. When a dividend is paid, a withholding agent normally takes the tax off and pays it to SARS. That is the paying company or, if one is used, the regulated intermediary. The tax reaches dividends from South African tax resident companies and from foreign companies listed on a South African exchange, but not dividends from headquarter companies.
+
+Put simply, any payment a company makes to a shareholder because of a share counts as a dividend, unless it only returns contributed tax capital. The tax replaced Secondary Tax on Companies, which was charged to the paying company.
+
+## The rate
+
+The rate is {fact:za_dt_rate} unless an exemption or reduced rate applies. Certain beneficial owners are exempt, and foreign persons can get a reduced rate under a double taxation agreement. SARS publishes tables summarising those agreement rates.
+
+## Paying SARS
+
+The withholding agent pays SARS by the end of the month after the month the dividend was paid, and sends the DTR01 and DTR02 returns with the payment. If the agent withholds the wrong amount, the owner is still ultimately responsible. Late payment or late returns can bring penalties and interest.
+
+## Claiming an exemption or reduced rate
+
+The shareholder gives the withholding agent a declaration and undertaking form before payment. Many agents include the form when an account is opened. SARS says the form's validity can be limited to {fact:za_dt_decl_years} from the date it was made, after which a fresh one may be needed unless an exemption from that limit applies. An owner whose circumstances change materially must tell the agent.
+",Dividends Tax in South Africa,"Dividends Tax in South Africa is {fact:za_dt_rate}, withheld when a dividend is paid. See who pays it, who withholds it and which shareholders get an exemption.",,
