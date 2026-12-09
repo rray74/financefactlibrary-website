@@ -1,0 +1,29 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,pay,paying-salary-singapore,"When Salary Must Be Paid","When salary and overtime must be paid in Singapore, when final pay is due after resigning or dismissal, how salary is paid and what to do if it is late.","## Salary is due at least monthly
+
+Where the Employment Act applies, wages must be paid monthly at the least, and weekly or fortnightly payment is also allowed. The deadline is {fact:sg_pay_days} after the salary period ends, with {fact:sg_pay_ot} allowed for overtime pay. Singapore has no minimum wage, so pay is for the employer and the employee, or their union, to negotiate.
+
+## What counts as salary
+
+Salary means pay for work under a contract of service, including allowances. Several things are outside the definition: housing and utilities the employer provides, the employer's pension or provident fund contributions, travel allowance, expense payments, a gratuity on discharge or retirement, and retrenchment benefits.
+
+## Final pay depends on how the job ends
+
+| Situation | Final salary is due |
+|---|---|
+| Resignation after working out the notice | Final day of employment |
+| Resignation without serving notice | Within {fact:sg_pay_noserve} after the last day |
+| Dismissal for misconduct, or any other ending by the employer | On the last day, or where that is impossible, within {fact:sg_pay_misconduct} |
+
+Where pay includes commission, the contract and the employer's existing practice decide how and when it is paid.
+
+A foreign employee who is leaving has all money due withheld by the employer for tax clearance, for up to {fact:sg_pay_taxhold} from the notice to the Comptroller of Income Tax that employment is ending.
+
+## How salary is paid
+
+Pay should be handed over on a day the employee works, in working hours, either where they work or at another place both sides have agreed. The payment can go into a bank account or be made by cheque, and a cheque counts as paid only once the bank has cleared it. For employees under the Employment Act, the employer has to issue itemised pay slips and hold thorough salary records.
+
+## If salary is late or unpaid
+
+Not paying salary is an offence. An employee can first ask the employer about the delay, and can file an employment claim with the Tripartite Alliance for Dispute Management (TADM) or ask their union for help. Claims have limits on amount and time, so it is best to file early rather than wait for the amount to build up.
+","Singapore Salary Payment Deadlines","Employers must pay salary within {fact:sg_pay_days} after the salary period ends and overtime within {fact:sg_pay_ot}. See final pay deadlines and what to do if pay is late.",,
