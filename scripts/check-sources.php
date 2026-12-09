@@ -161,6 +161,18 @@ try {
     // dashboard can name them (the printed output isn't kept, which made a failed page
     // impossible to trace after the run).
     $failures = [];
+    // Hosts of unreadable sources whose figures are all parked under a dated note (see below).
+    $knownBlocks = [];
+
+    // Sites whose published figures are ALL parked by a dated note. A reference source on such a site (an
+    // official page the text rests on, with no card of its own) is then known too: it is blocked for the same reason.
+    $siteFacts = [];
+    foreach ($pdo->query(
+        "SELECT f.*, s.url AS src_url FROM facts f JOIN sources s ON s.id = f.source_id WHERE f.status = 'published'"
+    )->fetchAll() as $f) {
+        $h = parse_url($f['src_url'], PHP_URL_HOST) ?: '';
+        $siteFacts[$h] = ($siteFacts[$h] ?? true) && factWaitingUntil($f) !== null;
+    }
 
     foreach ($sources as $i => $source) {
         if (in_array($source['url'], SKIP_SOURCE_URLS, true)) {
@@ -182,8 +194,29 @@ try {
             $text = fetchPageText($source['url']);
         } catch (Throwable $e) {
             echo '  SOURCE ERROR: ' . $e->getMessage() . "\n\n";
-            $failures[] = 'source unavailable: ' . $source['url'] . ' (' . $e->getMessage() . ')';
-            $counts['source_errors']++;
+            // A source we already know about is not a problem (added 9 Dec 2026): if every published figure on it
+            // is parked by a dated note that has not come round yet (factWaitingUntil()), a person has read the
+            // source by hand and chosen when to look again. Such a source is counted apart, so the dashboard
+            // badge, the "needs a look" total and the exit code only react to NEW trouble.
+            $host = parse_url($source['url'], PHP_URL_HOST) ?: '';
+            if ($facts === []) {
+                // Reference source with no card: known only if the site's cards are all parked.
+                $allParked = !empty($siteFacts[$host]);
+            } else {
+                $allParked = true;
+                foreach ($facts as $f) {
+                    if (factWaitingUntil($f) === null) {
+                        $allParked = false;
+                        break;
+                    }
+                }
+            }
+            if ($allParked) {
+                $knownBlocks[] = parse_url($source['url'], PHP_URL_HOST) ?: $source['url'];
+            } else {
+                $failures[] = 'source unavailable: ' . $source['url'] . ' (' . $e->getMessage() . ')';
+                $counts['source_errors']++;
+            }
             // A firewall block is recorded as 'blocked' (in observed_value) so it can be listed apart from a
             // page that simply could not be read (see loadAttentionFacts() in includes/functions.php).
             $observed = $e instanceof SourceBlockedException ? 'blocked' : null;
@@ -360,6 +393,17 @@ try {
     if ($useAi) {
         $summary .= ". AI: {$counts['ai_applied']} published, {$counts['ai_held']} held, "
             . "{$counts['ai_verified']} confirmed unchanged, {$counts['ai_errors']} pages failed";
+    }
+
+    if ($knownBlocks) {
+        // Named by site, with a count, so the dashboard still shows them without turning red.
+        $byHost = array_count_values($knownBlocks);
+        arsort($byHost);
+        $parts = [];
+        foreach ($byHost as $host => $n) {
+            $parts[] = "$n on $host";
+        }
+        $summary .= '. Known and parked by a dated note (not a problem): ' . count($knownBlocks) . ' unreadable sources (' . implode(', ', $parts) . ')';
     }
 
     if ($failures) {
