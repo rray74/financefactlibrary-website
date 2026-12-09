@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,families-and-children,care-dependency-grant-south-africa,Care Dependency Grant,"Who can get the Care Dependency Grant in South Africa for a child with a severe disability: who qualifies, the income limits, the medical assessment and how the grant is paid.","## What it is
+
+The Care Dependency Grant is for a child with a severe disability who needs full-time and special care. It covers children from birth until they turn {fact:za_cdg_age}, and pays {fact:za_sg_care} a month.
+
+## Who qualifies
+
+Parents, primary caregivers and court-appointed foster parents are all eligible to apply. South African citizenship or permanent residence is required, and carer and child both have to be living in South Africa.
+
+There is an income test, except for foster parents. A single carer's earnings can be at most {fact:za_cdg_inc_s} a year. For a married carer, the couple's combined income can be at most {fact:za_cdg_inc_m} a year.
+
+On the child's side, the child has to be younger than {fact:za_cdg_age}, have a severe disability needing full-time and special care, and not live permanently in a state institution. Before approval, the child is assessed by a state medical officer.
+
+## Reviews
+
+SASSA may review a grant, using the income declared at application as the starting point.
+
+## How the grant is paid
+
+Grants are paid in cash at a designated pay point on a set day, or by deposit into a bank or Postbank account. A bank fee may apply to deposits. A person who cannot collect in person has two options: a procurator appointed at the SASSA office, or an agent holding power of attorney.
+",Care Dependency Grant in South Africa,The Care Dependency Grant in South Africa pays {fact:za_sg_care} a month to care for a child with a severe disability. See who qualifies and the income limits.,,
