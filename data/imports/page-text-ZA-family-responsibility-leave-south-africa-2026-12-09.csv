@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,pay-and-leave,family-responsibility-leave-south-africa,Family Responsibility Leave,"How family responsibility leave works in South Africa: the paid days a worker can take, what they can take it for, who is not covered and what proof an employer can ask for.","## What the leave gives
+
+In each cycle, a full time worker can take {fact:za_frl_days} of paid leave for family responsibilities. A cycle is a 12 month stretch counted from the date of employment. The entitlement is in section 27 of the Basic Conditions of Employment Act, and days not used lapse at the end of the cycle.
+
+## What it can be used for
+
+The Department of Employment and Labour lists these reasons:
+
+- the birth of the worker's child
+- the illness of the worker's child
+- a close relative dying: spouse or life partner, parent (adoptive included), grandparent, child (adopted included), grandchild or sibling
+
+## Proof
+
+The employer can ask for reasonable evidence of the event behind the request.
+
+## Who is outside the rules
+
+A worker is outside these rules if they have been with the employer for less than {fact:za_frl_months}, work fewer than {fact:za_frl_week} a week for one employer, or work fewer than {fact:za_frl_hours} a month. So is leave given beyond the Act's minimum. Only a few groups fall outside the Act: the Defence Force, the intelligence agency, the Secret Service and unpaid charity volunteers.
+",Family Responsibility Leave South Africa,"Workers in South Africa can take {fact:za_frl_days} of paid family responsibility leave a year. See what it covers, who is not covered and what proof is needed.",,
