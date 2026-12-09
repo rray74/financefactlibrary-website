@@ -1,0 +1,30 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,government-payments,disability-grant-south-africa,Disability Grant,"Who can get the Disability Grant in South Africa: the age range, the income and asset limits, the medical assessment, temporary and permanent grants, and when a grant can be suspended or lapse.","## What it is
+
+The Disability Grant is for someone whose physical or mental disability stops them working for longer than half a year. It pays up to {fact:za_sg_disability} a month.
+
+A permanent grant is for a disability expected to last more than a year, and a temporary grant is for one lasting continuously between six and 12 months. The government's page adds that a permanent grant is not necessarily for life. It only means the grant runs for longer than 12 months.
+
+## Who qualifies
+
+Applicants must be South African citizens, permanent residents or refugees living in South Africa when they apply, and aged between {fact:za_dg_age_from} and {fact:za_dg_age_to} old. They need a 13-digit bar-coded identity document and must not be cared for in a state institution. Someone without an identity document completes an affidavit and shows proof of applying to the Department of Home Affairs.
+
+The means test sets limits on income and on assets:
+
+- Single applicants: income up to {fact:za_dg_inc_s} a year and assets up to {fact:za_dg_ass_s}.
+- Married applicants: income up to {fact:za_dg_inc_m} a year and assets up to {fact:za_dg_ass_m}.
+
+The applicant is examined by a doctor the State appoints, who judges how severe the disability is, so earlier medical records and reports are worth bringing. That doctor's report stays valid for three months after the assessment.
+
+A child who needs permanent care because of a disability is covered by the Care Dependency Grant instead, which the child's main carer applies for.
+
+## Suspension and lapse
+
+The grant can be suspended when circumstances change, after a review, if the person does not co-operate with a review, for fraud or misrepresentation, or if it was approved by mistake. It lapses on death, admission to a state institution, three consecutive months without claiming, or absence from the country.
+
+A person who moves into an institution with a State contract to care for them gets only {fact:za_dg_inst} of the maximum, starting in the fourth month after admission.
+
+## How the grant is paid
+
+Grants are paid in cash at a designated pay point on a set day, or by deposit into a bank or Postbank account. A bank fee may apply to deposits. A person who cannot collect in person has two options: a procurator appointed at the SASSA office, or an agent holding power of attorney.
+",Disability Grant in South Africa,"The Disability Grant in South Africa pays up to {fact:za_sg_disability} a month if a disability stops you working for over six months. See the age, income and asset limits.",,
