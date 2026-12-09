@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,leave,part-time-employee-leave-singapore,"Leave for Part-Time Employees","The paid leave part-time employees in Singapore are entitled to, how it is worked out from hours, when annual leave can be encashed and how parental leave applies.","## Part-timers get the same kinds of leave, scaled to hours
+
+Under the Employment Act, part-time staff get paid annual, sick and hospitalisation leave after {fact:sg_pt_service} in the job. Parents who meet the usual conditions can also use the parental and childcare leave schemes. Pay during leave follows the hours the employee works.
+
+## How the amount is worked out
+
+These three kinds of leave are a fraction of what a comparable full-time colleague with equal service receives. The share is the part-timer's yearly working hours divided by the full-timer's. The result is given in hours, not days, and each day of leave taken on a working day uses up the hours the employee would have worked that day.
+
+## Annual leave can sometimes be paid out in the hourly rate
+
+By written agreement in the contract of service, an employee can have earned annual leave paid as an addition to the hourly gross rate instead of taking time off. This is not allowed for someone who works at least 5 days a week with weekly hours from {fact:sg_pt_encash_hours_low} to {fact:sg_pt_encash_hours_high}. Sick leave and hospitalisation leave cannot be paid out in this way.
+
+## Medical costs
+
+The employer pays for a medical consultation when four things hold: the Employment Act covers the employee, {fact:sg_pt_service} of service are done, at least one day of paid sick leave was granted, and the medical certificate came from a doctor at an approved public institution or one the company appointed. Cosmetic procedures are not covered by the paid sick leave and fee rules, though company policy may allow them.
+
+## Parental leave
+
+Maternity, paternity and shared parental leave are paid on the days the employee is contracted to work, at the gross rate of pay. Government-Paid Childcare Leave is scaled to hours in the same way as other leave, but never below {fact:sg_pt_childcare_min}.
+","Singapore Part-Time Employee Leave","Part-time employees covered by the Employment Act get paid annual and sick leave after {fact:sg_pt_service}, in proportion to hours. See how it works and when it is paid out.",,
