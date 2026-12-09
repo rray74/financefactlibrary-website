@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,working-in-later-life,retirement-and-re-employment-age-singapore,"Retirement and Re-employment Age","The minimum retirement age and the re-employment age in Singapore, who qualifies for re-employment, how the contract works and the payment if an employer cannot offer a job.","## Employers cannot dismiss someone for their age
+
+The Retirement and Re-employment Act sets a minimum retirement age of {fact:sg_ret_age} and bars employers from dismissing anyone on grounds of age. Eligible employees who reach {fact:sg_ret_age} must be offered re-employment, meaning a contract to stay on with the employer, until they turn {fact:sg_reemp_age}. MOM's page says that both ages are due to rise from 1 January 2029.
+
+## Who is eligible for re-employment
+
+- Citizenship or Permanent Resident status in Singapore.
+- Satisfactory performance, judged by the employer.
+- Medical fitness to carry on working.
+- For people hired at 55 or older, {fact:sg_reemp_service} or more with the current employer before they turn 64.
+
+## How the contract works
+
+The first re-employment contract starts on the day the employee turns 64, lasts at least {fact:sg_reemp_contract} and can be renewed each year until the re-employment age. Pay can be adjusted for reasonable reasons such as changed duties, and the two sides negotiate it. Employers should begin discussions at least {fact:sg_reemp_lead} before the employee turns 64. An offer to an eligible employee should come no later than {fact:sg_reemp_offer} before retirement, and employees who do not qualify should hear by then too.
+
+## If the employer cannot offer a job
+
+The employer can pass the re-employment duty to another employer, but only if that employer agrees and so does the employee. The employee is free to decline the other employer's offer and then still gets an Employment Assistance Payment (EAP) from the first employer.
+
+The EAP is a one-off payment of {fact:sg_eap_months}, never below {fact:sg_eap_min} and never above {fact:sg_eap_max}. It is a last resort, offered only after the employer has reviewed all the options within the organisation, and it is meant to support the employee while they look for another job. Where an employee has already been re-employed for 30 months or more since 64, the payment considered is lower, at {fact:sg_eap_low_months}. For part-time re-employment, the minimum and maximum can be pro-rated by weekly hours.
+
+## Disputes
+
+A disagreement over re-employment can be taken up through the route MOM sets out on its re-employment page.
+","Singapore Retirement and Re-employment Age","The minimum retirement age in Singapore is {fact:sg_ret_age}, with re-employment offered up to {fact:sg_reemp_age}. See who qualifies and the payment if no job is offered.",,
