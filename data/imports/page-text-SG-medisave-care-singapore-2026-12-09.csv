@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,cpf,medisave-care-singapore,"MediSave Care","What MediSave Care pays in Singapore, who qualifies as having a severe disability, how the monthly withdrawal depends on your MediSave balance and how a spouse can help.","## Cash from MediSave for long-term care
+
+Long-term care needs can be met through MediSave Care, which lets Singapore Citizens and Permanent Residents aged {fact:sg_msc_age} and over who have severe disabilities take cash from their own MediSave, and from their spouse's, to pay for long-term care needs. The limit is {fact:sg_msc_month} a month, which is {fact:sg_msc_year} a year, for the person and the spouse's MediSave added together.
+
+## Who qualifies
+
+The person must be assessed by an MOH-accredited assessor as unable to do at least {fact:sg_msc_adl} of six activities of daily living: washing, dressing, feeding, toileting, walking or moving around, and transferring between bed and a chair or wheelchair. To claim, the person books an assessment with an accredited severe disability assessor listed on the Agency for Integrated Care site, then applies through its e-service with Singpass.
+
+## The monthly amount depends on the MediSave balance
+
+The amount that can be withdrawn falls as the balance falls:
+
+| MediSave balance | Monthly withdrawal |
+|---|---|
+| {fact:sg_msc_200} and above | {fact:sg_msc_month} |
+| S$15,000 and above | {fact:sg_msc_150} |
+| S$10,000 and above | {fact:sg_msc_100} |
+| S$5,000 and above | {fact:sg_msc_50} |
+| Below S$5,000 | Nothing |
+
+A person who does not have enough in their own MediSave can ask their spouse to use theirs to make up the difference, within the same combined limit. CPF suggests keeping at least S$5,000 in MediSave, so that enough is left for medical costs such as MediShield Life premiums and hospital stays.
+","Singapore MediSave Care: {fact:sg_msc_month} a Month","People aged {fact:sg_msc_age}+ with severe disabilities can withdraw up to {fact:sg_msc_month} a month through MediSave Care. See who qualifies and the balance limits.",,
