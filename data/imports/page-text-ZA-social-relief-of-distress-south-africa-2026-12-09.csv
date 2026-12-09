@@ -1,0 +1,22 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,government-payments,social-relief-of-distress-south-africa,Social Relief of Distress,"What Social Relief of Distress is in South Africa: temporary help for people in dire need, who can ask for it, what it is paid as, how long it lasts and what to bring.","## What it is
+
+Social Relief of Distress is short-term help for people whose material need is so serious that they cannot meet their family's most basic needs. The government's page gives these among the situations in which to ask for it:
+
+- while a child's grant application is still being processed
+- after a crisis or disaster, such as a house fire, including a disaster in an area that has not been declared a disaster area
+- when no grant is available to you and your position is desperate
+- when a medical condition stops you working for less than {fact:za_srd_medical}
+- when the other parent of your child does not pay maintenance
+- when the family's breadwinner has died or been jailed for under six months
+
+## What you get
+
+Assistance comes as a food parcel or a food voucher, or in some provinces as cash. It is short term, usually for up to {fact:za_srd_months}, with a possible extension of {fact:za_srd_ext}.
+
+## How to apply
+
+Apply at the nearest South African Social Security Agency (SASSA) office or on SASSA's online Social Relief of Distress page. You will need your 13-digit bar-coded ID, plus birth certificates for your children. If you lack them, you can use an affidavit, a sworn statement or proof of applying to the Department of Home Affairs. You also need proof of your situation, such as a police report on a fire, evidence you have applied for a grant or sought maintenance, that you have no income or other support, or a short-term medical disability.
+
+SASSA processes the application immediately and assesses genuine need. Even without all your documents you get the first month's help, but bring them all before the second payment is due, or the second and third months may be withheld.
+",Social Relief of Distress in South Africa,"Social Relief of Distress in South Africa is temporary help, such as a food parcel or voucher, for up to {fact:za_srd_months}. See who can ask and what to bring.",,
