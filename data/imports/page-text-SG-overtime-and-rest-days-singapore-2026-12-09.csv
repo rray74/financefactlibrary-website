@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,working-hours,overtime-and-rest-days-singapore,"Overtime and Rest Days","Who is covered by Singapore's hours of work rules, the overtime rate and the salary limits for claiming it, the monthly overtime cap and pay for working on a rest day.","## Only some employees are covered
+
+Part 4 of the Employment Act is what sets hours, overtime and rest days, and managers and executives fall outside it. Anyone outside Part 4 follows the terms of their employment contract. Overtime can be claimed by a non-workman on a monthly basic salary of {fact:sg_ot_nonworkman} or less and by a workman on {fact:sg_ot_workman} or less.
+
+## What counts as overtime
+
+Overtime is any work beyond the normal hours, leaving out breaks. In a typical arrangement normal hours are up to {fact:sg_ot_week} a week, with up to 9 hours a day for people working 5 days or fewer and up to 8 hours a day for those working more days. Alternate-week patterns and long shifts have their own limits, which are averaged over several weeks.
+
+## How overtime is paid
+
+Each overtime hour earns a minimum of {fact:sg_ot_rate} the hourly basic rate, and the pay is due fortnightly after the salary period closes (14 days). For a monthly-rated employee, the hourly basic rate comes from a year of monthly pay spread across 52 weeks of normal weekly hours. For a non-workman, the rate used is capped at the salary limit above.
+
+## Limits on hours
+
+No one can be made to work more than {fact:sg_ot_day_max} in a day, other than in emergencies such as an accident or urgent work on machinery. An employer wanting longer days, to a limit of 14 hours, has to obtain an overtime exemption. In a single month, no more than {fact:sg_ot_month_max} of overtime may be worked, though employers can seek an exemption from this ceiling as well. Work on a rest day or public holiday does not use up that allowance, unless the hours go past the usual working day.
+
+## Rest days
+
+Every week the employer must allow a rest day, which is a full day running midnight to midnight and carries no pay. Shift workers can instead have an unbroken stretch of 30 hours. The employer chooses the day, which need not be a Sunday, and cannot make an employee work on it except in exceptional circumstances. Days off other than the rest day are not rest days. Two rest days can be no more than {fact:sg_ot_rest_gap} apart.
+
+Pay for work on a rest day depends on who asked for it and how long it lasted:
+
+- **At the employer's request:** one day's salary for up to half a normal working day, and two days' salary for more than half. Hours beyond the normal working day add overtime pay on top of two days' salary.
+- **At the employee's request:** the pay is lower. A short stint of up to half a working day earns half a day's salary, a longer one earns a full day's salary, and hours past the normal day are paid as overtime on top of that.
+","Singapore Overtime Pay: {fact:sg_ot_rate} Rate","Overtime in Singapore must be paid at least {fact:sg_ot_rate} the hourly basic rate, with a cap of {fact:sg_ot_month_max} a month. See who is covered and rest day pay.",,
