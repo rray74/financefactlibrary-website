@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,business-tax,corporate-income-tax-singapore,"Corporate Income Tax","The flat tax rate on companies in Singapore, the rebate and cash grant for the Year of Assessment 2026, and the exemptions for start-up companies and for all companies.","## One flat rate for every company
+
+Companies, local and foreign, pay corporate income tax at a flat {fact:sg_cit_rate} of chargeable income. The rest of the picture is about what reduces that bill: a rebate, a cash grant and two exemption schemes. The figures here are for the Year of Assessment 2026, which covers income earned in 2025.
+
+## A rebate and a cash grant for the Year of Assessment 2026
+
+All companies that pay tax, whether resident or not, receive a rebate worth {fact:sg_cit_rebate} of the tax they owe. IRAS applies it automatically when it assesses the company, so it is not part of the chargeable income the company declares. Income taxed at a concessionary rate gets the rebate too, whereas income that suffers a final withholding tax does not. It is worked out on tax after set-offs such as foreign tax credit and before tax deducted at source.
+
+An active company that paid CPF contributions in 2025 for at least one local employee, meaning a Singapore citizen or Permanent Resident other than a shareholder who is also a director, also receives a cash grant of {fact:sg_cit_grant}. The grant is not taxable. To be active, the company must be running a trade or business, and holding investments counts, at the time the grant is paid. The rebate and grant together are capped at {fact:sg_cit_rebate_cap}.
+
+## Exemptions for start-ups
+
+For each of its first 3 consecutive Years of Assessment, a qualifying start-up company has {fact:sg_cit_su_high} of its first {fact:sg_cit_su_first} of normal chargeable income exempted, plus {fact:sg_cit_low} of the following {fact:sg_cit_su_next}. Normal chargeable income is income that bears the standard rate.
+
+To qualify, the company has to be set up in Singapore and be tax resident there in that year. It can have no more than {fact:sg_cit_holders} throughout the basis period, and either every one of them is an individual or at least one individual owns {fact:sg_cit_holder_pct} or more of the ordinary shares. Companies whose main activity is investment holding, and those that develop property for sale or investment, are excluded. IRAS audits companies set up only to take advantage of the scheme.
+
+## Partial tax exemption for all companies
+
+The partial tax exemption is open to any company, a company limited by guarantee included, once it is not using the start-up exemption. That means it is available from a company's fourth year. It exempts {fact:sg_cit_su_high} of the first {fact:sg_cit_pte_first} of normal chargeable income and {fact:sg_cit_low} of the next {fact:sg_cit_pte_next}. Claims for both schemes are made in the company's tax filings: the estimated chargeable income filing and the return itself.
+","Singapore Corporate Tax Rate: {fact:sg_cit_rate}","Companies in Singapore pay a flat {fact:sg_cit_rate} corporate income tax. See the 2026 assessment rebate, the start-up exemption and the partial exemption.",,
