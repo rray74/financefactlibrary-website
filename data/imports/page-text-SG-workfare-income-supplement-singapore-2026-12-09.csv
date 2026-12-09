@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,government-support,workfare-income-supplement-singapore,"Workfare Income Supplement","Who qualifies for the Workfare Income Supplement in Singapore, the income and property conditions for employees, the most paid at each age and how it is split between cash and CPF.","## Extra pay and CPF savings for lower-income workers
+
+The Workfare Income Supplement (WIS) is a scheme for lower-income Singaporean workers, aimed mainly at workers whose earnings are among the lowest fifth, with some support for people slightly above. It pays part in cash and part as CPF contributions, to encourage work and build retirement savings. This page covers employees.
+
+## Who qualifies as an employee
+
+All of these must hold:
+
+- You are a Singapore citizen.
+- On 31 December of the work year you have reached {fact:sg_wis_age}, unless you are a person with disabilities, for whom any age will do.
+- Your gross monthly income for the month worked is from {fact:sg_wis_min} to {fact:sg_wis_max}, and your average gross monthly income in the past 12 months is no more than {fact:sg_wis_max}. Overtime, commissions and bonuses all count towards gross income.
+- The Annual Value of your home, at the end of the previous year, is {fact:sg_wis_av} or less.
+- You own no more than one property, of any type. A married person has two extra tests: the couple's combined property holding is at most one property, and the spouse's Assessable Income for the previous Year of Assessment is no higher than {fact:sg_wis_spouse}.
+
+People with disabilities, workers on ComCare Short-to-Medium-Term Assistance and some caregivers can receive a concessionary payment even if they earn less than {fact:sg_wis_min}.
+
+## How much an employee can get
+
+The most paid in a year depends on age: {fact:sg_wis_30} at 30 to 34, {fact:sg_wis_35} at 35 to 44, {fact:sg_wis_45} at 45 to 59 and {fact:sg_wis_60} at 60 and above, for the work year 2025. The actual payment depends on income as well, and CPF has an online calculator for an estimate.
+
+## How it is paid
+
+{fact:sg_wis_cash} of each payment is cash and {fact:sg_wis_cpf} goes into CPF. The cash goes to a PayNow-linked bank account or the account registered for Government benefits, or by GovCash if there is none. An employee is paid monthly for the work done, about two months after the month worked, and there is nothing to apply for: eligibility is assessed from the income your employer declares for CPF.
+","Singapore Workfare Income Supplement","The Workfare Income Supplement tops up pay and CPF savings for lower-income employees, up to {fact:sg_wis_60} a year. See the income, age and property conditions.",,
