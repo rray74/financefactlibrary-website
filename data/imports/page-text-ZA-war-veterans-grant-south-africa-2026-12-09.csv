@@ -1,0 +1,24 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,pensions-and-retirement,state-grants,war-veterans-grant-south-africa,War Veterans Grant,"Who can get the War Veterans Grant in South Africa: the service that counts, the age rule, the income and asset limits, and how the grant is paid.","## What it is
+
+The War Veterans Grant is for former soldiers of the Second World War (1939 to 1945) or the Korean War (1950 to 1953) who cannot support themselves. It is {fact:za_sg_war} a month.
+
+## Who qualifies
+
+Applicants need service in one of those wars, South African citizenship or permanent residence, and a home in South Africa. They also have to be {fact:za_wvg_age} or older, or disabled. They cannot be receiving another social grant for themselves or be cared for in a state institution.
+
+The means test sets limits on income and on assets:
+
+- Single applicants: income up to {fact:za_wvg_inc_s} a year and assets up to {fact:za_wvg_ass_s}.
+- Married applicants: income up to {fact:za_wvg_inc_m} a year and assets up to {fact:za_wvg_ass_m}.
+
+A house that the applicant or their spouse owns and lives in is left out of the means test.
+
+## Reviews
+
+SASSA may decide to review the grant.
+
+## How the grant is paid
+
+Grants are paid in cash at a designated pay point on a set day, or by deposit into a bank or Postbank account. A bank fee may apply to deposits. A person who cannot collect in person has two options: a procurator appointed at the SASSA office, or an agent holding power of attorney.
+",War Veterans Grant in South Africa,The War Veterans Grant in South Africa pays {fact:za_sg_war} a month to former Second World War and Korean War soldiers. See the age rule and the limits.,,
