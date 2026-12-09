@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,travel-taxes,duty-free-allowances-travellers-south-africa,Duty-Free Allowances for Travellers,"What a traveller can bring into South Africa without paying customs duty or VAT: the duty-free allowance, the flat rate allowance for extra goods, and the limits on tobacco and alcohol.","## The duty-free allowance
+
+A traveller arriving from an international country can bring in goods worth up to {fact:za_df_value}, not counting consumables, with no duty or tax. For crew members, including the master or pilot, the figure is {fact:za_df_crew}. The allowance can be used once per person in a {fact:za_df_days} cycle, and only after at least {fact:za_df_hours} away from South Africa. As SARS's examples show, a second return inside the cycle does not qualify, and neither does a return after 36 hours.
+
+## The flat rate allowance
+
+Goods worth more than the allowance can be brought in under the flat rate allowance, up to a further {fact:za_df_flat_limit}, at {fact:za_df_flat_rate} duty with VAT waived. It is for international travellers only, and travellers from Southern African Customs Union countries are excluded. Before the assessment, a traveller can ask the customs officer to use the ordinary duty and VAT rates instead.
+
+## Consumables
+
+Consumables have their own limits, within which they are free of duty and tax:
+
+- tobacco products: {fact:za_df_cigs} and {fact:za_df_cigars}, plus pipe or cigarette tobacco up to 250 grams combined
+- alcohol: {fact:za_df_wine} of wine plus 1 litre of any other drink, beer included
+- fragrances: eau de toilette up to 250 ml, and perfume up to 50 ml
+
+Anything over a limit is charged full duty and VAT. The consumables allowance sits alongside the other two, can be used once per person in a cycle, and is not available for tobacco and alcohol to anyone under 18. Crew members get no duty-free consumables.
+
+## Travellers from Southern African Customs Union countries
+
+Customs duties do not apply to arrivals from Southern African Customs Union countries. They also get VAT relief on goods up to {fact:za_df_sacu_vat}, once in the cycle, after at least {fact:za_df_hours} away.
+",Duty-Free Allowances for Travellers,Travellers to South Africa can bring in goods worth {fact:za_df_value} duty and VAT free. See the flat rate for extra goods and the limits on tobacco and alcohol.,,
