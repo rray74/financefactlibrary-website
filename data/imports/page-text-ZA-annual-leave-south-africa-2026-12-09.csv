@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,pay-and-leave,annual-leave-south-africa,Annual Leave,"How much annual leave a worker gets in South Africa under the Basic Conditions of Employment Act: the minimum, when it must be taken, and when pay can replace it.","## The minimum
+
+The Department of Employment and Labour describes three ways to work out a worker's minimum annual leave under the Basic Conditions of Employment Act: {fact:za_al_days} of consecutive leave, or one day for each {fact:za_al_ratio} worked, or the same ratio counted in hours. Leave is counted by cycle, each lasting 12 months from the start of employment.
+
+## When leave is taken
+
+The worker and employer are expected to agree the timing. If they cannot, the employer decides. Whatever is agreed, the leave must be given within {fact:za_al_months} of the cycle ending.
+
+## Pay in place of leave
+
+Pay cannot replace leave while a person is employed. It is allowed only when the employment ends. Public holidays do not count towards annual leave days.
+
+## Who is covered
+
+Only a few groups fall outside the Act: the Defence Force, the intelligence agency, the Secret Service and unpaid charity volunteers. Those who work under 24 hours a month are outside the annual leave rules, and the rules do not reach leave given beyond the Act's minimum.
+",Annual Leave in South Africa,"Workers in South Africa must get at least {fact:za_al_days} of annual leave. See how leave is counted, when it must be taken and when pay can replace it.",,
