@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,work-passes,s-pass-singapore,"S Pass Qualifying Salary","The minimum monthly salary an employer must offer for an S Pass in Singapore, how it rises with age, and the salary an S Pass holder needs to bring a spouse and children.","## The S Pass is for mid-level skilled foreign staff
+
+Foreign employees of any nationality can get an S Pass if they hold a job offer in Singapore and are paid a fixed monthly salary at or above the minimum for their age. The minimum is set by comparison with the top one-third of local associate professionals and technicians of the same age. It is {fact:sg_sp_min} for most sectors and {fact:sg_sp_fin} for financial services, for candidates aged 23 or below.
+
+## The minimum rises with age
+
+The qualifying salary climbs with each year of age from 23 until it levels off at 45. At 45 and above it is {fact:sg_sp_min_45} for most sectors and {fact:sg_sp_fin_45} in financial services. Financial services has its own, higher scale at every age.
+
+## Higher minimums are listed for applications from 1 January 2027
+
+MOM's page shows a second column of higher qualifying salaries for applications submitted from 1 January 2027 and for renewals of passes expiring from 1 January 2028. The figures above are the ones in force until then.
+
+## Checking before applying
+
+Employers can use MOM's Self-Assessment Tool before they apply. If it shows that a candidate is not eligible, the application would be rejected. Declaring the candidate's qualifications is optional, but if the employer does declare them, they must be authentic and from an accredited institution on the application form's list.
+
+## Family members
+
+An S Pass holder on a fixed monthly salary of {fact:sg_sp_dep} or more is eligible for a Dependant's Pass for a spouse and children. The employer can apply for it with the S Pass or later.
+","Singapore S Pass Minimum Salary","An S Pass in Singapore needs a fixed salary of at least {fact:sg_sp_min} a month, or {fact:sg_sp_fin} in financial services, rising with age. See the family pass salary.",,
