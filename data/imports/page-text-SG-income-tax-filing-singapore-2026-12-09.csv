@@ -1,7 +1,7 @@
 jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
-SG,tax,tax-filing,income-tax-filing-singapore,"Filing an Income Tax Return","Who has to file an income tax return in Singapore, how the No-Filing Service and the Auto-Inclusion Scheme work, the filing deadline and how to change a tax bill.","## You file if IRAS tells you to
+SG,tax,tax-filing,income-tax-filing-singapore,"Filing an Income Tax Return","Who has to file an income tax return in Singapore, how the No-Filing Service and the Auto-Inclusion Scheme work, the filing deadline and how to change a tax bill.","## You file when you are told to
 
-If IRAS contacts you by letter, form or SMS and asks you to file, you have to. That holds no matter how little you earned last year and even if your employer is in the Auto-Inclusion Scheme. A non-resident with any Singapore income in the year before must file, whatever the sum. The Filing Checker on IRAS's site lets you test whether you need to file when you have not had a notification. Returns are filed on the myTax Portal with a Singpass or Singpass Foreign user Account, or on paper.
+If the Inland Revenue Authority of Singapore (IRAS) contacts you by letter, form or SMS and asks you to file, you have to. That holds no matter how little you earned last year and even if your employer is in the Auto-Inclusion Scheme. A non-resident with any Singapore income in the year before must file, whatever the sum. The Filing Checker on IRAS's site lets you test whether you need to file when you have not had a notification. Returns are filed on the myTax Portal with a Singpass or Singpass Foreign user Account, or on paper.
 
 ## Key dates
 

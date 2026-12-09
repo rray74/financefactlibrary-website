@@ -1,7 +1,7 @@
 jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
 SG,pensions-and-retirement,working-in-later-life,retirement-and-re-employment-age-singapore,"Retirement and Re-employment Age","The minimum retirement age and the re-employment age in Singapore, who qualifies for re-employment, how the contract works and the payment if an employer cannot offer a job.","## Employers cannot dismiss someone for their age
 
-The Retirement and Re-employment Act sets a minimum retirement age of {fact:sg_ret_age} and bars employers from dismissing anyone on grounds of age. Eligible employees who reach {fact:sg_ret_age} must be offered re-employment, meaning a contract to stay on with the employer, until they turn {fact:sg_reemp_age}. MOM's page says that both ages are due to rise from 1 January 2029.
+The Retirement and Re-employment Act sets a minimum retirement age of {fact:sg_ret_age} and bars employers from dismissing anyone on grounds of age. Eligible employees who reach {fact:sg_ret_age} must be offered re-employment, meaning a contract to stay on with the employer, until they turn {fact:sg_reemp_age}. Ministry of Manpower (MOM)'s page says that both ages are due to rise from 1 January 2029.
 
 ## Who is eligible for re-employment
 

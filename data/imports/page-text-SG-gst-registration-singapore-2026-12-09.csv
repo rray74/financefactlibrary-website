@@ -1,7 +1,7 @@
 jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
 SG,tax,consumption-tax,gst-registration-singapore,"GST Registration","When a business in Singapore must register for GST, how the turnover tests work, what counts as taxable turnover, the deadlines to apply and the exceptions.","## Two tests decide whether registration is compulsory
 
-A business must register for GST when its taxable turnover is above {fact:sg_gstreg_threshold}. IRAS applies the limit in two ways, and a business is caught by whichever applies first. The retrospective view measures the past calendar year, and the prospective view measures the coming 12 months. A business below the limit may still register voluntarily after careful thought.
+A business must register for Goods and Services Tax (GST) when its taxable turnover is above {fact:sg_gstreg_threshold}. The Inland Revenue Authority of Singapore (IRAS) applies the limit in two ways, and a business is caught by whichever applies first. The retrospective view measures the past calendar year, and the prospective view measures the coming 12 months. A business below the limit may still register voluntarily after careful thought.
 
 ## What counts as taxable turnover
 

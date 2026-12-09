@@ -21,5 +21,5 @@ A rental loss cannot be carried forward and cannot be set against other income, 
 
 ## Reporting
 
-IRAS pre-fills rental details from the previous year's return or e-Stamping records, and the taxpayer must correct them if the real rent was different or the property was not rented. Leaving out rental income can bring penalties, which IRAS may waive if the omission is disclosed voluntarily within {fact:sg_rent_grace} of the statutory filing date.
+The Inland Revenue Authority of Singapore (IRAS) pre-fills rental details from the previous year's return or e-Stamping records, and the taxpayer must correct them if the real rent was different or the property was not rented. Leaving out rental income can bring penalties, which IRAS may waive if the omission is disclosed voluntarily within {fact:sg_rent_grace} of the statutory filing date.
 ","Singapore Rental Income Tax","Net rental income in Singapore is taxed, and residential landlords can deduct {fact:sg_rent_deemed} of gross rent as expenses. See what counts and how losses work.",,

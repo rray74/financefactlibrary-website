@@ -1,30 +1,26 @@
 jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
 SG,work-and-benefits,leave,adoption-leave-singapore,"Adoption Leave","Who can take paid adoption leave in Singapore, how many weeks it lasts, how the employer and the Government share the pay and how the leave can be taken.","## Adoptive mothers get paid leave to bond with an infant
 
-Adoption leave in Singapore lasts {fact:sg_adopt_weeks}, on pay, for an adoptive mother who meets the conditions below. Self-employed mothers can qualify too. Her employer pays her during the leave and can then claim part of the cost back from the Government. Leave can start on the date of the formal intent to adopt, and all of it has to be used before the child turns 1.
+Adoption leave in Singapore lasts {fact:sg_adopt_weeks}, on pay, for an adoptive mother who meets the conditions below. Self-employed mothers can qualify too. Her employer pays her during the leave and can then claim part of the cost back from the Government. The leave starts from the formal intent to adopt and has to be used before the child turns 1.
 
 ## Who qualifies
 
 All of these must be true:
 
 - The child is under {fact:sg_adopt_age} old when the formal intent to adopt is made. For a child adopted in Singapore, that is when the court application is filed. For an overseas child, it is the grant of in-principle approval for the child's Dependant's Pass.
-- The child is a Singapore citizen. A child who is not a citizen can still count, provided one adoptive parent is a Singapore citizen and the child gains citizenship within 6 months after the adoption.
+- The child is a Singapore Citizen. A child who is not a citizen can still count, provided one adoptive parent is a Singapore Citizen and the child gains citizenship within 6 months after the adoption.
 - Before the formal intent to adopt, an employee has worked for her employer without a break for {fact:sg_adopt_service} or more. A self-employed mother needs the same unbroken time in her work, and she must lose income while on leave.
 - The adoption order has to come through within a year of that date.
 
 A mother who does not meet these conditions may still qualify for the Government-Paid Adoption Benefit, which is run by the Ministry of Social and Family Development.
 
-## Who pays
+## The employer pays first and claims back part
 
-With a first or second child, {fact:sg_adopt_employer} of the leave are paid by the employer at her gross rate of pay, and these are the first weeks taken. The Government reimburses the remaining 8 weeks, up to {fact:sg_adopt_cap} for each 4 weeks, which includes CPF, and up to {fact:sg_adopt_total_12} for each child order. For a third or later child, the employer pays throughout and claims back up to {fact:sg_adopt_cap} for each 4 weeks, up to {fact:sg_adopt_total_3} for each child order.
+With a first or second child, {fact:sg_adopt_employer} of the leave are paid by the employer at her gross rate of pay, and these are the first weeks taken. The Government reimburses the remaining 8 weeks, up to {fact:sg_adopt_cap} for each 4 weeks, which includes Central Provident Fund (CPF), and up to {fact:sg_adopt_total_12} for each child order. For a third or later child, the employer pays throughout and claims back up to {fact:sg_adopt_cap} for each 4 weeks, up to {fact:sg_adopt_total_3} for each child order.
 
 ## Taking the leave
 
-Unless the mother and employer agree otherwise, the whole {fact:sg_adopt_weeks} is a single block that begins on the day of the formal intent to adopt. If the employer agrees, the leave can be split in two. Eight of the weeks must stay together as one block, and the mother chooses when it starts, from the formal intent to adopt up to the day the order is granted. The final 4 weeks can then be used as individual days at any time before the child turns 1. Weeks are converted into working days using the mother's own working week, with a ceiling of 6 days.
+Unless the mother and employer agree otherwise, the leave is one unbroken block of {fact:sg_adopt_weeks}. If the employer agrees, the leave can be split in two. Eight of the weeks must stay together as one block, and the mother chooses when it starts, from the formal intent to adopt up to the day the order is granted. The final 4 weeks can then be used as individual days at any time before the child turns 1. Weeks are converted into working days using the mother's own working week, with a ceiling of 6 days.
 
 She must give {fact:sg_adopt_notice} of notice, unless the employer accepts less. An employer who dismisses an employee during her adoption leave commits an offence.
-
-## What may change
-
-The 2026 National Day Rally announced a bigger Government share of the cost: employers are to be repaid for every week of adoption leave taken by parents of Singapore citizen children, within the reimbursement limit. MOM has yet to publish a start date or the conditions.
 ","Singapore Adoption Leave: {fact:sg_adopt_weeks}","An eligible adoptive mother in Singapore gets {fact:sg_adopt_weeks} of paid adoption leave. See who qualifies, who pays and how the leave can be split up.",,

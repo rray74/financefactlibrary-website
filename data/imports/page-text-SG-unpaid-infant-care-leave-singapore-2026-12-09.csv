@@ -1,11 +1,11 @@
 jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
 SG,work-and-benefits,leave,unpaid-infant-care-leave-singapore,"Unpaid Infant Care Leave","How many days of unpaid infant care leave a working parent in Singapore can take a year, which children and parents qualify and how the leave year is set.","## Parents of young citizens can take unpaid days off
 
-Parents who work and have a Singapore citizen child below {fact:sg_uicl_age} can take {fact:sg_uicl_days} of unpaid infant care leave each year. Each parent has their own entitlement, and it does not grow with the number of children. This leave is separate from, and comes on top of, paid childcare leave for the same child. Because it is unpaid, the employer does not pay a salary for these days.
+Working parents of a young Singapore Citizen can take {fact:sg_uicl_days} of unpaid infant care leave each year. Each parent has their own entitlement, and it does not grow with the number of children. This leave is separate from, and comes on top of, paid childcare leave for the same child.
 
 ## Who qualifies
 
-- Your child holds Singapore citizenship, or gains it at some point during the leave period.
+- Your child holds Singapore Citizenship, or gains it at some point during the leave period.
 - Your child is below {fact:sg_uicl_age} for at least part of that period. A legally adopted child or a step-child counts.
 - The parent has served the employer without a break for at least {fact:sg_uicl_service}.
 
@@ -15,5 +15,5 @@ The entitlement covers a year that you and your employer agree on. Where there i
 
 ## A ceiling for each child
 
-For any one child, a parent cannot have more than {fact:sg_uicl_cap} of this leave in total. The limit works out as the yearly days over the child's first two years.
-","Singapore Unpaid Infant Care Leave","Working parents of a Singapore citizen child under {fact:sg_uicl_age} can take {fact:sg_uicl_days} of unpaid infant care leave a year. See who qualifies and how the year is set.",,
+For any one child, a parent cannot have more than {fact:sg_uicl_cap} of this leave in total.
+","Singapore Unpaid Infant Care Leave","Working parents of a Singapore Citizen child under {fact:sg_uicl_age} can take {fact:sg_uicl_days} of unpaid infant care leave a year. See who qualifies and how the year is set.",,

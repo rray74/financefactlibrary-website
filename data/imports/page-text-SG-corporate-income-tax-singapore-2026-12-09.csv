@@ -5,9 +5,9 @@ Companies, local and foreign, pay corporate income tax at a flat {fact:sg_cit_ra
 
 ## A rebate and a cash grant for the Year of Assessment 2026
 
-All companies that pay tax, whether resident or not, receive a rebate worth {fact:sg_cit_rebate} of the tax they owe. IRAS applies it automatically when it assesses the company, so it is not part of the chargeable income the company declares. Income taxed at a concessionary rate gets the rebate too, whereas income that suffers a final withholding tax does not. It is worked out on tax after set-offs such as foreign tax credit and before tax deducted at source.
+All companies that pay tax, whether resident or not, receive a rebate worth {fact:sg_cit_rebate} of the tax they owe. The Inland Revenue Authority of Singapore (IRAS) applies it automatically when it assesses the company, so it is not part of the chargeable income the company declares. Income taxed at a concessionary rate gets the rebate too, whereas income that suffers a final withholding tax does not. It is worked out on tax after set-offs such as foreign tax credit and before tax deducted at source.
 
-An active company that paid CPF contributions in 2025 for at least one local employee, meaning a Singapore citizen or Permanent Resident other than a shareholder who is also a director, also receives a cash grant of {fact:sg_cit_grant}. The grant is not taxable. To be active, the company must be running a trade or business, and holding investments counts, at the time the grant is paid. The rebate and grant together are capped at {fact:sg_cit_rebate_cap}.
+An active company that paid Central Provident Fund (CPF) contributions in 2025 for at least one local employee, meaning a Singapore Citizen or Permanent Resident other than a shareholder who is also a director, also receives a cash grant of {fact:sg_cit_grant}. The grant is not taxable. To be active, the company must be running a trade or business, and holding investments counts, at the time the grant is paid. The rebate and grant together are capped at {fact:sg_cit_rebate_cap}.
 
 ## Exemptions for start-ups
 
