@@ -1,0 +1,17 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,work-and-benefits,pay-and-leave,maternity-leave-south-africa,Maternity Leave,"How maternity leave works in South Africa under the Basic Conditions of Employment Act: the length of the leave, when it can start, when a worker can return, and how UIF benefits fit in.","## The leave
+
+Section 25 of the Basic Conditions of Employment Act gives a pregnant worker at least {fact:za_ml_months} of maternity leave in a row, according to the Department of Employment and Labour's guide. It does not say whether the employer has to pay during the leave. A worker on maternity leave can claim from the Unemployment Insurance Fund (UIF).
+
+## Timing
+
+The leave may start {fact:za_ml_before} ahead of the due date. Agreement between the parties, or health reasons, can move the start earlier or later. After the birth, a worker may not return within {fact:za_ml_after} unless her doctor or midwife confirms it is safe.
+
+## Safe work
+
+Section 26 bars pregnant or nursing workers from work that endangers them or the child.
+
+## Coverage and the age of the guide
+
+Only a few groups fall outside the Act: the Defence Force, the intelligence agency, the Secret Service and unpaid charity volunteers. The guide page behind this summary was last modified in 2014, so check the Department's current guidance before relying on it.
+",Maternity Leave in South Africa,"Pregnant workers in South Africa are entitled to at least {fact:za_ml_months} of maternity leave. See when it can start, when a worker can return and how UIF fits in.",,
