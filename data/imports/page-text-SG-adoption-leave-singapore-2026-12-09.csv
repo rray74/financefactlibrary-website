@@ -20,7 +20,7 @@ With a first or second child, {fact:sg_adopt_employer} of the leave are paid by 
 
 ## The leave is one block, or split into parts if the employer agrees, with notice and dismissal rules
 
-Unless the mother and employer agree otherwise, the leave is one unbroken block of {fact:sg_adopt_weeks}. If the employer agrees, the leave can be taken in two parts. Eight of the weeks must stay together as one block, and the mother chooses when it starts, from the formal intent to adopt up to the day the order is granted. The last 4 weeks can be spread over separate days, provided all of them come before the child turns 1. Weeks are converted into working days using the mother's own working week, with a ceiling of 6 days.
+Unless the mother and employer agree otherwise, the leave is one unbroken block of {fact:sg_adopt_weeks}. If the employer agrees, the leave can be taken in two parts. Eight of the weeks must stay together as one block, and the mother chooses when it starts, from the formal intent to adopt up to the day the order is granted. Whatever is left after that block, 4 weeks, may be used a day at a time, so long as it is all used before the first birthday. Weeks are converted into working days using the mother's own working week, with a ceiling of 6 days.
 
 She must give {fact:sg_adopt_notice} of notice, unless the employer accepts less. An employer who dismisses an employee during her adoption leave commits an offence.
 ","Singapore Adoption Leave: {fact:sg_adopt_weeks}","An eligible adoptive mother in Singapore gets {fact:sg_adopt_weeks} of paid adoption leave. See who qualifies, who pays and how the leave can be split up.",,
