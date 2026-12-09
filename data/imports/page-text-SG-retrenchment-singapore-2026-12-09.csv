@@ -3,7 +3,7 @@ SG,work-and-benefits,ending-employment,retrenchment-singapore,"Retrenchment Bene
 
 A retrenchment is a dismissal because the job is redundant or because the employer has reorganised its business or work. It covers permanent employees and contract workers whose full contract term is at least {fact:sg_retr_contract}. Where an employer ends a contract and does not expect to refill the post soon, retrenchment is presumed.
 
-## Retrenchment benefit depends on length of service
+## Eligibility depends on service, and the amount is negotiated
 
 Retrenchment benefit compensates an employee for losing the job. Employees with {fact:sg_retr_service} or more of service are eligible, and those with less can be given an ex-gratia payment, which is a goodwill sum with no obligation behind it.
 
@@ -17,7 +17,7 @@ The employee's notice is whatever the contract of service says for ending employ
 
 An employer with a Singapore-registered business and at least {fact:sg_mrn_staff} must notify the Ministry of Manpower (MOM) after retrenching any employee. The notice is due within {fact:sg_mrn_days} of telling the affected employee. Smaller employers are encouraged to notify but are not required to. An employer can also send an early alert while still planning, which leads to advice and a referral to help the employees find other work or training. It does not replace the notification itself.
 
-## Before retrenching
+## Employers are expected to retrench responsibly and fairly
 
 MOM expects employers to retrench responsibly and fairly. That includes consulting the union where there is one, choosing employees by their ability to contribute to the business rather than by discrimination, and treating them with dignity.
 ","Singapore Retrenchment Benefit and Notice","Employees with {fact:sg_retr_service} of service can expect retrenchment benefit. See the norm for the amount and when employers must notify MOM of a retrenchment.",,
