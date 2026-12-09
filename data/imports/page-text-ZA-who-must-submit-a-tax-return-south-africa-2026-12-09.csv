@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,filing-and-returns,who-must-submit-a-tax-return-south-africa,Who Must Submit an Income Tax Return,"Who has to submit an income tax return (ITR12) in South Africa: the questions SARS asks about trade, foreign income, allowances, capital gains and turnover tax.","## SARS's questionnaire
+
+SARS runs a short questionnaire for people unsure whether they must submit an Income Tax Return (ITR12). SARS describes it as a guide only, neither a legal reference nor a binding ruling, and no substitute for the legislation. Anyone still unsure is advised to file a return. The questions SARS has posted refer to 1 March 2025 to 28 February 2026.
+
+## The questions
+
+For the tax year, SARS asks whether any of these applied to you.
+
+Trade and income in South Africa:
+
+- Business activity at home: SARS takes trade to mean any profession, business, calling, occupation or venture, including letting property but not employment.
+- Allowances: a travel, subsistence or office bearer allowance shows on your IRP5 or IT3(a).
+- Did SARS send you a return, or ask you to file one?
+- A micro business of yours with taxable turnover for turnover tax
+
+More questions for South African tax residents:
+
+- Did you trade or work abroad?
+- Did your foreign-currency funds and assets outside South Africa add up to more than {fact:za_sr_foreign} at any point in the year?
+- Were your capital gains or capital losses above {fact:za_sr_cgt}?
+- Income or gains from those foreign holdings being attributed to you
+- Participation rights in a Controlled Foreign Company
+
+## Where to get help
+
+Questions can go to the SARS Contact Centre, a tax practitioner, or SARS eFiling.
+",Who Must Submit a Tax Return,"Not sure if you must submit a South African tax return? See SARS's questions, including the {fact:za_sr_foreign} foreign assets and {fact:za_sr_cgt} capital gains limits.",,
