@@ -322,7 +322,7 @@ Decided 2 Dec 2026: one glossary per country, nothing shared. Official terms onl
 
 | Date | What |
 |---|---|
-| **25 Nov to about 1 Dec 2026** | The nightly AI check works through the fixed 30-page sample, 5 a night from 05:30 (cron changed 24 Nov); then it does nothing. Record results in `docs/claude-code-drafting-test.md` and `docs/reference-sources-evaluation.md` |
+| **25 Nov to about 1 Dec 2026** | The nightly AI check works through the fixed 30-page sample, 5 a night from 05:30 (cron changed 24 Nov); then it does nothing (superseded: the cron has been plain `check-page-text.php` since 30 Nov 2026). Record results in `docs/claude-code-drafting-test.md` and `docs/reference-sources-evaluation.md` |
 | **About 10 Dec 2026** | HSTS went live with a one-week `max-age` (`public/.htaccess`). After a clean week (`check-site.php --base=https://financefactlibrary.com` shows no warnings, no browser complaints) raise it to `max-age=15552000` (6 months). No `includeSubDomains` or `preload` unless asked |
 | **9 Dec 2026** | Federal Reserve and Bank of Canada decisions. Update the Bank of Canada rate by hand (`ca_boc_rate`, its note runs to 10 Dec) and the Fed cards |
 | **About 14 Dec 2026** | Retest of the held NZ pages |

@@ -53,7 +53,7 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
   `--page=<slug>` also runs the near-copy check, `--close-copies` does it for every page.
 
 ## Cron and manual routines
-- hPanel cron: `fetch-search-console` 06:00, `check-page-text` 05:30 (also checks reviewed articles, first, in the same nightly number, from migration 058: `docs/nightly-checks.md` section 11; the cron line still has the finished 30-page sample, `--pages-file=data/nightly-check-sample.txt`, so it does nothing; the plan is plain `check-page-text.php` over every page, with the nightly number and the queue on `/admin/checks.php`, see `docs/nightly-checks.md`), `check-sources` 07:30,
+- hPanel cron: `fetch-search-console` 06:00, `check-page-text` 05:30 (also checks reviewed articles, first, in the same nightly number, from migration 058: `docs/nightly-checks.md` section 11; the cron line is plain `check-page-text.php` with no `--pages-file` (changed by Richard on 30 Nov 2026), so every written page in a switched-on country, hidden drafts included, is in the queue; the nightly number and the queue are on `/admin/checks.php`, see `docs/nightly-checks.md`), `check-sources` 07:30,
   `send-alerts` 08:00, `fetch-boe-rates` 07:00,
   `check-bank-rate` 13:00, 15:00 and 17:00 (acts only on MPC decision days; emails a draft CSV), `run-jobs.php` every 5 minutes
   (the global drip). Keep exactly one worker row.

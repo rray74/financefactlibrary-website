@@ -15,7 +15,7 @@ Related: `/admin/checks.php` (the queue, the nightly number and the findings wai
 
 | Item | Value |
 |---|---|
-| Cron (hPanel) | 05:30 daily: `/usr/bin/php /home/u888389356/domains/financefactlibrary.com/app/scripts/check-page-text.php --pages-file=data/nightly-check-sample.txt` (**the `--pages-file` part is the cap; see section 8**) |
+| Cron (hPanel) | 05:30 daily: `/usr/bin/php /home/u888389356/domains/financefactlibrary.com/app/scripts/check-page-text.php` (plain, no `--pages-file`, since 30 Nov 2026: every written page in a switched-on country is in the queue; the old `--pages-file=data/nightly-check-sample.txt` cap is retired, see section 8) |
 | Pages per run | **The nightly number, set on `/admin/checks.php`** (0 to 20; 0 pauses the check). Falls back to `PAGE_TEXT_CHECKS_PER_RUN` in `config/database.local.php` if defined, else 5. `--limit=N` overrides it for one run. Stored in `app_settings` (migration 041) |
 | Queue page | `/admin/checks.php` (the **Checks** tab): the queue in the order the run will take it, drafts included, the findings waiting for Claude Code, recently handled pages, the last runs. Built from `includes/check-queue.php`, the same code the script uses |
 | AI key | `ffl-sources` (`define('AI_KEY_PURPOSE', 'SOURCES')`) |
