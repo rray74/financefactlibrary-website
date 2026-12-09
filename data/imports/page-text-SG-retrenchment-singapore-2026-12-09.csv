@@ -1,15 +1,15 @@
 jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
-SG,work-and-benefits,ending-employment,retrenchment-singapore,"Retrenchment Benefits and Notification","What counts as a retrenchment in Singapore, who can expect retrenchment benefit and what the norm is, and when an employer must tell the Ministry of Manpower.","## What counts as a retrenchment
+SG,work-and-benefits,ending-employment,retrenchment-singapore,"Retrenchment Benefits and Notification","What counts as a retrenchment in Singapore, who can expect retrenchment benefit and what the norm is, and when an employer must tell the Ministry of Manpower.","## A dismissal for redundancy or reorganisation is a retrenchment
 
 A retrenchment is a dismissal because the job is redundant or because the employer has reorganised its business or work. It covers permanent employees and contract workers whose full contract term is at least {fact:sg_retr_contract}. Where an employer ends a contract and does not expect to refill the post soon, retrenchment is presumed.
 
-## Eligibility depends on service, and the amount is negotiated
+## Employees with enough service are eligible, and the amount varies
 
-Retrenchment benefit compensates an employee for losing the job. Employees with {fact:sg_retr_service} or more of service are eligible, and those with less can be given an ex-gratia payment, which is a goodwill sum with no obligation behind it.
+Retrenchment benefit compensates an employee for losing the job. Employees with {fact:sg_retr_service} or more of service are eligible, and those with less can be given an ex-gratia payment, a payment made out of goodwill.
 
 The employment contract or a collective agreement can set the amount. Where neither does, the employee or union and the employer negotiate it. Practice runs from {fact:sg_retr_norm_low} up to {fact:sg_retr_norm_high} for every year worked, and where it falls in that range depends on how the company is doing and on its industry.  Where a union agreement names a figure, the norm sits at the top of that range: {fact:sg_retr_norm_high} per year worked. A retrenchment that comes shortly after a pay cut is calculated on the pay before the cut. Neither the employee nor the employer pays Central Provident Fund (CPF) contributions on retrenchment benefit.
 
-## Notice and final pay
+## Notice follows the contract, and final pay is due on the last day
 
 The employee's notice is whatever the contract of service says for ending employment. Employers are encouraged to give more notice where they can. On the last day of work, the employer must pay everything owed, including notice pay and unused annual leave.
 
