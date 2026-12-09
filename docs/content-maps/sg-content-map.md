@@ -253,3 +253,23 @@ corporate tax rates. All need their source pages found and tested first.
 - **Deposit insurance page added (5 December, later).** Richard approved `sdic.org.sg` for the code allowlist and gave the launch go-ahead. The page (`deposit-insurance-singapore`, subject 324, 3 cards) rests on the SDIC's calculation of compensation page, read from the Mac and the server. That makes **18 pages**.
 - **Launched 5 December 2026**: migration 056 set `is_active = 1` on `SG`. No page is pinned. Check `/sg/` and the drip, and run the first-pages live check.
 - Not done: CPF interest rates (rate page), HDB housing grants (page unreadable), the AI check on the 18 pages (costs money) and the nightly check for Singapore.
+
+**9 December 2026: 25 more pages written (second wave, hidden drafts; committed one per page, not pushed or imported on the server yet)**
+- Pages (slugs end `-singapore`, CSVs `data/imports/sg-19-*.csv` to `sg-43-*.csv` and `page-text-SG-<slug>-2026-12-09.csv`):
+  - Tax: Corporate Income Tax, Tax Residency and Non-Resident Tax, Filing an Income Tax Return, Late or Non-Filing of Income Tax Returns, Tax on Rental Income, GST Registration.
+  - Pensions and retirement: CPF LIFE, CPF Wage Ceilings, CPF Top-Ups and Tax Relief, CPF Matching Grants (MRSS and MMSS), MediSave Care, Using MediSave, Retirement and Re-employment Age.
+  - Work and benefits: Adoption Leave, Unpaid Infant Care Leave, Leave for Part-Time Employees, Retrenchment Benefits and Notification, Notice Period, Overtime and Rest Days, When Salary Must Be Paid, Progressive Wage Model for Cleaners, S Pass Qualifying Salary, GST Voucher, Workfare Income Supplement, Baby Bonus and the Child Development Account.
+  - New subcategories (created by the import): Business Tax, Tax Filing, Ending Employment, Working Hours, Pay, Government Support, Working in Later Life.
+- Sources: IRAS, the CPF Board, MOM, govbenefits.gov.sg, madeforfamilies.gov.sg and life.gov.sg. No allowlist change was needed (all under `gov.sg`). Every page was read live with `read-source.php` from the Mac, imported on MAMP and cleared by the free triage with the near-copy check (only fixed numbers such as 12 months or 31 December are left as notes).
+- `import-facts.php` shows a figure of 1 as "1 years" unless the card has a `value_display`, so single weeks, months and years use one (1 week, 1 month, 1 year).
+- Source notes to know when checking:
+  - **CPF Wage Ceilings:** the CPF page that states the current Ordinary Wage ceiling (the OW and AW ceiling FAQ articles) could not be read. The S$8,000 monthly ceiling from 1 January 2026 comes from CPF's own Budget 2023 news item announcing the staged rise. The S$102,000 annual ceiling and the Additional Wage rule are from the CPF "what constitutes wages" page. Check the ceiling against CPF before approval.
+  - **Baby Bonus and Child Development Account:** both pages say the SG Child Support Package announced at the 2026 National Day Rally will replace the Baby Bonus and Large Families Schemes, with details still to come. The page says so and gives no figures for the new package. Rewrite when it starts.
+  - **Adoption Leave, and the Maternity and Childcare Leave pages:** MOM says reimbursement will be enhanced (National Day Rally 2026), details to follow.
+  - **S Pass:** MOM lists higher minimum salaries for applications from 1 January 2027. The cards hold the amounts in force and the text mentions the later column without figures, as on the Employment Pass page.
+  - **Progressive Wage Model (cleaners):** the cards hold the wages for 1 July 2026 to 30 June 2027. They step up each 1 July.
+  - **Corporate Income Tax:** the rebate, cash grant and cap are for the Year of Assessment 2026 only (IRAS marks them UPDATED). Budget 2027 may set a rebate for the Year of Assessment 2027.
+  - **GST Voucher and Workfare:** the amounts are for the 2026 payout and Work Year 2025. The CPF Workfare page lists nothing for Work Year 2026 yet.
+  - **MRSS and MMSS:** from a CPF article dated 27 January 2026 (the CPF scheme pages could not be matched). The matching grant cards are shared with the CPF Top-Ups page (`link_type` `also`).
+- Not built because no readable source: CPF allocation rates (a PDF with no text), the Ordinary Wage ceiling page, overtime and other pages that returned 404.
+- Not done: no page is stamped reviewed, no AI check, nothing pushed or imported on the server. After MAMP PRO's MySQL stopped on 9 December, the last wording change to When Salary Must Be Paid (`c1c17ec` onwards) was committed but not re-imported on MAMP: re-run `import-page-text.php --overwrite` for it.
