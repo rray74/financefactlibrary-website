@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,self-employment-tax-and-estimated-tax-payments,Self-employment tax and estimated payments: what freelancers owe and when,"How self-employment tax is worked out, how estimated tax payments let you pay as you earn, how to avoid an underpayment penalty, and what late filing and late payment cost.",Self-Employment Tax and Estimated Payments,"Self-employed? See how self-employment tax is worked out, how quarterly estimated payments work, how to avoid the penalty and what late filing costs.","If you work for yourself, you pay two kinds of tax on your business profit: income tax, and self-employment tax, which covers the Social Security and Medicare taxes an employer would otherwise split with you. The self-employment tax rate is {fact:us_se_ss} for Social Security plus {fact:us_se_medicare} for Medicare, applied to {fact:us_se_net_pct} of your net earnings. Because no employer withholds from your income, you generally pay both taxes during the year through estimated tax payments, and you can face a penalty if you pay too little or too late.
+
+## Who pays self-employment tax?
+
+For this tax, self-employed covers sole proprietors and independent contractors, partners (including members of an LLC taxed as a partnership) and anyone else running their own business. You usually owe the tax when your net earnings from self-employment are {fact:us_se_min} or more. Net earnings are your business income less ordinary and necessary business expenses. You can owe the tax even while you receive Social Security benefits.
+
+## How is it worked out?
+
+The tax rate is {fact:us_se_ss} for Social Security and {fact:us_se_medicare} for Medicare, and it applies to {fact:us_se_net_pct} of your net earnings. Only earnings up to a yearly cap, {fact:us_fica_wage_base} for {tax_year}, are taxed for Social Security. The Medicare part has no cap and covers all net earnings. An additional Medicare tax of {fact:us_fica_addl_rate} applies to self-employment income above a threshold that depends on your filing status. You report the tax on Schedule SE, and you can deduct one-half of it when figuring your adjusted gross income. The [Self-Employment Tax](/us/tax/payroll-taxes/self-employment-tax-united-states/) page has the rates.
+
+## Is there a deduction for business income?
+
+Many owners of sole proprietorships, partnerships and S corporations can claim the qualified business income (QBI) deduction, which allows up to {fact:us_qbi_pct} of qualified business income, subject to limits that depend on taxable income. It is not available for income earned as an employee or through a C corporation. You can claim it whether or not you itemize deductions. See the [Qualified Business Income Deduction](/us/tax/income-tax/qualified-business-income-deduction/) page.
+
+## Who has to make estimated payments?
+
+Individuals, including sole proprietors and partners, generally have to make estimated tax payments if they expect to owe {fact:us_est_floor} or more in tax when they file. Owing tax of more than zero for the prior year can also trigger a requirement to pay for the current year. Estimated payments are meant to cover self-employment tax and alternative minimum tax as well as income tax. If you also have a job, you can instead ask your employer to withhold more tax by filing an updated Form W-4. The year is divided into four payment periods, each with its own due date, and the IRS works out the amounts on Form 1040-ES.
+
+## How do you avoid the underpayment penalty?
+
+Most taxpayers avoid the penalty if they owe less than {fact:us_est_floor} after subtracting withholding and refundable credits, or if their withholding and estimated payments add up to at least the smaller of {fact:us_est_current_pct} of the current year's tax and {fact:us_est_prior_pct} of the prior year's tax. The usual approach is four equal payments. If your income is uneven during the year, the annualized installment method can vary the amounts. The IRS can waive the penalty after a casualty or disaster, or if you retired after 62 or became disabled and the shortfall was due to reasonable cause. See the [Estimated Tax Payments](/us/tax/filing-and-paying/estimated-tax-payments/) page.
+
+## What do late filing and late payment cost?
+
+Filing late costs {fact:us_pen_file} of the tax owed for every month or partial month, capped at {fact:us_pen_file_cap}. The failure-to-pay penalty is {fact:us_pen_pay} for each month or part of a month, up to {fact:us_pen_pay_cap}, and it falls to {fact:us_pen_pay_plan} a month while an installment agreement is in effect, if you filed on time and requested it. If a return is more than 60 days late, a minimum penalty of the lesser of {fact:us_pen_min} or 100% of the tax owed applies. Interest runs on unpaid tax from the original due date, at the federal short-term rate plus {fact:us_pen_interest_add}, compounded daily. The [Late Filing and Late Payment Penalties](/us/tax/filing-and-paying/late-filing-and-payment-penalties/) page lists the penalties.
+
+## What this guide doesn't cover
+
+This guide leaves out state taxes, the self-employed health insurance deduction, the optional methods for computing net earnings, the rules for farmers and fishermen, and the higher-income estimated tax rules.
+","Internal Revenue Service: Topic no. 554, Self-employment tax | https://www.irs.gov/taxtopics/tc554
+Internal Revenue Service: Topic no. 306, Penalty for underpayment of estimated tax | https://www.irs.gov/taxtopics/tc306
+Internal Revenue Service: Estimated taxes | https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes
+Internal Revenue Service: Topic no. 653, IRS notices and bills, penalties and interest charges | https://www.irs.gov/taxtopics/tc653
+Internal Revenue Service: Qualified business income deduction | https://www.irs.gov/newsroom/qualified-business-income-deduction
+Social Security Administration: Contribution and benefit base | https://www.ssa.gov/oact/cola/cbb.html",/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/tax/filing-and-paying/estimated-tax-payments/|/us/tax/filing-and-paying/late-filing-and-payment-penalties/|/us/tax/income-tax/qualified-business-income-deduction/,published
