@@ -1,0 +1,52 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,how-employment-insurance-works,"How Employment Insurance works: regular, sickness and parental benefits","How Employment Insurance is paid for and what it pays: who qualifies for regular, sickness, maternity and parental benefits, how the weekly amount and length are set, and where Quebec differs.",How Employment Insurance (EI) Works,"See what EI premiums cost, who qualifies for regular, sickness, maternity and parental benefits, and how the weekly amount and number of weeks are set.","Employment Insurance (EI) is a federal program paid for by premiums from employees and their employers. It pays temporary benefits to people who lose a job through no fault of their own, cannot work because of illness, or are away from work because of a birth or adoption. For most benefits the weekly rate is {fact:ca_eir_rate} of average insurable earnings, up to a maximum of {fact:ca_eir_max_week} a week. The number of weeks and the hours you need to qualify depend on the benefit, and on your region for regular benefits.
+
+| Benefit | Insured hours needed | Weekly rate | Weekly maximum | Most weeks |
+|---|---|---|---|---|
+| Regular | {fact:ca_eir_hours_min} to {fact:ca_eir_hours_max}, set by regional unemployment | {fact:ca_eir_rate} | {fact:ca_eir_max_week} | {fact:ca_eir_max_weeks} |
+| Sickness | {fact:ca_eis_hours} | {fact:ca_eis_rate} | {fact:ca_eis_max} | {fact:ca_eis_weeks} |
+| Maternity | {fact:ca_eimp_hours} | {fact:ca_eimp_rate} | {fact:ca_eimp_max} | {fact:ca_eimp_mat_weeks} |
+| Standard parental | {fact:ca_eimp_hours} | {fact:ca_eimp_rate} | {fact:ca_eimp_max} | {fact:ca_eimp_std_weeks} shared, no more than {fact:ca_eimp_std_one} for one parent |
+| Extended parental | {fact:ca_eimp_hours} | {fact:ca_eimp_ext_rate} | {fact:ca_eimp_ext_max} | {fact:ca_eimp_ext_weeks} shared, no more than {fact:ca_eimp_ext_one} for one parent |
+
+## What do EI premiums cost?
+
+An employee pays a premium rate of {fact:ca_ei_rate} on insurable earnings up to {fact:ca_ei_max_earn} for the year, which makes the most an employee pays in the year {fact:ca_ei_emp_max}. Employers pay a share as well, up to {fact:ca_ei_er_max} for each employee. In Quebec, the employee rate is {fact:ca_ei_qc_rate} and the most an employee pays is {fact:ca_ei_qc_emp_max}. The [Employment Insurance Premiums](/ca/tax/payroll-deductions/ei-premiums/) page has the figures.
+
+## Who qualifies for regular benefits?
+
+Regular benefits cover people whose job ended through no fault of their own, such as when work runs out or in a seasonal or mass layoff, and who are available and able to work but have not found a job. Within the last 52 weeks you need a stretch of at least 7 days in a row with no work and no pay, plus enough insurable hours worked over the shorter of the last 52 weeks and the time since your last claim. The hours needed run from {fact:ca_eir_hours_min} to {fact:ca_eir_hours_max} depending on the unemployment rate in your region. You must also look for work and keep a record of the employers you contact. Quitting without just cause, losing a job through your own misconduct or being on strike are situations where you may not qualify.
+
+## How is the weekly amount worked out?
+
+Service Canada takes your insurable earnings in your best weeks, divide them by the number of weeks that applies, and multiply by {fact:ca_eir_rate}. The number of best weeks runs from 14, in regions with the highest unemployment, to 22, in regions with the lowest. The weekly rate is then fixed for the life of the claim. A person with children whose net family income is {fact:ca_eir_family} or less and who, or whose spouse, receives the Canada Child Benefit may get a family supplement that raises the rate.
+
+## How long do benefits last?
+
+Regular benefits last from {fact:ca_eir_min_weeks} to {fact:ca_eir_max_weeks}, depending on the unemployment rate in your region when you apply and on the insurable hours you built up. Moving to another region after the claim starts does not change the number of weeks. Sickness benefits last up to {fact:ca_eis_weeks} and need a medical certificate showing you cannot work, along with a drop of more than 40% in your regular weekly earnings for at least one week.
+
+Maternity benefits go only to the person who gave birth and cannot be shared. Parental benefits go to the parents of a newborn or adopted child, who choose between the standard and extended options. The choice cannot be changed once a week of parental benefits has been paid, and both parents must choose the same option when they share.
+
+## What is different in Quebec?
+
+Quebec residents do not claim EI maternity, paternity, parental or adoption benefits. The province provides them through the Québec Parental Insurance Plan. Quebec workers also pay a lower EI premium rate, which is shown in the premiums section above.
+
+## Are EI benefits taxable?
+
+Yes, whatever type of benefit you receive. Each payment has income tax taken off, federal and, where it applies, provincial or territorial.
+
+## When should you apply?
+
+Delaying a regular claim by more than 4 weeks after your last day of work may cost you benefits, and you can apply before your record of employment arrives. While you receive regular benefits you complete a report every 2 weeks.
+
+## What this guide doesn't cover
+
+This guide leaves out EI caregiving benefits, benefits for self-employed people, fishers, teachers, apprentices and other special situations, the temporary measures that adjust access, and the Quebec plan's own rules. See the [EI regular benefits](/ca/work-and-benefits/benefits/ei-regular-benefits/), [EI sickness benefits](/ca/work-and-benefits/benefits/ei-sickness-benefits/) and [EI maternity and parental benefits](/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/) pages.
+","Service Canada: EI regular benefits | https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit.html
+Service Canada: EI regular benefits, do you qualify | https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/eligibility.html
+Service Canada: EI regular benefits, how much you could receive | https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit/benefit-amount.html
+Service Canada: EI sickness benefits | https://www.canada.ca/en/services/benefits/ei/ei-sickness.html
+Service Canada: EI sickness benefits, do you qualify | https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html
+Service Canada: EI maternity and parental benefits | https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html
+Service Canada: EI maternity and parental benefits, do you qualify | https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html
+Canada Revenue Agency: EI premium rates and maximums | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",/ca/work-and-benefits/benefits/ei-regular-benefits/|/ca/work-and-benefits/benefits/ei-sickness-benefits/|/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/|/ca/tax/payroll-deductions/ei-premiums/,published
