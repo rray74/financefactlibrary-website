@@ -22,7 +22,9 @@
  *                   heading that doesn't quite match its section
  *                   (TEXT_CHECK_NOTE_KINDS). The text is not wrong, so this
  *                   ranks below the reasons above it. A page with both kinds
- *                   of finding shows ai_findings only.
+ *                   of finding shows ai_findings only. A review (a save in
+ *                   the editor) after the check clears it, since a note can't
+ *                   be dismissed; a newer check with notes flags it again.
  *   placeholder     a placeholder in the saved text no longer works, e.g.
  *                   its fact was retired, so readers see nothing there
  *   search_listing  shown in search often, near the top, but hardly ever
@@ -32,9 +34,10 @@
  *                   it is read before it goes live.
  *
  * Saving the page details in the editor marks the text as reviewed, which
- * clears figure_changed and yearly, and holds off search_listing for
- * SEARCH_FLAG_QUIET_DAYS so a new title has time to show results. The
- * other two clear when the problem is fixed and checked again.
+ * clears figure_changed, yearly and ai_notes (when the check is older than
+ * the save), and holds off search_listing for SEARCH_FLAG_QUIET_DAYS so a new
+ * title has time to show results. The other two clear when the problem is
+ * fixed and checked again.
  */
 
 require_once __DIR__ . '/admin-queries.php'; // getSubjectTextCheck(), search data
@@ -138,7 +141,10 @@ function reviewFlagReasons(PDO $pdo, array $page): array
         if ($problems > 0) {
             $reasons[] = ['kind' => 'ai_findings', 'detail' => "$problems problem" . ($problems === 1 ? '' : 's')
                 . ' found on ' . $checkedOn . '.'];
-        } elseif ($notes) {
+        } elseif ($notes && (!$reviewedAt || strtotime($check['checked_at']) > $reviewedAt)) {
+            // Notes can't be dismissed, so a review stands in for that: once the page has been reviewed (saved in
+            // the editor, or stamped by mark-page-reviewed.php) after the check, its notes are taken as read. A
+            // newer check that finds notes again flags the page again. Problems are not cleared this way.
             $reasons[] = ['kind' => 'ai_notes', 'detail' => count($notes) . ' note' . (count($notes) === 1 ? '' : 's')
                 . ' on ' . $checkedOn . ': something left out or a heading that does not quite match. The text is not wrong.'];
         }
