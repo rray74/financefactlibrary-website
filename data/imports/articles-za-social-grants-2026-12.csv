@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,social-grants-in-south-africa-which-grant-is-for-whom,Social grants in South Africa: which grant is for whom,"How the main South African social grants differ: who each is for, what each pays, and how means tests, payment and review work for the Child Support, Older Persons and Disability grants.",Social Grants in South Africa Compared,"Compare the Child Support, Older Persons, Disability and other SASSA grants: who qualifies, the monthly amount and the income and asset tests that apply.","The South African Social Security Agency (SASSA) pays several social grants, each for a different group. The Child Support Grant helps a caregiver raise a child and pays {fact:za_sg_child} a month for each child. The Older Persons Grant is for people aged {fact:za_opg_age} or older and pays up to {fact:za_sg_older} a month. The Disability Grant is for people between {fact:za_dg_age_from} and {fact:za_dg_age_to} who cannot work because of a disability, and it also pays up to {fact:za_sg_disability}. Three grants pay the same amount: the Older Persons Grant, Disability Grant and Care Dependency Grant.
+
+| Grant | Who it is for | Monthly amount | Means test |
+|---|---|---|---|
+| Child Support Grant | The caregiver of a child under {fact:za_csg_age} | {fact:za_sg_child} for each child | Income under {fact:za_csg_inc_s} a year if single, {fact:za_csg_inc_m} if married |
+| Older Persons Grant | People aged {fact:za_opg_age} or older | Up to {fact:za_sg_older}, and {fact:za_opg_75} if over 75 | Income under {fact:za_opg_inc_s} if single, {fact:za_opg_inc_m} if married, and assets under {fact:za_opg_ass_s} or {fact:za_opg_ass_m} |
+| Disability Grant | Adults aged {fact:za_dg_age_from} to {fact:za_dg_age_to} with a disability that stops them working | Up to {fact:za_sg_disability} | The same income and asset limits as the Older Persons Grant |
+| Care Dependency Grant | The caregiver of a child under 18 who needs permanent care | {fact:za_sg_care} | Set separately, not covered in this guide |
+| Foster Child Grant | The foster parent of a child | {fact:za_sg_foster} | Set separately, not covered in this guide |
+| Grant-in-Aid | A person who needs full-time care from another person | {fact:za_sg_aid} | Set separately, not covered in this guide |
+
+## Who can get the Child Support Grant?
+
+The grant is for the primary caregiver of a child, who must be a South African citizen or permanent resident. The child has to be younger than {fact:za_csg_age}, outside a state institution and in the care of a caregiver who is not paid for it. The caregiver and the child both have to live in South Africa. The limit is {fact:za_csg_max} for children who are not your own biological or legally adopted children. Your yearly income must be under {fact:za_csg_inc_s} if you are single, or {fact:za_csg_inc_m} combined if you are married. See the [Child Support Grant](/za/work-and-benefits/families-and-children/child-support-grant-south-africa/) page.
+
+## Who can get the Older Persons Grant?
+
+You must be {fact:za_opg_age} or older, a South African citizen, permanent resident or refugee living in South Africa, and pass the means test on income and assets. It was formerly known as the old age pension. The maximum is {fact:za_sg_older} a month, and {fact:za_opg_75} for people over 75. See the [Older Persons Grant](/za/pensions-and-retirement/state-grants/older-persons-grant-south-africa/) page.
+
+## Who can get the Disability Grant?
+
+The disability, physical or mental, must stop you working for more than six months. A permanent grant is for a disability that will last more than a year, and a temporary grant for one that will last between six and 12 months. You must be between {fact:za_dg_age_from} and {fact:za_dg_age_to}, a South African citizen, permanent resident or refugee, not cared for in a state institution, and you must pass the same income and asset tests as the Older Persons Grant and a medical assessment by a doctor appointed by the State. A child under 18 who needs permanent care is covered by the Care Dependency Grant instead. See the [Disability Grant](/za/work-and-benefits/government-payments/disability-grant-south-africa/) page.
+
+## How are grants paid and reviewed?
+
+SASSA pays a grant in cash at a pay point on a set day, or by electronic deposit into a bank or Postbank account, which may carry a bank charge. Each month, in most cases, older persons are paid first, then people with disabilities, then children's grants. SASSA can review a grant on the basis of the income you declared, and it gives three months' notice of the review or the date a life certificate is due. A grant can be suspended after a change in circumstances, a review outcome, a failure to co-operate or fraud, and it lapses on death, admission to a state institution, three months without claiming, or absence from the country. If an older person or a person with a disability is admitted to an institution that has a contract with the State to care for them, the grant is cut to {fact:za_dg_inst} of the maximum from the fourth month. Amounts change from 1 April each year, when the Minister of Finance's Budget measures take effect. See the [Social Grants](/za/pensions-and-retirement/state-grants/social-grants-south-africa/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out the War Veterans Grant, Social Relief of Distress, the means tests for the Care Dependency, Foster Child and Grant-in-Aid grants, how to apply, and the documents SASSA asks for.
+","South African Government: Child support grant | https://www.gov.za/services/child-care-social-benefits/child-support-grant
+South African Government: Old age pension (the older person's grant) | https://www.gov.za/services/services-residents/social-benefits/old-age-pension
+South African Government: Disability grant | https://www.gov.za/services/social-benefits/disability-grant
+Department of Social Development: SASSA confirms 2026/2027 social grant payment schedule and increases | https://www.dsd.gov.za/index.php/latest-news/21-latest-news/680-SASSA-confirms-2026-2027-social-grant-payment-schedule-and-increases",/za/work-and-benefits/families-and-children/child-support-grant-south-africa/|/za/pensions-and-retirement/state-grants/older-persons-grant-south-africa/|/za/work-and-benefits/government-payments/disability-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/,published
