@@ -9,7 +9,7 @@ The child must be a Singapore citizen. You need to have been lawfully married to
 
 ## Taking paternity leave
 
-Without any agreement, the four weeks run together and start within {fact:sg_gppl_default} of the birth. If your employer agrees, you can take them any time in the {fact:sg_spl_window} after the birth, or split the weeks into days. You give your employer {fact:sg_gppl_notice} of notice, unless they accept a shorter period. The weeks are counted in your working days, up to 6 a week.
+By default the leave is one continuous four-week block, and it has to fall within {fact:sg_gppl_default} after the birth. If your employer agrees, you can take them any time in the {fact:sg_spl_window} after the birth, or split the weeks into days. You give your employer {fact:sg_gppl_notice} of notice, unless they accept a shorter period. The weeks are counted in your working days, up to 6 a week.
 
 ## Shared parental leave
 
