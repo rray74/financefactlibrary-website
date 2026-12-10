@@ -1,0 +1,54 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,renting-in-nz-bonds-rent-increases-and-ending-a-tenancy,"Renting in New Zealand: bonds, rent increases and ending a tenancy","How a standard tenancy works in New Zealand: how much bond can be charged, when rent can go up, how each side ends a tenancy, what a fixed term does and where boarding houses differ.","Renting in NZ: Bonds, Rent and Notice","Bond limits, rent increase rules, notice to end a tenancy and healthy homes standards for a standard NZ tenancy, plus where boarding houses differ.","In a standard New Zealand tenancy, a landlord can charge a general bond of up to {fact:nz_ten_bond} of rent, can raise the rent only {fact:nz_ten_gap} after the last increase and must give at least {fact:nz_ten_notice} of written notice to do it. A tenant ends a periodic tenancy with at least {fact:nz_end_tenant} of written notice, while a landlord needs {fact:nz_end_ll90} for a tenancy ended without a reason. These are the rules for a standard residential tenancy, not for a boarding house, which has its own shorter periods (covered at the end).
+
+## How much bond can a landlord charge?
+
+A landlord does not have to charge a bond, but if they do, a general bond can be no more than {fact:nz_ten_bond} of rent. It covers damage, other claims connected with the tenancy and unpaid rent, and a tenant who has looked after the property and paid everything owing should get it back at the end. Only money counts as bond: a landlord cannot ask for card details, access to a bank account or personal items such as a car or laptop. They can ask for a guarantor instead, who must be 18 or over and sign the tenancy agreement.
+
+Pet bonds have applied since 1 December 2025. A landlord can charge one pet bond per tenancy, up to {fact:nz_ten_pet} of rent, however many pets are approved. It covers pet damage beyond fair wear and tear. The landlord lodges any bond with Tenancy Services. The [Tenancy bonds and rent increases](/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/) page has the figures.
+
+## When can rent go up?
+
+An increase cannot take effect until {fact:nz_ten_gap} have passed since the tenancy began, and the same gap applies after each earlier increase. The landlord gives written notice of at least {fact:nz_ten_notice}, which can be given before the {fact:nz_ten_gap} is up, as long as the increase itself does not take effect early. It has to be in writing, state the increased amount and name the day it takes effect. In a fixed-term tenancy, an increase is allowed only if the tenancy agreement provides for it.
+
+A landlord whose notice is defective has three routes: serve a corrected notice, ask the tenant to accept a longer notice time, or go to the Tenancy Tribunal. When rent goes up, a landlord can also ask for extra bond. A tenant who thinks the rent is much higher than for similar properties nearby can ask the landlord to negotiate, then apply to the Tenancy Tribunal, with evidence of what similar homes cost.
+
+## How does each side end a periodic tenancy?
+
+A periodic tenancy has no end date. A notice ending it must be written and signed, and it must name the tenancy address and the date the tenancy finishes.
+
+| Who ends it | Notice | When it applies |
+|---|---|---|
+| Tenant | At least {fact:nz_end_tenant} | Unless the landlord agrees to less, which should be in writing |
+| Landlord | {fact:nz_end_ll90} | No reason needed, and the notice cannot be a retaliation |
+| Landlord | {fact:nz_end_ll42} | Owner or family member needs it as their main home, the property is for the landlord's workers, or it has been sold with vacant possession |
+| Tenant or dependant | {fact:nz_end_fv} | Family violence, with the approved form and evidence |
+| Landlord | {fact:nz_end_assault} | The tenant has physically assaulted a landlord or related person and the Police have filed a charge |
+
+A tenant who wants to go before the end of a landlord's {fact:nz_end_ll90} notice still has to give at least {fact:nz_end_tenant} of their own. Where several tenants are named on the agreement, written notice from one of them ends the tenancy for all. The [Ending a tenancy](/nz/mortgages-and-property/renting/ending-a-tenancy-new-zealand/) page covers the rules in more detail.
+
+## What happens when a fixed term ends?
+
+A fixed-term tenancy turns into a periodic one at the end of the term unless someone gives proper written notice not to continue. That notice has to fall in a window that starts {fact:nz_end_ft_open} before the term ends and finishes {fact:nz_end_ft_close} before it ends. A landlord does not need a reason to end the tenancy at the end of the term. If neither side gives notice in the window and nothing is renewed, the tenancy becomes periodic.
+
+Ending a fixed term before its date needs both sides to agree, apart from a handful of narrow situations. A short fixed-term tenancy, which is one of {fact:nz_end_short} or less, does not turn into a periodic tenancy, and neither side has to give notice: it ends on the agreed date and the tenant must leave.
+
+## What does the landlord have to provide?
+
+Rental homes must meet the healthy homes standards on heating, insulation, ventilation, moisture ingress and drainage, and draught stopping, unless an exemption applies. A landlord who breaches them can face a financial penalty of up to {fact:nz_hh_penalty}. A tenancy agreement that is signed, renewed or varied must include a signed statement of how far the property meets the standards, and leaving it out can mean a penalty of up to {fact:nz_hh_stmt} per tenancy. A tenant can ask for information about compliance, which the landlord must give within {fact:nz_hh_records}. See the [Healthy homes standards](/nz/mortgages-and-property/renting/healthy-homes-standards-new-zealand/) page.
+
+## How do boarding houses differ?
+
+Boarding house tenancies have shorter periods. The maximum bond is {fact:nz_bh_bond} of rent, a rent increase needs {fact:nz_bh_incr_notice} of notice, a tenant can end the tenancy with {fact:nz_bh_tenant_notice} of notice and a landlord normally needs {fact:nz_bh_land_notice} of written notice. The [Boarding houses](/nz/mortgages-and-property/renting/boarding-houses/) page explains what makes a property a boarding house.
+
+## What this guide doesn't cover
+
+This guide leaves out rent arrears and overdue rent, disputes and the Tenancy Tribunal process, room-by-room and service tenancies, flatting, and rules on inspections, repairs and damage.
+","Tenancy Services: Charging a general bond | https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/
+Tenancy Services: Charging a pet bond | https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/
+Tenancy Services: Rent increases and reductions | https://www.tenancy.govt.nz/rent-bond-and-bills/rent/increasing-rent/
+Tenancy Services: Ending a periodic tenancy | https://www.tenancy.govt.nz/ending-a-tenancy/giving-notice-to-end-tenancy/ending-a-periodic-tenancy/
+Tenancy Services: Expiry of a fixed-term tenancy | https://www.tenancy.govt.nz/ending-a-tenancy/expiry-of-a-fixed-term/
+Tenancy Services: Healthy homes standards, what a landlord needs to know | https://www.tenancy.govt.nz/healthy-homes/healthy-homes-standards-what-a-landlord-needs-to-know/
+Tenancy Services: Starting a boarding house tenancy | https://www.tenancy.govt.nz/starting-a-tenancy/boarding-houses/starting-a-boarding-house-tenancy/
+Tenancy Services: Ending a boarding house tenancy | https://www.tenancy.govt.nz/starting-a-tenancy/boarding-houses/ending-a-boarding-house-tenancy/",/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/|/nz/mortgages-and-property/renting/ending-a-tenancy-new-zealand/|/nz/mortgages-and-property/renting/healthy-homes-standards-new-zealand/|/nz/mortgages-and-property/renting/boarding-houses/,published
