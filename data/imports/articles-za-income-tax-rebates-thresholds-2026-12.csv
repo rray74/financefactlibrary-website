@@ -1,0 +1,46 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,how-income-tax-is-worked-out-rates-rebates-and-thresholds,"How income tax is worked out in South Africa: rates, rebates and thresholds","How South African income tax is worked out from the brackets, how the rebates and the tax threshold reduce it, and how medical tax credits and the interest exemption fit in.",How South African Income Tax Is Worked Out,"Income tax follows seven brackets, then rebates cut the bill. See the rates, the tax threshold by age, medical tax credits and the interest exemption.","South African income tax is worked out in two steps. First, the bracket rates are applied to your taxable income. Then rebates, which depend on your age, are deducted from the result. Medical tax credits can reduce it further. The brackets start at {fact:za_it_r1} on taxable income up to {fact:za_it_b1_top} and rise to {fact:za_it_r7} at the top. Everyone gets the primary rebate of {fact:za_reb_primary}, and that rebate is the reason no tax is due below the tax threshold, which for the {tax_year} tax year is {fact:za_thr_under65} for people under 65.
+
+| Taxable income | Rate |
+|---|---|
+| Up to {fact:za_it_b1_top} | {fact:za_it_r1} |
+| Over {fact:za_it_b1_top} up to {fact:za_it_b2_top} | {fact:za_it_r2} of the part above {fact:za_it_b1_top}, plus the tax on the first bracket |
+| Over {fact:za_it_b2_top} up to {fact:za_it_b3_top} | {fact:za_it_r3} of the part above {fact:za_it_b2_top}, plus the tax on the brackets below |
+| Over {fact:za_it_b3_top} up to {fact:za_it_b4_top} | {fact:za_it_r4} of the part above {fact:za_it_b3_top}, plus the tax on the brackets below |
+| Over {fact:za_it_b4_top} up to {fact:za_it_b5_top} | {fact:za_it_r5} of the part above {fact:za_it_b4_top}, plus the tax on the brackets below |
+| Over {fact:za_it_b5_top} up to {fact:za_it_b6_top} | {fact:za_it_r6} of the part above {fact:za_it_b5_top}, plus the tax on the brackets below |
+| Over {fact:za_it_b6_top} | {fact:za_it_r7} of the part above {fact:za_it_b6_top}, plus the tax on the brackets below |
+
+## What counts as taxable income?
+
+Normal income tax is charged on your taxable income. Taxable income is built from items such as pay from employment (salaries, wages, bonuses, overtime and taxable benefits), profits from a business or trade, director's fees, investment income such as interest and foreign dividends, rental profit, royalties, annuities, pension income and certain capital gains. There is no personal allowance in South Africa: the rebates reduce the tax, not the income that is taxed.
+
+## How do the brackets work?
+
+Each rate applies only to the slice of income inside its bracket. The tax on a given income is the fixed amount of tax on all the brackets below plus the bracket rate on the part above the bracket's lower edge. The South African Revenue Service (SARS) publishes the fixed amounts in its table of rates of tax for individuals. The [Income Tax Rates](/za/tax/income-tax/income-tax-rates-south-africa/) page has the brackets.
+
+## What are the rebates and the tax threshold?
+
+A rebate is a fixed amount deducted from the tax worked out on the brackets. There are three, and they add together:
+
+- the primary rebate, {fact:za_reb_primary}, for everyone
+- the secondary rebate, {fact:za_reb_secondary}, for people aged 65 and older
+- the tertiary rebate, {fact:za_reb_tertiary}, for people aged 75 and older.
+
+The tax threshold is the income below which no tax is payable once the rebates are deducted. For {tax_year} it is {fact:za_thr_under65} for people under 65, {fact:za_thr_65} for people aged 65 to under 75, and {fact:za_thr_75} for people aged 75 and older. Earning above your threshold is what makes you liable for income tax. See the [Tax Rebates and Thresholds](/za/tax/income-tax/tax-rebates-and-thresholds-south-africa/) page.
+
+## How do medical tax credits work?
+
+Medical tax credits reduce your tax directly. The medical scheme fees tax credit is {fact:za_mtc_self} a month for you, or for a dependant who is a member of a medical scheme if you are not, and {fact:za_mtc_self_one} a month for you and one dependant. Each additional dependant adds {fact:za_mtc_extra} a month. A separate additional medical expenses tax credit covers qualifying out-of-pocket costs: {fact:za_amtc_senior} of them for people aged 65 or older or with a disability, and {fact:za_amtc_other} for everyone else, limited to the amount of the expenses above {fact:za_amtc_floor} of taxable income. See the [Medical Tax Credits](/za/tax/income-tax/medical-tax-credits-south-africa/) page.
+
+## What is the interest exemption?
+
+South African interest income is free of income tax up to {fact:za_int_under65} a year for people under 65 and for deceased estates, and up to {fact:za_int_65} a year for people aged 65 and older. Interest inside a Tax-Free Savings Account does not count towards these limits and is exempt in full. The [Interest Exemption](/za/tax/income-tax/interest-exemption-south-africa/) page has the limits.
+
+## What this guide doesn't cover
+
+This guide leaves out the employer's PAYE calculation, provisional tax, the retirement fund deduction, capital gains tax and the rules for people with two sources of income.
+","South African Revenue Service: Rates of Tax for Individuals | https://www.sars.gov.za/tax-rates/income-tax/rates-of-tax-for-individuals/
+South African Revenue Service: Personal Income Tax | https://www.sars.gov.za/types-of-tax/personal-income-tax/
+South African Revenue Service: Medical Tax Credit Rates | https://www.sars.gov.za/tax-rates/medical-tax-credit-rates/
+South African Revenue Service: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",/za/tax/income-tax/income-tax-rates-south-africa/|/za/tax/income-tax/tax-rebates-and-thresholds-south-africa/|/za/tax/income-tax/medical-tax-credits-south-africa/|/za/tax/income-tax/interest-exemption-south-africa/,published
