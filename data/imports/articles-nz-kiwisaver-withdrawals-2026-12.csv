@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,when-you-can-take-money-out-of-kiwisaver,Can you take money out of KiwiSaver? The ways to withdraw,"When KiwiSaver savings can be withdrawn: at retirement age, for a first home, in serious financial hardship, or after moving overseas, with what each route lets you take and what it requires.",Can You Take Money Out of KiwiSaver?,"KiwiSaver is locked in until retirement age apart from a few routes: first home, hardship and moving overseas. See who qualifies and what each allows.","Yes, but only in set cases. KiwiSaver savings can be withdrawn in full once you are {fact:nz_ks_age} old, which is the age of eligibility. Before that, Inland Revenue (IRD) lists a handful of routes: buying a first home, significant financial hardship, moving overseas, serious illness or a life-shortening condition, and a few other situations such as bankruptcy. Each route has its own conditions, and each allows a different set of savings to be taken.
+
+| Route | Who it is for | Main condition | What cannot be taken |
+|---|---|---|---|
+| At retirement age | Members who are {fact:nz_ks_age} old | Age only | Nothing: all savings can be withdrawn |
+| First home | First-time buyers | In KiwiSaver for at least {fact:nz_ksfh_years}; {fact:nz_ksfh_left} must stay in the account | Funds transferred from an Australian complying superannuation scheme |
+| Significant financial hardship | Members who cannot meet certain costs | Evidence of hardship | Anything other than your and your employer's contributions |
+| Moving overseas | Members living outside New Zealand | Living overseas (not Australia) for {fact:nz_ks_os_years} | Government contributions |
+
+## Can you take it all at retirement age?
+
+Yes. Once you are at the age of eligibility, your provider handles the withdrawal and you can take everything. You do not have to: you can leave the money where it is and keep contributing if you wish.
+
+## How does a first-home withdrawal work?
+
+A member who has been in KiwiSaver for at least {fact:nz_ksfh_years} can withdraw savings towards a first home. The withdrawal can include your own contributions, your employer's contributions, the government contribution, interest earned and any fee subsidies. {fact:nz_ksfh_left} must be left in the account, and money transferred from an Australian complying superannuation scheme cannot be withdrawn. Applications go through your KiwiSaver provider and Kāinga Ora - Homes and Communities. The [KiwiSaver first home withdrawal](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-first-home-withdrawal/) page has the details.
+
+## What counts as significant financial hardship?
+
+To withdraw for hardship you must show evidence of significant financial hardship, and you can take only your own and your employer's contributions if the application is accepted. IRD's examples of significant financial hardship include being unable to cover basic living costs, being unable to pay the mortgage on your home while the lender moves to enforce it, needing medical treatment for yourself or a dependant, having a serious illness, needing to adapt your home to special needs, paying for a dependant's funeral and palliative care.
+
+Your provider supplies the right form. Only members in the first {fact:nz_ks_hard_months} of membership apply to IRD directly. A hardship withdrawal is different from a savings suspension, which stops your deductions rather than releasing money; see the [KiwiSaver hardship withdrawal](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-hardship-withdrawal/) page.
+
+## What if you move overseas?
+
+The rules depend on where you go. A permanent move to Australia lets you shift your savings into an Australian superannuation scheme, but that is optional. If you move to any other country, you can withdraw most of your savings after living overseas for {fact:nz_ks_os_years}: your contributions, your employer's contributions, the {fact:nz_ks_os_kick} kickstart (if you received it), fee subsidies and interest. The government contributions cannot be taken out. Another option is asking your provider to send your savings to an approved foreign superannuation scheme. See [KiwiSaver when moving overseas](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-moving-overseas/).
+
+## What this guide doesn't cover
+
+This guide leaves out withdrawals for serious illness and life-shortening conditions, and the other situations IRD lists, such as bankruptcy, relationship property, paying a tax liability and a member's death. It also leaves out how to apply with each provider. The pages linked above cover the four routes in more detail.
+","Inland Revenue: Getting my KiwiSaver savings early | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-funds-early
+Inland Revenue: Getting my KiwiSaver savings when I retire | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-when-i-retire
+Inland Revenue: Getting my KiwiSaver savings for my first home | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-funds-early/getting-my-kiwisaver-for-my-first-home
+Inland Revenue: Getting my KiwiSaver savings for significant financial hardship | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-funds-early/getting-my-kiwisaver-funds-for-significant-financial-hardship
+Inland Revenue: Getting my KiwiSaver savings when I move overseas | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-funds-early/getting-my-kiwisaver-funds-when-i-move-overseas",/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-first-home-withdrawal/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-withdrawal-at-65/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-hardship-withdrawal/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-moving-overseas/,published
