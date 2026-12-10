@@ -18,7 +18,14 @@
  *             1. PINNED     pages Richard pinned in admin, oldest pin first. They jump the queue.
  *             2. URGENT     pages with a "needed by" date within URGENT_DAYS (30) of the slot, soonest first
  *                           (an overdue date counts). A tax-year change, a figure about to date, and so on.
- *             3. SCORED     everything else, highest score first. Score (0 to 1) =
+ *             3. UNLOCK     (added 10 Dec 2026) pages that let a waiting article out. A reviewed article is only queued
+ *                           once it has ARTICLE_MIN_PAGES (2) published fact pages to link to, so without this rule a
+ *                           finished article could sit "not queued" for months while its pages wait their turn in the
+ *                           score order. For each such article the plan takes the linked ready drafts it still needs
+ *                           (the earliest in content-map order), and they go ahead of the scored pages: the article
+ *                           that needs the fewest more pages first, then the oldest article. Only articles that can
+ *                           really be completed count (enough ready linked drafts). No setting; it is how the drip works.
+ *             4. SCORED     everything else, highest score first. Score (0 to 1) =
  *                             WEIGHT_DEMAND  0.40  Search Console demand (proxy, see below)
  *                             WEIGHT_COUNTRY 0.30  country share: the country furthest behind its fair share
  *                             WEIGHT_ORDER   0.20  content-map order inside the country (lowest subject id first)
@@ -257,6 +264,38 @@ function buildDripPlan(PDO $pdo): array
     $at = max($now, $nextDue, $jobDue);
     $items = [];
 
+    // --- Articles waiting for fact pages (UNLOCK tier). ---
+    // Each reviewed, published, unreleased article in a live country, with how many of its linked fact pages are
+    // already published and which subjects it links to. Before migration 057 the tables do not exist: no articles.
+    $minPages = defined('ARTICLE_MIN_PAGES') ? ARTICLE_MIN_PAGES : 2;
+    $articleNeeds = [];
+    try {
+        $arts = $pdo->query(
+            "SELECT a.id, a.title FROM article_templates a
+             JOIN jurisdictions j ON j.id = a.jurisdiction_id AND j.is_active = 1
+             WHERE a.status = 'published' AND a.released_at IS NULL AND a.reviewed_at IS NOT NULL
+               AND TRIM(a.body) <> '' AND TRIM(COALESCE(a.meta_title, '')) <> ''
+               AND TRIM(COALESCE(a.meta_description, '')) <> '' AND TRIM(COALESCE(a.source_list, '')) <> ''
+             ORDER BY a.id"
+        )->fetchAll();
+        foreach ($arts as $a) {
+            $articleNeeds[(int) $a['id']] = ['title' => $a['title'], 'pub' => 0, 'subjects' => []];
+        }
+        if ($articleNeeds) {
+            foreach ($pdo->query('SELECT sa.article_id, sa.subject_id, s.status FROM subject_articles sa JOIN subjects s ON s.id = sa.subject_id')->fetchAll() as $l) {
+                $aid = (int) $l['article_id'];
+                if (isset($articleNeeds[$aid])) {
+                    $articleNeeds[$aid]['subjects'][(int) $l['subject_id']] = true;
+                    if ($l['status'] === 'published') {
+                        $articleNeeds[$aid]['pub']++;
+                    }
+                }
+            }
+        }
+    } catch (PDOException $e) {
+        $articleNeeds = [];
+    }
+
     while ($candidates) {
         $remaining = count($candidates);
         $byCountry = [];
@@ -271,6 +310,31 @@ function buildDripPlan(PDO $pdo): array
             if ($t >= $winFrom) {
                 $recent[$cc] = ($recent[$cc] ?? 0) + 1;
                 $recentTotal++;
+            }
+        }
+
+        // UNLOCK: for every article that still needs pages, the linked ready drafts it needs (earliest first).
+        // A draft that serves several articles takes the most urgent one (fewest pages still needed, then oldest).
+        $unlockers = [];
+        foreach ($articleNeeds as $aid => $a) {
+            $need = $minPages - $a['pub'];
+            if ($need <= 0) {
+                continue;
+            }
+            $linked = [];
+            foreach ($candidates as $c) {
+                if (isset($a['subjects'][(int) $c['id']])) {
+                    $linked[] = (int) $c['id'];
+                }
+            }
+            if (count($linked) < $need) {
+                continue; // cannot be completed yet (a linked page is blocked), so do not rush the others
+            }
+            sort($linked);
+            foreach (array_slice($linked, 0, $need) as $sid) {
+                if (!isset($unlockers[$sid]) || [$need, $aid] < [$unlockers[$sid]['need'], $unlockers[$sid]['aid']]) {
+                    $unlockers[$sid] = ['need' => $need, 'aid' => $aid, 'title' => $a['title']];
+                }
             }
         }
 
@@ -297,15 +361,21 @@ function buildDripPlan(PDO $pdo): array
                 $tier = 'pinned';
             } elseif ($daysLeft !== null && $daysLeft <= DRIP_URGENT_DAYS) {
                 $tier = 'urgent';
+            } elseif (isset($unlockers[(int) $c['id']])) {
+                $tier = 'unlock';
             }
-            // Sort key: tier first, then within the tier (pin time / needed-by date / score).
+            // Sort key: tier first, then within the tier (pin time / needed-by date / pages still needed and
+            // article age / score). Every key has four parts so PHP compares them part by part.
+            $unl = $unlockers[(int) $c['id']] ?? null;
             $key = match ($tier) {
-                'pinned' => [0, strtotime($c['pinned_at']), 0],
-                'urgent' => [1, strtotime($c['needed_by']), -$score],
-                default  => [2, -$score, (int) $c['id']],
+                'pinned' => [0, strtotime($c['pinned_at']), 0, 0],
+                'urgent' => [1, strtotime($c['needed_by']), -$score, 0],
+                'unlock' => [2, $unl['need'], $unl['aid'], -$score],
+                default  => [3, -$score, (int) $c['id'], 0],
             };
             if ($best === null || $key < $best['key']) {
                 $best = ['i' => $i, 'key' => $key, 'tier' => $tier, 'score' => $score, 'days_left' => $daysLeft,
+                         'unlock_title' => $unl['title'] ?? null,
                          'parts' => ['demand' => $demandPart, 'country' => $countryPart, 'order' => $orderPart,
                                      'fresh' => $freshPart, 'fair' => $fair, 'actual' => $actual]];
             }
@@ -313,6 +383,12 @@ function buildDripPlan(PDO $pdo): array
 
         $c = $candidates[$best['i']];
         array_splice($candidates, $best['i'], 1);
+        // The simulated release counts as a published page for every article that links to it.
+        foreach ($articleNeeds as $aid => $a) {
+            if (isset($a['subjects'][(int) $c['id']])) {
+                $articleNeeds[$aid]['pub']++;
+            }
+        }
         $items[] = [
             'id' => (int) $c['id'], 'name' => $c['name'], 'slug' => $c['slug'], 'url' => $c['url'],
             'country_code' => $c['country_code'], 'country_name' => $c['country_name'],
@@ -359,6 +435,8 @@ function dripWhy(array $best, array $c): string
     $bits = [];
     if ($best['tier'] === 'pinned') {
         $bits[] = 'Pinned' . ($c['priority_reason'] ? ': ' . $c['priority_reason'] : '');
+    } elseif ($best['tier'] === 'unlock') {
+        $bits[] = 'Lets the article "' . $best['unlock_title'] . '" out (it needs published fact pages to link to)';
     } elseif ($best['tier'] === 'urgent') {
         $d = $best['days_left'];
         $bits[] = 'Needed by ' . date('j M Y', strtotime($c['needed_by']))

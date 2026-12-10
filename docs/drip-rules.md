@@ -13,7 +13,12 @@ Built 30 Nov 2026. Replaces the four per-country drip jobs (`drip_country:AU`, `
 - **Order at each slot:**
   1. **Pinned** pages (set in admin), oldest pin first. A pin is cleared when the page publishes.
   2. **Urgent**: a "needed by" date within 30 days of the slot (overdue counts), soonest first.
-  3. **Scored**, highest first: demand 0.40, country share 0.30, content map order 0.20, fresh figures 0.10.
+  3. **Unlocks an article** (added 10 Dec 2026, built in, no setting): a reviewed article is only queued once it has two
+     published fact pages, so the plan puts the linked drafts it still needs ahead of the scored pages: the article needing
+     the fewest more pages first, then the oldest. Only an article that can really be completed counts (enough ready linked
+     drafts). Shown as an "Unlocks article" badge. Reason: five NZ articles sat "not queued" because all their pages were
+     hidden drafts due months away.
+  4. **Scored**, highest first: demand 0.40, country share 0.30, content map order 0.20, fresh figures 0.10.
 - **Demand** (proxy, drafts have no traffic): impressions in `search_console_pages` for the same topic (same slug)
   live in another country (full weight), the same category and country (0.25), the same category elsewhere (0.10);
   log-scaled against the best candidate.

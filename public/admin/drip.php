@@ -194,7 +194,7 @@ $priorityForm = function (array $it): string {
         . '<label class="block text-sm grow"><span class="block mb-1">Reason</span><input type="text" name="reason" maxlength="255" class="input input-sm w-full" value="' . e((string) $it['priority_reason']) . '"></label>'
         . '<button type="submit" class="btn btn-sm btn-primary">Save</button></form>';
 };
-$tierLabel = ['pinned' => ['Pinned', 'badge-error'], 'urgent' => ['Urgent', 'badge-warning'], 'scored' => ['Scored', 'badge-ghost']];
+$tierLabel = ['pinned' => ['Pinned', 'badge-error'], 'urgent' => ['Urgent', 'badge-warning'], 'unlock' => ['Unlocks article', 'badge-info'], 'scored' => ['Scored', 'badge-ghost']];
 
 // Group the timeline by calendar day.
 $days = [];
