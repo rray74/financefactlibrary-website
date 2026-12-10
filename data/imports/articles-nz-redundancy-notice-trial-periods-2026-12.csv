@@ -1,0 +1,46 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,redundancy-notice-and-trial-periods-new-zealand,"Redundancy, notice and trial periods: what applies when a job ends","What rules apply when a job ends in New Zealand: how much notice is needed, when a redundancy is valid, and how trial periods and probationary periods change an employee's protections.","Redundancy, Notice and Trial Periods in NZ","Notice, redundancy and trial periods follow different rules. See when each applies and what protection an employee has in each case in New Zealand.","Which rules apply when a job ends depends on how it ends. If an employee resigns or is dismissed, notice is due (the amount in the employment agreement). If a role is made redundant, the employer needs a genuine business reason and a fair process. An employee on a trial period of up to {fact:nz_trial_days} can be dismissed without the employer following the usual dismissal process, and in most cases cannot raise a personal grievance over it, but the employer must still give notice.
+
+## How much notice is needed?
+
+The employment agreement normally sets the notice period, and that is the notice that must be given. If it says nothing, reasonable notice is required. Employment New Zealand says there is no set timeframe, but 2 to 4 weeks is generally seen as reasonable, depending on things like the type of job, how long the person has been in it and how easily they can find another. Employer and employee can agree to a shorter period, which should be recorded in writing. Without agreement, the period in the employment agreement stands.
+
+Not every ending needs notice. A fixed-term job finishes on the date or event the parties set in advance. A casual worker's employment usually ends each time a period of work finishes. An employee dismissed for serious misconduct, after a fair investigation and disciplinary process, can be dismissed without notice.
+
+Employment ends when the notice period ends, but someone can stop attending sooner, for instance by using leave during the final stretch.
+
+## When is a redundancy valid?
+
+A role can be made redundant only when there is a genuine business reason, such as a change in technology or finances, and the employer has genuinely looked at other options, such as changing hours, cutting costs elsewhere or moving the person to another suitable role. Poor performance, bad behaviour, personal reasons and discrimination are not redundancy reasons. A redundancy may not be genuine if the employer soon hires someone for an identical or very similar role.
+
+The employer must follow a workplace change process: a proposal with its reasons, sharing it with those affected, gathering and responding to feedback, then deciding and carrying out the change. The employee must receive notice and be offered support.
+
+Redundancy compensation is not automatic. It is payable only if the employment agreement or a workplace policy provides for it, or it was agreed. The agreement should state the amount, and if it does not, the two sides need to agree one. It is usually paid with the final pay, which must also include final wages, holiday pay and anything else owed. Where a redundancy looks as though it lacked a genuine reason or a proper process, the employee can bring a personal grievance or request mediation. The [Redundancy and notice periods](/nz/work-and-benefits/pay-and-leave/redundancy-and-notice-periods/) page has more.
+
+Two groups are treated differently. An employer does not need a genuine business reason or a workplace change process for an employee earning {fact:nz_red_hi} or more a year (unless that employee has opted back in to dismissal protections), or for one on a trial period.
+
+## What is different in a trial period?
+
+A trial period lets an employer see whether a person suits the job. It is one of two arrangements, and the other is a probationary period.
+
+| | Trial period | Probationary period |
+|---|---|---|
+| Length | Up to {fact:nz_trial_days} | Any reasonable length |
+| Who can be on it | Someone who has not worked for the employer before | Someone starting a job, even if they have worked for the employer before |
+| In the agreement | Stated in the agreement, which the employee signs before starting work | Stated in the agreement, with its length |
+| If the employer ends it | No fair process or reason needed; no personal grievance for unjustified dismissal, except in some cases | The usual dismissal rules apply |
+| Notice | Still required | Required as for any employee |
+
+During a trial period the employee is paid and has the same rights as any other employee. The only difference is the dismissal protections. An employee on a trial period can still raise a personal grievance if the employer did not give the agreed or reasonable notice, if work began before the agreement was signed, if there was no reasonable chance to get independent advice before signing, or if the agreement does not mention the trial period. Workers on an Accredited Employer Work Visa cannot be put on a trial period, under Immigration New Zealand's rules. The [Trial periods](/nz/work-and-benefits/pay-and-leave/trial-periods-new-zealand/) page covers what the agreement must say.
+
+## What is in the final pay?
+
+When a job ends, the last pay includes final wages, any holiday pay owed, redundancy compensation if it applies, and any other payments due. The [Annual holidays](/nz/work-and-benefits/pay-and-leave/annual-holidays-new-zealand/) page explains how holiday entitlements build up.
+
+## What this guide doesn't cover
+
+This guide leaves out the steps of a dismissal for misconduct or poor performance, redundancy when a business is sold or goes into liquidation, constructive dismissal, and how to raise a personal grievance. It also leaves out redundancy for an employee on parental leave. The [Redundancy and notice periods](/nz/work-and-benefits/pay-and-leave/redundancy-and-notice-periods/) page has the figures.
+","Employment New Zealand: Redundancy | https://www.employment.govt.nz/ending-employment/redundancy
+Employment New Zealand: Notice periods | https://www.employment.govt.nz/ending-employment/giving-notice
+Employment New Zealand: Trial periods | https://www.employment.govt.nz/starting-employment/hiring/trial-periods
+Employment New Zealand: Probationary periods | https://www.employment.govt.nz/starting-employment/hiring/probationary-periods",/nz/work-and-benefits/pay-and-leave/redundancy-and-notice-periods/|/nz/work-and-benefits/pay-and-leave/trial-periods-new-zealand/|/nz/work-and-benefits/pay-and-leave/annual-holidays-new-zealand/,published
