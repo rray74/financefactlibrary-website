@@ -71,6 +71,24 @@ Things learned:
 - `scripts/export-page-text.php` writes a dated CSV into `data/imports/` even when only reading a page: delete it afterwards.
 - Reserves: how marginal tax rates work (overlaps Income tax rates); First Home Super Saver Scheme vs 5% Deposit Scheme; super contribution caps and carry-forward.
 
+## First batch: New Zealand (5), approved by Richard 10 Dec 2026
+
+Topics came from the NZ page set (no NZ Search Console signal yet). Written 10 Dec 2026, imported on MAMP only (article ids 11 to 15), awaiting Richard's review. All sources read live from the Mac. NZ sources allowed: ird.govt.nz, employment.govt.nz, workandincome.govt.nz, tenancy.govt.nz. Release: needs two linked fact pages published, so most will wait on the global drip (7 of 50 NZ pages were published on 10 Dec).
+
+| # | Article (slug) | CSV | Links to (all drafts locally; check the server) | MAMP id |
+|---|---|---|---|---|
+| 1 | How KiwiSaver contributions work (`how-kiwisaver-contributions-work`) | `articles-nz-how-kiwisaver-contributions-work-2026-12.csv` | KiwiSaver contributions, Government contribution, Savings suspension | 11 |
+| 2 | Can you take money out of KiwiSaver? (`when-you-can-take-money-out-of-kiwisaver`) | `articles-nz-kiwisaver-withdrawals-2026-12.csv` | First home, Withdrawal at 65, Hardship, Moving overseas | 12 |
+| 3 | Renting in New Zealand: bonds, rent increases and ending a tenancy (`renting-in-nz-bonds-rent-increases-and-ending-a-tenancy`) | `articles-nz-renting-bonds-rent-ending-tenancy-2026-12.csv` | Tenancy bonds and rent increases, Ending a tenancy, Healthy homes, Boarding houses | 14 |
+| 4 | Tax on rental property in New Zealand (`tax-on-rental-property-in-new-zealand`) | `articles-nz-tax-on-rental-property-2026-12.csv` | Rental income tax, Rental property interest deductions, Bright-line test | 15 |
+| 5 | Redundancy, notice and trial periods (`redundancy-notice-and-trial-periods-new-zealand`) | `articles-nz-redundancy-notice-trial-periods-2026-12.csv` | Redundancy and notice periods, Trial periods, Annual holidays | 13 |
+
+Things learned:
+- A cents fact renders as "25 c" (value 25, unit c), so the government contribution rate is described as "a set amount for every dollar" instead of placing `{fact:nz_ksgc_rate}` in a sentence. A years fact renders "65 years": write "when you are {fact:nz_ks_age} old".
+- The dating-word warning for "new" fires on link addresses such as `trial-periods-new-zealand`; it is harmless.
+- Near-copy: bullet lists copied from an official list score 85 to 97%; turn them into a reordered sentence. Rule restatements stay at 60 to 67%.
+- The 3% temporary rate reduction: IRD says the employee's rate falls to 3% and the employer may choose to lower theirs to match; read it twice before writing.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
