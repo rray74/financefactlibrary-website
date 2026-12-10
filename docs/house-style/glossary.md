@@ -37,7 +37,7 @@ thin pages never reach search engines. The importer says which terms qualify.
 (`drip_glossary`, `includes/job-handlers/drip-glossary.php`), which sets `glossary_terms.page_released_at` for the best
 qualifying term at the pace set on `/admin/drip.php` (default 4 a day, 0 pauses). Order: most published fact pages, then most
 related terms, then oldest. Until a term is released, auto-links to it go to its entry on the A-Z page. The importer never
-sets the date. The terms that existed on 4 Dec 2026 (UK 50, Australia 50) were stamped released, so their pages stayed live.
+sets the date. The terms that existed on 4 Dec 2026 (UK 50, Australia 50) were stamped released, so their pages stayed live. Ireland's 50 terms (imported 10 Dec 2026) are not stamped: they wait for the drip like any later batch.
 Start the job on a machine with `php scripts/run-jobs.php --enqueue=drip_glossary --payload='{}' --unique=drip_glossary`.
 
 ## Keeping related pages current
@@ -64,3 +64,9 @@ The glossary is maintained as content is made: when a page or article is drafted
 not know and add them (see the last step of `docs/page-checklist.md`). Terms are imported from a CSV in `data/imports/`
 with `scripts/import-glossary.php` (dry run first, MAMP first, then the server). `scripts/glossary-candidates.php` lists
 possible terms from the pages already written, free.
+
+## Gotchas
+
+- `--reviewed` also stamps a term whose text is unchanged but that has never been reviewed, even though the importer prints SAME for the row. Check the result in the database, not from the output.
+- On MAMP and on the server every fact page of a country that has not launched is a draft, so `glossary-links.php` counts 0 published pages for each term. A term still qualifies for its own page through related terms; re-run the report once pages are published.
+- Government pages carry long cookie and menu text before the content. Use `read-source.php --find=` for the phrase you need, or trim to the text after the breadcrumb, rather than reading the first few thousand characters.
