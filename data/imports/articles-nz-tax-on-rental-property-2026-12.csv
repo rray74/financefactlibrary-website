@@ -1,0 +1,54 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,tax-on-rental-property-in-new-zealand,"Tax on rental property in New Zealand: rent, expenses and selling","How rental property is taxed in New Zealand: rent as income, which expenses and how much interest can be deducted, and when selling a property is taxed under the bright-line test.",Tax on Rental Property in New Zealand,"Rent is taxable income, with deductions for allowed expenses and interest. A sale can be taxed under the bright-line test. See how the three parts differ.","Rent from a residential property is taxable income in New Zealand, and some of the costs of earning it can be deducted. Selling is separate: profit from selling a residential property is taxable under the bright-line test if the sale falls within {fact:nz_bl_years} of buying it, unless an exclusion applies. So there are three questions, and they have different answers: how rent is taxed, how much interest can be claimed, and when a sale is taxed.
+
+## Is rental income taxable?
+
+Yes. Anyone who earns rental income pays income tax on it, whether the property is in New Zealand or overseas and whether they own it alone or jointly. Where the property is not used privately at all, expenses can be deducted from the rental income shown in the tax return. Records of rental expenses must be kept for {fact:nz_rent_rec}. The [Rental income tax](/nz/tax/gst-and-property-tax/rental-income-tax-new-zealand/) page covers the rules in more detail.
+
+## Which expenses can be deducted?
+
+Inland Revenue (IRD) lists the expenses that can be deducted, including:
+
+- insurance for the rental property
+- rates
+- the interest part of mortgage repayments
+- agents' charges for collecting rent, looking after the property or finding tenants
+- accountant's fees
+- repairs and maintenance
+- fees for arranging the mortgage
+- legal action over unpaid rent, and evicting a tenant
+- travel to inspect the property or do repairs
+- legal fees on buying the property, if they are {fact:nz_rent_legal} or less.
+
+Some costs cannot be deducted: capital expenses, the purchase price, the principal part of mortgage repayments, and interest on money borrowed for something other than the rental. The line between repairs and capital improvements matters. Repairs restore a property to its earlier state, such as replacing a broken window or repainting, and are normally deductible. Capital improvements take it beyond how it was when bought, and are not.
+
+## Can all the mortgage interest be claimed?
+
+For interest on residential rental property from 1 April 2025, {fact:nz_int_share} of the interest is claimable, provided it is not private in nature and the general deductibility tests are met. Between 1 October 2021 and 31 March 2025, the interest limitation rules cut how much could be claimed on residential property. Those rules have ended, but they still matter for earlier tax returns and for sales. If a sale is taxed under the bright-line test or another land sale rule, interest that was disallowed earlier may be claimable. The [Rental property interest deductions](/nz/tax/gst-and-property-tax/rental-property-interest-deductions-new-zealand/) page has more.
+
+## When is selling a rental property taxed?
+
+When a residential property is sold on or after 1 July 2024, the profit is taxed if the sale falls inside a window of {fact:nz_bl_years}, counted from the bright-line start date to the bright-line end date. For property sold before that date, longer periods of 5 or 10 years applied. Overseas residential property bought and sold by a New Zealand tax resident is caught too.
+
+| | Standard purchase and sale | Other cases |
+|---|---|---|
+| Period starts | When the title transfers to you, usually settlement | Buying off the plans: when you sign the sale and purchase agreement |
+| Period ends | When you sign a binding sale and purchase agreement | A gift: the date of the gift; a mortgagee sale: the date of disposal |
+
+Selling after the period does not end all tax on a sale. Other property rules can still tax it, for example where the property was bought with the intention of selling it, where there is a pattern of buying and selling, or where the owner or someone associated with them is in the business of dealing in or developing property. The [Bright-line test](/nz/tax/gst-and-property-tax/bright-line-test/) page covers the test.
+
+## Which sales are outside the bright-line test?
+
+The test does not apply to the main home when its use meets the criteria, to business premises or to farmland. It also does not apply when you inherit property or act as executor of an estate. To claim the main home exclusion, more than {fact:nz_bl_main} of the property (yard, gardens and garage included) must have been your main home, and you must have lived there as your main home for over {fact:nz_bl_main} of the bright-line period. Falling at or below {fact:nz_bl_main} on either measure loses the exclusion. Intending to live there is not enough: it must have been actually used that way. A property that was only ever rented out does not meet this.
+
+The exclusion also stops applying to someone with a regular pattern of buying and selling or building and selling their main home, or who has already used it twice in the 2 years before the sale.
+
+## What this guide doesn't cover
+
+This guide leaves out GST and short-stay accommodation, depreciation, trusts and companies, rollover relief on ownership transfers, residential land withholding tax for overseas owners, and sales made before 1 July 2024. See the [Bright-line test](/nz/tax/gst-and-property-tax/bright-line-test/) and [Rental income tax](/nz/tax/gst-and-property-tax/rental-income-tax-new-zealand/) pages for the rules in full.
+","Inland Revenue: Residential rental income and paying tax on it | https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it
+Inland Revenue: Rental expense deductions | https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions
+Inland Revenue: Residential property interest limitation rules | https://www.ird.govt.nz/property/renting-out-residential-property/residential-rental-income-and-paying-tax-on-it/rental-expense-deductions/property-interest-rules
+Inland Revenue: The bright-line test | https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test
+Inland Revenue: Bright-line start and end dates | https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/start-and-end-dates
+Inland Revenue: Exclusions to the bright-line test | https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test/exclusions-to-the-brightline-test",/nz/tax/gst-and-property-tax/rental-income-tax-new-zealand/|/nz/tax/gst-and-property-tax/rental-property-interest-deductions-new-zealand/|/nz/tax/gst-and-property-tax/bright-line-test/,published
