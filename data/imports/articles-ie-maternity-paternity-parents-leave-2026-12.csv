@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,maternity-paternity-and-parents-leave-and-benefit-in-ireland,"Maternity, paternity and parent's leave and benefit in Ireland: what you get","How the leave rights and payments for parents in Ireland fit together: maternity leave and benefit, paternity leave and benefit, parent's leave and benefit, and unpaid parental leave.","Maternity, Paternity and Parent's Leave","Maternity, paternity and parent's leave are paid by Social Protection benefits, while parental leave is unpaid. See how long each lasts and who qualifies.","In Ireland, the right to take leave from work and the right to a payment are separate. Maternity, paternity and parent's leave each have a matching Department of Social Protection benefit, paid at {fact:ie_mb_rate} a week at the full rate, for different lengths of time. Parental leave is different: it is unpaid. Each benefit depends on PRSI contributions, and employers may top up the payment.
+
+| Leave | Length | Payment | Main condition |
+|---|---|---|---|
+| Maternity leave | {fact:ie_ml_weeks} plus {fact:ie_ml_extra} unpaid | Maternity Benefit, {fact:ie_mb_rate} a week for {fact:ie_mb_weeks} | {fact:ie_mb_prsi_weeks} of PRSI paid, with other ways to qualify |
+| Paternity leave | {fact:ie_pat_weeks} | Paternity Benefit, {fact:ie_pat_rate} a week | Start within {fact:ie_pat_start} of the birth or adoption |
+| Parent's leave | {fact:ie_pb_weeks} for each parent | Parent's Benefit, {fact:ie_pb_rate} a week | Child under {fact:ie_pb_child_age}, or in the {fact:ie_pb_child_age} after an adoption |
+| Parental leave | {fact:ie_pl_weeks} for each parent, for each child | None | Child under {fact:ie_pl_age}, or {fact:ie_pl_age_dis} with a disability or long-term illness |
+
+## How do maternity leave and Maternity Benefit work?
+
+Employees, including casual workers, who become pregnant are entitled to {fact:ie_ml_weeks} of maternity leave and up to {fact:ie_ml_extra} of additional unpaid leave, however long they have worked for the employer. At least {fact:ie_ml_before} of the leave must be taken before the end of the week the baby is due, and at least {fact:ie_ml_after} after the birth. Maternity Benefit, for the {fact:ie_mb_weeks} of basic leave, is {fact:ie_mb_rate} a week at the full rate. It is paid to employed and self-employed people covered by PRSI. The earliest start for leave is {fact:ie_mb_earliest_weeks} before the baby's due week ends. Maternity Benefit does not cover the additional unpaid leave, although each week of unpaid leave may earn a PRSI credit. Half-rate Maternity Benefit may apply to someone already receiving certain social welfare payments. See the [Maternity Leave](/ie/work-and-benefits/pay-and-leave/maternity-leave-ireland/) and [Maternity Benefit](/ie/work-and-benefits/pay-and-leave/maternity-benefit-ireland/) pages.
+
+## How do paternity leave and Paternity Benefit work?
+
+The other parent, which includes the father, the mother's spouse, civil partner or cohabitant and same-sex couples, can take {fact:ie_pat_weeks} of paternity leave, which must be taken together. The leave cannot start before the birth or the estimated due date, and it has to begin within {fact:ie_pat_start} of the birth or adoption. Paternity Benefit is {fact:ie_pat_rate} a week. Employees are asked to apply at least {fact:ie_pat_emp} before the leave and self-employed people at least {fact:ie_pat_self} before. If you have dependants, the flat rate is compared with the Illness Benefit rate you would get, and the higher is paid. Paternity Benefit is taxable, but no USC or PRSI is charged on it. An employer may keep paying you in full. See the [Paternity Benefit](/ie/work-and-benefits/families-and-children/paternity-benefit-ireland/) page.
+
+## How do parent's leave and Parent's Benefit work?
+
+Each parent can be paid Parent's Benefit for {fact:ie_pb_weeks} of parent's leave. It is available for a child under {fact:ie_pb_child_age}, or for the {fact:ie_pb_child_age} following an adoption, and the weeks can be taken together or separately. You apply within {fact:ie_pb_apply} of taking the leave. Having qualified for Maternity Benefit, Adoptive Benefit or Paternity Benefit for the same child means the PRSI condition is met automatically. Otherwise, employees need at least {fact:ie_pb_emp_a} of PRSI paid in the 12 months before the first day, or one of the other combinations the Department sets out. See the [Parent's Benefit](/ie/work-and-benefits/families-and-children/parents-benefit-ireland/) page.
+
+## What is parental leave?
+
+Each parent is entitled to {fact:ie_pl_weeks} of unpaid parental leave for each eligible child, to be taken before the child is {fact:ie_pl_age}, or {fact:ie_pl_age_dis} for a child with a disability or long-term illness. The leave is open to employees with {fact:ie_pl_service} of continuous service. It can be taken in one block or in two periods of at least {fact:ie_pl_min} each, with {fact:ie_pl_gap} between them unless a shorter gap is agreed. See the [Parental Leave](/ie/work-and-benefits/pay-and-leave/parental-leave-ireland/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out adoptive leave and Adoptive Benefit, premature births, stillbirth and miscarriage rules, leave if a parent dies, and the self-employed certification steps.
+","Workplace Relations Commission: Maternity leave | https://www.workplacerelations.ie/en/what_you_should_know/leave/maternity-leave/
+Citizens Information: Maternity leave | https://www.citizensinformation.ie/en/employment/employment-rights-and-conditions/leave-and-holidays/maternity-leave/
+Department of Social Protection: Maternity Benefit | https://www.gov.ie/en/department-of-social-protection/services/maternity-benefit/
+Workplace Relations Commission: Paternity leave | https://www.workplacerelations.ie/en/what_you_should_know/leave/paternity-leave/
+Department of Social Protection: Paternity Benefit | https://www.gov.ie/en/department-of-social-protection/services/paternity-benefit/
+Department of Social Protection: Parent's Benefit | https://www.gov.ie/en/department-of-social-protection/services/parents-benefit/
+Workplace Relations Commission: Parental leave | https://www.workplacerelations.ie/en/what_you_should_know/leave/parental-leave/",/ie/work-and-benefits/pay-and-leave/maternity-leave-ireland/|/ie/work-and-benefits/pay-and-leave/maternity-benefit-ireland/|/ie/work-and-benefits/families-and-children/paternity-benefit-ireland/|/ie/work-and-benefits/families-and-children/parents-benefit-ireland/|/ie/work-and-benefits/pay-and-leave/parental-leave-ireland/,published
