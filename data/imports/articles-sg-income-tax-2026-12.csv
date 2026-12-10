@@ -1,0 +1,47 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,singapore-income-tax-rates-reliefs-tax-residency-and-filing,"Singapore income tax: rates, reliefs, tax residency and filing","How personal income tax works in Singapore: who is a tax resident, the progressive resident rates, how reliefs reduce taxable income up to a cap, what non-residents pay and when to file.","Singapore Income Tax: Rates, Reliefs and Filing","Residents pay progressive rates on chargeable income after reliefs. See who is a tax resident, the main reliefs, non-resident rates and filing dates.","Singapore taxes income earned in Singapore, and the rate depends on whether you are a tax resident. Residents pay progressive rates, from {fact:sg_it_r1} on the first {fact:sg_it_t1} of chargeable income to {fact:sg_it_r13} at the top, after claiming reliefs that reduce the income that is taxed. Tax is assessed on a preceding-year basis: income earned in {tax_year} is assessed in the Year of Assessment that follows it, and the figures here are for income earned in {tax_year}. Returns are filed from {fact:sg_file_start} to {fact:sg_file_due}.
+
+| Chargeable income | Rate |
+|---|---|
+| First {fact:sg_it_t1} | {fact:sg_it_r1} |
+| Up to {fact:sg_it_t2} | {fact:sg_it_r2} |
+| Up to {fact:sg_it_t3} | {fact:sg_it_r3} |
+| Up to {fact:sg_it_t4} | {fact:sg_it_r4} |
+| Up to {fact:sg_it_t5} | {fact:sg_it_r5} |
+| Up to {fact:sg_it_t6} | {fact:sg_it_r6} |
+| Up to {fact:sg_it_t7} | {fact:sg_it_r7} |
+| Up to {fact:sg_it_t8} | {fact:sg_it_r8} |
+| Up to {fact:sg_it_t9} | {fact:sg_it_r9} |
+| Up to {fact:sg_it_t10} | {fact:sg_it_r10} |
+| Up to {fact:sg_it_t11} | {fact:sg_it_r11} |
+| Up to {fact:sg_it_t12} | {fact:sg_it_r12} |
+| Above {fact:sg_it_t12} | {fact:sg_it_r13} |
+
+Each rate applies only to the slice of income in its band. Your chargeable income is what remains once allowable expenses, donations and personal reliefs are taken off. The [Income Tax Rates](/sg/tax/income-tax/income-tax-rates-singapore/) page has the bands.
+
+## Who is a tax resident?
+
+A Singapore Citizen or Permanent Resident who normally lives in Singapore, apart from temporary absences, is a tax resident. A foreigner is a tax resident if they stayed or worked in Singapore for at least {fact:sg_res_days} in the previous calendar year, or for {fact:sg_res_years} in a row (even if less than {fact:sg_res_days} in the first and third years), or worked across two calendar years with a total stay of at least {fact:sg_res_days}. A foreigner with a work pass valid for at least {fact:sg_res_pass} is also treated as a tax resident, subject to a review when they leave. A resident's foreign-sourced income brought into Singapore is tax-exempt, apart from income received through a partnership in Singapore. See the [Tax Residency and Non-Resident Tax](/sg/tax/income-tax/tax-residency-singapore/) page.
+
+## What do non-residents pay?
+
+Non-residents do not get the resident bands or the personal reliefs. A non-resident's employment income bears the flat {fact:sg_nr_emp} rate or the resident rates, whichever produces more tax. Director's fees, consultant's fees and all other income are taxed at {fact:sg_nr_other}, apart from some income that is subject to withholding tax at reduced rates. Short-term employment of {fact:sg_nr_short} or fewer in a year can be exempt.
+
+## How do reliefs reduce your tax?
+
+A relief reduces your income before the rates are applied. Only a tax resident can claim them. Earned Income Relief is for people with taxable income from employment, a pension or a business: it is {fact:sg_eir_u55} if you are under 55, {fact:sg_eir_55} for ages 55 to 59 and {fact:sg_eir_60} for 60 and above, limited to your taxable earned income if that is lower. People with a permanent disability that severely affects their ability to work get {fact:sg_eir_d_u55}, {fact:sg_eir_d_55} or {fact:sg_eir_d_60} depending on age. CPF cash top-up relief gives up to {fact:sg_cpf_top_self} for topping up your own accounts and up to {fact:sg_cpf_top_family} for family members' accounts. An overall cap of {fact:sg_relief_cap} limits the total of all reliefs for each Year of Assessment. See the [Personal Income Tax Reliefs](/sg/tax/income-tax/tax-reliefs-singapore/) page.
+
+## When do you file your return?
+
+You must file if IRAS tells you to, whatever you earned, and if your total income or self-employment profit in the previous year went over the filing thresholds. Non-residents who earned income in Singapore must file. Many employees do not need to file because employers send their income to IRAS under the Auto-Inclusion Scheme, and IRAS issues a Direct Notice of Assessment or a pre-filled return under the No-Filing Service. The filing period runs from {fact:sg_file_start} to {fact:sg_file_due}, and an extension of up to {fact:sg_file_ext} may be granted. Errors in a tax bill can be amended within {fact:sg_file_amend} of the bill's date. Late or non-filing is an offence: IRAS can raise an estimated assessment, payable within {fact:sg_late_pay}, and may offer a composition amount of up to {fact:sg_late_comp} for each offence in place of prosecution. See the [Filing an Income Tax Return](/sg/tax/tax-filing/income-tax-filing-singapore/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out the individual reliefs for dependants and children, the personal income tax rebate, withholding tax on non-residents, tax on rental income, self-employed filing and corporate income tax.
+","IRAS: Individual income tax rates | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates
+IRAS: Working out my tax residency | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency
+IRAS: Tax reliefs | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs
+IRAS: Earned Income Relief | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief
+IRAS: Individuals required to file tax | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/individuals-required-to-file-tax
+IRAS: Tax season 2026, all you need to know | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/tax-season-2026---all-you-need-to-know
+IRAS: Late filing or non-filing of individual income tax returns | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/late-filing-or-non-filing-of-individual-income-tax-returns-form-b1-b-p-m",/sg/tax/income-tax/income-tax-rates-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/tax/income-tax/tax-residency-singapore/|/sg/tax/tax-filing/income-tax-filing-singapore/,published
