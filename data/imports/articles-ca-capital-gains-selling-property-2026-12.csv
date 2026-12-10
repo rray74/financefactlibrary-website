@@ -1,0 +1,38 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,capital-gains-when-you-sell-property-canada,Capital gains when you sell property in Canada: how they are taxed,"How a capital gain is worked out and taxed in Canada, when selling your home is exempt, when a quick resale counts as business income, and what the lifetime exemption covers.",Capital Gains on Selling Property in Canada,"Only part of a capital gain is taxed. See how it is worked out, when the principal residence exemption applies and what the flipping rule covers.","When you sell a capital property in Canada, such as a rental property, a cottage or shares, only part of the gain is taxed. The gain is the proceeds minus the property's adjusted cost base (ACB) and the costs of selling, and the taxable portion is the gain multiplied by the capital gains inclusion rate of {fact:ca_cg_incl}. That taxable amount is added to your income and taxed at your usual rates. Selling your home is a special case: if it was your principal residence for every year you owned it, there is usually no tax on the gain.
+
+## How is a capital gain worked out?
+
+Start with what you received for the property, then take off its adjusted cost base and whatever it cost you to sell it, such as a commission. If the result is positive, it is a capital gain, and if it is negative, a capital loss.
+
+Here is an example, using round numbers that are illustrative only. A rental property sells for $500,000. It cost $300,000 to buy and the selling costs were $20,000. The gain is $500,000 minus $320,000, which is $180,000. The taxable capital gain is that $180,000 multiplied by the inclusion rate of {fact:ca_cg_incl}. You report the taxable amount on line 12700 of your return, using Schedule 3.
+
+A capital loss can reduce taxable gains. A net capital loss for a year can be carried back to the three previous years or forward to any later year.
+
+## When is the gain on your home tax-free?
+
+The principal residence exemption removes the tax on the gain when the property was your principal residence for every year you owned it, or for all years except {fact:ca_pre_years}. A property qualifies for a year if it is a housing unit you own, alone or with someone else, you designate it, and you, your spouse or common-law partner or your children lived in it at some point in the year. Land can be part of it, usually up to half a hectare.
+
+For any one year, only a single home can be designated as the principal residence of a family. When you sell, you must report the sale and designate the property on Schedule 3 and Form T2091(IND). The CRA allows the exemption only if you do. If you forget, ask the CRA to amend your return for that year, and a late designation may carry a penalty. The [Principal Residence Exemption](/ca/tax/capital-gains/principal-residence-exemption-canada/) page has the rules in one place.
+
+## What if you change how you use the property?
+
+Changing a property from your home to a rental, or the reverse, counts as a sale at fair market value followed by an immediate repurchase at that value. The gain that relates to years the property was your principal residence is not taxable, and you report only the gain for the years it was not. In some situations you can make an election instead, which delays the reporting.
+
+## When does a quick resale count as business income?
+
+If you owned a Canadian housing unit, rental properties included, for fewer than 365 days in a row before selling it, the gain is taxed as business income rather than as a capital gain. The exceptions are properties that were already inventory, and sales caused by certain life events, such as a death, a relationship breakdown, a threat to safety, a serious illness or disability, a job loss, insolvency or an eligible relocation. This is known as the residential property flipping rule.
+
+## What is the lifetime capital gains exemption?
+
+The lifetime capital gains exemption (LCGE) applies to gains on certain properties only, mainly qualified small business corporation shares and qualified farm or fishing property. It does not apply to a house or a rental property. The CRA's guide gives the exemption as {fact:ca_lcge_limit}, stated under proposed changes, which makes the maximum capital gains deduction {fact:ca_lcge_ded}, half of that amount. You claim the deduction on line 25400 of your return and calculate it on Form T657. See the [Lifetime Capital Gains Exemption](/ca/tax/capital-gains/lifetime-capital-gains-exemption/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out foreign property, reserves, gifts of shares or land to charity, employee stock options, losses on personal-use or listed personal property, deemed dispositions on death, and selling a building in a prescribed class. See the [Capital Gains Tax](/ca/tax/capital-gains/capital-gains-tax-canada/) page for the inclusion rate.
+","Canada Revenue Agency: Line 12700, taxable capital gains | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains.html
+Canada Revenue Agency: Calculating and reporting your capital gains and losses | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html
+Canada Revenue Agency: Capital losses | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html
+Canada Revenue Agency: Principal residence and other real estate | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html
+Canada Revenue Agency: Line 25400, capital gains deduction | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25400-capital-gains-deduction.html
+Canada Revenue Agency: Guide T4037, Capital Gains | https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/|/ca/tax/capital-gains/lifetime-capital-gains-exemption/,published
