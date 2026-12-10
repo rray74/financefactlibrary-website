@@ -1,0 +1,47 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,buying-and-selling-property-in-singapore-bsd-absd-ssd-and-property-tax,"Buying and selling property in Singapore: BSD, ABSD, SSD and property tax","How the main taxes on Singapore property differ: Buyer's Stamp Duty on every purchase, ABSD by buyer type, Seller's Stamp Duty on quick resales, and annual property tax on the annual value.","BSD, ABSD, SSD and Property Tax in Singapore","Buyer's Stamp Duty applies to every purchase, ABSD depends on who buys and how many they own, and SSD hits quick resales. See the rates and property tax.","Four separate charges apply to property in Singapore, and each is triggered differently. Buyer's Stamp Duty (BSD) is paid on every purchase of immovable property, at rates that rise in bands up to {fact:sg_bsd_r6}. Additional Buyer's Stamp Duty (ABSD) is paid on top of it on residential property, at a rate that depends on who is buying and how many homes they own. Seller's Stamp Duty (SSD) is paid by someone who sells a residential property within {fact:sg_ssd_years} of buying it. Property tax is charged every year on the property's annual value.
+
+| Charge | Who pays | When it applies |
+|---|---|---|
+| BSD | The buyer | Every acquisition of immovable property, whatever the buyer's nationality or the number of properties owned |
+| ABSD | The buyer | Residential property, with the rate set by buyer type and number of properties |
+| SSD | The seller | Residential property sold within the holding period |
+| Property tax | The owner | Each year, on the annual value |
+
+## How is Buyer's Stamp Duty charged?
+
+BSD is charged on the higher of the purchase price and the market value, in bands. For residential property bought on or after 15 February 2023, the rate is {fact:sg_bsd_r1} on the first {fact:sg_bsd_t1}, {fact:sg_bsd_r2} up to {fact:sg_bsd_t2}, {fact:sg_bsd_r3} up to {fact:sg_bsd_t3}, {fact:sg_bsd_r4} up to {fact:sg_bsd_t4}, {fact:sg_bsd_r5} up to {fact:sg_bsd_t5} and {fact:sg_bsd_r6} on the remainder. It applies to an HDB flat as well as a private home. BSD and ABSD fall due 14 days after the contract is signed, extended to 30 days after the document reaches Singapore if it was signed abroad. See the [Buyer's Stamp Duty (BSD)](/sg/tax/property-taxes/buyers-stamp-duty-singapore/) page.
+
+## How does Additional Buyer's Stamp Duty work?
+
+ABSD is charged on the higher of the purchase price and the market value, and the rate depends on the buyer:
+
+| Buyer | ABSD rate |
+|---|---|
+| Singapore Citizen, first residential property | None |
+| Singapore Citizen, second property | {fact:sg_absd_sc2} |
+| Singapore Citizen, third or later property | {fact:sg_absd_sc3} |
+| Permanent Resident, first property | {fact:sg_absd_spr1} |
+| Permanent Resident, second property | {fact:sg_absd_spr2} |
+| Permanent Resident, third or later property | {fact:sg_absd_spr3} |
+| Foreigner, any residential property | {fact:sg_absd_fr} |
+| Entity, any residential property | {fact:sg_absd_ent} |
+
+Properties are counted whether you own them wholly, partly or jointly, and a property held on trust counts for the beneficial owner. Residential properties located outside Singapore are not counted. If buyers with different profiles buy together, the profile with the highest ABSD rate applies to each property. See the [Additional Buyer's Stamp Duty (ABSD)](/sg/tax/property-taxes/additional-buyers-stamp-duty-singapore/) page.
+
+## When does Seller's Stamp Duty apply?
+
+SSD applies to a residential property sold within the holding period after it was bought. For properties bought on or after 4 July 2025, the holding period is {fact:sg_ssd_years}, and the rate is {fact:sg_ssd_y1} if sold within one year, {fact:sg_ssd_y2} after one year and up to two, {fact:sg_ssd_y3} after two years and up to three, and {fact:sg_ssd_y4} after three years and up to four. It is charged on the higher of the selling price and the market value. Earlier purchases have different holding periods and rates, which the IRAS page lists. See the [Seller's Stamp Duty (SSD)](/sg/tax/property-taxes/sellers-stamp-duty-singapore/) page.
+
+## How is property tax charged?
+
+Property tax is based on the annual value, which is the estimated gross annual rent if the property were rented out, without furniture or maintenance fees. It is set from the market rents of comparable properties, not from the rent you actually get. Residential property owes tax in every situation: lived in, left empty or let out. Owner-occupier rates are lower, and apply to only one property: your other residential properties are taxed at the non-owner-occupier rates, even if you live in them. Under the owner-occupier rates, the first {fact:sg_pt_t1} of annual value is taxed at {fact:sg_pt_r1}, then {fact:sg_pt_r2} up to {fact:sg_pt_t2}, {fact:sg_pt_r3} up to {fact:sg_pt_t3}, {fact:sg_pt_r4} up to {fact:sg_pt_t4}, {fact:sg_pt_r5} up to {fact:sg_pt_t5}, {fact:sg_pt_r6} up to {fact:sg_pt_t6}, {fact:sg_pt_r7} up to {fact:sg_pt_t7} and {fact:sg_pt_r8} above that. Everything other than residential property is taxed at {fact:sg_pt_other} of annual value. See the [Property Tax](/sg/tax/property-taxes/property-tax-singapore/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out remission and refund rules, industrial property SSD, housing loan limits, HDB eligibility rules and the non-owner-occupier residential tax rates.
+","IRAS: Buyer's Stamp Duty (BSD) | https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd)
+IRAS: Additional Buyer's Stamp Duty (ABSD) | https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd)
+IRAS: Seller's Stamp Duty (SSD) for residential property | https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property
+IRAS: Property tax rates | https://www.iras.gov.sg/taxes/property-tax/property-owners/property-tax-rates
+IRAS: Annual value | https://www.iras.gov.sg/taxes/property-tax/property-owners/annual-value",/sg/tax/property-taxes/buyers-stamp-duty-singapore/|/sg/tax/property-taxes/additional-buyers-stamp-duty-singapore/|/sg/tax/property-taxes/sellers-stamp-duty-singapore/|/sg/tax/property-taxes/property-tax-singapore/,published
