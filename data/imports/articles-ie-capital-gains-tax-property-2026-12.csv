@@ -1,0 +1,37 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,capital-gains-tax-when-you-sell-property-in-ireland,Capital gains tax when you sell property in Ireland,"How capital gains tax is worked out on a sale in Ireland, when selling your home is exempt under Principal Private Residence Relief, what business reliefs exist, and when you file and pay.",CGT When You Sell Property in Ireland,"CGT applies to the gain, not the whole sale price. See how it is calculated, when your home is exempt, and the deadlines to file and pay in Ireland.","Capital gains tax (CGT) in Ireland is charged on the gain from selling an asset, not the whole price. The rate is {fact:ie_cgt_rate} for most gains, and each individual has a personal exemption of {fact:ie_cgt_exemption} a year. Selling your own home is usually exempt under Principal Private Residence (PPR) Relief if you lived in it as your main residence for the whole time you owned it. Reliefs for business and farm owners can reduce or remove the tax, and you must file a return for a disposal even when no tax is due.
+
+## How is the gain worked out?
+
+The chargeable gain is the amount you received for the asset, less what you paid for it and any allowable expenses. Allowable expenses include money you spent that added value to the asset, and costs such as solicitor's and auctioneer's fees when you bought and sold. Assets held from before 2003 may qualify for indexation relief. In some cases, such as a gift to someone other than your spouse or civil partner, you use the market value instead of the price.
+
+For example, a property sold for €500,000 that cost €300,000, with €20,000 of allowable expenses, has a chargeable gain of €180,000. You then take off your personal exemption, any other reliefs and allowable losses, and multiply the taxable gain by the CGT rate. The rate depends on the date of the disposal, and Revenue lists the earlier rates. Other rates apply to development land, foreign investment products and venture capital funds.
+
+## When is the sale of your home exempt?
+
+A home counts as your Principal Private Residence when it is a house or apartment that you own and live in, and it is your only or main home. If you lived in it, using all of it as your home, for the entire time you owned it, you are exempt from CGT. The exemption covers the house and land around it up to {fact:ie_ppr_land}. The last {fact:ie_ppr_last} of ownership counts as occupied, which allows for the time between moving to a later home and selling the earlier one.
+
+Relief shrinks where the property was not fully occupied by you. If you used part of the house for a business, only the part you used as your home is exempt. If you let the property for part of the time, the exempt share is the years you lived there (plus the last {fact:ie_ppr_last}) over the years you owned it. Some absences count as living there, including up to {fact:ie_ppr_employer} when your employer required you to live elsewhere, a job performed outside Ireland, and periods in a hospital, nursing home or fee-paying retirement home while the house stayed unoccupied. PPR Relief also covers only the value without any development value. The [Principal Private Residence Relief](/ie/tax/capital-taxes/principal-private-residence-relief-ireland/) page has more.
+
+## What reliefs exist for businesses and farms?
+
+Retirement Relief is for people {fact:ie_rr_age} old or over who dispose of a business or farm, and you do not have to retire to claim it. For a transfer to a child, the relief is limited to {fact:ie_rr_child} if you are between {fact:ie_rr_age} and 69 years old, and {fact:ie_rr_child_70} if you are {fact:ie_rr_age_70} old or over. If the child sells within {fact:ie_rr_clawback}, the relief is clawed back. See the [Retirement Relief](/ie/tax/capital-taxes/retirement-relief-ireland/) page. Revised Entrepreneur Relief charges {fact:ie_ere_rate} on qualifying business gains up to a lifetime limit of {fact:ie_ere_limit}, if you have owned the business assets for {fact:ie_ere_own} within the previous {fact:ie_ere_window}. See the [Revised Entrepreneur Relief](/ie/tax/capital-taxes/revised-entrepreneur-relief-ireland/) page.
+
+## When do you file and pay?
+
+The return is due by 31 October in the year after the disposal, and it is needed even where relief leaves no tax to pay. You pay CGT by 15 December for disposals from 1 January to 30 November, and by 31 January of the following year for disposals in December. Where you sell under a written contract, the date of that contract normally fixes when the disposal took place. Late payment carries interest and a late return carries a penalty.
+
+## What if you make a loss?
+
+In the year you make an allowable loss, you can set it against that year's chargeable gains. If it is more than your gains, you can carry the loss forward against later gains. A loss on development land can be set against any gain, but other losses cannot be set against a gain on development land.
+
+## What this guide doesn't cover
+
+This guide leaves out foreign property, shares and the CGT clearance certificate, transfers between spouses, companies, farm restructuring and the Capital Acquisitions Tax that can apply to a gift or inheritance. The [Capital Gains Tax](/ie/tax/capital-taxes/capital-gains-tax-ireland/) page has the rates.
+","Revenue: How to calculate CGT | https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx
+Revenue: What is exempt from CGT? | https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/what-is-exempt-from-cgt.aspx
+Revenue: When and how do you pay and file CGT? | https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/when-and-how-do-you-pay-and-file-cgt.aspx
+Revenue: If you make a loss | https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/if-you-make-a-loss.aspx
+Revenue: Principal Private Residence (PPR) Relief | https://www.revenue.ie/en/gains-gifts-and-inheritance/cgt-reliefs/principal-private-residence-ppr-relief.aspx
+Revenue: Disposal of a business or farm (Retirement Relief) | https://www.revenue.ie/en/gains-gifts-and-inheritance/cgt-reliefs/disposal-of-a-business-or-farm.aspx
+Revenue: Revised Entrepreneur Relief | https://www.revenue.ie/en/gains-gifts-and-inheritance/cgt-reliefs/revised-entrepreneur-relief.aspx",/ie/tax/capital-taxes/capital-gains-tax-ireland/|/ie/tax/capital-taxes/principal-private-residence-relief-ireland/|/ie/tax/capital-taxes/retirement-relief-ireland/|/ie/tax/capital-taxes/revised-entrepreneur-relief-ireland/,published
