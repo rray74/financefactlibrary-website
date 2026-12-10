@@ -1,0 +1,57 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,traditional-vs-roth-ira-differences,Traditional vs Roth IRA: how the two accounts differ,"How traditional and Roth IRAs differ on deductions, income limits, tax on withdrawals, required minimum distributions and early withdrawals, and what limit applies across both accounts.",Traditional vs Roth IRA: Key Differences,Traditional IRA contributions may be deductible and withdrawals are taxed. Roth contributions are not deductible but qualified withdrawals are tax-free.,"A traditional IRA and a Roth IRA both shelter investment growth, but they tax the money at opposite ends. Traditional IRA contributions may be deductible and the withdrawals are taxed. Roth IRA contributions are not deductible, and qualified withdrawals are tax-free. One contribution limit covers both accounts together: for {tax_year}, the smaller of {fact:us_ira_limit} ({fact:us_ira_catchup} more if you are 50 or older) or your taxable compensation.
+
+| Point | Traditional IRA | Roth IRA |
+|---|---|---|
+| Contributions | Deductible if you qualify | Not deductible |
+| Income limit to contribute | None, but the deduction can be reduced | Yes, based on modified adjusted gross income (MAGI) |
+| Tax on withdrawals | Deductible contributions and earnings are taxable | None if the withdrawal is a qualified distribution |
+| Required minimum distributions | Yes, starting at {fact:us_rmd_age} | None while the original owner is alive |
+| Withdrawal before {fact:us_ew_age} | Additional {fact:us_ew_pct} tax on the taxable part, unless an exception applies | Same additional tax on the part that is taxable, unless an exception applies |
+
+## Who can contribute to each?
+
+You can contribute to a traditional IRA if you (or your spouse, on a joint return) have taxable compensation, and there is no age cutoff for contributions. The same applies to a Roth IRA, except that your income must be below certain levels. If you file jointly, a spouse with little or no income of their own may still be able to contribute, as long as the other spouse's compensation covers the contributions.
+
+## When is a traditional IRA contribution deductible?
+
+You can contribute to a traditional IRA even if you are covered by a retirement plan at work, but the deduction may shrink or disappear as income rises. When neither spouse has a workplace plan, the full contribution is deductible. For {tax_year}, the deduction phases out over these ranges of income:
+
+- single and covered by a plan at work: between {fact:us_ira_td_s_lo} and {fact:us_ira_td_s_hi}
+- married filing jointly, with the contributing spouse covered: between {fact:us_ira_td_j_lo} and {fact:us_ira_td_j_hi}
+- married filing jointly, with only the other spouse covered: between {fact:us_ira_td_sp_lo} and {fact:us_ira_td_sp_hi}.
+
+## Who can contribute to a Roth IRA?
+
+Your ability to contribute to a Roth IRA phases out as MAGI rises. For {tax_year}, the range is between {fact:us_ira_roth_s_lo} and {fact:us_ira_roth_s_hi} for single filers and heads of household, and between {fact:us_ira_roth_j_lo} and {fact:us_ira_roth_j_hi} for married couples filing jointly. Within a range, the amount you can contribute is reduced. The [IRA Contribution Limits](/us/savings-and-investments/retirement-accounts/ira-contribution-limits/) page lists the limits.
+
+## When are Roth IRA withdrawals tax-free?
+
+A withdrawal from a Roth IRA is a qualified distribution, and tax-free, when it comes after the 5-year period that begins with the first tax year for which you made a contribution to any Roth IRA, and it meets one of these tests:
+
+- you are at least 59½
+- you are disabled
+- it is paid to a beneficiary or your estate because you died
+- it meets the first-home rules, up to {fact:us_ew_home} over your lifetime.
+
+Withdrawals of contributions you made yourself before the due date of your return for that year, plus the earnings on them, are treated as if the contribution was never made, and the earnings are included in income for that year. A withdrawal that falls short of qualified status can be partly taxable.
+
+## What are required minimum distributions?
+
+Withdrawals from a traditional IRA become mandatory, generally, once you reach age {fact:us_rmd_age}. The first one is due by April 1 of the following year, and later ones by December 31. Missing one, or taking too little, can trigger an excise tax of {fact:us_rmd_penalty} of the amount not withdrawn, reduced to {fact:us_rmd_penalty_fast} if you correct the shortfall within 2 years. Roth IRA owners are not required to take distributions during their lifetime, but beneficiaries are. See the [Required Minimum Distributions](/us/savings-and-investments/retirement-accounts/required-minimum-distributions/) page.
+
+## What if you withdraw before you are old enough?
+
+Only the portion of an early withdrawal that counts as income carries the additional tax, which is charged alongside ordinary income tax. Exceptions include unreimbursed medical expenses above a share of adjusted gross income, disability, certain higher education costs, up to {fact:us_ew_home} for a first home, and up to {fact:us_ew_birth} for a birth or adoption. The [Early Retirement Withdrawal Penalty](/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/) page has more.
+
+## What this guide doesn't cover
+
+This guide leaves out converting a traditional IRA to a Roth IRA, rolling money over from a workplace plan, inherited IRAs, SEP and SIMPLE IRAs, and state taxes.
+","Internal Revenue Service: Traditional and Roth IRAs | https://www.irs.gov/retirement-plans/traditional-and-roth-iras
+Internal Revenue Service: Retirement topics, IRA contribution limits | https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits
+Internal Revenue Service: IRA deduction limits | https://www.irs.gov/retirement-plans/ira-deduction-limits
+Internal Revenue Service: Roth IRAs | https://www.irs.gov/retirement-plans/roth-iras
+Internal Revenue Service: Publication 590-B, Distributions from Individual Retirement Arrangements | https://www.irs.gov/publications/p590b
+Internal Revenue Service: Retirement topics, required minimum distributions | https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds
+Internal Revenue Service: Topic no. 557, Additional tax on early distributions from traditional and Roth IRAs | https://www.irs.gov/taxtopics/tc557
+Internal Revenue Service: 401(k) limit increases, IRA limit remains the same | https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",/us/savings-and-investments/retirement-accounts/ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/|/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/,published
