@@ -1,0 +1,38 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,leave-for-parents-in-singapore-maternity-paternity-shared-parental-childcare-and-adoption,"Leave for parents in Singapore: maternity, paternity, shared parental, childcare and adoption","How the leave available to working parents in Singapore compares: how long maternity, paternity, shared parental, childcare, adoption and unpaid infant care leave last, who qualifies and who pays.",Parental Leave in Singapore Compared,"Compare maternity, paternity, shared parental, childcare, adoption and infant care leave in Singapore: length, who qualifies and how each is paid.","Singapore gives working parents several kinds of leave, and each has its own length and conditions. A mother whose child is a Singapore Citizen gets {fact:sg_gpml} of Government-Paid Maternity Leave, and the father gets {fact:sg_gppl} of Government-Paid Paternity Leave for children born from 1 April 2025. A further {fact:sg_spl} of shared parental leave is divided between the parents for children born from 1 April 2026. Most of these need at least {fact:sg_mat_service} of service with the employer before the birth, and the employer pays during the leave and claims back part of the cost from the Government.
+
+| Leave | Length | Main conditions |
+|---|---|---|
+| Government-Paid Maternity Leave | {fact:sg_gpml} | Singapore Citizen child, {fact:sg_mat_service} of service before the birth |
+| Maternity leave under the Employment Act | {fact:sg_mat_ea}, of which {fact:sg_mat_ea_paid} are paid | Child not a Singapore Citizen, {fact:sg_mat_service} of service |
+| Government-Paid Paternity Leave | {fact:sg_gppl} | Married to the child's mother, Singapore Citizen child, {fact:sg_gppl_service} of service |
+| Shared parental leave | {fact:sg_spl}, shared between parents | Singapore Citizen child, taken within {fact:sg_spl_window} of the birth |
+| Childcare leave | {fact:sg_cc_citizen} a year for each parent | Singapore Citizen child under {fact:sg_cc_age} |
+| Adoption leave | {fact:sg_adopt_weeks} for the adoptive mother | Child under {fact:sg_adopt_age} at the formal intent to adopt |
+| Unpaid infant care leave | {fact:sg_uicl_days} a year for each parent | Singapore Citizen child under {fact:sg_uicl_age} |
+
+## How does maternity leave work?
+
+A mother is entitled to {fact:sg_gpml} of Government-Paid Maternity Leave if her child is a Singapore Citizen and she has served her employer, or been self-employed, for at least {fact:sg_mat_service} before the birth. The employer pays during the leave and claims reimbursement from the Government: for a first or second child, the employer pays the first 8 weeks at the gross rate of pay, and the Government reimburses the last 8 weeks, capped at S$10,000 for each 4 weeks, or S$20,000 for each child. A mother who gives {fact:sg_gpml_notice} of notice, or tells the employer as soon as possible of the delivery, keeps full payment. If the child is not a Singapore Citizen, the Employment Act gives {fact:sg_mat_ea} of leave, of which the employer pays {fact:sg_mat_ea_paid} for women with fewer than 2 living children and {fact:sg_mat_service} of service. See the [Maternity Leave](/sg/work-and-benefits/leave/maternity-leave-singapore/) page.
+
+## How do paternity leave and shared parental leave work?
+
+A father who is or was lawfully married to the child's mother between conception and birth, or within 12 months of the birth, is entitled to {fact:sg_gppl} of Government-Paid Paternity Leave, if the child is a Singapore Citizen and he has served for {fact:sg_gppl_service}. By default the weeks are taken together within {fact:sg_gppl_default} of the birth, or flexibly within {fact:sg_spl_window} by agreement, and {fact:sg_gppl_notice} of notice is required unless the employer agrees to less. Shared parental leave is separate: {fact:sg_spl} for a child born from 1 April 2026, or {fact:sg_spl_prev} for a child born from 1 April 2025 to 31 March 2026, shared between the parents and taken within {fact:sg_spl_window} of the birth. See the [Paternity Leave and Shared Parental Leave](/sg/work-and-benefits/leave/paternity-leave-singapore/) page.
+
+## How does childcare leave work?
+
+Working parents of a Singapore Citizen child under {fact:sg_cc_age} each get {fact:sg_cc_citizen} of paid childcare leave a year, whatever the number of children, up to a total of {fact:sg_cc_cap} for each child. The first 3 days are paid by the employer at the gross rate of pay and the Government reimburses the other 3 days, capped at S$500 a day. Leave cannot be carried over from one year to the next. Parents of a child who is not a citizen get {fact:sg_cc_other} a year under the Employment Act, and parents of a citizen child aged 7 to 12 may get {fact:sg_cc_ext} of extended childcare leave. See the [Childcare Leave](/sg/work-and-benefits/leave/childcare-leave-singapore/) page.
+
+## How do adoption leave and infant care leave work?
+
+An adoptive mother is entitled to {fact:sg_adopt_weeks} of paid adoption leave, capped at {fact:sg_adopt_cap} for each 4 weeks, if the child is under {fact:sg_adopt_age} at the formal intent to adopt, is a Singapore Citizen and she has served for {fact:sg_adopt_service}. The leave must be used before the child's first birthday, and {fact:sg_adopt_notice} of notice is required. Separately, each parent with a Singapore Citizen child under {fact:sg_uicl_age} is entitled to {fact:sg_uicl_days} of unpaid infant care leave a year after {fact:sg_uicl_service} of service, up to {fact:sg_uicl_cap} for one child. See the [Adoption Leave](/sg/work-and-benefits/leave/adoption-leave-singapore/) and [Unpaid Infant Care Leave](/sg/work-and-benefits/leave/unpaid-infant-care-leave-singapore/) pages.
+
+## What this guide doesn't cover
+
+This guide leaves out leave for the self-employed, leave in special situations such as stillbirth or a premature birth, extra leave arrangements by agreement, the Baby Bonus and how to claim reimbursement as an employer.
+","Ministry of Manpower: Maternity leave eligibility and entitlement | https://www.mom.gov.sg/employment-practices/leave/maternity-leave/eligibility-and-entitlement
+Ministry of Manpower: Paternity leave | https://www.mom.gov.sg/employment-practices/leave/paternity-leave
+Ministry of Manpower: Shared parental leave | https://www.mom.gov.sg/employment-practices/leave/shared-parental-leave
+Ministry of Manpower: Childcare leave eligibility and entitlement | https://www.mom.gov.sg/employment-practices/leave/childcare-leave/eligibility-and-entitlement
+Ministry of Manpower: Adoption leave | https://www.mom.gov.sg/employment-practices/leave/adoption-leave
+Ministry of Manpower: Unpaid infant care leave | https://www.mom.gov.sg/employment-practices/leave/unpaid-infant-care-leave",/sg/work-and-benefits/leave/maternity-leave-singapore/|/sg/work-and-benefits/leave/paternity-leave-singapore/|/sg/work-and-benefits/leave/childcare-leave-singapore/|/sg/work-and-benefits/leave/adoption-leave-singapore/|/sg/work-and-benefits/leave/unpaid-infant-care-leave-singapore/,published
