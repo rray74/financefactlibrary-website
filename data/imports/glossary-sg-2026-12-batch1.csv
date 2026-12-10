@@ -1,0 +1,323 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+SG,Year of Assessment (YA),year-of-assessment,YA|Year of Assessment,"The year in which income tax on the previous year's income is assessed. For example, the Year of Assessment 2026 covers income earned in 2025.","IRAS calculates income tax on a preceding year basis. The Year of Assessment, or YA, is the year in which the tax is assessed, and it refers to income earned in the year before. IRAS gives the example that income taxed in Year of Assessment 2026 is income earned from 1 January 2025 to 31 December 2025.
+
+## Why two years appear
+
+Rates and reliefs are labelled by Year of Assessment, but the income they apply to was earned a year earlier. This is why this site names both years on tax pages.
+
+## Residency
+
+Whether a person is a tax resident is decided for each Year of Assessment.",https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency,Inland Revenue Authority of Singapore,exact,published,/sg/tax/income-tax/income-tax-rates-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/tax/income-tax/tax-residency-singapore/|/sg/tax/tax-filing/income-tax-filing-singapore/|/sg/tax/business-tax/corporate-income-tax-singapore/|/sg/tax/tax-filing/late-filing-penalties-singapore/|/sg/work-and-benefits/government-support/gst-voucher-singapore/|/sg/work-and-benefits/government-support/workfare-income-supplement-singapore/,tax-resident|notice-of-assessment
+SG,Tax resident,tax-resident,tax residents|tax residency,"A person treated as a resident for income tax in a given Year of Assessment. Singapore Citizens and Permanent Residents who live in Singapore qualify, and so can foreigners who have stayed or worked here for long enough.","IRAS says all income earned in Singapore is taxable, and that the amount of tax depends on how much you earn in Singapore and whether you are a tax resident or non-resident for income tax purposes.
+
+## Who is a tax resident
+
+For a particular Year of Assessment, IRAS treats as a tax resident a Singapore Citizen or Permanent Resident who lives in Singapore except for temporary absences, and a foreigner who has stayed or worked in Singapore for a qualifying length of time, either in the previous calendar year or over a run of consecutive years. The page gives the exact tests.
+
+## Why it matters
+
+Tax residents and non-residents are taxed differently. The tax rates for residents are on this site's Income Tax Rates page.",https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/working-out-my-tax-residency,Inland Revenue Authority of Singapore,auto,published,/sg/tax/income-tax/income-tax-rates-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/tax/income-tax/tax-residency-singapore/|/sg/tax/business-tax/corporate-income-tax-singapore/,year-of-assessment
+SG,Earned Income Relief,earned-income-relief,,"A tax relief for people with taxable earned income from employment, a pension, or a trade, business, profession or vocation. It reduces the income that is taxed.","Earned Income Relief is for individuals who are gainfully employed or carrying on a trade, business, profession or vocation. IRAS says you receive it if you had taxable earned income in the previous year from employment, a pension, or a trade, business, profession or vocation.
+
+## How the amount is set
+
+The relief depends on your age at the end of the previous year and on your taxable earned income, less allowable expenses. If the taxable earned income is lower than the maximum for your age, the relief is capped at the amount of that income. A different amount applies to people with a disability.
+
+## Reliefs reduce taxable income
+
+A relief reduces the income that is taxed. It is not a tax credit.",https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief,Inland Revenue Authority of Singapore,auto,published,/sg/tax/income-tax/tax-reliefs-singapore/|/sg/tax/income-tax/income-tax-rates-singapore/,cpf-cash-top-up-relief|year-of-assessment
+SG,CPF Cash Top-up Relief,cpf-cash-top-up-relief,,A tax relief for cash top-ups made to your own or a family member's CPF Special or Retirement Account under the Retirement Sum Topping-Up Scheme.,"IRAS says CPF Cash Top-up Relief is given to encourage Singapore Citizens and Permanent Residents to set aside money for retirement needs, either in their own CPF accounts or those of family members.
+
+## Who qualifies
+
+To qualify for a Year of Assessment, you must be a Singapore Citizen or Permanent Resident and have made cash top-ups in the previous year under the CPF Retirement Sum Topping-Up Scheme.
+
+## Whose account
+
+Top-ups can be made to your own Special Account (for recipients below the age of 55) or Retirement Account (age 55 and above), or to those of listed family members such as parents, grandparents, a spouse and siblings, with conditions that vary by relationship. The limits are on this site's CPF top-ups page.",https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-cash-top-up-relief,Inland Revenue Authority of Singapore,auto,published,/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,retirement-sum-topping-up-scheme|special-account|retirement-account|earned-income-relief
+SG,Supplementary Retirement Scheme (SRS),supplementary-retirement-scheme,SRS,"A voluntary scheme, operated by the private sector, that lets you save extra for retirement alongside the CPF. Contributions reduce your taxable income.","The Supplementary Retirement Scheme, or SRS, helps Singaporeans save more for retirement. The Ministry of Finance says it is voluntary, operated by the private sector and complements the Central Provident Fund. While CPF savings cover basic retirement, housing and healthcare needs, the SRS lets you set aside extra savings at your own pace and grow them through investments.
+
+## Benefits
+
+The Ministry lists tax savings (contributions reduce taxable income, subject to a yearly contribution cap and an overall relief cap), tax-free growth of investment returns before withdrawal, and a tax concession on withdrawals at retirement.
+
+## Who can join
+
+Singapore Citizens, Permanent Residents and foreigners who are of age, not undischarged bankrupts and able to manage their own affairs can open an account. The caps are on this site's SRS page.",https://www.mof.gov.sg/news-resources/supplementary-retirement-scheme/,Ministry of Finance,exact,published,/sg/pensions-and-retirement/other-retirement-schemes/supplementary-retirement-scheme-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/,central-provident-fund|cpf-cash-top-up-relief
+SG,Notice of Assessment,notice-of-assessment,NOA,"The notice IRAS issues with your income tax bill after you file. If you choose digital notices, you are told by SMS or email when it is ready to view in myTax Portal.","IRAS issues tax bills progressively through the tax season. If you have chosen to receive digital notices, IRAS tells you by SMS or email when your Notice of Assessment is ready to view at myTax Portal.
+
+## Related steps
+
+IRAS sends filing notifications to people who must file, and people who need to know whether they must file can check in myTax Portal. After filing, the Notice of Assessment is what states the tax to pay. Notice preferences can be updated through the Update Contact and Notice Preferences service.",https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/tax-season-2026---all-you-need-to-know,Inland Revenue Authority of Singapore,exact,published,/sg/tax/tax-filing/income-tax-filing-singapore/|/sg/tax/tax-filing/late-filing-penalties-singapore/|/sg/tax/income-tax/income-tax-rates-singapore/,year-of-assessment|tax-resident
+SG,Goods and Services Tax (GST),goods-and-services-tax,GST,A tax on goods and services supplied in Singapore. Businesses must register for it once their taxable turnover passes a set level.,"Goods and Services Tax, or GST, is charged on taxable supplies made in Singapore. IRAS describes taxable supplies as including standard-rated supplies and zero-rated supplies, such as the export of goods.
+
+## Registration
+
+A business must register for GST if its taxable turnover is above the registration level, either looking back at the end of the calendar year or looking ahead over the next 12 months. The levels are on this site's GST registration page.
+
+## Other pages
+
+The GST Voucher is a separate government payment and has its own page.",https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/do-i-need-to-register-for-gst,Inland Revenue Authority of Singapore,exact,published,/sg/tax/consumption-tax/gst-singapore/|/sg/tax/consumption-tax/gst-registration-singapore/|/sg/work-and-benefits/government-support/gst-voucher-singapore/,taxable-turnover|standard-rated-supplies|zero-rated-supplies
+SG,Taxable turnover,taxable-turnover,,The total value of all taxable supplies a business makes in Singapore. It decides whether the business must register for GST.,"IRAS says taxable turnover is the total value of all taxable supplies made in Singapore in the course or furtherance of businesses. It includes standard-rated supplies, such as the local supply of goods or services and the supply of imported low-value goods to individuals and businesses that are not GST-registered, and zero-rated supplies, such as exports of goods.
+
+## Why it matters
+
+A business must register for GST if its taxable turnover is above the registration level, measured either at the end of the calendar year or in the next 12 months. A business below the level may still choose to register.",https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/do-i-need-to-register-for-gst,Inland Revenue Authority of Singapore,auto,published,/sg/tax/consumption-tax/gst-registration-singapore/|/sg/tax/consumption-tax/gst-singapore/,goods-and-services-tax|standard-rated-supplies|zero-rated-supplies
+SG,Standard-rated supplies,standard-rated-supplies,standard-rated,"Supplies of goods or services made in Singapore that are charged GST at the standard rate, including local supplies and imported low-value goods sold to unregistered buyers.","IRAS gives local supplies of goods or services as examples of standard-rated supplies, and also the supply of imported low-value goods to individuals and businesses in Singapore that are not registered for GST.
+
+## In turnover
+
+Standard-rated supplies count towards a business's taxable turnover, together with zero-rated supplies. The rate is on this site's GST page.",https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/do-i-need-to-register-for-gst,Inland Revenue Authority of Singapore,auto,published,/sg/tax/consumption-tax/gst-singapore/|/sg/tax/consumption-tax/gst-registration-singapore/,goods-and-services-tax|taxable-turnover|zero-rated-supplies
+SG,Zero-rated supplies,zero-rated-supplies,zero-rated,"Taxable supplies on which GST is charged at a zero rate, such as the export of goods and the supply of international services.","IRAS lists the export of goods and the supply of international services as examples of zero-rated supplies. They are taxable supplies, so they count towards taxable turnover, but no GST is added to the price.
+
+## Compared with standard-rated supplies
+
+Standard-rated supplies are charged GST at the standard rate. Both kinds count when a business works out whether it must register for GST.",https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/do-i-need-to-register-for-gst,Inland Revenue Authority of Singapore,auto,published,/sg/tax/consumption-tax/gst-singapore/|/sg/tax/consumption-tax/gst-registration-singapore/,goods-and-services-tax|taxable-turnover|standard-rated-supplies
+SG,Property Tax,property-tax,,"An annual tax on property in Singapore, worked out by multiplying a property's Annual Value by the rates that apply to the owner.","IRAS says annual property tax is calculated by multiplying the Annual Value of the property by the property tax rates that apply. Owner-occupied and non-owner-occupied residential properties are taxed on a progressive scale, and all other properties are taxed at a flat share of the Annual Value.
+
+## Which rates apply
+
+The rate depends on the type and use of a property. Owner-occupied residential properties get lower rates. The rates are on this site's Property Tax page.",https://www.iras.gov.sg/taxes/property-tax/property-owners/property-tax-rates,Inland Revenue Authority of Singapore,auto,published,/sg/tax/property-taxes/property-tax-singapore/|/sg/tax/property-taxes/buyers-stamp-duty-singapore/|/sg/tax/property-taxes/sellers-stamp-duty-singapore/|/sg/tax/consumption-tax/gst-singapore/|/sg/tax/income-tax/rental-income-tax-singapore/,annual-value|owner-occupier
+SG,Owner-occupier,owner-occupier,owner-occupied|owner-occupier tax rates,"A residential property where the owner lives. Owner-occupied properties get lower Property Tax rates, and only one property per owner can qualify.","IRAS describes owner-occupied residential properties as condominiums, HDB flats or other residential properties where the owner lives in the property. They have the lower owner-occupier tax rates.
+
+## One property only
+
+Owner-occupier tax rates apply to only one property. If you own more than one residential property, only one qualifies, and the others are taxed at the non-owner-occupier rates.
+
+## Applying
+
+IRAS has a digital service to apply for or withdraw the owner-occupier tax rates.",https://www.iras.gov.sg/taxes/property-tax/property-owners/property-tax-rates,Inland Revenue Authority of Singapore,auto,published,/sg/tax/property-taxes/property-tax-singapore/,property-tax|annual-value
+SG,Annual Value (AV),annual-value,AV|Annual Value,The value of a property that IRAS uses to calculate Property Tax. Tax is the Annual Value multiplied by the applicable rates.,"IRAS's Property Tax formula multiplies the Annual Value of a property by the property tax rates that apply to the owner. Its worked examples show a progressive scale applied in slices of the Annual Value.
+
+## Disputes
+
+IRAS offers a digital service for objecting to an Annual Value.
+
+## Related
+
+The rates are on this site's Property Tax page.",https://www.iras.gov.sg/taxes/property-tax/property-owners/property-tax-rates,Inland Revenue Authority of Singapore,exact,published,/sg/tax/property-taxes/property-tax-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/work-and-benefits/government-support/gst-voucher-singapore/|/sg/work-and-benefits/government-support/workfare-income-supplement-singapore/,property-tax|owner-occupier
+SG,Buyer's Stamp Duty (BSD),buyers-stamp-duty,BSD,"A tax paid on documents signed when you buy or acquire property in Singapore. It applies to all acquisitions, whatever the buyer's nationality or number of properties.","IRAS says Buyer's Stamp Duty, or BSD, is tax paid on documents signed when you buy or acquire property located in Singapore. It is payable on all acquisitions of immovable property and does not depend on the buyer's nationality or on the number of properties the buyer owns. It applies to HDB flats as well.
+
+## Ways of acquiring
+
+IRAS lists purchase, gift and distribution in specie on the winding up of a company as examples where duty is payable.
+
+## Other duties
+
+Additional Buyer's Stamp Duty and Seller's Stamp Duty are separate. The rates are on this site's BSD page.",https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/buyer's-stamp-duty-(bsd),Inland Revenue Authority of Singapore,exact,published,/sg/tax/property-taxes/buyers-stamp-duty-singapore/|/sg/tax/property-taxes/additional-buyers-stamp-duty-singapore/|/sg/tax/property-taxes/sellers-stamp-duty-singapore/,additional-buyers-stamp-duty|sellers-stamp-duty
+SG,Additional Buyer's Stamp Duty (ABSD),additional-buyers-stamp-duty,ABSD,"A further stamp duty some buyers pay on top of BSD. It depends on who the buyer is and, for individuals, on what residential property they already own.","IRAS says liable buyers pay Additional Buyer's Stamp Duty, or ABSD, on top of Buyer's Stamp Duty. Both are computed on the purchase price in the dutiable document or the market value of the property, whichever is higher.
+
+## Who pays
+
+IRAS publishes rates by profile of buyer, including individuals, entities, housing developers and trustees. Entities include associations, partnerships and certain trustees.
+
+## Paperwork
+
+Buyers complete an ABSD Declaration Form witnessed by their lawyers, where applicable, and keep it for IRAS to ask for in an audit. The rates are on this site's ABSD page.",https://www.iras.gov.sg/taxes/stamp-duty/for-property/buying-or-acquiring-property/additional-buyer's-stamp-duty-(absd),Inland Revenue Authority of Singapore,exact,published,/sg/tax/property-taxes/additional-buyers-stamp-duty-singapore/|/sg/tax/property-taxes/buyers-stamp-duty-singapore/|/sg/tax/property-taxes/sellers-stamp-duty-singapore/,buyers-stamp-duty|sellers-stamp-duty
+SG,Seller's Stamp Duty (SSD),sellers-stamp-duty,SSD,A stamp duty paid when residential property is sold within a set holding period after it was bought. The rates are set in tiers by how long the property was held.,"IRAS says Seller's Stamp Duty, or SSD, is payable on residential properties and residential lands acquired on or after a set date and disposed of within the holding period. In July 2025 the Government announced a longer holding period and higher rates for properties purchased on or after 4 July 2025, with no transition period.
+
+## What decides the liability
+
+IRAS lists the type of property, the date of purchase or acquisition, the date of sale or disposal and the rates that apply. The tables are on this site's SSD page.",https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property,Inland Revenue Authority of Singapore,exact,published,/sg/tax/property-taxes/sellers-stamp-duty-singapore/|/sg/tax/property-taxes/buyers-stamp-duty-singapore/|/sg/tax/property-taxes/additional-buyers-stamp-duty-singapore/,holding-period|buyers-stamp-duty
+SG,Holding period,holding-period,,The length of time you have owned a residential property. Seller's Stamp Duty applies when a property is sold within the holding period.,"IRAS uses the holding period in Seller's Stamp Duty: SSD is payable on residential properties and lands that are disposed of within the holding period. In July 2025 the Government announced an increase in the holding period, which applies to residential properties purchased on or after 4 July 2025.
+
+## Why the dates matter
+
+Which holding period and rates apply depends on the date the property was bought and the date it was sold. The tables are on this site's SSD page.",https://www.iras.gov.sg/taxes/stamp-duty/for-property/selling-or-disposing-property/seller's-stamp-duty-(ssd)-for-residential-property,Inland Revenue Authority of Singapore,off,published,/sg/tax/property-taxes/sellers-stamp-duty-singapore/,sellers-stamp-duty|buyers-stamp-duty
+SG,Corporate Income Tax (CIT),corporate-income-tax,CIT|corporate tax,"The tax on a company's chargeable income. IRAS says companies are taxed at a flat rate, whether they are local or foreign.","IRAS says a company is taxed at a flat rate on its chargeable income, and that this applies to both local and foreign companies.
+
+## Rebates and exemptions
+
+IRAS also describes yearly Corporate Income Tax rebates announced in the Budget, and tax exemption schemes, including a partial tax exemption scheme for companies, which reduce companies' tax bills. The rate is on this site's Corporate Income Tax page.",https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-rate-rebates-and-tax-exemption-schemes,Inland Revenue Authority of Singapore,exact,published,/sg/tax/business-tax/corporate-income-tax-singapore/|/sg/tax/consumption-tax/gst-registration-singapore/,inland-revenue-authority-of-singapore|goods-and-services-tax
+SG,Rental income,rental-income,,The full amount of rent and related payments you receive when you rent out your property. It is taxable and must be declared in your Income Tax Return.,"IRAS says rent payments received when you rent out your property are subject to income tax and must be declared in your Income Tax Return. Rental income means the full amount of rent and related payments received, including rent of the premises, maintenance and rent of furniture and fittings.
+
+## Expenses and losses
+
+IRAS also covers claims for rental expenses, a simplified claim for tenanted residential property, and rental losses. The details are on this site's page on tax on rental income.",https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/income-from-property-rented-out,Inland Revenue Authority of Singapore,off,published,/sg/tax/income-tax/income-tax-rates-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/tax/income-tax/rental-income-tax-singapore/|/sg/tax/tax-filing/income-tax-filing-singapore/|/sg/work-and-benefits/government-support/gst-voucher-singapore/,year-of-assessment|tax-resident
+SG,Inland Revenue Authority of Singapore (IRAS),inland-revenue-authority-of-singapore,IRAS,"The government agency that administers taxes in Singapore, including income tax, GST, Property Tax and stamp duty.","IRAS is the Singapore Government agency whose pages explain and administer individual income tax, corporate income tax, Goods and Services Tax, Property Tax and stamp duty.
+
+## Services
+
+IRAS runs myTax Portal, where taxpayers check whether they must file, file their return, view notices and manage payments. The agency also publishes the rates, reliefs and rules that this site's tax pages cover.",https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/tax-season-2026---all-you-need-to-know,Inland Revenue Authority of Singapore,exact,published,/sg/tax/income-tax/income-tax-rates-singapore/|/sg/tax/consumption-tax/gst-singapore/|/sg/tax/property-taxes/property-tax-singapore/|/sg/tax/tax-filing/income-tax-filing-singapore/|/sg/tax/business-tax/corporate-income-tax-singapore/|/sg/tax/consumption-tax/gst-registration-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/tax/income-tax/rental-income-tax-singapore/|/sg/tax/property-taxes/additional-buyers-stamp-duty-singapore/|/sg/tax/property-taxes/sellers-stamp-duty-singapore/|/sg/tax/tax-filing/late-filing-penalties-singapore/|/sg/work-and-benefits/government-support/gst-voucher-singapore/,notice-of-assessment|goods-and-services-tax|year-of-assessment
+SG,Central Provident Fund (CPF),central-provident-fund,CPF,"Singapore's compulsory savings scheme for working Singapore Citizens and Permanent Residents. Its savings cover basic retirement, housing and healthcare needs.","The Ministry of Finance says CPF savings cover basic retirement, housing and healthcare needs. Employees and employers pay contributions on wages, and the savings are held in separate accounts, including the Ordinary, Special, Retirement and MediSave accounts.
+
+## Not a tax
+
+CPF contributions are savings and not a tax, and this site does not call them one.
+
+## Related schemes
+
+The Supplementary Retirement Scheme is voluntary and complements the CPF. CPF LIFE turns retirement savings into payouts.",https://www.mof.gov.sg/news-resources/supplementary-retirement-scheme/,Ministry of Finance,exact,published,/sg/pensions-and-retirement/cpf/cpf-contribution-rates-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/|/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/medisave-care-singapore/|/sg/pensions-and-retirement/cpf/using-medisave-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/pensions-and-retirement/other-retirement-schemes/supplementary-retirement-scheme-singapore/|/sg/pensions-and-retirement/support-for-seniors/silver-support-scheme-singapore/|/sg/savings-and-investments/deposit-insurance/deposit-insurance-singapore/|/sg/tax/business-tax/corporate-income-tax-singapore/|/sg/tax/income-tax/income-tax-rates-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/work-and-benefits/ending-employment/retrenchment-singapore/|/sg/work-and-benefits/ending-employment/notice-period-singapore/|/sg/work-and-benefits/government-support/gst-voucher-singapore/|/sg/work-and-benefits/government-support/workfare-income-supplement-singapore/|/sg/work-and-benefits/leave/childcare-leave-singapore/|/sg/work-and-benefits/leave/adoption-leave-singapore/,special-account|retirement-account|medisave|cpf-life
+SG,Special Account,special-account,Special Account (SA)|SA,"A CPF account for retirement savings. For members below age 55, cash top-ups to the Special Account qualify for tax relief.","The CPF Board says that when you turn 55, the savings from your Special Account, followed by your Ordinary Account, are transferred to a newly opened Retirement Account.
+
+## Top-ups
+
+Cash top-ups can be made to your own Special Account (below age 55) or to family members' accounts, and qualify for CPF Cash Top-up Relief when conditions are met.",https://www.cpf.gov.sg/member/infohub/educational-resources/what-is-the-cpf-retirement-sum,Central Provident Fund Board,off,published,/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/,retirement-account|central-provident-fund|cpf-cash-top-up-relief
+SG,Retirement Account,retirement-account,Retirement Account (RA)|RA,"The CPF account opened when a member turns 55, into which Special Account then Ordinary Account savings are transferred. Its balance sets future monthly payouts.","The CPF Board says that when you turn 55, the savings from your Special Account, followed by your Ordinary Account, are transferred to a newly opened Retirement Account. The amount transferred is capped at the Full Retirement Sum as a point of reference for how much you might need for retirement.
+
+## Payouts
+
+The amount of CPF savings in your Retirement Account ultimately determines your future monthly payouts.
+
+## Top-ups
+
+Members aged 55 and above can make cash top-ups to their Retirement Account, and eligible members can receive matching grants under the Matched Retirement Savings Scheme.",https://www.cpf.gov.sg/member/infohub/educational-resources/what-is-the-cpf-retirement-sum,Central Provident Fund Board,off,published,/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/|/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/pensions-and-retirement/other-retirement-schemes/supplementary-retirement-scheme-singapore/,special-account|full-retirement-sum|cpf-life
+SG,MediSave,medisave,MediSave Account,The CPF account for healthcare. It can be used for your own medical expenses and those of family members.,"The CPF Board says MediSave can be used for your medical expenses and those of your loved ones. You can use it for yourself or for family members, including a spouse, children, parents, grandparents or siblings. They can be of any nationality, except for grandparents and siblings, who must be Singapore Citizens or Permanent Residents.
+
+## What it covers
+
+MediSave helps pay for a range of medical expenses, including selected outpatient care and hospital stays. Eligible members can receive matching grants under the Matched MediSave Scheme when cash top-ups are made.",https://www.cpf.gov.sg/member/healthcare-financing/using-your-medisave-savings,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/medisave-care-singapore/|/sg/pensions-and-retirement/cpf/using-medisave-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/|/sg/work-and-benefits/government-support/gst-voucher-singapore/,central-provident-fund|matched-medisave-scheme
+SG,Basic Retirement Sum (BRS),basic-retirement-sum,BRS,"The lowest of three CPF retirement sums. It provides monthly payouts in retirement to cover basic living needs, excluding rental expenses.","The CPF Board explains that there are three retirement sums. The Basic Retirement Sum provides monthly payouts in retirement to cover basic living needs, excluding rental expenses.
+
+## The other sums
+
+The Full Retirement Sum is an ideal point of reference for how much one needs in retirement, and the Enhanced Retirement Sum provides a higher monthly payout for those who might need more retirement income. The amounts are on this site's CPF Retirement Sums page.",https://www.cpf.gov.sg/member/infohub/educational-resources/what-is-the-cpf-retirement-sum,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/|/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/,full-retirement-sum|enhanced-retirement-sum|retirement-account
+SG,Full Retirement Sum (FRS),full-retirement-sum,FRS,A CPF retirement sum that serves as an ideal point of reference for how much a person needs in retirement. The amount moved to the Retirement Account at age 55 is capped at it.,"The CPF Board describes the Full Retirement Sum as an ideal point of reference of how much one needs in retirement.
+
+## How it is used
+
+When you turn 55, savings are moved from your Special Account and then your Ordinary Account into a new Retirement Account. The amount transferred is capped at the Full Retirement Sum. The amounts are on this site's CPF Retirement Sums page.",https://www.cpf.gov.sg/member/infohub/educational-resources/what-is-the-cpf-retirement-sum,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/|/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/,basic-retirement-sum|enhanced-retirement-sum|retirement-account
+SG,Enhanced Retirement Sum (ERS),enhanced-retirement-sum,ERS,"The highest of the three CPF retirement sums. It provides a higher monthly payout, for those who might need more retirement income.","The CPF Board says the Enhanced Retirement Sum provides a higher monthly payout, making it suitable for those who might require more retirement income.
+
+## Compared with the other sums
+
+The Basic Retirement Sum covers basic living needs and the Full Retirement Sum is the reference point for how much one needs. The amounts are on this site's CPF Retirement Sums page.",https://www.cpf.gov.sg/member/infohub/educational-resources/what-is-the-cpf-retirement-sum,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/|/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/,basic-retirement-sum|full-retirement-sum|retirement-account
+SG,CPF LIFE,cpf-life,,"A CPF annuity that gives monthly payouts for life. It is an insurance product, not an investment, and addresses the risk of outliving your savings.","The CPF Board says CPF LIFE is an insurance product, not an investment product. It addresses the uncertainty of outliving savings by providing lifelong payouts, and all its plans pay monthly no matter how long you live.
+
+## Plans
+
+There are three plans: the Escalating Plan, with payouts that increase, the Standard Plan, with a steady payout, and the Basic Plan, with payouts that start higher and fall.
+
+## When you die
+
+When you pass away, any CPF LIFE premium balance, together with remaining CPF savings, is distributed to your loved ones.",https://www.cpf.gov.sg/member/retirement-income/monthly-payouts/cpf-life,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,escalating-plan|standard-plan|retirement-account
+SG,Escalating Plan,escalating-plan,,"The CPF LIFE plan whose monthly payouts rise over time, to help protect against inflation.","The CPF Board describes the Escalating Plan as a CPF LIFE plan with payouts that increase over time. It suits people who want payouts that keep pace with rising prices.
+
+## Switching
+
+The CPF Board says people enrolled in earlier CPF LIFE plans can consider switching to the Escalating or Standard Plan.",https://www.cpf.gov.sg/member/retirement-income/monthly-payouts/cpf-life,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-life-singapore/,cpf-life|standard-plan
+SG,Standard Plan,standard-plan,,The CPF LIFE plan that gives a steady monthly payout. It does not grow to keep up with prices.,"The CPF Board says the Standard Plan of CPF LIFE offers a steady monthly payout for people who prefer to keep within a fixed budget. The payouts do not grow to protect against inflation, so the lifestyle they support may need to shrink as things get more expensive.
+
+## Compared with other plans
+
+The Escalating Plan has rising payouts and the Basic Plan has progressively lower payouts.",https://www.cpf.gov.sg/member/retirement-income/monthly-payouts/cpf-life,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,cpf-life|escalating-plan
+SG,Ordinary Wages,ordinary-wages,Ordinary Wage|OW,"Wages given to an employee for work in a month and payable by the 14th of the next month, such as a monthly salary. CPF is charged on them up to a ceiling.","For wages to be Ordinary Wages for a month, the CPF Board says they must meet two conditions: they are given for the employee's employment in that month, and they are payable by the 14th of the following month. A monthly salary is the example given.
+
+## The ceiling
+
+The Ordinary Wage ceiling sets the maximum Ordinary Wages that attract CPF contributions in a calendar month. The figure is on this site's CPF wage ceilings page.",https://www.cpf.gov.sg/employer/employer-obligations/what-constitutes-wages-for-cpf-contributions,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/|/sg/pensions-and-retirement/cpf/cpf-contribution-rates-singapore/,additional-wages|ordinary-wage-ceiling
+SG,Additional Wages,additional-wages,Additional Wage|AW,"Wages that are not Ordinary Wages for the month, such as an annual performance bonus. CPF is charged on them up to a yearly ceiling.","The CPF Board says wages which are not classified as Ordinary Wages for the month are Additional Wages. An annual performance bonus is the example it gives.
+
+## The ceiling
+
+The Additional Wage ceiling sets the maximum Additional Wages that attract CPF contributions in a calendar year, applied per employee, per employer, per calendar year. It is worked out from a yearly total less the Ordinary Wages already subject to CPF. The figure is on this site's CPF wage ceilings page.",https://www.cpf.gov.sg/employer/employer-obligations/what-constitutes-wages-for-cpf-contributions,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/|/sg/pensions-and-retirement/cpf/cpf-contribution-rates-singapore/,ordinary-wages|additional-wage-ceiling
+SG,Ordinary Wage ceiling,ordinary-wage-ceiling,OW ceiling,The most Ordinary Wages in a calendar month on which CPF contributions are charged. It applies to all employees.,"The CPF Board says the Ordinary Wage ceiling sets the maximum amount of Ordinary Wages that attracts CPF contributions in a calendar month, for all employees.
+
+## Ceilings are separate
+
+Different ceilings apply to Ordinary Wages and Additional Wages. The CPF Board publishes past ceilings, and the figure is on this site's CPF wage ceilings page.",https://www.cpf.gov.sg/employer/employer-obligations/what-constitutes-wages-for-cpf-contributions,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/|/sg/pensions-and-retirement/cpf/cpf-contribution-rates-singapore/,ordinary-wages|additional-wage-ceiling
+SG,Additional Wage ceiling,additional-wage-ceiling,AW ceiling,"The most Additional Wages in a calendar year on which CPF contributions are charged, applied per employee and per employer.","The CPF Board says the Additional Wage ceiling sets the maximum Additional Wages that attract CPF contributions in a calendar year. It applies per employee, per employer, per calendar year.
+
+## How it is worked out
+
+The ceiling is a yearly total less the Ordinary Wages subject to CPF for the year, so earning more Ordinary Wages leaves less room for Additional Wages. The figure is on this site's CPF wage ceilings page.",https://www.cpf.gov.sg/employer/employer-obligations/what-constitutes-wages-for-cpf-contributions,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/|/sg/pensions-and-retirement/cpf/cpf-contribution-rates-singapore/,additional-wages|ordinary-wage-ceiling
+SG,Matched Retirement Savings Scheme (MRSS),matched-retirement-savings-scheme,MRSS,"A scheme that matches, dollar for dollar, cash top-ups made to the Retirement Account of eligible CPF members aged 55 and above who have lower retirement savings.","The CPF Board says the Matched Retirement Savings Scheme helps CPF members aged 55 and above who have lower retirement savings to save more, by matching the cash top-ups made to their Retirement Accounts. The matching grant has a yearly cap and a lifetime cap.
+
+## Who can top up
+
+The cash top-ups can be made by anyone, such as members themselves or their loved ones. This effectively doubles the top-ups made.
+
+## MediSave version
+
+The Matched MediSave Scheme does the same for MediSave Account top-ups.",https://www.cpf.gov.sg/member/infohub/educational-resources/enjoy-dollar-for-dollar-matching-grants-with-mrss-and-mmss,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,matched-medisave-scheme|retirement-account
+SG,Matched MediSave Scheme (MMSS),matched-medisave-scheme,MMSS,"A scheme that matches, dollar for dollar, cash top-ups made to the MediSave Account of eligible CPF members.","The CPF Board says the Matched MediSave Scheme allows eligible members to receive dollar-for-dollar matching grants from the Government when cash top-ups are made to their MediSave Account. The top-ups can be made by anyone, including the member or loved ones, which effectively doubles the top-up made.
+
+## Related scheme
+
+The Matched Retirement Savings Scheme does the same for retirement savings in the Special or Retirement Account.",https://www.cpf.gov.sg/member/infohub/educational-resources/enjoy-dollar-for-dollar-matching-grants-with-mrss-and-mmss,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/pensions-and-retirement/cpf/using-medisave-singapore/|/sg/pensions-and-retirement/cpf/medisave-care-singapore/,matched-retirement-savings-scheme|medisave
+SG,Retirement Sum Topping-Up Scheme (RSTU),retirement-sum-topping-up-scheme,RSTU,The CPF scheme under which cash top-ups can be made to your own or loved ones' Special or Retirement Account. Top-ups made under it can qualify for tax relief.,"The CPF Board says you can make cash top-ups and CPF transfers to your own or loved ones' Special or Retirement Account to benefit from compounding interest and receive higher monthly payouts in retirement, and that you can enjoy tax relief on cash top-ups.
+
+## Tax relief link
+
+IRAS says that to qualify for CPF Cash Top-up Relief you must have made cash top-ups under the CPF Retirement Sum Topping-Up Scheme.",https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/top-up-to-enjoy-higher-retirement-payouts,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,cpf-cash-top-up-relief|special-account|retirement-account
+SG,Employment Act,employment-act,,"The law that sets basic employment terms for the employees it covers, including paid leave, rest days, salary payment and retrenchment notification.","MOM's pages refer to the Employment Act for the rules on salary payment, working hours and rest days, annual and sick leave, and retrenchment notification.
+
+## Coverage
+
+MOM says that if you are covered by the Employment Act, you are entitled to paid annual leave, sick leave and hospitalisation leave, including as a part-time employee. Employers must pay salary at least once a month and within a set number of days after the end of the salary period.
+
+## Retrenchment
+
+Under the Act, employers with a minimum number of employees must notify MOM of a retrenchment.",https://www.mom.gov.sg/employment-practices/salary/paying-salary,Ministry of Manpower,auto,published,/sg/work-and-benefits/leave/annual-leave-and-sick-leave-singapore/|/sg/work-and-benefits/ending-employment/retrenchment-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/|/sg/work-and-benefits/leave/part-time-employee-leave-singapore/|/sg/work-and-benefits/ending-employment/notice-period-singapore/|/sg/work-and-benefits/leave/maternity-leave-singapore/|/sg/work-and-benefits/leave/childcare-leave-singapore/|/sg/work-and-benefits/working-hours/overtime-and-rest-days-singapore/,tripartite-alliance-for-dispute-management|mandatory-retrenchment-notification
+SG,Tripartite Alliance for Dispute Management (TADM),tripartite-alliance-for-dispute-management,TADM,The body that gives advice on employment disputes such as unpaid salary. MOM refers employees to it for help.,"MOM's page on paying salary directs anyone with a salary dispute to the Tripartite Alliance for Dispute Management, or TADM, for advice. MOM's page mentions an Ask TADM chatbot for immediate answers and appointments with a TADM advisory officer.
+
+## When it comes up
+
+Salary disputes include being paid late or not being paid. The rules on when salary must be paid are on this site's page on paying salary.",https://www.mom.gov.sg/employment-practices/salary/paying-salary,Ministry of Manpower,exact,published,/sg/work-and-benefits/ending-employment/notice-period-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/|/sg/pensions-and-retirement/working-in-later-life/retirement-and-re-employment-age-singapore/,employment-act
+SG,Rest day,rest-day,rest days,"A weekly day off from work. Work on a rest day is paid differently, depending on whether the employer or the employee asked for it.","MOM explains that days of the week which you do not need to work are not necessarily rest days. If the rest day is not a Sunday, the employer should prepare a monthly roster and tell the employee the rest days before the start of each month. A maximum interval between rest days is set.
+
+## Pay for working on a rest day
+
+Pay for work on a rest day depends on whether it was at the employer's request or the employee's request, and on how many hours are worked. The rates are on this site's page on overtime and rest days.",https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days,Ministry of Manpower,auto,published,/sg/work-and-benefits/working-hours/overtime-and-rest-days-singapore/|/sg/work-and-benefits/public-holidays/public-holidays-singapore/|/sg/work-and-benefits/leave/annual-leave-and-sick-leave-singapore/,overtime|employment-act
+SG,Overtime,overtime,overtime pay,"Work beyond normal working hours, which is paid at a higher rate. Salary and CPF rules treat overtime pay as wages.","MOM's page on hours of work, overtime and rest days sets out the normal limits on working hours, including averaging rules for shift workers, and says employees who work beyond them are entitled to overtime pay.
+
+## CPF
+
+The CPF Board counts overtime pay, meaning payment to an employee for working beyond normal hours, as wages for CPF purposes.
+
+## Related
+
+Work on a rest day has its own rules for pay. The rates are on this site's page on overtime and rest days.",https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days,Ministry of Manpower,auto,published,/sg/work-and-benefits/working-hours/overtime-and-rest-days-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/|/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/|/sg/work-and-benefits/government-support/workfare-income-supplement-singapore/,rest-day|employment-act
+SG,Retrenchment benefit,retrenchment-benefit,,"A payment to compensate an employee for losing their job in a retrenchment. Employees with enough service are eligible, and the amount depends on the contract or agreement.","MOM says retrenchment benefit is given to employees to compensate them for the loss of employment. Employees who have served the company for a minimum period are eligible, and those with less service could be granted an ex-gratia payment out of goodwill.
+
+## Amount
+
+The amount of retrenchment benefit depends on what is provided in the employment contract or collective agreement. The page says retrenchment is not the only way to reduce excess manpower.",https://www.mom.gov.sg/employment-practices/retrenchment/responsible-retrenchment,Ministry of Manpower,auto,published,/sg/work-and-benefits/ending-employment/retrenchment-singapore/|/sg/work-and-benefits/ending-employment/notice-period-singapore/|/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/,mandatory-retrenchment-notification|employment-act
+SG,Mandatory Retrenchment Notification,mandatory-retrenchment-notification,retrenchment notification,"A notice employers must give MOM when they have retrenched employees. It is required of employers with a minimum number of employees, within a set number of working days.","MOM says it is mandatory under the Employment Act for employers with at least a set number of employees who have retrenched any employee to submit a Mandatory Retrenchment Notification to MOM.
+
+## Timing
+
+The notification must be submitted within a set number of working days of the employee being told of the retrenchment. Employers below the size limit are not required to submit one.",https://www.mom.gov.sg/employment-practices/retrenchment/responsible-retrenchment,Ministry of Manpower,auto,published,/sg/work-and-benefits/ending-employment/retrenchment-singapore/,retrenchment-benefit|employment-act
+SG,Re-employment,re-employment,re-employment contract,"An offer from an employer to keep an eligible older employee working after the retirement age, on a new contract. Employers follow tripartite guidelines.","MOM's guidance on re-employment says employers should identify eligible employees, begin discussions early, and offer an eligible employee a re-employment contract a set time before the retirement date. Employees who do not qualify must be told in advance so that they can prepare or look for other work.
+
+## Guidelines
+
+Employers follow the Tripartite Guidelines on Re-employment of Older Employees and should ensure that terms and conditions are fair and reasonable.
+
+## Related
+
+The ages are on this site's page on the retirement and re-employment age.",https://www.mom.gov.sg/employment-practices/re-employment,Ministry of Manpower,auto,published,/sg/pensions-and-retirement/working-in-later-life/retirement-and-re-employment-age-singapore/|/sg/pensions-and-retirement/support-for-seniors/silver-support-scheme-singapore/,employment-act|central-provident-fund
+SG,Progressive Wage Model (PWM),progressive-wage-model,PWM,"A scheme that sets required minimum basic wages by job level in a sector, so that workers can progress to higher wages as they gain skills.","MOM's page for the cleaning sector sets out monthly basic wage requirements for full-time outsourced cleaners by job level, such as supervisor, multi-skilled cleaner or machine operator, outdoor, healthcare or restroom cleaner and general or indoor cleaner. The requirements rise by period.
+
+## Groups
+
+The wages differ by type of site, for example offices and commercial sites compared with food and beverage establishments. The figures are on this site's page on the Progressive Wage Model for cleaners.",https://www.mom.gov.sg/employment-practices/progressive-wage-model/cleaning-sector,Ministry of Manpower,exact,published,/sg/work-and-benefits/pay/progressive-wage-model-cleaning-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/|/sg/work-and-benefits/working-hours/overtime-and-rest-days-singapore/,employment-act|ministry-of-manpower
+SG,Employment Pass qualifying salary,employment-pass-qualifying-salary,EP qualifying salary,"The minimum monthly salary an Employment Pass candidate must meet, which varies with age and sector. It is the first stage of the Employment Pass eligibility check.","MOM lists the Employment Pass qualifying salary as Stage 1 of eligibility. Candidates must also pass the points-based COMPASS in addition to meeting the qualifying salary.
+
+## Variation
+
+MOM's tables set the qualifying salary by age, with a separate, higher table for financial services, and different amounts for applications before and after set dates. The amounts are on this site's Employment Pass page.",https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility,Ministry of Manpower,auto,published,/sg/work-and-benefits/work-passes/employment-pass-singapore/|/sg/work-and-benefits/work-passes/s-pass-singapore/,compass|ministry-of-manpower
+SG,COMPASS,compass,Complementarity Assessment Framework,The points-based assessment Employment Pass candidates must pass in addition to meeting the qualifying salary.,"MOM says Employment Pass candidates need to pass the points-based COMPASS in addition to meeting the qualifying salary. It is Stage 2 of eligibility.
+
+## Criteria
+
+MOM's page covers criteria such as diversity and support for local employment, exemptions from COMPASS, tools and resources, and case studies.",https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility,Ministry of Manpower,exact,published,/sg/work-and-benefits/work-passes/employment-pass-singapore/,employment-pass-qualifying-salary|ministry-of-manpower
+SG,Baby Bonus Cash Gift (BBCG),baby-bonus-cash-gift,Baby Bonus|BBCG,"A cash gift paid to the parents of eligible Singaporean children, in instalments from birth. Eligibility rules cover citizenship and marriage.","The Made for Families site describes the Baby Bonus Cash Gift as part of the Baby Bonus Scheme. The child must be a Singapore Citizen and, per the page, the parents must be lawfully married.
+
+## Instalments
+
+The cash gift is paid at birth and at set later ages, with amounts depending on the birth order of the child. The amounts are on this site's Baby Bonus page.
+
+## Child Development Account
+
+The scheme also includes a Child Development Account.",https://www.madeforfamilies.gov.sg/support-measures/child-raising/financial-support/baby-bonus-scheme,Made for Families,auto,published,/sg/work-and-benefits/government-support/baby-bonus-child-development-account-singapore/|/sg/work-and-benefits/leave/maternity-leave-singapore/|/sg/work-and-benefits/leave/paternity-leave-singapore/,child-development-account
+SG,Child Development Account (CDA),child-development-account,CDA,A special co-savings account for a child. The Government pays a first grant into it and matches the family's savings.,"The Made for Families site says the Child Development Account is a special co-savings account for your child. The First Step Grant is automatically deposited into it without the parents having to save first, and subsequent savings are co-matched by the Government.
+
+## Part of the Baby Bonus Scheme
+
+The account is one of the two parts of the Baby Bonus Scheme, the other being the Baby Bonus Cash Gift. The amounts are on this site's Baby Bonus page.",https://www.madeforfamilies.gov.sg/support-measures/child-raising/financial-support/baby-bonus-scheme,Made for Families,exact,published,/sg/work-and-benefits/government-support/baby-bonus-child-development-account-singapore/,baby-bonus-cash-gift
+SG,Ministry of Manpower (MOM),ministry-of-manpower,MOM,"The government ministry that sets and explains employment rules in Singapore, including leave, salary payment, retrenchment, retirement and work passes.","MOM is the Singapore Government ministry whose pages explain employment practices and work passes. This site's leave, pay, working hours, retrenchment and work pass pages draw on MOM's rules.
+
+## Services
+
+MOM runs the myMOM Portal and publishes the guidance employers and employees follow, including the Tripartite Guidelines on re-employment. Salary disputes are referred to the Tripartite Alliance for Dispute Management.",https://www.mom.gov.sg/employment-practices/salary/paying-salary,Ministry of Manpower,exact,published,/sg/work-and-benefits/leave/annual-leave-and-sick-leave-singapore/|/sg/work-and-benefits/ending-employment/retrenchment-singapore/|/sg/work-and-benefits/working-hours/overtime-and-rest-days-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/|/sg/pensions-and-retirement/working-in-later-life/retirement-and-re-employment-age-singapore/|/sg/work-and-benefits/leave/maternity-leave-singapore/|/sg/work-and-benefits/leave/childcare-leave-singapore/|/sg/work-and-benefits/public-holidays/public-holidays-singapore/|/sg/work-and-benefits/work-passes/employment-pass-singapore/|/sg/work-and-benefits/work-passes/s-pass-singapore/,employment-act|tripartite-alliance-for-dispute-management
