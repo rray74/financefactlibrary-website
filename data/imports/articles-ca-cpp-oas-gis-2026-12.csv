@@ -1,0 +1,51 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,cpp-oas-and-gis-how-they-fit-together,"CPP, OAS and GIS: how the three retirement payments fit together","How the Canada Pension Plan, Old Age Security and the Guaranteed Income Supplement differ: who qualifies, when each can start, what sets the amount, and how income and tax affect each one.",CPP vs OAS vs GIS: How They Differ,"CPP is based on contributions, OAS on years in Canada and GIS on low income. See when each starts, what it pays and how income and tax affect it.","The Canada Pension Plan (CPP), Old Age Security (OAS) and the Guaranteed Income Supplement (GIS) are three separate payments with three separate tests. CPP is earned through contributions from work and can start from age 60. OAS depends on how long you have lived in Canada and starts at 65. GIS is an extra payment for OAS recipients with low income. The maximum CPP retirement pension at 65 is {fact:ca_cppr_max} a month, the maximum OAS for ages 65 to 74 is {fact:ca_oas_max_65} a month and the maximum GIS for a single person is {fact:ca_gis_single_max} a month.
+
+| | CPP retirement pension | Old Age Security | Guaranteed Income Supplement |
+|---|---|---|---|
+| What it is based on | Your contributions and earnings | Years of residence in Canada after 18 | Your income and your family situation |
+| Earliest start | 60 | 65 | 65, and you must receive OAS |
+| Maximum monthly amount | {fact:ca_cppr_max} at 65 | {fact:ca_oas_max_65} (ages 65 to 74), {fact:ca_oas_max_75} (75 and over) | {fact:ca_gis_single_max} for a single person |
+| Taxable? | Yes | Yes, with a recovery tax above an income level | No |
+| Income test | None | Net income must be below {fact:ca_oas_limit_65} (ages 65 to 74) | Annual income must be below {fact:ca_gis_single_limit} for a single person |
+
+## How does CPP work?
+
+The CPP retirement pension is paid monthly for life, is taxable and is meant to replace part of your earnings once you stop working. Qualifying takes a minimum age of 60 and at least one valid contribution. Your amount depends on when you start, how much and how long you contributed, and your earnings over your working life. Years of low or no earnings can be excluded or replaced in the calculation, and the child-rearing provisions can help.
+
+The start date is your choice, anywhere from 60 to 70. Starting before 65 reduces the monthly payment for each month early, and starting after 65 increases it for each month late, reaching its highest at 70. Working while you receive CPP does not reduce the pension, and if you are under 70 and still contributing you earn a post-retirement benefit. If you lived and worked in Quebec, CPP and the Québec Pension Plan work together, and Retraite Québec handles some claims. The [Canada Pension Plan (CPP) Retirement Pension](/ca/retirement-and-pensions/canada-pension-plan/cpp-retirement-pension/) page has the amounts.
+
+## How does OAS work?
+
+OAS cannot be paid before 65. If you live in Canada, you must be a citizen or legal resident and have lived in Canada for at least 10 years since turning 18. A full pension takes 40 years of residence after 18, and a shorter residence gives a partial pension of your years divided by 40. Work history does not matter, but income does: OAS is not paid once net income reaches {fact:ca_oas_limit_65} for ages 65 to 74 or {fact:ca_oas_limit_75} from 75.
+
+You pick an OAS start date between 65 and 70. Waiting raises the payment by {fact:ca_oas_defer} for each month of delay, with no gain from waiting past 70. The payment rises by 10% from the month after your 75th birthday. OAS is taxable, and a recovery tax applies if your net income is above {fact:ca_oas_recovery}. See the [Old Age Security (OAS)](/ca/retirement-and-pensions/old-age-security/old-age-security/) page.
+
+## How does the GIS work?
+
+The GIS is a monthly, tax-free payment for people 65 or older who receive OAS, live in Canada and have low income. The income limit depends on your situation:
+
+- on your own (single, divorced or widowed): income under {fact:ca_gis_single_limit}
+- partner on the full OAS pension: couple's combined income under {fact:ca_gis_couple_limit}
+- partner on the Allowance: couple's combined income under {fact:ca_gis_allow_limit}
+- partner with neither OAS nor the Allowance: couple's combined income under {fact:ca_gis_nonoas_limit}.
+
+The maximum is {fact:ca_gis_single_max} a month for a single person and {fact:ca_gis_couple_max} each where a spouse receives the full OAS pension or the Allowance. You file a tax return every year, because income is taken from it. There is no benefit in delaying OAS if you are entitled to the GIS. The [Guaranteed Income Supplement (GIS)](/ca/retirement-and-pensions/old-age-security/guaranteed-income-supplement/) page lists the limits.
+
+## What counts as income for OAS and GIS?
+
+Net income for both tests adds up pensions (public and private), benefits such as EI, salaries, rental income, RRSP withdrawals and taxable interest, dividends and capital gains. It leaves out OAS, GIS, Allowance and Allowance for the Survivor payments, RDSP payments and GST/HST credit payments.
+
+## What this guide doesn't cover
+
+This guide leaves out the CPP post-retirement benefit's details, survivor and disability benefits, the Allowance and Allowance for the Survivor, living outside Canada, sponsored immigrants and how Quebec's plan works.
+","Service Canada: Canada Pension Plan retirement pension | https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit.html
+Service Canada: CPP retirement pension, do you qualify | https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/eligibility.html
+Service Canada: CPP retirement pension, when to start | https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/when-start.html
+Service Canada: CPP retirement pension, how much you could receive | https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html
+Service Canada: Old Age Security, do you qualify | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html
+Service Canada: Old Age Security, when to start | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html
+Service Canada: Old Age Security payments | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html
+Service Canada: Old Age Security, how much you could receive | https://www.canada.ca/en/services/benefits/publicpensions/cpp/old-age-security/benefit-amount.html
+Service Canada: Guaranteed Income Supplement | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement.html
+Service Canada: Guaranteed Income Supplement, do you qualify | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/eligibility.html",/ca/retirement-and-pensions/canada-pension-plan/cpp-retirement-pension/|/ca/retirement-and-pensions/old-age-security/old-age-security/|/ca/retirement-and-pensions/old-age-security/guaranteed-income-supplement/,published
