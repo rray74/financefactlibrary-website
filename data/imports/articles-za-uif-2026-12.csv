@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,uif-contributions-and-benefits-what-you-pay-and-what-you-can-claim,UIF contributions and benefits: what you pay in and what you can claim,"How the Unemployment Insurance Fund is paid for and what it pays: who contributes and how much, then who can claim unemployment, maternity, illness, adoption and dependants benefits.",UIF Contributions and Benefits Explained,"Employees and employers each pay UIF on pay up to a ceiling. See who can claim unemployment, maternity, illness, adoption and dependants benefits.","The Unemployment Insurance Fund (UIF) provides short-term income relief when a worker loses a job or cannot work through maternity, adoption or illness, and for the dependants of a deceased contributor. It is paid for by contributions: {fact:za_uif_emp} of pay from the employee and {fact:za_uif_er} from the employer, charged on earnings up to a monthly ceiling of {fact:za_uif_ceiling}. You can only claim if you have been contributing. Each benefit has its own conditions and its own time limit for claiming.
+
+| Benefit | Who can claim | Time limit or length |
+|---|---|---|
+| Unemployment | Contributors whose employer ended their service | Apply as soon as you are unemployed or within {fact:za_uifu_months} of the end of employment |
+| Maternity | Contributors on maternity leave | Up to {fact:za_uifm_weeks}, or {fact:za_uifm_loss} after a third-trimester miscarriage or a stillbirth |
+| Illness | Contributors unable to work because of illness | While paid less than normal wages on sick leave |
+| Adoption | Contributors who legally adopt a child younger than {fact:za_uifo_adopt_age} | While paid less than normal wages on adoption leave |
+| Dependants | The spouse, life partner, guardian or child of a contributor who has died | Claim within {fact:za_uifo_dep_months} of the death |
+
+## Who pays UIF, and how much?
+
+All employees and their employers are responsible for UIF contributions. The employee's contribution is {fact:za_uif_emp} of the remuneration the employer pays, and the employer adds {fact:za_uif_er}, so the total is twice that. Contributions apply only to pay up to the monthly ceiling of {fact:za_uif_ceiling}: for an employee earning more, the contribution is worked out on the ceiling. Employers pay the amounts to the South African Revenue Service (SARS) within seven days after the end of the month in which they were deducted. Some employees are excluded, including those who work for an employer for less than 24 hours a month and national and provincial government officers. The Skills Development Levy is a separate employer charge. See the [UIF Contributions](/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/) page.
+
+## Who can claim unemployment benefits?
+
+Benefits are available when your employer terminates your service, and only if you contributed to the UIF while working. A resignation, suspension or abandonment of work rules out a claim, except where the Commission for Conciliation, Mediation and Arbitration (CCMA) treats the resignation as constructive dismissal. Registration as a work seeker is required, and the application goes in when you become unemployed or within {fact:za_uifu_months} of employment ending. See the [UIF Unemployment Benefits](/za/work-and-benefits/government-payments/uif-unemployment-benefits-south-africa/) page.
+
+## How do maternity benefits work?
+
+A worker on maternity leave can claim for {fact:za_uifm_weeks}, or {fact:za_uifm_loss} after a miscarriage in the third trimester or a stillbirth. You must apply as soon as you go on maternity leave, by filling in the forms and handing them in at a labour centre, and payment goes to your bank account. No tax is payable on the benefits, and extra money paid by mistake must be repaid. Money from the Compensation Fund or another unemployment fund rules out a claim. See the [UIF Maternity Benefits](/za/work-and-benefits/government-payments/uif-maternity-benefits-south-africa/) page.
+
+## What about illness, adoption and dependants benefits?
+
+Illness benefits are for an employed contributor who is unable to work because of illness and is receiving less than normal wages while on sick leave. Adoption benefits are for a contributor who has legally adopted a child younger than {fact:za_uifo_adopt_age}, takes leave to look after the child and is paid less than normal wages. When a contributor dies, the spouse, life partner, guardian or children may claim dependants benefits, and children under {fact:za_uifo_dep_age} qualify where there is no surviving spouse or life partner. See the [UIF Illness, Adoption and Dependants Benefits](/za/work-and-benefits/government-payments/uif-illness-adoption-dependants-benefits-south-africa/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out how much each benefit pays and for how long it is paid, the documents needed for a claim, domestic workers and other special cases, and how employers register.
+","South African Revenue Service: Unemployment Insurance Fund | https://www.sars.gov.za/types-of-tax/unemployment-insurance-fund/
+South African Government: UIF unemployment benefits | https://www.gov.za/services/services-residents/world-work/uif/uif-unemployment-benefits
+Department of Employment and Labour: Basic guide to UIF maternity benefits | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-UIF-Maternity-Benefits.aspx
+South African Government: Illness benefits at UIF | https://www.gov.za/services/services-residents/world-work/uif/illness-benefits-uif
+South African Government: Adoption benefits at UIF | https://www.gov.za/services/services-residents/world-work/uif/adoption-benefits-uif
+South African Government: Dependants benefits at UIF | https://www.gov.za/services/uif/dependants-benefits-uif",/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/|/za/work-and-benefits/government-payments/uif-unemployment-benefits-south-africa/|/za/work-and-benefits/government-payments/uif-maternity-benefits-south-africa/|/za/work-and-benefits/government-payments/uif-illness-adoption-dependants-benefits-south-africa/,published
