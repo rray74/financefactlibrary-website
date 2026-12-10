@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,how-retirement-fund-savings-are-taxed-deduction-two-pot-and-lump-sums,"How retirement fund savings are taxed in South Africa: the deduction, two-pot withdrawals and lump sums","How tax works at each stage of retirement saving in South Africa: the deduction for contributions, how a two-pot savings withdrawal is taxed, and how the retirement lump sum tables apply.",Tax on Retirement Savings in South Africa,"Contributions are deductible and go in untaxed. A two-pot savings withdrawal is taxed at your marginal rate, and lump sums use separate tables.","Retirement saving is taxed at three different points in South Africa, and each has its own rule. Paying into a retirement fund earns a deduction of up to {fact:za_rf_pct} of the greater of your remuneration or taxable income, capped at {fact:za_rf_cap} a year. A withdrawal from the savings component of the two-pot retirement system, which started on {fact:za_tp_start}, is taxed at your marginal income tax rate. A lump sum on retirement, or on leaving a fund, is taxed under the retirement lump sum tax tables.
+
+| Stage | How it is taxed |
+|---|---|
+| Paying into the fund | Deductible up to {fact:za_rf_pct} of the greater of remuneration or taxable income, capped at {fact:za_rf_cap} a year |
+| Two-pot savings withdrawal | Charged at your marginal rate of income tax and kept out of the lump sum tables |
+| Withdrawal lump sum on leaving a fund | Lump sum table for withdrawal benefits |
+| Lump sum on retirement, death, redundancy or reaching 55 | Lump sum table for retirement and severance benefits |
+
+## How is the contribution deduction worked out?
+
+Money paid into a pension, provident or retirement annuity fund can be deducted up to {fact:za_rf_pct} of whichever is greater, your remuneration or your taxable income, subject to a yearly cap of {fact:za_rf_cap}. Contributions above the limit are not lost: they carry forward to the next year of assessment. Because contributions go in without tax, tax is taken from what is withdrawn. The [Retirement Fund Contributions: the Tax Deduction](/za/pensions-and-retirement/retirement-savings/retirement-fund-deduction-south-africa/) page has the limits.
+
+## How is a two-pot savings withdrawal taxed?
+
+The South African Revenue Service (SARS) says tax on a savings withdrawal is calculated at the rate that applies to you, and the amount is added to your other income. To work out the deduction, the fund requests a tax directive from SARS, which uses an estimated marginal rate. If you have other income and the directive deducted too little, the shortfall shows up in your annual assessment, and interest is charged if you pay it late. Too much deducted is settled in your favour on assessment.
+
+Before you withdraw, you must be registered for tax, have no outstanding returns and owe SARS nothing. A debt to SARS is deducted from the withdrawal first, unless you have a payment arrangement. SARS takes up to 48 hours to issue a directive to a compliant taxpayer, and once the fund sends the directive application to SARS you cannot cancel the withdrawal. Savings left in the pot until retirement are taxed as a lump sum benefit at that point, and SARS says those rates are generally lower than the marginal rates on withdrawals before retirement. See the [Two-Pot Retirement System](/za/pensions-and-retirement/retirement-savings/two-pot-retirement-system-south-africa/) page.
+
+## How are lump sums taxed?
+
+A lump sum on leaving a fund before retirement is taxed under the table for withdrawal benefits: no tax up to {fact:za_ls_w1_top}, {fact:za_ls_rate1} on the part above that up to {fact:za_ls_w2_top}, {fact:za_ls_rate2} on the part above that up to {fact:za_ls_w3_top} and {fact:za_ls_rate3} above that. A lump sum on retirement, death, reaching 55 or redundancy has a separate table: no tax up to {fact:za_ls_r1_top}, {fact:za_ls_rate1} up to {fact:za_ls_r2_top}, {fact:za_ls_rate2} up to {fact:za_ls_r3_top} and {fact:za_ls_rate3} above that. The tax on a lump sum is worked out on the total of that lump sum and all earlier ones, minus the tax that applied to the earlier ones, so every lump sum since 1 October 2007 counts towards the rate. The [Retirement Lump Sum Tax](/za/pensions-and-retirement/retirement-savings/retirement-lump-sum-tax-south-africa/) page lists the tables.
+
+## What about a living annuity?
+
+A living annuity worth less than {fact:za_la_commute} can be cashed in whole, and the cash is taxed under the retirement lump sum table. No annuity has to be bought at retirement if the total value is below {fact:za_la_deminimis}.
+
+## What this guide doesn't cover
+
+This guide leaves out how contributions are divided between the pots, the rules for the vested pot and any minimum withdrawal, each fund's own rules and the tax treatment of a provident fund when it is annuitised.
+","South African Revenue Service: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/
+South African Revenue Service: Two-Pot Retirement System | https://www.sars.gov.za/two-pot-retirement-system/
+South African Revenue Service: Tax Implications of Withdrawing from the Two-Pot Retirement System | https://www.sars.gov.za/media-release/tax-implications-of-withdrawing-from-two-pot-retirement-system/
+South African Revenue Service: Retirement Lump Sum Benefits | https://www.sars.gov.za/tax-rates/income-tax/retirement-lump-sum-benefits/",/za/pensions-and-retirement/retirement-savings/two-pot-retirement-system-south-africa/|/za/pensions-and-retirement/retirement-savings/retirement-lump-sum-tax-south-africa/|/za/pensions-and-retirement/retirement-savings/retirement-fund-deduction-south-africa/,published
