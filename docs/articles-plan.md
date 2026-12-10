@@ -162,6 +162,25 @@ Things learned:
 - A fact whose value includes the unit ("21 days", "6 months", "4 months") must not be followed by the unit again: write "at least {fact:za_al_days} of annual leave", not "{fact} consecutive days".
 - If MAMP's database is not running, the dev database is under MAMP PRO's `db/mysql57`, not MAMP's own `db`: start MAMP PRO, not MAMP.
 
+## First batch: Singapore (5), approved by Richard 10 Dec 2026
+
+Topics came from the Singapore page set (no Singapore Search Console signal used). Written 10 Dec 2026, imported on MAMP only (article ids 36 to 40), awaiting Richard's review. Sources read live from the Mac: cpf.gov.sg, iras.gov.sg and mom.gov.sg (all under the one allowlisted domain `gov.sg`). No new facts were needed. Singapore style: single quotation marks, no serial comma, S$ before the figure. Only 1 of 43 Singapore pages was published on 10 Dec, so these rely on the "unlocks article" drip rule.
+
+| # | Article (slug) | CSV | Links to | MAMP id |
+|---|---|---|---|---|
+| 1 | How CPF contributions work: rates, wage ceilings and top-ups (`how-cpf-contributions-work-rates-ceilings-and-top-ups`) | `articles-sg-cpf-contributions-2026-12.csv` | CPF contribution rates, CPF wage ceilings, CPF top-ups and tax relief, CPF matching grants | 36 |
+| 2 | Retirement in Singapore: retirement sums, CPF LIFE and Silver Support (`retirement-in-singapore-retirement-sums-cpf-life-and-silver-support`) | `articles-sg-retirement-2026-12.csv` | CPF retirement sums, CPF LIFE, Silver Support Scheme, Retirement and re-employment age | 37 |
+| 3 | Buying and selling property: BSD, ABSD, SSD and property tax (`buying-and-selling-property-in-singapore-bsd-absd-ssd-and-property-tax`) | `articles-sg-property-duties-2026-12.csv` | Buyer's Stamp Duty, ABSD, Seller's Stamp Duty, Property tax | 38 |
+| 4 | Leave for parents: maternity, paternity, shared parental, childcare and adoption (`leave-for-parents-in-singapore-maternity-paternity-shared-parental-childcare-and-adoption`) | `articles-sg-parental-leave-2026-12.csv` | Maternity leave, Paternity and shared parental leave, Childcare leave, Adoption leave, Unpaid infant care leave | 39 |
+| 5 | Singapore income tax: rates, reliefs, tax residency and filing (`singapore-income-tax-rates-reliefs-tax-residency-and-filing`) | `articles-sg-income-tax-2026-12.csv` | Income tax rates, Personal income tax reliefs, Tax residency, Filing an income tax return | 40 |
+
+Things learned:
+- CPF announced (21 May 2026) a rise in the contribution rates for senior employees from 1 January 2027, and MOM has the retirement and re-employment ages rising to 65 and 70 from 1 January 2029. Neither is in force, so neither is written (house style). Add both to the key dates; the CPF rates need a card refresh on 1 January 2027, and the CPF article's table with it.
+- IRAS, CPF and MOM pages open with a very long menu. IRAS text starts after "Share:", CPF after "One moment please.". Use `--find`, or a helper that skips to those markers.
+- The Singapore tax article does not say the Year of Assessment by number (the house style asks for both years in the first sentence); it says the figures are for income earned in {tax_year} and assessed the following year. Add the year number when the next batch of cards is refreshed, or make it a placeholder.
+- A claim that Singapore has no capital gains tax was left out: no IRAS page read said it in words.
+- A "second band" fact is the top of the band, not its width: write "up to S$30,000", never "next S$30,000" (the same trap as the other bracket pages).
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
