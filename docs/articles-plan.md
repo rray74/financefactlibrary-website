@@ -144,6 +144,24 @@ Things learned:
 - The CGT rate and the Help to Buy cap changed on 7 October 2026; the text says the rate depends on the disposal date rather than typing earlier rates.
 - A years fact renders "66 years": write "{fact:...} old or over", never "age {fact:...}".
 
+## First batch: South Africa (5), approved by Richard 10 Dec 2026
+
+Topics came from the South African page set (no South African Search Console signal used). Written 10 Dec 2026, imported on MAMP only (article ids 31 to 35), awaiting Richard's review. Sources read live from the Mac: sars.gov.za, gov.za and its departments (labour.gov.za, dsd.gov.za), the only two allowlisted domains. No new facts were needed. South African style: single quotation marks, no serial comma, rand sign before the figure. `{tax_year}` shows 2026/27.
+
+| # | Article (slug) | CSV | Links to | MAMP id |
+|---|---|---|---|---|
+| 1 | How income tax is worked out: rates, rebates and thresholds (`how-income-tax-is-worked-out-rates-rebates-and-thresholds`) | `articles-za-income-tax-rebates-thresholds-2026-12.csv` | Income tax rates, Tax rebates and thresholds, Medical tax credits, Interest exemption | 31 |
+| 2 | How retirement fund savings are taxed: the deduction, two-pot withdrawals and lump sums (`how-retirement-fund-savings-are-taxed-deduction-two-pot-and-lump-sums`) | `articles-za-retirement-fund-tax-two-pot-2026-12.csv` | Two-pot retirement system, Retirement lump sum tax, Retirement fund deduction | 32 |
+| 3 | Social grants in South Africa: which grant is for whom (`social-grants-in-south-africa-which-grant-is-for-whom`) | `articles-za-social-grants-2026-12.csv` | Child Support Grant, Older Persons Grant, Disability Grant, Social Grants | 33 |
+| 4 | UIF contributions and benefits (`uif-contributions-and-benefits-what-you-pay-and-what-you-can-claim`) | `articles-za-uif-2026-12.csv` | UIF contributions, unemployment, maternity, illness, adoption and dependants benefits | 34 |
+| 5 | Leave rights: annual, sick, family responsibility and maternity (`leave-rights-in-south-africa-annual-sick-family-responsibility-and-maternity`) | `articles-za-leave-rights-2026-12.csv` | Annual leave, Sick leave, Family responsibility leave, Maternity leave | 35 |
+
+Things learned:
+- The two-pot article covers the tax side only. How contributions are split between the pots, the minimum withdrawal and the vested pot are not stated on any readable `sars.gov.za` or `gov.za` page (the SARS two-pot page is mostly FAQ for taxpayers and fund administrators), so they are left out. Add them if a readable allowed page turns up.
+- gov.za pages sometimes time out for the near-copy check (30 second limit): rerun the dry run.
+- A fact whose value includes the unit ("21 days", "6 months", "4 months") must not be followed by the unit again: write "at least {fact:za_al_days} of annual leave", not "{fact} consecutive days".
+- If MAMP's database is not running, the dev database is under MAMP PRO's `db/mysql57`, not MAMP's own `db`: start MAMP PRO, not MAMP.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
