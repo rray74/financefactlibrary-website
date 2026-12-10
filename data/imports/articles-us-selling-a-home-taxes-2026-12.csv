@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,selling-your-home-capital-gains-exclusion-and-niit,Selling your home: the capital gains exclusion and the net investment income tax,"How much gain from selling your main home can be excluded from income, who qualifies under the ownership and use tests, how any remaining gain is taxed and when the net investment income tax applies.",Do You Pay Taxes When You Sell Your House?,"Many sellers can exclude part of the gain on a main home. See the 2-year tests, how a larger gain is taxed and when the net investment income tax applies.","Many people who sell their main home pay no federal tax on the gain. A seller can exclude up to {fact:us_home_excl_single} of gain from income, or up to {fact:us_home_excl_joint} on a joint return, if they meet an ownership test and a use test, each {fact:us_home_test_months} of the last 5 years. Any gain above the exclusion is a taxable capital gain. For higher-income sellers, that taxable portion may also count as net investment income and be subject to a {fact:us_cg_niit_rate} net investment income tax (NIIT).
+
+## What are the ownership and use tests?
+
+Both tests have to be satisfied within the 5 years that end on the sale date. You meet the ownership test if you owned the home for at least {fact:us_home_test_months} (2 years) of that period, and the use test if you lived in it as your residence for at least {fact:us_home_test_months} of it. The two tests can be met in different 2-year periods.
+
+For a joint return, one spouse's ownership is enough, but each spouse has to pass the use test. A prior exclusion on another home in the previous 2 years generally rules out a second one. Publication 523 covers the exceptions and limits for special cases, including a suspension of the 5-year period for people on qualified official extended duty. The [Home Sale Gain Exclusion](/us/mortgages-and-property/selling-a-home/home-sale-gain-exclusion/) page lists the amounts.
+
+## How is the gain worked out?
+
+A capital gain is the amount you realize from the sale minus your adjusted basis, which is generally what the home cost you, adjusted for things like improvements. If you sell for less than your basis, you have a loss, and a loss on a home you live in is not deductible. As an illustration, a married couple filing jointly with a $620,000 gain can exclude up to {fact:us_home_excl_joint} of it and treat the rest, $620,000 minus that amount, as a taxable capital gain.
+
+## How is the remaining gain taxed?
+
+A gain is long-term if you held the home for more than one year, and short-term if you held it for one year or less. Because the use test requires two years of living in the home, most taxable gains on a main home are long-term. A net long-term capital gain can be taxed at a lower rate than your ordinary income, and some or all of it may be taxed at 0%. Short-term gains are taxed as ordinary income. The rates and thresholds are on the [Capital Gains Tax](/us/tax/capital-gains/capital-gains-tax-united-states/) page.
+
+## Do you have to report the sale?
+
+You must report the sale if you receive Form 1099-S, even when the whole gain is excludable. You must also report it if you cannot exclude all of the gain. The report goes on Form 8949 and Schedule D.
+
+## When does the net investment income tax apply?
+
+The NIIT is {fact:us_cg_niit_rate} of the lesser of your net investment income or the amount by which your modified adjusted gross income exceeds a threshold: {fact:us_cg_niit_single} for single filers and heads of household, {fact:us_cg_niit_joint} for married couples filing jointly, and {fact:us_cg_niit_mfs} for married filing separately. Net gains from selling real estate count as net investment income, but the part of a home sale gain that you exclude from income does not. So a seller whose gain is entirely excluded owes no NIIT on it, while the taxable portion above the exclusion can add to the tax. See the [Net Investment Income Tax](/us/tax/capital-gains/net-investment-income-tax/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out partial exclusions, homes that were rented out or used for business, installment sales, inherited homes, state taxes and the treatment of depreciation.
+","Internal Revenue Service: Topic no. 701, Sale of your home | https://www.irs.gov/taxtopics/tc701
+Internal Revenue Service: Topic no. 409, Capital gains and losses | https://www.irs.gov/taxtopics/tc409
+Internal Revenue Service: Topic no. 559, Net investment income tax | https://www.irs.gov/taxtopics/tc559",/us/mortgages-and-property/selling-a-home/home-sale-gain-exclusion/|/us/tax/capital-gains/capital-gains-tax-united-states/|/us/tax/capital-gains/net-investment-income-tax/,published
