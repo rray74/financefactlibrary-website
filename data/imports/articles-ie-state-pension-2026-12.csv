@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,state-pension-in-ireland-contributory-vs-non-contributory,The State Pension in Ireland: contributory vs non-contributory,"How the State Pension (Contributory) and the State Pension (Non-Contributory) differ, who qualifies for each, how MyFutureFund auto-enrolment adds to them, and how pension tax relief works.",State Pension: Contributory or Not,The contributory State Pension depends on PRSI contributions. The non-contributory pension is means tested. See who qualifies and how MyFutureFund fits in.,"Ireland has two State Pensions, and they work in different ways. The State Pension (Contributory) depends on your social insurance record and is not means tested. The State Pension (Non-Contributory) is for people who do not qualify for the contributory pension, and it is means tested. Both are paid to people who are {fact:ie_sp_age} old or over. A separate workplace scheme, MyFutureFund, adds contributions from you, your employer and the State on top.
+
+| | State Pension (Contributory) | State Pension (Non-Contributory) |
+|---|---|---|
+| Based on | PRSI contributions | A means test |
+| Age | {fact:ie_sp_age} | {fact:ie_spnc_age} |
+| Maximum personal weekly rate | {fact:ie_sp_max} | {fact:ie_spnc_rate_66} (under 80), {fact:ie_spnc_rate_80} (80 and over) |
+| Affected by other income? | No | Yes, after some income is disregarded |
+
+## How does the State Pension (Contributory) work?
+
+The weekly payment is set by your record of social insurance contributions. To qualify you need to be {fact:ie_sp_age} or over and have between {fact:ie_sp_contrib_min} and {fact:ie_sp_contrib_full} reckonable contributions, of which {fact:ie_sp_contrib_min} must be full-rate PRSI contributions. Some people can qualify with {fact:ie_sp_contrib_alt} at the full rate if they worked as a civil or public servant or worked in another EU or EEA country, or one with a bilateral agreement with Ireland. The rate depends on your contributions, and {fact:ie_sp_contrib_full} full-rate contributions earn the maximum personal rate of {fact:ie_sp_max} a week. Increases for a qualified adult are {fact:ie_sp_qa_under66} a week if they are under 66, or {fact:ie_sp_qa_66} if they are 66 or over.
+
+If you were born in 1958 or later, you can choose a start date between {fact:ie_sp_age} and {fact:ie_sp_choice_age} old, and a higher rate is paid to those who start between 67 and {fact:ie_sp_choice_age}. It counts as taxable income, though tax is unlikely if it is all you receive. Time spent out of work caring for children under 12, caring for someone who needed an increased level of care, or on unemployment or illness is taken into account in deciding the rate. See the [State Pension (Contributory)](/ie/pensions-and-retirement/state-pension/state-pension-contributory/) page.
+
+## How does the State Pension (Non-Contributory) work?
+
+It is for people who do not qualify for a contributory pension, or only for a reduced one. To qualify you must be {fact:ie_spnc_age} or over, be legally and habitually resident in the State and pass a means test. Your rate depends on the outcome of the means test, and the maximum is the rate for someone with no income from any source. Up to {fact:ie_spnc_earn} a week of employment earnings is left out of the means test, and self-employment and farming income are not covered by that. If you receive a reduced contributory pension, it may be to your advantage to be paid the non-contributory pension instead. See the [State Pension (Non-Contributory)](/ie/pensions-and-retirement/state-pension/state-pension-non-contributory-ireland/) page.
+
+## What is MyFutureFund?
+
+MyFutureFund is an auto-enrolment pension scheme for employees who do not pay into a pension through payroll. You are enrolled automatically if you are between {fact:ie_ae_age_min} and {fact:ie_ae_age_max} old and earn {fact:ie_ae_earn} or more a year across all employments. You, your employer and the State all contribute. In years 1 to 3, you pay {fact:ie_ae_emp1}, your employer matches that and the State adds {fact:ie_ae_gov1}. By year 10, the rates are {fact:ie_ae_emp4} for you and your employer and {fact:ie_ae_gov4} from the State. Employer and State contributions stop once salary reaches {fact:ie_ae_cap}. You must stay in for at least {fact:ie_ae_optout}, and you can then opt out until you have been in for {fact:ie_ae_window}, and get your own contributions refunded. See the [MyFutureFund Auto-Enrolment](/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/) page.
+
+## How does tax relief on pension contributions work?
+
+Tax relief on personal pension contributions is given at your marginal rate. MyFutureFund contributions get no tax relief, but the State top-up is added instead. Revenue limits the relief by age, as a share of your earnings in a year: {fact:ie_pen_u30} for under 30, {fact:ie_pen_30} for ages 30 to 39, {fact:ie_pen_40} for 40 to 49, {fact:ie_pen_50} for 50 to 54, {fact:ie_pen_55} for 55 to 59 and {fact:ie_pen_60} for 60 or over. The most earnings taken into account in a year is {fact:ie_pen_cap}. See the [Pension Tax Relief](/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out the Living Alone Increase and other allowances, how contributions from abroad are counted, occupational pensions, the Total Contributions Approach and how the means test treats capital and farm income.
+","Department of Social Protection: State Pension (Contributory) | https://www.gov.ie/en/service/e6f908-state-pension-contributory/
+Department of Social Protection: State Pension (Non-contributory) | https://www.gov.ie/en/department-of-social-protection/services/state-pension-non-contributory/
+Citizens Information: State Pension (Non-Contributory) | https://www.citizensinformation.ie/en/social-welfare/older-and-retired-people/state-pension-non-contributory/
+Citizens Information: Auto-enrolment | https://www.citizensinformation.ie/en/money-and-tax/personal-finance/pensions/auto-enrolment/
+Revenue: Tax relief limits on pension contributions | https://www.revenue.ie/en/jobs-and-pensions/pension/relief/tax-relief-limits.aspx",/ie/pensions-and-retirement/state-pension/state-pension-contributory/|/ie/pensions-and-retirement/state-pension/state-pension-non-contributory-ireland/|/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/|/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/,published
