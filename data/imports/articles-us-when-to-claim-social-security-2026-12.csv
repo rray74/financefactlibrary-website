@@ -1,0 +1,44 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,when-to-claim-social-security-retirement-age-and-earnings-test,"When to claim Social Security: retirement age, early claiming and the earnings test","How the age you start Social Security retirement benefits changes the monthly amount, what the earnings test withholds while you work, how cost-of-living adjustments work and when benefits are taxed.",Social Security Claiming Age Explained,"See how starting Social Security at 62, full retirement age or 70 changes your benefit, how the earnings test works, and when benefits become taxable.","You can start Social Security retirement benefits as soon as you are {fact:us_ss_earliest_age} old, but you are entitled to the full amount only at your full retirement age, which is {fact:us_ss_fra_1960} for anyone born in 1960 or later. Starting before full retirement age reduces the monthly benefit for every month you start early, by up to {fact:us_ss_reduction_1960} if you start at the earliest age and your full retirement age is 67. Waiting beyond it raises the benefit by {fact:us_ss_drc_rate} for each year of delay, until you are {fact:us_ss_max_delay_age} old. If you keep working before full retirement age, an earnings test can withhold part of your benefit.
+
+| Starting at | What happens to the monthly benefit |
+|---|---|
+| {fact:us_ss_earliest_age} | Reduced for each month before full retirement age, by up to {fact:us_ss_reduction_1960} if full retirement age is {fact:us_ss_fra_1960} |
+| Full retirement age | The full benefit |
+| Between full retirement age and {fact:us_ss_max_delay_age} | Increased by {fact:us_ss_drc_rate} for each year of delay |
+| After {fact:us_ss_max_delay_age} | No further increase |
+
+## What is full retirement age?
+
+It is the age at which you become eligible for an unreduced benefit, and it depends on the year you were born. It is {fact:us_ss_fra_1960} for people born in 1960 or later, and a little lower for earlier birth years, rising by 2 months each birth year from 1955 to 1959. The Social Security Administration (SSA) has a calculator for your birth year. You have to be {fact:us_ss_earliest_age} old throughout a month to be paid for it.
+
+## How does delaying change the benefit?
+
+Each month you delay past full retirement age earns a delayed retirement credit, which is two-thirds of 1% a month, or {fact:us_ss_drc_rate} a year, for anyone born in 1943 or later. The increase ends once you are {fact:us_ss_max_delay_age} old. If you start benefits before you are {fact:us_ss_max_delay_age} old, part of the credits show up in your benefit only the following January. The [Social Security Retirement Age](/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/) page has the figures.
+
+## How does the earnings test work?
+
+Only people who have not yet reached full retirement age are subject to the retirement earnings test. If your earnings go over an annual exempt amount, Social Security withholds part of your benefit. For {tax_year}, the exempt amount is {fact:us_ret_earn_low} in the years before the year you reach full retirement age, and {fact:us_ret_earn_high} in the year you reach it, counting only earnings from the months before that month. Benefits are withheld at $1 for every $2 you earn above the lower amount, and $1 for every $3 above the higher amount. Earnings from the month you reach full retirement age onward do not count.
+
+Withheld benefits are not lost. At full retirement age your monthly benefit is raised permanently to make up for the months that were withheld. See the [Social Security Earnings Test](/us/social-security-and-retirement/retirement-benefits/social-security-earnings-test/) page.
+
+## How do cost-of-living adjustments work?
+
+A cost-of-living adjustment (COLA) keeps Social Security and Supplemental Security Income benefits in step with inflation. It follows the change in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W) from the third quarter of the last year in which a COLA took effect to the third quarter of the current year. A year with no rise in that index gets no COLA. The adjustment on the SSA's page is {fact:us_ss_cola}. See the [Social Security Cost-of-Living Adjustment](/us/social-security-and-retirement/benefit-adjustments/social-security-cola/) page.
+
+## Are Social Security benefits taxable?
+
+Up to 50% of your benefits can be taxable, and up to 85% in some cases, depending on your other income. The test adds half your benefits to all your other income. For a single filer, head of household or qualifying surviving spouse, the first base amount is {fact:us_ssb_base_s}, and for married couples filing jointly it is {fact:us_ssb_base_j}. Up to 85% of benefits can be taxable if that total is above {fact:us_ssb_tier2_s}, or {fact:us_ssb_tier2_j} for joint filers, or if you are married filing separately and lived with your spouse at any time in the year. The [Taxation of Social Security Benefits](/us/social-security-and-retirement/retirement-benefits/taxation-of-social-security-benefits/) page lists the thresholds.
+
+## Does claiming later change when you sign up for Medicare?
+
+No. Even if you delay retirement benefits beyond 65, the SSA says to apply for Medicare within 3 months of your 65th birthday, because waiting can raise what Medicare Part B and Part D cost you.
+
+## What this guide doesn't cover
+
+This guide leaves out spousal, survivor and disability benefits, how your benefit amount is calculated from your earnings record, and Supplemental Security Income.
+","Social Security Administration: Starting your retirement benefits early | https://www.ssa.gov/benefits/retirement/planner/agereduction.html
+Social Security Administration: Delayed retirement credits | https://www.ssa.gov/benefits/retirement/planner/delayret.html
+Social Security Administration: Exempt amounts under the earnings test | https://www.ssa.gov/oact/cola/rtea.html
+Social Security Administration: Latest cost-of-living adjustment | https://www.ssa.gov/oact/cola/latestCOLA.html
+Internal Revenue Service: Publication 915, Social Security and Equivalent Railroad Retirement Benefits | https://www.irs.gov/publications/p915",/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/|/us/social-security-and-retirement/retirement-benefits/social-security-earnings-test/|/us/social-security-and-retirement/benefit-adjustments/social-security-cola/|/us/social-security-and-retirement/retirement-benefits/taxation-of-social-security-benefits/,published
