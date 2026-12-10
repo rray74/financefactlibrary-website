@@ -89,6 +89,25 @@ Things learned:
 - Near-copy: bullet lists copied from an official list score 85 to 97%; turn them into a reordered sentence. Rule restatements stay at 60 to 67%.
 - The 3% temporary rate reduction: IRD says the employee's rate falls to 3% and the employer may choose to lower theirs to match; read it twice before writing.
 
+## First batch: Canada (5), approved by Richard 10 Dec 2026
+
+Topics came from the Canadian page set (no Canadian Search Console signal worth using). Written 10 Dec 2026, imported on MAMP only (article ids 16 to 20), awaiting Richard's review. Every source read live from the Mac on canada.ca (allowlisted as a whole). Federal rules only; Quebec and provincial differences are named only where a source says them. No new facts were needed. The "Unlocks article" drip rule (10 Dec 2026) brings the linked pages forward once the articles are reviewed and imported on the server.
+
+| # | Article (slug) | CSV | Links to | MAMP id |
+|---|---|---|---|---|
+| 1 | TFSA vs RRSP: how the two accounts differ (`tfsa-vs-rrsp-differences`) | `articles-ca-tfsa-vs-rrsp-2026-12.csv` | TFSA, RRSP, FHSA | 20 |
+| 2 | First-time home buyer programs in Canada (`first-time-home-buyer-programs-canada`) | `articles-ca-first-time-home-buyer-programs-2026-12.csv` | FHSA, Home Buyers' Plan, Home Buyers' Amount, Minimum down payment | 18 |
+| 3 | How Employment Insurance works (`how-employment-insurance-works`) | `articles-ca-how-ei-works-2026-12.csv` | EI regular, EI sickness, EI maternity and parental, EI premiums | 19 |
+| 4 | CPP, OAS and GIS: how the three retirement payments fit together (`cpp-oas-and-gis-how-they-fit-together`) | `articles-ca-cpp-oas-gis-2026-12.csv` | CPP retirement pension, OAS, GIS | 17 |
+| 5 | Capital gains when you sell property in Canada (`capital-gains-when-you-sell-property-canada`) | `articles-ca-capital-gains-selling-property-2026-12.csv` | Capital Gains Tax, Principal Residence Exemption, Lifetime Capital Gains Exemption | 16 |
+
+Things learned:
+- canada.ca pages carry a long menu before the text: read them with `--find` or skip to "You are here". Some canada.ca addresses return "HTTP 0 ... INTERNAL_ERROR" for a moment; retry. Guessed addresses fail the same way as real ones, so take addresses from the cards' reference sources.
+- A cents fact renders "25 c" and a years fact "65 years"; write around them (as in the NZ batch).
+- Typed legal figures (CPP and OAS ages, FHSA age limits) show as one notice. The CPP early and late percentages are left out of the text (set by law, not a card).
+- The lifetime capital gains exemption figure is stated in the CRA guide "under proposed changes": the article says so. The capital gains inclusion rate is a card ({fact:ca_cg_incl}); the article says nothing about proposals to change it.
+- Near-copy: official lists and one-line rules score 75 to 95% until reordered; paraphrase each rule rather than keeping its order.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
