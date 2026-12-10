@@ -254,6 +254,67 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <?php endif; ?>
 </section>
 
+<?php // ---------- Recently checked (added 10 Dec 2026) ---------- ?>
+<?php
+// Every page checked in the last CHECK_RECENT_DAYS days, however the check was started (the 05:30 run or a bulk run by
+// hand), with where it stands now. "Recently handled" below only lists pages Claude Code has already dealt with, so a
+// batch that was checked but not yet handled was invisible there.
+$recent = $queue['recent'];
+$stateLabels = [
+    'handled'      => ['Handled', 'badge-success'],
+    'waiting'      => ['Findings waiting', 'badge-warning'],
+    'clean'        => ['No findings', 'badge-ghost'],
+    'text_changed' => ['Edited since, back in the queue', 'badge-error'],
+];
+?>
+<section class="mb-12">
+    <h2 class="font-display text-2xl font-semibold mb-2">Recently checked (<?= count($recent) ?>)</h2>
+    <p class="opacity-80 text-sm max-w-2xl mb-4">
+        Every page checked in the last <?= (int) CHECK_RECENT_DAYS ?> days, the nightly run and any check run by hand. A page
+        that is &ldquo;Handled&rdquo; or has &ldquo;No findings&rdquo; is not in the queue again unless its text or a source changes,
+        or its check is <?= (int) PAGE_TEXT_CHECK_MAX_AGE_DAYS ?> days old.
+    </p>
+    <?php if (!$recent): ?>
+    <p class="opacity-80 text-sm">Nothing checked in the last <?= (int) CHECK_RECENT_DAYS ?> days.</p>
+    <?php else: ?>
+    <div class="overflow-x-auto rounded-box border border-base-300 bg-base-100">
+        <table class="table table-sm">
+            <thead>
+                <tr class="text-left font-mono text-xs uppercase tracking-wide">
+                    <th>Page</th>
+                    <th>Checked</th>
+                    <th>Findings</th>
+                    <th>Now</th>
+                </tr>
+            </thead>
+            <tbody>
+                <?php foreach ($recent as $page): ?>
+                <?php
+                $findings = $page['check']['findings'];
+                $style = count(array_filter($findings, fn($f) => in_array($f['kind'] ?? '', TEXT_CHECK_STYLE_KINDS, true)));
+                [$stateText, $stateClass] = $stateLabels[$page['state']];
+                ?>
+                <tr class="align-top">
+                    <td>
+                        <a href="/admin/subject.php?id=<?= (int) $page['id'] ?>" class="font-semibold link link-hover"><?= e($page['name']) ?></a>
+                        <span class="flex items-center gap-1 font-mono text-xs opacity-70"><?= flag((string) $page['country_code'], 'size-3.5') ?><?= e((string) $page['country_code']) ?> &middot; <?= e($page['slug']) ?></span>
+                    </td>
+                    <td class="text-sm whitespace-nowrap"><?= e(date('j M Y, H:i', strtotime($page['check']['checked_at']))) ?></td>
+                    <td class="text-sm"><?= count($findings) ?><?= $findings ? ' (' . (count($findings) - $style) . ' substance, ' . $style . ' style)' : '' ?></td>
+                    <td>
+                        <span class="badge badge-sm <?= e($stateClass) ?> whitespace-nowrap"><?= e($stateText) ?></span>
+                        <?php if ($page['queued_again'] && $page['state'] !== 'text_changed'): ?>
+                        <span class="block text-xs opacity-70 mt-1">Due for another check (a source changed)</span>
+                        <?php endif; ?>
+                    </td>
+                </tr>
+                <?php endforeach; ?>
+            </tbody>
+        </table>
+    </div>
+    <?php endif; ?>
+</section>
+
 <?php // ---------- The queue ---------- ?>
 <section class="mb-12">
     <h2 class="font-display text-2xl font-semibold mb-2">Waiting to be checked (<?= $dueCount ?>)</h2>

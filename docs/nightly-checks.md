@@ -2,7 +2,7 @@
 
 How the nightly AI check of page text works, what it costs, and the routine for reading and acting on its results. Written 30 Nov 2026 from the first full run (the 30 Claude Code pages, 25 to 30 Nov). Read this before touching the check, its cron line or its results.
 
-Related: `/admin/checks.php` (the queue, the nightly number and the findings waiting, from 1 Dec 2026), `docs/page-checklist.md` (the per-page routine and the two rules for acting on findings), `docs/claude-code-drafting-test.md` ("Nightly check on the Claude Code pages" and "Assessment of the capped test": the evidence), `docs/reference-sources-evaluation.md` (baseline and totals), `docs/api-costs.md` (spend and balance), `docs/content-creation-process.md` (end to end page process).
+Related: `/admin/checks.php` (the queue, the nightly number, the findings waiting and, from 10 Dec 2026, every page checked in the last 14 days with its state, whoever ran the check), `docs/page-checklist.md` (the per-page routine and the two rules for acting on findings), `docs/claude-code-drafting-test.md` ("Nightly check on the Claude Code pages" and "Assessment of the capped test": the evidence), `docs/reference-sources-evaluation.md` (baseline and totals), `docs/api-costs.md` (spend and balance), `docs/content-creation-process.md` (end to end page process).
 
 ## 1. What the check is and is not
 
@@ -20,7 +20,7 @@ Related: `/admin/checks.php` (the queue, the nightly number and the findings wai
 | Queue page | `/admin/checks.php` (the **Checks** tab): the queue in the order the run will take it, drafts included, the findings waiting for Claude Code, recently handled pages, the last runs. Built from `includes/check-queue.php`, the same code the script uses |
 | AI key | `ffl-sources` (`define('AI_KEY_PURPOSE', 'SOURCES')`) |
 | Model | `claude-sonnet-5-5` |
-| Cost | about $0.07 a page on average ($0.05 to $0.09); $0.25 to $0.47 a night for 5 pages |
+| Cost | about $0.13 a page (the site's own spend log, 8 to 10 Dec 2026: $0.65 to $0.77 a night for 5 pages; the 25 Singapore pages checked by hand on 9 Dec cost $3.56). The first Console figure was $0.07 (25 to 30 Nov, 30 pages with fewer reference sources) and understated it. `NIGHTLY_CHECK_COST_PER_PAGE` in `includes/check-queue.php` drives the estimates on `/admin/checks.php` |
 | Skips | pages in a country that is not switched on (`jurisdictions.is_active = 0`), unless `--include-hidden` |
 
 **A page is due** when it has never been checked, its saved text has changed since the last check (`textCheckHash`), one of its source pages has changed (`sources.content_hash`, recorded by the 07:30 `check-sources.php`), or its last check is 90 days old (`PAGE_TEXT_CHECK_MAX_AGE_DAYS`). Otherwise it is left alone, which keeps the cost down.
@@ -134,7 +134,7 @@ The older API-drafted baseline was 105 findings on 32 pages (3.3 a page, about 8
 
 ## 9. Cost and balance
 
-- Per page about $0.07; a normal night of 5 pages is $0.25 to $0.47. The Console's `ffl-sources` daily bar should return to about $0.12 once only `check-sources.php` is running.
+- Per page about $0.13 (was $0.07 until 10 Dec 2026); a normal night of 5 pages is $0.65 to $0.77. The Console's `ffl-sources` daily bar should return to about $0.12 once only `check-sources.php` is running.
 - Update `docs/api-costs.md` from Richard's Console screenshots (the three keys: `ffl-sources`, `ffl-pages`, `ffl-multicountry`). The balance badge can lag the cost bars by a day: reconcile by subtracting the new `ffl-sources` spend.
 - No bulk AI jobs without asking. Every new AI script must set its key purpose in its first lines.
 
@@ -157,5 +157,5 @@ Published articles that a person has reviewed are checked by the same 05:30 run,
 - **Order and number.** Articles are taken before pages, up to the **articles a night** setting (default **1**, set on `/admin/checks.php`, `app_settings` key `nightly_article_checks_per_run`, 0 to 10; Richard chose 1 a night on 8 Dec 2026 and can raise it later), and count within the nightly number for pages. Within articles: a changed source, an edit, never checked, then the 90 day recheck. There are few of them, so they clear in the first nights. Options: `--no-articles`, `--articles-only`. A fixed sample (`--pages`, `--pages-file`) leaves articles out.
 - **Near-copies.** Reported only from 70% of words (pages: 60%). A person accepted articles with a few matches in the 60s where a sentence has to state a rule in much the same words, so reporting them nightly would repeat what was accepted.
 - **Reading and fixing.** `/admin/checks.php` has an "Articles (guides)" section (queue, findings waiting, handled). Verify each finding against its source as in section 3. Fix an article by editing its CSV (`data/imports/articles-<country>-<slug>-<date>.csv`, never the old one), `import-articles.php` on MAMP then the server (it updates the row, keeps `released_at`, and a changed text needs `--reviewed` again only if a person must re-approve it: Richard approves each change), then record it handled on the server: `php scripts/mark-check-handled.php --dry-run --article=<slug> [--country=GB]`, then without `--dry-run`, with `--outcome=fixed|no_change` and `--note=`.
-- **Cost.** About the page rate ($0.07 each, one-off per article, then only on a change or every 90 days). Never run the paid check by hand without asking.
+- **Cost.** About the page rate ($0.13 each, one-off per article, then only on a change or every 90 days). Never run the paid check by hand without asking.
 - **Not done.** No "Needs reviewing" dashboard flag for article findings; glossary-links for articles.

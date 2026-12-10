@@ -63,8 +63,16 @@ const NIGHTLY_CHECK_DEFAULT_PER_RUN = 5;
 /** The most the admin page lets the nightly number be set to. */
 const NIGHTLY_CHECK_MAX_PER_RUN = 20;
 
-/** Rough cost of one check in US dollars (the Console showed $0.05 to $0.09, 25 to 30 Nov 2026). */
-const NIGHTLY_CHECK_COST_PER_PAGE = 0.07;
+/**
+ * Rough cost of one check in US dollars. Raised from 0.07 to 0.13 on 10 Dec 2026: the site's own spend log
+ * (scripts/report-api-costs.php) showed $0.13 a page on the nightly runs of 8 to 10 Dec (5 pages for $0.65 to $0.77),
+ * and about $0.14 across the 25 Singapore pages checked by hand on 9 Dec ($3.56). The old figure understated the
+ * queue's cost by nearly half.
+ */
+const NIGHTLY_CHECK_COST_PER_PAGE = 0.13;
+
+/** How many days back the admin page's "Recently checked" list looks. */
+const CHECK_RECENT_DAYS = 14;
 
 /**
  * The nightly number: the saved setting, else the config's PAGE_TEXT_CHECKS_PER_RUN, else 5. Returns the
@@ -144,6 +152,8 @@ function markCheckHandled(PDO $pdo, int $subjectId, string $outcome, string $not
  *   hidden     [country_name, pages] for written pages skipped because their country is not switched on
  *   missing    sample slugs that matched no written page
  *   waiting    checked pages whose text still matches the check, with findings not yet handled
+ *   recent     pages checked in the last CHECK_RECENT_DAYS days (newest first), with state handled, waiting, clean or
+ *              text_changed, and queued_again
  *   handled    the 25 most recently handled pages
  */
 function getTextCheckQueue(PDO $pdo, array $options = []): array
@@ -217,6 +227,7 @@ function getTextCheckQueue(PDO $pdo, array $options = []): array
 
     $due = [];
     $waiting = [];
+    $recent = []; // every page with a check in the last CHECK_RECENT_DAYS days, whoever ran it (added 10 Dec 2026)
     foreach ($considered as $page) {
         $fields = [
             'intro'            => $page['intro'],
@@ -250,6 +261,21 @@ function getTextCheckQueue(PDO $pdo, array $options = []): array
             if ($reason === null && strtotime($check['checked_at']) < time() - PAGE_TEXT_CHECK_MAX_AGE_DAYS * 86400) {
                 $reason = 'due';
             }
+        }
+
+        // The state of a recently checked page, for the admin "Recently checked" list. A check run by hand
+        // (a bulk run for a new country) shows here too, because it is read from the check itself.
+        if ($check && strtotime($check['checked_at']) >= time() - CHECK_RECENT_DAYS * 86400) {
+            if ($isHandled) {
+                $state = 'handled';
+            } elseif ($check['text_hash'] !== $hash) {
+                $state = 'text_changed';
+            } elseif (!$check['findings']) {
+                $state = 'clean';
+            } else {
+                $state = 'waiting';
+            }
+            $recent[] = $page + ['check' => $check, 'state' => $state, 'queued_again' => $reason !== null];
         }
 
         if ($reason !== null) {
@@ -290,6 +316,9 @@ function getTextCheckQueue(PDO $pdo, array $options = []): array
         });
     }
 
+    // Most recent check first.
+    usort($recent, fn($a, $b) => strcmp($b['check']['checked_at'], $a['check']['checked_at']));
+
     // Findings waiting: oldest check first.
     usort($waiting, fn($a, $b) => strcmp($a['check']['checked_at'], $b['check']['checked_at']));
 
@@ -310,6 +339,7 @@ function getTextCheckQueue(PDO $pdo, array $options = []): array
         'hidden'  => $hidden,
         'missing' => $missing,
         'waiting' => $waiting,
+        'recent'  => $recent,
         'handled' => $handledRows,
     ];
 }
