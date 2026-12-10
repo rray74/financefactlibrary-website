@@ -17,7 +17,7 @@ A person in a federal penitentiary on a sentence of 2 years or longer is exclude
 
 ## How much it pays
 
-The most you can receive is {fact:ca_cdb_max} a month for the period from July 2026 to June 2027. It is set from the adjusted family net income on your 2025 tax return, and recalculated each year from the previous year's return, so a change in income only shows up from July of the next year. It is indexed to inflation every year, and the indexing never lowers the payment.
+The most you can receive is {fact:ca_disb_max} a month for the period from July 2026 to June 2027. It is set from the adjusted family net income on your 2025 tax return, and recalculated each year from the previous year's return, so a change in income only shows up from July of the next year. It is indexed to inflation every year, and the indexing never lowers the payment.
 
 ## Income reduces the benefit
 
@@ -30,4 +30,4 @@ Some working income is left out of the calculation. For July 2026 to June 2027, 
 An application can bring back payments covering up to 24 months before the day it is received, though nothing is paid for months before June 2025. People who are 65 or older may be paid back payments up to the month they turned 65.
 
 Starting in the fall of 2026, a one-time supplemental payment of {fact:ca_cdb_supp} helps cover the cost of getting the disability tax credit. It is paid for each approved certificate that qualifies you for a monthly payment, and you do not need to apply for it.
-",Canada Disability Benefit: {fact:ca_cdb_max} a Month,The Canada Disability Benefit pays up to {fact:ca_cdb_max} a month to people aged 18 to 64 approved for the disability tax credit. See the income rules.,,
+",Canada Disability Benefit: {fact:ca_disb_max} a Month,The Canada Disability Benefit pays up to {fact:ca_disb_max} a month to people aged 18 to 64 approved for the disability tax credit. See the income rules.,,
