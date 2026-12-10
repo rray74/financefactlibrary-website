@@ -127,6 +127,23 @@ Things learned:
 - Years facts render "62 years", so write "when you are {fact:us_ss_earliest_age} old"; a months fact renders "7 months" (write "a period of {fact:...}").
 - The Medicare Part D out-of-pocket limit fact was left out because the page it cites names 2026 while other figures are 2027.
 
+## First batch: Ireland (5), approved by Richard 10 Dec 2026
+
+Topics came from the Irish page set (no Irish Search Console signal used). Written 10 Dec 2026, imported on MAMP only (article ids 26 to 30), awaiting Richard's review. Sources read live from the Mac: revenue.ie, gov.ie, citizensinformation.ie, workplacerelations.ie, firsthomescheme.ie and centralbank.ie (all allowlisted). No new facts were needed. Irish style: single quotation marks, no serial comma, euro sign before the figure. Budget 2027 (announced 6 October 2026) measures that are not yet in force are not used.
+
+| # | Article (slug) | CSV | Links to | MAMP id |
+|---|---|---|---|---|
+| 1 | How income tax, USC and PRSI come off your pay (`income-tax-usc-and-prsi-on-your-pay`) | `articles-ie-income-tax-usc-prsi-2026-12.csv` | Income tax rates and bands, Income tax credits, USC, PRSI contribution rates | 28 |
+| 2 | Buying your first home in Ireland (`buying-your-first-home-in-ireland-schemes-and-mortgage-rules`) | `articles-ie-first-home-schemes-2026-12.csv` | First Home Scheme, Help to Buy, Mortgage measures, Stamp duty | 27 |
+| 3 | Capital gains tax when you sell property in Ireland (`capital-gains-tax-when-you-sell-property-in-ireland`) | `articles-ie-capital-gains-tax-property-2026-12.csv` | Capital gains tax, PPR relief, Retirement relief, Revised entrepreneur relief | 26 |
+| 4 | Maternity, paternity and parent's leave and benefit (`maternity-paternity-and-parents-leave-and-benefit-in-ireland`) | `articles-ie-maternity-paternity-parents-leave-2026-12.csv` | Maternity leave, Maternity Benefit, Paternity Benefit, Parent's Benefit, Parental leave | 29 |
+| 5 | The State Pension in Ireland: contributory vs non-contributory (`state-pension-in-ireland-contributory-vs-non-contributory`) | `articles-ie-state-pension-2026-12.csv` | State Pension (Contributory), State Pension (Non-Contributory), MyFutureFund, Pension tax relief | 30 |
+
+Things learned:
+- Revenue pages put a long cookie notice before the text (it starts after "Search Home"); WRC pages put a very long menu first (use `--find`); gov.ie pages start after "Learn more about Budget 2027 measures". Guessing a Revenue address returns a 404 page that still reads as text: take addresses from the page's own links (a PHP curl one-liner prints them).
+- The CGT rate and the Help to Buy cap changed on 7 October 2026; the text says the rate depends on the disposal date rather than typing earlier rates.
+- A years fact renders "66 years": write "{fact:...} old or over", never "age {fact:...}".
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
