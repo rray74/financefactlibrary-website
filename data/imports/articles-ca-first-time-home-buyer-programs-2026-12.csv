@@ -1,0 +1,47 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,first-time-home-buyer-programs-canada,"First-time home buyer programs in Canada: the FHSA, Home Buyers' Plan and more","How the federal programs for first-time buyers differ: the First Home Savings Account, the Home Buyers' Plan, the home buyers' amount and the minimum down payment rules, and who each is for.",First-Time Home Buyer Programs in Canada,"Compare the FHSA, Home Buyers' Plan and home buyers' amount, plus the minimum down payment rules, and see what each one needs before you use it.","Canada has three federal first-time buyer programs and a set of minimum down payment rules. The First Home Savings Account (FHSA) is a registered account for saving tax-free towards a first home. The Home Buyers' Plan (HBP) lets you withdraw up to {fact:ca_hbp_limit} from your RRSPs to buy or build a home, which you then repay. The home buyers' amount is a tax credit claim of up to {fact:ca_hba_max}. Separately, lenders require a minimum down payment based on the price. These are federal rules, and provinces and territories may add their own programs.
+
+| | FHSA | Home Buyers' Plan | Home buyers' amount |
+|---|---|---|---|
+| What it is | A registered account with deductible contributions | A withdrawal from your RRSPs | A non-refundable tax credit |
+| Main limit | {fact:ca_fhsa_annual} of room in the first year, {fact:ca_fhsa_lifetime} lifetime | {fact:ca_hbp_limit} withdrawal limit | Up to {fact:ca_hba_max} claimed |
+| Tax treatment | Contributions generally deductible, qualifying withdrawals tax-free | RRSP withdrawal is not taxed if the conditions are met | Reduces federal income tax, no refund if no tax is owing |
+| Repay it? | No | Yes, over {fact:ca_hbp_years} | No |
+
+## Who counts as a first-time buyer?
+
+The rule is similar across the three, and each has its own wording. For the FHSA, you qualify to open one if you did not live in a home you owned, alone or jointly, in the current calendar year or the previous 4 calendar years. You must also be a resident of Canada, at least 18 (19 where the legal age to sign a contract is 19) and 71 or younger on December 31 of the year you open it.
+
+The home buyers' amount uses the same four-year look-back, and a person who qualifies for the disability tax credit does not have to be a first-time buyer. For the HBP, you must be a first-time buyer, have a written agreement to buy or build, and be a resident of Canada. Mortgage pre-approval on its own does not meet the written agreement test. In all three, you or a related person with a disability must intend to occupy the home as a principal residence within one year of getting it.
+
+## How does the FHSA work?
+
+Contributions and transfers from your RRSPs share one limit, your participation room. The room in the year you open your first FHSA is {fact:ca_fhsa_annual}, and the lifetime limit is {fact:ca_fhsa_lifetime}. Income earned inside the account does not use up room. Transfers from RRSPs are not deductible, but contributions generally are.
+
+A qualifying withdrawal is tax-free and does not need repaying. You must be a first-time buyer when you withdraw, have a written agreement to buy or build a qualifying home that is completed or acquired before October 1 of the year after the withdrawal, be a resident of Canada, and intend to live in the home within a year. You also give your issuer Form RC725. The participation period ends on December 31 of the earliest of the year of the 15th anniversary of opening your first FHSA, the year you turn 71, or the year after your first qualifying withdrawal. If property is still in the account then, its value is added to your income.
+
+## How does the Home Buyers' Plan work?
+
+You can withdraw from one or more RRSPs, up to {fact:ca_hbp_limit}, and the issuer does not withhold tax on amounts at or below that limit. Buying or building has to be completed by the end of September in the year after the first withdrawal, with limited extensions. You then repay your RRSPs over {fact:ca_hbp_years}. Temporary relief for first withdrawals made between January 1, 2026 and December 31, 2028 delays the start of repayment until {fact:ca_hbp_defer} after the year of the first withdrawal. If you repay less than the minimum for a year, the shortfall is added to your income. The two programs can be used together for the same qualifying home.
+
+## What is the home buyers' amount?
+
+It is a non-refundable credit you claim on your tax return when you or your spouse or common-law partner acquires a qualifying home in Canada. You can claim up to {fact:ca_hba_max}. If more than one eligible person buys the same home, the total claimed across everyone cannot exceed the maximum.
+
+## What is the minimum down payment?
+
+The minimum depends on the price. On a home costing {fact:ca_dp_tier} or less it is {fact:ca_dp_low} of the price. Between {fact:ca_dp_tier} and {fact:ca_dp_cap}, it is {fact:ca_dp_low} of the first {fact:ca_dp_tier} and {fact:ca_dp_high} of the rest. At {fact:ca_dp_cap} or more, it is {fact:ca_dp_full}. A down payment under {fact:ca_dp_full} typically requires mortgage loan insurance, which protects the lender, with premiums from {fact:ca_mli_low} to {fact:ca_mli_high} of the mortgage amount. The [Minimum Down Payment](/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/) page has the figures in one place.
+
+## What this guide doesn't cover
+
+This guide leaves out provincial and municipal programs, land transfer taxes, Quebec-specific rules, how to choose between the FHSA and the HBP, the Lifelong Learning Plan and the way a lender assesses a mortgage application. See the [First Home Savings Account](/ca/savings-and-investments/registered-accounts/first-home-savings-account/), [Home Buyers' Plan](/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/) and [Home Buyers' Amount](/ca/mortgages-and-property/first-home-buyers/home-buyers-amount/) pages.
+","Canada Revenue Agency: First Home Savings Account (FHSA) | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html
+Canada Revenue Agency: Opening your FHSAs | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/opening-your-fhsas.html
+Canada Revenue Agency: Participating in your FHSAs | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html
+Canada Revenue Agency: Withdrawals and transfers out of your FHSAs | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html
+Canada Revenue Agency: Closing your FHSAs | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/closing-your-fhsa.html
+Canada Revenue Agency: The Home Buyers' Plan | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html
+Canada Revenue Agency: How to participate in the Home Buyers' Plan | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/participate-home-buyers-plan.html
+Canada Revenue Agency: How to repay the amounts withdrawn under the Home Buyers' Plan | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/repay-funds-withdrawn-rrsp-s-under-home-buyers-plan.html
+Canada Revenue Agency: Line 31270, Home buyers' amount | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html
+Financial Consumer Agency of Canada: How much you need for a down payment | https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",/ca/savings-and-investments/registered-accounts/first-home-savings-account/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/|/ca/mortgages-and-property/first-home-buyers/home-buyers-amount/|/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,published
