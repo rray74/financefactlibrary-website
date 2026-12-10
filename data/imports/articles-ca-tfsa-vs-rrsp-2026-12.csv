@@ -1,0 +1,56 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,tfsa-vs-rrsp-differences,TFSA vs RRSP: how the two accounts differ,"How the Tax-Free Savings Account and the Registered Retirement Savings Plan differ on deductions, tax on withdrawals, contribution room, over-contributions and the effect on income-tested benefits.",TFSA vs RRSP: The Key Differences,"A TFSA has no deduction but tax-free withdrawals. An RRSP gives a deduction but taxes withdrawals. See how limits, room and benefits compare for each.","A Tax-Free Savings Account (TFSA) and a Registered Retirement Savings Plan (RRSP) both let investment income grow without yearly tax, but they put the tax at opposite ends. RRSP contributions are generally deductible and the money is taxed when it comes out. TFSA contributions are not deductible and withdrawals are tax-free. The annual TFSA dollar limit is {fact:ca_tfsa_limit}. The RRSP limit is the lesser of {fact:ca_rrsp_pct} of the previous year's earned income and {fact:ca_rrsp_limit}, plus unused room from earlier years.
+
+| Point | TFSA | RRSP |
+|---|---|---|
+| Contributions | Not tax deductible | Deductible, which can reduce tax |
+| Tax on withdrawals | None | Taxable, with tax withheld when you withdraw |
+| Yearly limit | {fact:ca_tfsa_limit}, set by the government | The lesser of {fact:ca_rrsp_pct} of earned income from the previous year and {fact:ca_rrsp_limit}, plus unused room |
+| When room starts to build | At 18, if you are a resident of Canada | From earned income, plus any unused room from earlier years |
+| Excess contribution | Taxed at 1% a month while the excess stays in | Taxed at 1% a month on the excess above {fact:ca_rrsp_buffer} over your limit |
+| Effect on income-tested benefits | None | Withdrawals count as income |
+
+## How does each account treat tax?
+
+An RRSP is a plan you establish for retirement saving, and the Canada Revenue Agency (CRA) registers it. Contributions you deduct lower your taxable income for the year. Income earned in the plan is usually exempt while the money stays inside, and the tax arrives when you take money out.
+
+A TFSA works like an investment account that holds cash or investments. There is no deduction for what you put in, but contributions, the income they earn and withdrawals are all tax-free. A self-directed TFSA can be taxed as a business if the holder trades with the frequency and experience of a professional trader.
+
+## How much can you put in each year?
+
+TFSA room starts to build at 18 for a resident of Canada. Each year adds the annual dollar limit, any unused room carries forward, and room is shared across all your TFSAs. A person who becomes a resident later only builds room from the years they were resident.
+
+RRSP room is your deduction limit. The CRA works it out from your unused room at the end of the previous year plus the lesser of {fact:ca_rrsp_pct} of last year's earned income and the annual dollar limit of {fact:ca_rrsp_limit}, adjusted for any pension adjustment. The last year you can contribute is the one in which you turn 71. Your notice of assessment and your CRA account show your own limit.
+
+## What happens if you put in too much?
+
+In each account an excess is taxed at 1% a month. For a TFSA, any amount over your room is taxable, even if the mistake was unintended, and you file a TFSA Return to report it. For an RRSP, the tax applies to contributions that exceed your deduction limit by more than {fact:ca_rrsp_buffer}, and it is reported on Form T1-OVP.
+
+## What happens when you take money out?
+
+A TFSA withdrawal is tax-free, and the amount is added back to your room on January 1 of the next calendar year. Re-contributing in the same year, without unused room to cover it, creates an excess.
+
+An RRSP withdrawal is taxable. Your financial institution withholds tax at a rate that depends on the amount and on whether you live in Canada, and the withholding may not cover everything you owe at your own rate. Locked-in RRSPs generally do not allow withdrawals. Withdrawals made under the Home Buyers' Plan follow different rules, covered on the [Home Buyers' Plan](/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/) page.
+
+## How do the accounts affect benefits?
+
+Income earned in a TFSA, and money withdrawn from it, does not count towards federal income-tested benefits such as Old Age Security (OAS), the Guaranteed Income Supplement (GIS), Employment Insurance (EI), the Canada Child Benefit and the Canada Workers Benefit. RRSP withdrawals are added to your net income, and net income decides whether you receive OAS and GIS and how much.
+
+## Where does the First Home Savings Account fit?
+
+A First Home Savings Account (FHSA) combines features of both: contributions are generally deductible, and a qualifying withdrawal for a first home is tax-free. Its participation room in the first year is {fact:ca_fhsa_annual}, with a lifetime limit of {fact:ca_fhsa_lifetime}. It is open only to first-time home buyers, so it has its own page: [First Home Savings Account](/ca/savings-and-investments/registered-accounts/first-home-savings-account/).
+
+## What this guide doesn't cover
+
+This guide leaves out what you can hold inside each account, spousal RRSPs, converting an RRSP at 71, TFSA rules for non-residents and what happens to either account when the holder dies. The [Tax-Free Savings Account](/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/) and [Registered Retirement Savings Plan](/ca/savings-and-investments/registered-accounts/rrsp-contribution-limit/) pages carry the yearly limits.
+","Canada Revenue Agency: What is a TFSA | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html
+Canada Revenue Agency: Before you contribute to a TFSA | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html
+Canada Revenue Agency: Withdrawing from a TFSA | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html
+Canada Revenue Agency: If you over-contribute to a TFSA | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/overcontribute.html
+Canada Revenue Agency: Registered Retirement Savings Plan (RRSP) | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/registered-retirement-savings-plan-rrsp.html
+Canada Revenue Agency: Contributions that affect your RRSP deduction limit | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html
+Canada Revenue Agency: Excess contributions to an RRSP | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-happens-you-over-your-rrsp-prpp-deduction-limit.html
+Canada Revenue Agency: Making RRSP withdrawals | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals.html
+Canada Revenue Agency: Tax rates on RRSP withdrawals | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html
+Canada Revenue Agency: First Home Savings Account (FHSA) | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html
+Service Canada: Eligibility for Old Age Security | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html",/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/|/ca/savings-and-investments/registered-accounts/rrsp-contribution-limit/|/ca/savings-and-investments/registered-accounts/first-home-savings-account/,published
