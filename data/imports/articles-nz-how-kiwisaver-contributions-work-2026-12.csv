@@ -1,0 +1,46 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,how-kiwisaver-contributions-work,"How KiwiSaver contributions work: you, your employer and the government","What comes out of your pay for KiwiSaver, what your employer must add, who can get the government contribution, and how a savings suspension and reaching retirement age change things.",How KiwiSaver Contributions Work,"KiwiSaver savings come from your pay, your employer and, for some members, the government. See how each part works and what a savings break changes.","KiwiSaver contributions come from up to three places: a share of your pay that you choose, a compulsory minimum from your employer, and a yearly government contribution for members who qualify. Employees pay from {fact:nz_ks_default} of their pay (the rate used if no other is chosen) up to {fact:nz_ks_max_rate}, in set steps. The employer's compulsory minimum is {fact:nz_ks_employer_min} of gross pay. Each part has its own conditions, and they do not all stop at the same time.
+
+## How much comes out of your pay?
+
+If you are an employee, your contribution is deducted from your before-tax pay at the rate you choose. Without a choice from you, the deduction is made at the default rate of {fact:nz_ks_default}. The top rate is {fact:nz_ks_max_rate}. A change of rate can be made through your employer, myIR or your provider. It is limited to one change in each {fact:nz_ks_sus_change}, unless your employer allows it more often.
+
+A member who wants to pay more than the top rate can make a payment straight to their scheme provider. A member who wants to pay less than the lowest rate can apply for a temporary rate reduction. People who are self-employed, not working or on a benefit are not paid through an employer, so their contributions follow the contract with their provider instead, which may set a minimum yearly sum or payment dates.
+
+The [KiwiSaver contributions](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/) page lists the contribution rates.
+
+## What does your employer pay?
+
+An employer must make a compulsory contribution of at least {fact:nz_ks_employer_min} of your gross salary or wages each time you are paid. It applies to employees aged 16 and over and under {fact:nz_ks_age} old who are in KiwiSaver and have KiwiSaver deducted from their pay. It does not apply where the employee belongs to a defined benefit scheme. An employer who already pays into a complying superannuation fund for the employee can split the compulsory amount between that fund and KiwiSaver, as long as the total is still at least the minimum.
+
+Employers pay tax on their contributions (employer superannuation contribution tax), and they send both the employee deductions and their own contributions to Inland Revenue (IRD) with the rest of their payroll deductions. IRD passes the money on to the member's KiwiSaver provider.
+
+If you are on a temporary rate reduction, your own rate falls to {fact:nz_ks_trr_rate}, and your employer can choose to lower their contribution to the same rate.
+
+## Who gets the government contribution?
+
+The government contribution is a yearly payment for members who contribute during the year from 1 July to 30 June. It is a set amount for every dollar you put in, up to a maximum of {fact:nz_ksgc_max} a year. To qualify, you must be between 16 and {fact:nz_ks_age} old and have an annual taxable income of {fact:nz_ksgc_income} or less.
+
+To receive the maximum, you must contribute {fact:nz_ksgc_own} of your own money in the year, and it must be paid in by 30 June. The figure is made up of your own money only: employer contributions, government contributions from earlier years and money transferred from Australian retirement schemes are left out. A member who pays in less still receives the same amount for every dollar put in, so half of that figure earns half of the maximum.
+
+Your provider applies for the contribution after 30 June, so it can take until the end of August to show in your account. A member who joins, turns 16 or reaches the upper age limit part-way through the year gets an amount based on the days they were eligible. The [KiwiSaver government contribution](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-government-contribution/) page has the figures in one place.
+
+## What happens if you stop contributing for a while?
+
+After {fact:nz_ks_sus_member} of membership, a savings suspension lasting from {fact:nz_ks_sus_min} to {fact:nz_ks_sus_max} is open to any member who has contributed. No reason is needed, and suspensions can follow one another. During a suspension, employer contributions stop unless your employment agreement says otherwise, and you may need to make voluntary payments if you still want the government contribution. You can restart your contributions at any time, though if the change falls within {fact:nz_ks_sus_change} of the last one, your employer must agree.
+
+A member with less than {fact:nz_ks_sus_member} of membership can apply for an early suspension only if they have made a contribution and are in, or likely to face, financial hardship for reasons outside their control. They must give IRD evidence, and the suspension is {fact:nz_ks_sus_min} by default, with up to {fact:nz_ks_sus_max} possible. The [KiwiSaver savings suspension](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-savings-suspension/) page covers how to apply.
+
+## What changes at retirement age?
+
+Your provider can release all of your savings once you are {fact:nz_ks_age} old. You can also keep contributing, although your employer may stop paying in, depending on your contract, and the government contribution ends once you reach that age. A salary or wage earner who wants to stop deductions gives their employer a non-deduction notice, and can restart them later with a KiwiSaver deduction form. Being in KiwiSaver does not stop you also getting New Zealand Superannuation at that age.
+
+## What this guide doesn't cover
+
+This guide leaves out choosing a provider or fund, how KiwiSaver income is taxed, opting out, and the other ways to take money out early. The [KiwiSaver contributions](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/) page has the rates.
+","Inland Revenue: How KiwiSaver works | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/how-kiwisaver-works
+Inland Revenue: Employee contributions | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/employee-contributions
+Inland Revenue: Employer contributions to KiwiSaver schemes and complying funds | https://www.ird.govt.nz/kiwisaver/kiwisaver-employers/contributions-and-deductions/employer-contributions-to-kiwisaver-and-complying-funds
+Inland Revenue: Getting the KiwiSaver government contribution | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/growing-my-kiwisaver-account/getting-the-kiwisaver-government-contribution
+Inland Revenue: Taking a savings break | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/making-changes-to-my-kiwisaver/taking-a-savings--break
+Inland Revenue: Getting my KiwiSaver savings when I retire | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-when-i-retire",/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-government-contribution/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-savings-suspension/,published
