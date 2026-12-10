@@ -108,6 +108,25 @@ Things learned:
 - The lifetime capital gains exemption figure is stated in the CRA guide "under proposed changes": the article says so. The capital gains inclusion rate is a card ({fact:ca_cg_incl}); the article says nothing about proposals to change it.
 - Near-copy: official lists and one-line rules score 75 to 95% until reordered; paraphrase each rule rather than keeping its order.
 
+## First batch: United States (5), approved by Richard 10 Dec 2026
+
+Topics came from the US page set (no US Search Console signal used). Written 10 Dec 2026, imported on MAMP only (article ids 21 to 25), awaiting Richard's review. Sources read live from the Mac: irs.gov, ssa.gov, medicare.gov and cms.gov (all allowlisted). Federal rules only. No new facts were needed. Most US figures carry `tax_year` 2027, so `{tax_year}` in these articles shows 2027.
+
+| # | Article (slug) | CSV | Links to | MAMP id |
+|---|---|---|---|---|
+| 1 | Traditional vs Roth IRA: how the two accounts differ (`traditional-vs-roth-ira-differences`) | `articles-us-traditional-vs-roth-ira-2026-12.csv` | IRA contribution limits, Required minimum distributions, Early retirement withdrawal penalty | 24 |
+| 2 | When to claim Social Security (`when-to-claim-social-security-retirement-age-and-earnings-test`) | `articles-us-when-to-claim-social-security-2026-12.csv` | Retirement age, Earnings test, COLA, Taxation of benefits | 25 |
+| 3 | Medicare enrollment: when to sign up and what late enrollment costs (`medicare-enrollment-when-to-sign-up-and-late-penalties`) | `articles-us-medicare-enrollment-and-late-penalties-2026-12.csv` | Enrollment periods, Late enrollment penalties, Part B premium, Part D costs | 21 |
+| 4 | Self-employment tax and estimated payments (`self-employment-tax-and-estimated-tax-payments`) | `articles-us-self-employment-tax-and-estimated-payments-2026-12.csv` | Self-employment tax, Estimated tax payments, Late filing and payment penalties, QBI deduction | 22 |
+| 5 | Selling your home: the capital gains exclusion and the NIIT (`selling-your-home-capital-gains-exclusion-and-niit`) | `articles-us-selling-a-home-taxes-2026-12.csv` | Home sale gain exclusion, Capital gains tax, Net investment income tax | 23 |
+
+Things learned:
+- Several IRS pages (Traditional and Roth IRAs, Roth comparison chart, IRA deduction limits) still show 2023 and 2024 figures and age 72 for required distributions: use the "Retirement topics" pages and the newsroom limits release, and never take a limit from the older pages. IRS pages carry a very long menu; the text starts after "Search Home".
+- The IRS capital gains topic gives the 0%, 15% and 20% thresholds for 2025: the article leaves the thresholds out and points to the Capital Gains Tax page.
+- The IRS estimated tax page does not list the four due dates in the text the fetcher sees, so the article names no dates.
+- Years facts render "62 years", so write "when you are {fact:us_ss_earliest_age} old"; a months fact renders "7 months" (write "a period of {fact:...}").
+- The Medicare Part D out-of-pocket limit fact was left out because the page it cites names 2026 while other figures are 2027.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
