@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,medicare-enrollment-when-to-sign-up-and-late-penalties,Medicare enrollment: when to sign up and what late enrollment costs,"When you can first sign up for Medicare, when coverage starts, how a Special Enrollment Period works with job-based coverage, and how late penalties for Parts A, B and D are worked out.",When to Sign Up for Medicare,"Your Initial Enrollment Period lasts 7 months around turning 65. See when coverage starts and how the Part A, B and D late penalties are worked out.","Most people first sign up for Medicare during an Initial Enrollment Period of {fact:us_mcr_iep_months} around their 65th birthday. It starts {fact:us_mcr_iep_before} before the month you turn 65 and ends {fact:us_mcr_iep_after} after that month. If you miss it and have no other qualifying coverage, you may have to wait for the General Enrollment Period, which runs from January 1 to March 31 each year, and pay a late enrollment penalty. Late enrollment penalties differ by part: {fact:us_mcr_b_pct} of the standard Part B premium for each full 12-month period, {fact:us_mcr_d_pct} of a base premium for each month for Part D, and a {fact:us_mcr_a_pct} higher Part A premium for people who have to buy Part A.
+
+| Part | Late enrollment penalty |
+|---|---|
+| Part A (only if you have to buy it) | Premium goes up {fact:us_mcr_a_pct}, for twice the number of years you could have signed up but did not |
+| Part B | {fact:us_mcr_b_pct} for each full 12-month period you could have signed up but did not, added to the premium for as long as you have Part B |
+| Part D | {fact:us_mcr_d_pct} for each month without creditable drug coverage after a gap of {fact:us_mcr_d_days} or more, added for as long as you have drug coverage |
+
+## When does coverage start?
+
+Every Medicare start date falls on the first day of a month. For Part B (and Part A if you have to buy it), the start date depends on when you sign up during your Initial Enrollment Period. Signing up ahead of your 65th birthday month means coverage begins in that birthday month. Signing up in the birthday month itself, or in any of the 3 months after it, means coverage begins the month after you sign up. Premium-free Part A starts the month you turn 65, and you can sign up for it any time after that, with coverage going back up to 6 months.
+
+## What if you have coverage through a job?
+
+People who have job-based health insurance, from their own or their spouse's work, can use a Special Enrollment Period to sign up for Part B without a penalty. The window opens in the month after your Initial Enrollment Period closes and stays open until {fact:us_mcr_sep_months} after the job or the group plan ends, whichever is earlier. Enrolling in Part B while you or your spouse is working, or within the first full month after employer coverage ends, lets you request a Part B start up to 3 months later. COBRA and retiree coverage do not count as job-based coverage for this purpose, so losing them does not open a Special Enrollment Period.
+
+## How is the Part B penalty worked out?
+
+The penalty is {fact:us_mcr_b_pct} of the standard Part B premium for each full 12-month period you could have signed up but did not. A person who waited 2 full years and did not qualify for a Special Enrollment Period pays 20% on top of the standard premium, which for {tax_year} is {fact:us_mc_partb_premium} a month. The result is rounded to the nearest ten cents and charged each month for as long as you have Part B. The standard premium and the {fact:us_mc_partb_deductible} yearly Part B deductible are on the [Medicare Part B Premium](/us/social-security-and-retirement/medicare/medicare-part-b-premium/) page. People with higher incomes pay more: the premium rises above {fact:us_mc_irmaa_single} on an individual return and {fact:us_mc_irmaa_joint} on a joint return.
+
+## How is the Part D penalty worked out?
+
+You pay {fact:us_mcr_d_pct} of the national base beneficiary premium, which is {fact:us_mcr_d_base} for {tax_year}, for each month you went without creditable drug coverage after your first chance to join. For example, if you waited 14 months and did not have creditable drug coverage, the penalty is 14% of the national base premium, rounded to the nearest ten cents, added to your plan's premium. You generally do not pay a Part D penalty if you had creditable coverage or qualify for Extra Help. See the [Medicare Late Enrollment Penalties](/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/) page.
+
+## Who pays a Part A premium?
+
+About 99% of beneficiaries have no Part A premium, because Social Security records show at least 40 quarters of Medicare-covered work. People age 65 and older who have fewer than 40 quarters pay a premium to enroll, which is {fact:us_mc_parta_reduced} a month for {tax_year} with 30 to 39 quarters of coverage, and {fact:us_mc_parta_full} a month with fewer than 30. Only those who must buy Part A can face a Part A late penalty.
+
+## What this guide doesn't cover
+
+This guide leaves out Medicare Advantage plans, Medigap policies, Extra Help, Medicare Savings Programs, coverage based on End-Stage Renal Disease, and the other Special Enrollment Periods. See the [Medicare Enrollment Periods](/us/social-security-and-retirement/medicare/medicare-enrollment-periods/) and [Medicare Part D Costs](/us/social-security-and-retirement/medicare/medicare-part-d-costs/) pages.
+","Medicare.gov: When does Medicare coverage start? | https://www.medicare.gov/basics/get-started-with-medicare/sign-up/when-does-medicare-coverage-start
+Medicare.gov: Avoid late enrollment penalties | https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties
+Centers for Medicare & Medicaid Services: Medicare Parts A and B premiums and deductibles fact sheet | https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles
+Social Security Administration: Starting your retirement benefits early | https://www.ssa.gov/benefits/retirement/planner/agereduction.html",/us/social-security-and-retirement/medicare/medicare-enrollment-periods/|/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/|/us/social-security-and-retirement/medicare/medicare-part-b-premium/|/us/social-security-and-retirement/medicare/medicare-part-d-costs/,published
