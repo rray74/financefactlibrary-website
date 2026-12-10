@@ -15,8 +15,14 @@
  *                   the time and the house style keeps them out of the text.
  *                   Only for a page that has been reviewed: a never-reviewed page has
  *                   no "last review" to compare with.
- *   ai_findings     the latest AI check of the saved text found problems
- *                   (only when that check was of the text as saved)
+ *   ai_findings     the latest AI check of the saved text found problems: a
+ *                   figure or sentence that contradicts the source or looks
+ *                   wrong (only when that check was of the text as saved)
+ *   ai_notes        the same check has only notes: a condition left out or a
+ *                   heading that doesn't quite match its section
+ *                   (TEXT_CHECK_NOTE_KINDS). The text is not wrong, so this
+ *                   ranks below the reasons above it. A page with both kinds
+ *                   of finding shows ai_findings only.
  *   placeholder     a placeholder in the saved text no longer works, e.g.
  *                   its fact was retired, so readers see nothing there
  *   search_listing  shown in search often, near the top, but hardly ever
@@ -52,6 +58,7 @@ const REVIEW_FLAG_LABELS = [
     'ai_findings'    => 'AI check found problems',
     'placeholder'    => 'Placeholder not working',
     'figure_changed' => 'Figure changed',
+    'ai_notes'       => 'AI check has notes',
     'search_listing' => 'Search listing not clicked',
     'yearly'         => 'Yearly review due',
 ];
@@ -123,10 +130,17 @@ function reviewFlagReasons(PDO $pdo, array $page): array
     $check = getSubjectTextCheck($subjectId);
     if ($check && $check['findings'] && $check['text_hash'] === textCheckHash($fields)) {
         $accuracy = array_filter($check['findings'], fn($f) => !in_array($f['kind'], TEXT_CHECK_STYLE_KINDS, true));
-        $count = count($accuracy);
-        if ($count > 0) {
-            $reasons[] = ['kind' => 'ai_findings', 'detail' => "$count problem" . ($count === 1 ? '' : 's')
-                . ' found on ' . date('j M', strtotime($check['checked_at'])) . '.'];
+        // Split what is left: real problems (contradicts the source, likely wrong...) and notes (something left
+        // out, a heading that doesn't quite fit), which get the lighter flag.
+        $notes = array_filter($accuracy, fn($f) => in_array($f['kind'], TEXT_CHECK_NOTE_KINDS, true));
+        $problems = count($accuracy) - count($notes);
+        $checkedOn = date('j M', strtotime($check['checked_at']));
+        if ($problems > 0) {
+            $reasons[] = ['kind' => 'ai_findings', 'detail' => "$problems problem" . ($problems === 1 ? '' : 's')
+                . ' found on ' . $checkedOn . '.'];
+        } elseif ($notes) {
+            $reasons[] = ['kind' => 'ai_notes', 'detail' => count($notes) . ' note' . (count($notes) === 1 ? '' : 's')
+                . ' on ' . $checkedOn . ': something left out or a heading that does not quite match. The text is not wrong.'];
         }
     }
 

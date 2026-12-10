@@ -1028,6 +1028,15 @@ const TEXT_CHECK_KINDS = [
 const TEXT_CHECK_STYLE_KINDS = ['duplicated', 'unneeded_section', 'house_style', 'copied_from_source', 'advice'];
 
 /**
+ * Findings that say the text is right but could say more or word a heading better: a condition or deadline left out
+ * (missing_exception) or a heading that claims slightly more or less than its section (heading_mismatch). They are
+ * real notes, but not errors: on the dashboard they raise the lighter "AI check has notes" flag, never "AI check
+ * found problems" (includes/review-flags.php). Added 10 Dec 2026: after the Singapore second wave was fixed, its
+ * leftover omission notes still put 16 pages at the top of "Needs reviewing" as if they were wrong.
+ */
+const TEXT_CHECK_NOTE_KINDS = ['missing_exception', 'heading_mismatch'];
+
+/**
  * A fingerprint of the four fields, so a stored check can be matched to
  * the text it checked. Whitespace differences don't count, so the text
  * in the boxes and the same text once saved match.
