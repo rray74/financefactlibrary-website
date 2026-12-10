@@ -1,0 +1,43 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,how-cpf-contributions-work-rates-ceilings-and-top-ups,"How CPF contributions work: rates, wage ceilings and top-ups","How CPF contributions work in Singapore: who pays and at what rate by age, how the wage ceilings limit them, which accounts the money goes into, and how top-ups earn tax relief.",How CPF Contributions Work in Singapore,"CPF contribution rates fall with age and apply up to wage ceilings. See who contributes, where the money goes and how top-ups earn tax relief.","The Central Provident Fund (CPF) is a payroll contribution and a savings scheme, not a tax. Employers must contribute for employees who are Singapore Citizens or Permanent Residents, and the employee contributes too, as a share of monthly wages that falls with age. For employees aged 55 and below, the employer pays {fact:sg_cpf_er_55} and the employee {fact:sg_cpf_ee_55}, a total of {fact:sg_cpf_tot_55} of wages. Contributions are worked out on wages up to a monthly Ordinary Wage ceiling of {fact:sg_cpf_ow_ceiling}, and a yearly ceiling of {fact:sg_cpf_annual_ceiling} limits the total wages that count in a year.
+
+| Employee's age | Employer | Employee | Total |
+|---|---|---|---|
+| 55 and below | {fact:sg_cpf_er_55} | {fact:sg_cpf_ee_55} | {fact:sg_cpf_tot_55} |
+| Above 55 to 60 | {fact:sg_cpf_er_60} | {fact:sg_cpf_ee_60} | {fact:sg_cpf_tot_60} |
+| Above 60 to 65 | {fact:sg_cpf_er_65} | {fact:sg_cpf_ee_65} | {fact:sg_cpf_tot_65} |
+| Above 65 to 70 | {fact:sg_cpf_er_70} | {fact:sg_cpf_ee_70} | {fact:sg_cpf_tot_70} |
+| Above 70 | {fact:sg_cpf_er_71} | {fact:sg_cpf_ee_71} | {fact:sg_cpf_tot_71} |
+
+These are the rates for a Singapore Citizen or a Permanent Resident in the third year of that status or later, on monthly wages above S$750. Permanent Residents in their first two years have their own tables.
+
+## Who must receive CPF contributions?
+
+An employer must contribute CPF for an employee who is a Singapore Citizen or Permanent Resident employed under a contract of service, and who earns total wages of more than S$50 a month. Full-time, part-time, temporary, contract and casual employees all count. Some employees are exempt, including students who meet the exemption criteria and foreigners. A Singapore Citizen or Permanent Resident working in Singapore for an overseas employer is still covered. Self-employed people are not employees: they must make mandatory MediSave contributions instead.
+
+## Which pay counts as wages?
+
+Wages that attract CPF include the basic wage, overtime pay, cash incentives, allowances, bonuses and commissions. Termination benefits, reimbursements and benefits in kind are not wages. Wages are either Ordinary Wages or Additional Wages. Ordinary Wages are given for the employee's work in that month and are payable by the {fact:sg_cpf_ow_due}th of the following month, such as a monthly salary. Wages that do not meet those conditions, such as an annual performance bonus, are Additional Wages.
+
+## How do the wage ceilings limit contributions?
+
+The Ordinary Wage ceiling is the most Ordinary Wages that attract CPF in a calendar month, which is {fact:sg_cpf_ow_ceiling}. As an illustration, an employee whose Ordinary Wages are S$9,000 has contributions worked out only on the ceiling amount, {fact:sg_cpf_ow_ceiling}. The Additional Wage ceiling works over a calendar year, and it is {fact:sg_cpf_annual_ceiling} minus the Ordinary Wages that attracted CPF in the year. Each age band's rates begin on the first day of the month after the relevant birthday: the 55th, 60th, 65th or 70th. See the [CPF Contribution Rates](/sg/pensions-and-retirement/cpf/cpf-contribution-rates-singapore/) and [CPF Wage Ceilings](/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/) pages.
+
+## Where does the money go?
+
+Contributions build savings in three accounts: the Ordinary Account, the MediSave Account and the Special Account. At 55 the Special Account makes way for a Retirement Account. MediSave is the healthcare savings account: it covers medical expenses such as hospitalisation and outpatient treatment, and premiums for MediShield Life and other approved insurance.
+
+## Can you add more, and does it earn tax relief?
+
+You can make cash top-ups to your own Special or Retirement Account and to your loved ones'. Tax relief on cash top-ups is limited to {fact:sg_topup_self} for topping up your own account and {fact:sg_topup_family} for topping up the accounts of loved ones (parents, parents-in-law, grandparents, grandparents-in-law, a spouse and siblings) in each calendar year, {fact:sg_topup_total} in all. The relief goes to the giver and not the recipient. Transfers of existing CPF savings earn no tax relief. A top-up cannot be undone, and the money is set aside to fund monthly payouts.
+
+Members who are 55 or older, have yet to meet the Basic Retirement Sum and qualify under the Matched Retirement Savings Scheme can receive a matching grant of up to {fact:sg_topup_match} a year, with a lifetime limit of {fact:sg_topup_match_life}. The cash top-up that attracts the grant does not also get tax relief. See the [CPF Top-Ups and Tax Relief](/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/) and [CPF Matching Grants](/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/) pages.
+
+## What this guide doesn't cover
+
+This guide leaves out the first two years of Permanent Resident status, how contributions are split across the accounts, the Self-Employed Scheme, platform workers, the interest rates on CPF savings and voluntary contributions.
+","CPF Board: How much CPF contributions to pay | https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay
+CPF Board: What constitutes wages for CPF contributions | https://www.cpf.gov.sg/employer/employer-obligations/what-constitutes-wages-for-cpf-contributions
+CPF Board: Saving as an employee with CPF contributions | https://www.cpf.gov.sg/member/growing-your-savings/cpf-contributions/saving-as-an-employee
+CPF Board: CPF overview | https://www.cpf.gov.sg/member/cpf-overview
+CPF Board: Boost your retirement savings with cash top-ups and CPF transfers | https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/top-up-to-enjoy-higher-retirement-payouts",/sg/pensions-and-retirement/cpf/cpf-contribution-rates-singapore/|/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/,published
