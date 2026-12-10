@@ -1,0 +1,37 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,buying-your-first-home-in-ireland-schemes-and-mortgage-rules,"Buying your first home in Ireland: First Home Scheme, Help to Buy and mortgage rules","How the First Home Scheme, Help to Buy and the Central Bank's mortgage limits differ, what each requires, how the first two can be combined, and what stamp duty applies to a residential purchase.",First Home Scheme and Help to Buy,"Compare the First Home Scheme, Help to Buy and the Central Bank mortgage limits for first-time buyers in Ireland, and see how stamp duty is charged.","Three separate things shape a first home purchase in Ireland. The First Home Scheme (FHS) is shared equity: it can supply up to {fact:ie_fhs_max} of the price in return for a share of ownership. Help to Buy (HTB) refunds income tax and Deposit Interest Retention Tax (DIRT) you have paid, up to {fact:ie_htb_max}. And the Central Bank's mortgage measures set how much a lender may advance: up to {fact:ie_mm_lti_ftb} gross income for a first-time buyer, with a minimum deposit of {fact:ie_mm_dep}. The FHS and HTB can be used together.
+
+| | First Home Scheme | Help to Buy | Central Bank mortgage measures |
+|---|---|---|---|
+| What it is | Shared equity: the FHS takes a percentage ownership in the home | A refund of income tax and DIRT paid | Limits on lending |
+| Main figure | Up to {fact:ie_fhs_max} of the price ({fact:ie_fhs_max_htb} with HTB) | Up to {fact:ie_htb_max} a property | {fact:ie_mm_lti_ftb} income, {fact:ie_mm_dep} deposit |
+| Who runs it | First Home Scheme Ireland DAC | Revenue | Central Bank of Ireland |
+
+## What are the Central Bank mortgage measures?
+
+The measures limit how much you can borrow through a loan-to-income limit and a loan-to-value limit. First-time buyers can borrow up to {fact:ie_mm_lti_ftb} their gross income, and second and subsequent buyers up to {fact:ie_mm_lti_ssb}. The minimum deposit is {fact:ie_mm_dep} for first-time buyers and for second and subsequent buyers, and {fact:ie_mm_dep_btl} for buy-to-let buyers. Lenders can go above the limits for a share of their lending: {fact:ie_mm_allow_ftb} of first-time buyer lending. See the [Central Bank Mortgage Measures](/ie/mortgages-and-property/buying-property/mortgage-measures-ireland/) page.
+
+## How does the First Home Scheme work?
+
+The FHS bridges the gap between your deposit and mortgage and the price of the home. It is not a loan. In return for its funds the FHS takes a share of ownership, and the share it holds moves with the value of your home. FHS funding is capped at {fact:ie_fhs_max} of the purchase price or build cost, and at {fact:ie_fhs_max_htb} where Help to Buy is also used. No equity share can be smaller than {fact:ie_fhs_min_pct} of the price or {fact:ie_fhs_min_eur}, whichever is more.
+
+Eligibility starts with being older than {fact:ie_fhs_age}, being a first-time buyer or other eligible homebuyer and holding mortgage approval from a participating lender. You must borrow the maximum your lender will offer, up to {fact:ie_fhs_multiple}, and have a deposit of at least {fact:ie_fhs_deposit} of the price. Qualifying homes are newly built houses or apartments in private developments, self-builds on privately owned sites, and a rented home being bought after the landlord served a notice of termination because the landlord is selling it. It must also be below the price ceiling for its local authority area, which runs from {fact:ie_fhs_c500} in areas such as Dublin City and Cork City to {fact:ie_fhs_c375} in counties such as Carlow and Offaly. There is no charge on the equity facility for the first {fact:ie_fhs_free_years}, and a service charge applies from year six. The [First Home Scheme](/ie/mortgages-and-property/first-home-buyers/first-home-scheme/) page has the ceilings.
+
+## How does Help to Buy work?
+
+HTB refunds the income tax and DIRT you paid in the four years before your application. The amount is the lowest of {fact:ie_htb_max}, {fact:ie_htb_share} of the purchase value or approved valuation, and the tax you paid. USC and PRSI are not counted. You must be a first-time purchaser of a newly built home or a self-build with a value of no more than {fact:ie_htb_price_limit}, live in it as your main home for {fact:ie_htb_live_years}, and take out a mortgage of at least {fact:ie_htb_mortgage_min} of the value. The contract must be signed, or the first part of a self-build mortgage drawn down, between 1 January 2017 and 31 December 2029. The refund is paid to the developer or, for a self-build, to a bank account with your mortgage provider. See the [Help to Buy](/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/) page.
+
+## What does stamp duty cost?
+
+Stamp Duty on residential property is {fact:ie_sd_res_rate1} on the first {fact:ie_sd_res_t1} of the price, {fact:ie_sd_res_rate2} on the part between {fact:ie_sd_res_t1} and {fact:ie_sd_res_t2}, and {fact:ie_sd_res_rate3} on anything above that. See the [Stamp Duty](/ie/mortgages-and-property/buying-property/stamp-duty-ireland/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out local authority affordable purchase schemes, the details of how the equity share is bought back, VAT on newly built homes, legal and valuation costs and how a lender assesses an application.
+","First Home Scheme: Eligibility | https://www.firsthomescheme.ie/about-the-scheme/eligibility/
+First Home Scheme: Property price ceilings | https://www.firsthomescheme.ie/about-the-scheme/property-price-ceilings/
+First Home Scheme: Service charges | https://www.firsthomescheme.ie/about-the-scheme/service-charges/
+Revenue: Who can claim Help to Buy | https://www.revenue.ie/en/property/help-to-buy-incentive/who-can-claim-htb.aspx
+Revenue: How much can you claim under Help to Buy | https://www.revenue.ie/en/property/help-to-buy-incentive/how-much-can-you-claim.aspx
+Central Bank of Ireland: What are the mortgage measures? | https://www.centralbank.ie/consumer-hub/explainers/what-are-the-mortgage-measures
+Revenue: Stamp Duty rates on residential property | https://www.revenue.ie/en/property/stamp-duty/residential-property/rates.aspx",/ie/mortgages-and-property/first-home-buyers/first-home-scheme/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/|/ie/mortgages-and-property/buying-property/mortgage-measures-ireland/|/ie/mortgages-and-property/buying-property/stamp-duty-ireland/,published
