@@ -1,0 +1,453 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+IE,PAYE,paye,Pay As You Earn,"The system that deducts income tax from pay, pensions and some other income before it reaches you. Income taxed this way qualifies for the Employee Tax Credit.","PAYE, or Pay As You Earn, is the system under which tax is deducted from taxable pay before the person is paid. Revenue's page on the Employee Tax Credit describes PAYE income as including salary, benefit in kind, occupational pensions and income paid by the Department of Social Protection (DSP).
+
+## Why it matters
+
+Whether income is taxed under PAYE decides which credit relieves it. The Employee Tax Credit is for PAYE income, while the Earned Income Credit covers earnings that do not come through PAYE, such as self-employed income. Pay taxed under PAYE is still subject to its own separate charges for the Universal Social Charge and Pay Related Social Insurance.
+
+## Where you see it
+
+Credits are claimed against PAYE income in myAccount, under the PAYE Services card.",https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/employee-tax-credit/index.aspx,Revenue,exact,published,/ie/tax/income-tax/income-tax-rates-and-bands-ireland/|/ie/tax/income-tax/income-tax-credits-ireland/|/ie/tax/income-tax/universal-social-charge/|/ie/tax/social-insurance/prsi-contribution-rates/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/|/ie/mortgages-and-property/renting/rent-tax-credit/|/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/|/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/|/ie/tax/rental-income/rent-a-room-relief-ireland/|/ie/tax/savings-tax/deposit-interest-retention-tax-ireland/|/ie/tax/tax-reliefs/health-expenses-relief-ireland/|/ie/tax/tax-reliefs/remote-working-relief-ireland/|/ie/tax/tax-reliefs/charitable-donation-relief-ireland/,employee-tax-credit|earned-income-credit|tax-credit
+IE,Tax credit,tax-credit,tax credits,"An amount that reduces the income tax you are due to pay for a tax year. It lowers the tax itself, not the income that is taxed, and it needs a tax liability to offset.","A tax credit is taken off the income tax you would otherwise owe. Revenue describes the Rent Tax Credit, for example, as something that reduces the amount of Income Tax you are due to pay for a tax year, and says you must have an Income Tax liability to offset against it.
+
+## Credits and relief from other charges
+
+If a credit is larger than the tax due, only the tax due can be offset, so the credit cannot be used in full. A credit does not provide relief against the Universal Social Charge or Pay Related Social Insurance, which are separate charges.
+
+## Credits are not the same as the rate band
+
+Ireland works out income tax at the rates and then reduces it by the credits. There is no personal allowance. The standard rate band is a separate part of the calculation and is not a credit.",https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/how-much-claim.aspx,Revenue,auto,published,/ie/tax/income-tax/income-tax-rates-and-bands-ireland/|/ie/tax/income-tax/income-tax-credits-ireland/|/ie/mortgages-and-property/renting/rent-tax-credit/|/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/|/ie/tax/tax-reliefs/charitable-donation-relief-ireland/,employee-tax-credit|earned-income-credit|paye
+IE,Employee Tax Credit,employee-tax-credit,,"A tax credit for people with income taxed under PAYE, such as salary, occupational pensions and Department of Social Protection payments. It is limited by how much PAYE income you have.","The Employee Tax Credit can be claimed by people who receive income that is taxable under the PAYE system. Revenue lists salary, benefit in kind, occupational pensions and income from the Department of Social Protection among the examples.
+
+## How it is limited
+
+The amount depends on yearly PAYE income, and the credit is capped when that income is low. A person is entitled to only one Employee Tax Credit, however many employments they have. Where a married couple or civil partners both have PAYE income, each is entitled to claim, and the credit cannot be transferred to the other.
+
+## Who cannot claim it
+
+Proprietary directors, and certain family members of the person paying the income, cannot claim it. They may be entitled to the Earned Income Credit instead. The two credits together are subject to a combined limit.",https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/employee-tax-credit/index.aspx,Revenue,auto,published,/ie/tax/income-tax/income-tax-rates-and-bands-ireland/|/ie/tax/income-tax/income-tax-credits-ireland/|/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/,paye|earned-income-credit|proprietary-director|tax-credit
+IE,Earned Income Credit,earned-income-credit,Earned Income Tax Credit,"A tax credit for pay that is earned but not taxed under PAYE, including self-employed earnings and pay of proprietary directors. It is separate from the Employee Tax Credit.","The Earned Income Credit is allowed in respect of pay that you earn. Revenue describes it as separate from the Employee Tax Credit, because it can also be claimed by people who are self-employed. Examples of qualifying income include self-employed earned income and pay earned by proprietary directors.
+
+## What it does not cover
+
+The credit is not available against passive or investment income. Where a person has income that qualifies for both credits, the two together cannot exceed a combined limit.
+
+## Couples who are jointly assessed
+
+Revenue's worked examples show a jointly assessed couple each being due a credit based on their own earned income.",https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/earned-income-credit/index.aspx,Revenue,auto,published,/ie/tax/income-tax/income-tax-credits-ireland/|/ie/tax/income-tax/income-tax-rates-and-bands-ireland/,employee-tax-credit|proprietary-director|paye|tax-credit
+IE,Proprietary director,proprietary-director,proprietary directors,A director who is the beneficial owner of a company and can directly or indirectly control more than a set share of its ordinary share capital.,"Revenue defines a proprietary director as a director who is the beneficial owner of a company and who can directly or indirectly control more than a set proportion of the company's ordinary share capital.
+
+## Why it matters for credits
+
+The Employee Tax Credit cannot be claimed by proprietary directors, or by their spouse or civil partner, on income directly related to the directorship. Pay earned by a proprietary director can instead qualify for the Earned Income Credit.
+
+Children of proprietary directors can claim the Employee Tax Credit only if conditions on PRSI class, PAYE deduction and time or pay are met.",https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/income-and-employment/employee-tax-credit/index.aspx,Revenue,auto,published,/ie/tax/income-tax/income-tax-credits-ireland/|/ie/tax/social-insurance/prsi-contribution-rates/,employee-tax-credit|earned-income-credit
+IE,Universal Social Charge (USC),universal-social-charge,USC,A charge on total income that is separate from income tax and PRSI. Whether you pay the standard or the reduced rates depends on your circumstances.,"The Universal Social Charge, or USC, is a tax payable on your total income. Revenue says that, depending on circumstances, a person pays USC at the standard rate or the reduced rate.
+
+## What counts as income
+
+Total income for USC includes employment income, taxable employer benefits, self-employed income, rental income, share option gains and dividend income. Some types of income are exempt. Certain capital allowances can be deducted before USC is calculated.
+
+## What it is not
+
+USC is not income tax and is not PRSI. There is no relief from USC for employee pension contributions. Taxable payments from the Department of Social Protection are not subject to USC, and USC does not apply to deposit interest.",https://www.revenue.ie/en/jobs-and-pensions/usc/index.aspx,Revenue,exact,published,/ie/tax/income-tax/income-tax-rates-and-bands-ireland/|/ie/tax/income-tax/universal-social-charge/|/ie/tax/social-insurance/prsi-contribution-rates/|/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/|/ie/mortgages-and-property/renting/rent-tax-credit/|/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/|/ie/tax/rental-income/rent-a-room-relief-ireland/|/ie/tax/savings-tax/deposit-interest-retention-tax-ireland/|/ie/tax/tax-reliefs/remote-working-relief-ireland/|/ie/work-and-benefits/disability-and-caring/invalidity-pension-ireland/|/ie/work-and-benefits/families-and-children/working-family-payment-ireland/|/ie/work-and-benefits/families-and-children/parents-benefit-ireland/|/ie/work-and-benefits/families-and-children/paternity-benefit-ireland/|/ie/work-and-benefits/families-and-children/adoptive-benefit-ireland/|/ie/work-and-benefits/government-payments/illness-benefit-ireland/|/ie/work-and-benefits/pay-and-leave/maternity-benefit-ireland/,pay-related-social-insurance|paye|deposit-interest-retention-tax
+IE,Pay Related Social Insurance (PRSI),pay-related-social-insurance,PRSI,Social insurance contributions paid on pay or income. The class a person pays in affects which social welfare payments they may qualify for.,"Pay Related Social Insurance, or PRSI, is the social insurance system through which people build up a contribution record. The Department of Social Protection links several payments to that record: for example, State Pension (Contributory) is a weekly payment based on your social insurance contribution record, and Jobseeker's Pay-Related Benefit depends on having paid enough PRSI.
+
+## Classes
+
+Employees are placed in a PRSI class, and the class and the level of income decide the rate paid by the employee and by the employer. The Department publishes the rates for Class A, which covers most employees.
+
+## A separate charge
+
+PRSI is not income tax and not the Universal Social Charge. Each has its own page, rates and rules.",https://www.gov.ie/en/department-of-social-protection/publications/prsi-class-a-rates/,Department of Social Protection,exact,published,/ie/tax/social-insurance/prsi-contribution-rates/|/ie/pensions-and-retirement/state-pension/state-pension-contributory/|/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/|/ie/work-and-benefits/ending-a-job/redundancy-payments-ireland/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/|/ie/mortgages-and-property/renting/rent-tax-credit/|/ie/pensions-and-retirement/state-pension/state-pension-non-contributory-ireland/|/ie/pensions-and-retirement/state-pension/bereaved-partners-contributory-pension-ireland/|/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/|/ie/tax/income-tax/income-tax-rates-and-bands-ireland/|/ie/tax/income-tax/universal-social-charge/|/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/|/ie/tax/rental-income/rent-a-room-relief-ireland/|/ie/tax/savings-tax/deposit-interest-retention-tax-ireland/|/ie/tax/tax-reliefs/remote-working-relief-ireland/|/ie/work-and-benefits/disability-and-caring/disability-allowance-ireland/|/ie/work-and-benefits/disability-and-caring/invalidity-pension-ireland/|/ie/work-and-benefits/disability-and-caring/blind-pension-ireland/|/ie/work-and-benefits/disability-and-caring/carers-benefit-ireland/|/ie/work-and-benefits/families-and-children/working-family-payment-ireland/|/ie/work-and-benefits/families-and-children/parents-benefit-ireland/|/ie/work-and-benefits/families-and-children/paternity-benefit-ireland/|/ie/work-and-benefits/families-and-children/adoptive-benefit-ireland/|/ie/work-and-benefits/government-payments/illness-benefit-ireland/|/ie/work-and-benefits/pay-and-leave/maternity-benefit-ireland/|/ie/work-and-benefits/pay-and-leave/maternity-leave-ireland/,prsi-class-a|universal-social-charge|jobseekers-pay-related-benefit
+IE,PRSI Class A,prsi-class-a,Class A PRSI|Class A,"The PRSI class for people in industrial, commercial and service-type employment under a contract of service, and for civil and public servants recruited from a set date.","PRSI Class A is the class used for most employees. The Department of Social Protection describes it as covering people in industrial, commercial and service-type employment under a contract of service, who have a minimum level of reckonable pay each week from all employments, and civil and public servants recruited from a set date.
+
+## Age
+
+The class applies to employees within an age range, and to people under an upper age who are not getting a State Pension (Contributory).
+
+## Rates
+
+The rates are set by weekly income band, with subclasses, and differ for the employee and the employer. They are published on the Department's page and on this site's PRSI rates page.
+
+## Why the class matters
+
+The Redundancy Payment Scheme covers employees who are insured for all benefits, which generally means an employee who pays Class A PRSI.",https://www.gov.ie/en/department-of-social-protection/publications/prsi-class-a-rates/,Department of Social Protection,auto,published,/ie/tax/social-insurance/prsi-contribution-rates/|/ie/pensions-and-retirement/state-pension/state-pension-contributory/|/ie/work-and-benefits/ending-a-job/redundancy-payments-ireland/|/ie/work-and-benefits/disability-and-caring/invalidity-pension-ireland/|/ie/work-and-benefits/families-and-children/paternity-benefit-ireland/|/ie/work-and-benefits/families-and-children/adoptive-benefit-ireland/|/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/|/ie/work-and-benefits/government-payments/illness-benefit-ireland/|/ie/work-and-benefits/pay-and-leave/maternity-benefit-ireland/,pay-related-social-insurance|statutory-redundancy-payment
+IE,Deposit Interest Retention Tax (DIRT),deposit-interest-retention-tax,DIRT,A tax that Irish financial institutions deduct from deposit interest paid or credited to Irish residents before they pay it to the account holder.,"Deposit Interest Retention Tax, or DIRT, is deducted by Irish financial institutions from deposit interest paid or credited to the accounts of Irish residents. Revenue lists the institutions as licensed banks and building societies of EU Member States, trustee savings banks, the Post Office Savings Bank and credit unions.
+
+## A final liability tax
+
+Revenue calls DIRT a final liability tax. This means the institution deducts the tax before paying the interest, and the account holder can ask the provider for a statement of the amount deducted.
+
+## Other charges
+
+In some circumstances Pay Related Social Insurance may also be payable on the interest received. The Universal Social Charge does not apply to deposit interest.",https://www.revenue.ie/en/additional-incomes/dirt/index.aspx,Revenue,exact,published,/ie/tax/income-tax/universal-social-charge/|/ie/tax/social-insurance/prsi-contribution-rates/|/ie/tax/savings-tax/deposit-interest-retention-tax-ireland/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/,universal-social-charge|pay-related-social-insurance|deposit-guarantee-scheme
+IE,Local Property Tax (LPT),local-property-tax,LPT,"An annual tax on residential property, charged by the valuation band that applies to the property on a set valuation date.","Local Property Tax, or LPT, is charged according to the valuation band that applies to a property on a set valuation date. Revenue says that for properties valued below a stated level, the owner selects the appropriate valuation band on the LPT Return.
+
+## Bands
+
+There are a set number of valuation bands, and each has a basic rate. The bands apply for a defined valuation period, so the figures stay the same across those years. The figures are on this site's Local Property Tax page.
+
+## Related reliefs
+
+Revenue's remote working pages also deal with how Local Property Tax is affected for people who work from home.",https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx,Revenue,exact,published,/ie/tax/capital-taxes/local-property-tax/|/ie/tax/tax-reliefs/remote-working-relief-ireland/,valuation-band|capital-gains-tax
+IE,Valuation band,valuation-band,valuation bands,A range of property values used to work out Local Property Tax. The band that your property falls into on the valuation date sets the basic charge.,"A valuation band is a range of property values. Under the Local Property Tax, the band that applies to a property on the valuation date decides the basic charge, so the owner does not need to give an exact value.
+
+## How it is used
+
+Revenue says that for properties valued below a stated level, the owner selects the appropriate band on the LPT Return. Properties above that level are handled differently.
+
+## Valuation period
+
+Bands and their basic charges are set for a valuation period of several years, so the same table applies across that period.",https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx,Revenue,auto,published,/ie/tax/capital-taxes/local-property-tax/,local-property-tax|capital-gains-tax
+IE,Capital Gains Tax (CGT),capital-gains-tax,CGT,"A tax on the profit, or chargeable gain, made when you dispose of an asset. It applies to the gain, not the whole amount you receive.","Capital Gains Tax, or CGT, is payable on the profit from disposing of an asset. Revenue says that CGT is applied only to the chargeable gain, not the whole amount you receive.
+
+## Who files
+
+A return must be filed if an asset has been disposed of, even if no tax is due.
+
+## Calculating it
+
+Once the chargeable gain is worked out for the tax year, the person deducts any personal exemption, other exemptions or reliefs and allowable losses to reach the taxable gain, which is then multiplied by the rate. There are different rates for specific kinds of gain. Credit may be available for foreign CGT already paid.
+
+## Reliefs
+
+Reliefs include Principal Private Residence Relief, Retirement Relief and Revised Entrepreneur Relief, each with its own conditions.",https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx,Revenue,exact,published,/ie/tax/capital-taxes/capital-gains-tax-ireland/|/ie/tax/capital-taxes/principal-private-residence-relief-ireland/|/ie/tax/capital-taxes/retirement-relief-ireland/|/ie/tax/capital-taxes/revised-entrepreneur-relief-ireland/|/ie/tax/tax-reliefs/remote-working-relief-ireland/,chargeable-gain|allowable-expenses|market-value
+IE,Chargeable gain,chargeable-gain,chargeable gains,"The difference between what you received for an asset and what you paid for it, less allowable expenses. It is worked out for the whole tax year.","The chargeable gain of an asset is the difference between the amount received for it (the sale price) and the amount paid for it (the purchase price), taking account of any allowable expenses.
+
+## For the whole tax year
+
+The chargeable gain must be worked out for the whole tax year. If there is more than one gain, they are added together and any losses are deducted. All of this is detailed on the return.
+
+## From chargeable gain to taxable gain
+
+The taxable gain is lower than the chargeable gain: a personal exemption (for individuals), other exemptions or reliefs and allowable losses are deducted first. The rate is applied to the taxable gain.",https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx,Revenue,auto,published,/ie/tax/capital-taxes/capital-gains-tax-ireland/|/ie/tax/capital-taxes/principal-private-residence-relief-ireland/|/ie/tax/capital-taxes/revised-entrepreneur-relief-ireland/,capital-gains-tax|allowable-expenses|market-value
+IE,Allowable expenses,allowable-expenses,,"Costs that can be deducted from the sale price of an asset when working out the chargeable gain, such as enhancement spending and fees on buying and selling.","Allowable expenses are costs that can be deducted from the sale price to work out the chargeable gain for Capital Gains Tax.
+
+## What Revenue lists
+
+They can be money spent that adds value to the asset (known as enhancement expenditure), and costs of acquiring and disposing of the asset, for example fees paid to a solicitor or an auctioneer.
+
+## Where they sit in the calculation
+
+Expenses reduce the chargeable gain. After that, a personal exemption, other exemptions and reliefs and allowable losses reduce it further to give the taxable gain.",https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx,Revenue,off,published,/ie/tax/capital-taxes/capital-gains-tax-ireland/|/ie/tax/capital-taxes/principal-private-residence-relief-ireland/,chargeable-gain|capital-gains-tax
+IE,Market value,market-value,,"The price an asset would fetch if it were sold on the open market. Capital Gains Tax uses it in place of the sale or purchase price in some cases, such as a gift.","Revenue defines the market value of an asset as the price you would get if you sold the asset on the open market.
+
+## When it is used
+
+For Capital Gains Tax, market value can be used instead of the sale price or purchase price. Revenue gives the examples of an asset gifted to someone other than a spouse or civil partner, an asset sold for less than it was worth to help the buyer, an inherited asset that is later disposed of, and an asset bought before a set date.
+
+## Why it matters
+
+Using market value means a gain can arise even when no money changes hands.",https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx,Revenue,off,published,/ie/tax/capital-taxes/capital-gains-tax-ireland/|/ie/tax/gifts-and-inheritance/capital-acquisitions-tax-ireland/|/ie/tax/capital-taxes/principal-private-residence-relief-ireland/|/ie/mortgages-and-property/buying-property/stamp-duty-ireland/|/ie/tax/capital-taxes/local-property-tax/|/ie/tax/capital-taxes/retirement-relief-ireland/,chargeable-gain|capital-gains-tax
+IE,Principal Private Residence (PPR) Relief,principal-private-residence-relief,PPR Relief|Principal Private Residence Relief,"A Capital Gains Tax relief for a house or apartment you own and live in as your only or main residence, for the whole period you own it.","A Principal Private Residence is a house or apartment which you own and occupy as your only, or main, residence. Revenue says you are exempt from Capital Gains Tax if you dispose of a property that, for the entire period of ownership, you lived in as your main residence and used entirely as your home.
+
+## Land around the house
+
+The exemption also applies to land up to a stated area around a house, excluding the site of the house itself.
+
+## How to claim
+
+The relief is included when calculating CGT and filing the return.",https://www.revenue.ie/en/gains-gifts-and-inheritance/cgt-reliefs/principal-private-residence-ppr-relief.aspx,Revenue,auto,published,/ie/tax/capital-taxes/capital-gains-tax-ireland/|/ie/tax/capital-taxes/principal-private-residence-relief-ireland/|/ie/tax/tax-reliefs/remote-working-relief-ireland/,capital-gains-tax|chargeable-gain
+IE,Retirement Relief,retirement-relief,,"A Capital Gains Tax relief when disposing of business or farming assets. Despite its name, you do not need to retire from the business or farm to claim it.","Retirement Relief is a relief on Capital Gains Tax when disposing of any part of your business or farming assets. Revenue's page notes that, although it is referred to as Retirement Relief, you do not need to retire from the business or farming.
+
+## Age
+
+A person who is at or over a stated age might be able to claim it. A younger person might qualify if they cannot continue to run the business or farm because of ill health and satisfy the other conditions, including reaching the stated age within a set time of the disposal.
+
+## Other conditions
+
+Other conditions apply to the assets and how they were used, and Revenue also describes relief for certain payments under the Brexit Voluntary Permanent Cessation Scheme. The Retirement Relief page on this site covers the details.",https://www.revenue.ie/en/gains-gifts-and-inheritance/cgt-reliefs/disposal-of-a-business-or-farm.aspx,Revenue,auto,published,/ie/tax/capital-taxes/retirement-relief-ireland/|/ie/tax/capital-taxes/capital-gains-tax-ireland/|/ie/tax/capital-taxes/revised-entrepreneur-relief-ireland/,capital-gains-tax|chargeable-gain
+IE,Capital Acquisitions Tax (CAT),capital-acquisitions-tax,CAT,"The tax on gifts and inheritances, also called Gift and Inheritance Tax. You can receive gifts and inheritances up to set values before it applies.","Capital Acquisitions Tax, or CAT, is a tax on gifts and inheritances. Revenue calls it Gift and Inheritance Tax. Gifts and inheritances can be received up to certain set values before CAT has to be paid.
+
+## Who is involved
+
+The person who gives the gift or inheritance is the disponer and the person who receives it is the beneficiary. A gift becomes an inheritance if the disponer dies within a set period of giving it.
+
+## Thresholds and exemptions
+
+How much can be received before tax is due depends on the beneficiary's relationship to the disponer. Some gifts are exempt, including small gifts up to a stated value in a calendar year.",https://www.revenue.ie/en/gains-gifts-and-inheritance/gift-and-inheritance-tax-cat/index.aspx,Revenue,exact,published,/ie/tax/gifts-and-inheritance/capital-acquisitions-tax-ireland/,disponer|cat-group-threshold|small-gift-exemption|capital-gains-tax
+IE,Disponer,disponer,,The person who gives a gift or inheritance for Capital Acquisitions Tax purposes. The person who receives it is the beneficiary.,"Revenue says that the person who gives you the gift or inheritance is called the disponer, and the person who receives it is called the beneficiary.
+
+## Why the word matters
+
+The disponer's relationship to the beneficiary decides which group threshold applies. A gift becomes an inheritance if the disponer dies within a set period of giving it. The small gift exemption is also counted per disponer.",https://www.revenue.ie/en/gains-gifts-and-inheritance/gift-and-inheritance-tax-cat/index.aspx,Revenue,auto,published,/ie/tax/gifts-and-inheritance/capital-acquisitions-tax-ireland/,capital-acquisitions-tax|cat-group-threshold|small-gift-exemption
+IE,CAT group threshold,cat-group-threshold,group threshold|Group A threshold|Group B threshold|Group C threshold,The value of gifts and inheritances you can receive before Capital Acquisitions Tax is due. Which of three group thresholds applies depends on your relationship to the person giving.,"Revenue says you do not pay tax on a gift or inheritance if its taxable value is below a particular threshold, and that the threshold depends on your relationship to the disponer. Tax is paid on any value above the threshold. There are three group thresholds.
+
+## Group A
+
+Group A applies where, for example, the beneficiary is a child of the disponer or of the disponer's civil partner, or a parent of the disponer in certain circumstances. A child includes an adopted child and a stepchild.
+
+## Groups B and C
+
+The other groups cover other relationships. The threshold amounts are on this site's Capital Acquisitions Tax page.",https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-groups.aspx,Revenue,auto,published,/ie/tax/gifts-and-inheritance/capital-acquisitions-tax-ireland/,capital-acquisitions-tax|disponer|small-gift-exemption
+IE,Small Gift Exemption,small-gift-exemption,,"An exemption from Capital Acquisitions Tax for gifts up to a set value from any one person in a calendar year. It applies to gifts only, not inheritances.","Gifts received up to a set value from any person in a calendar year are exempt from Capital Acquisitions Tax. A person can take a gift from several people in the same year, and the first part of each disponer's gift is exempt.
+
+## What it does not do
+
+The exemption applies only to gifts and not to inheritances. Exempt amounts are not taken into account in computing tax and are not included for aggregation.
+
+## Claiming it
+
+A CAT Return is not required to claim the exemption for annual gifts within the limit. A return is required only when the taxable value of a gift exceeds a set proportion of the relevant group threshold.",https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/small-gift-exemption/index.aspx,Revenue,auto,published,/ie/tax/gifts-and-inheritance/capital-acquisitions-tax-ireland/,capital-acquisitions-tax|disponer|cat-group-threshold
+IE,Stamp Duty,stamp-duty,,"A tax on certain written documents (instruments), including those that transfer land and buildings in Ireland, leases, and transfers of shares.","Stamp Duty is a tax on certain instruments, which are written documents. Revenue says it is chargeable on instruments that transfer land and buildings in Ireland, usually called deeds of transfer or deeds of conveyance.
+
+## Other instruments
+
+It is also chargeable on written leases of land and buildings in Ireland, instruments that transfer shares or stocks of Irish companies, instruments that transfer property as a gift, and certain written agreements or contracts.
+
+## Other charges
+
+Stamp Duty is also paid on financial cards, certain levies such as on insurance premiums, and electronic transfers of shares. The rates for residential property are on this site's Stamp Duty page.",https://www.revenue.ie/en/property/stamp-duty/what-is-stamp-duty/index.aspx,Revenue,auto,published,/ie/mortgages-and-property/buying-property/stamp-duty-ireland/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/|/ie/mortgages-and-property/first-home-buyers/first-home-scheme/,help-to-buy|capital-gains-tax
+IE,Help to Buy (HTB),help-to-buy,HTB,"A Revenue scheme for first-time purchasers who buy or self-build a qualifying property within set dates, giving a refund linked to tax already paid.","The Help to Buy scheme, known as HTB, is run by Revenue. To claim, Revenue says a person must be a first-time purchaser, buy or self-build a qualifying property within the scheme dates, live in it as their main home for a set period afterwards, be tax compliant and take out a mortgage with a qualifying lender.
+
+## Conditions on the property and loan
+
+The property must have a purchase value or approved valuation no greater than a set limit. The mortgage must be at least a set proportion of the purchase value, and certain shared equity finance may count toward the loan-to-value ratio.
+
+## Related schemes
+
+HTB and the First Home Scheme are separate. The amount that can be claimed is on this site's Help to Buy page.",https://www.revenue.ie/en/property/help-to-buy-incentive/who-can-claim-htb.aspx,Revenue,exact,published,/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/|/ie/mortgages-and-property/first-home-buyers/first-home-scheme/|/ie/mortgages-and-property/buying-property/stamp-duty-ireland/,shared-equity|loan-to-value-limit|mortgage-measures
+IE,Rent Tax Credit,rent-tax-credit,,"A tax credit that reduces the Income Tax you are due to pay for a tax year, based on rent you have paid. It gives no relief against USC or PRSI.","The Rent Tax Credit reduces the amount of Income Tax that a person is due to pay for a tax year. Revenue says that to benefit you must have an Income Tax liability to offset against it.
+
+## What it does not cover
+
+The credit does not provide relief against the Universal Social Charge or Pay Related Social Insurance. If the credit due exceeds the Income Tax liability, it cannot be fully used, and the claim is equal to the total Income Tax liability for the year.
+
+## Limits
+
+There is a maximum amount, which is higher for a jointly assessed couple than for other cases, and it has changed between years. The figures are on this site's Rent Tax Credit page.",https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/how-much-claim.aspx,Revenue,auto,published,/ie/tax/income-tax/income-tax-credits-ireland/|/ie/mortgages-and-property/renting/rent-tax-credit/|/ie/tax/tax-reliefs/charitable-donation-relief-ireland/,tax-credit|universal-social-charge|pay-related-social-insurance
+IE,Rent-a-Room Relief,rent-a-room-relief,,"A relief that exempts rent from letting a room in your own home from income tax, USC and PRSI where the gross income is within the exemption limit.","Rent-a-Room Relief can apply to income from letting a room or rooms in your home. Revenue sets three conditions: gross income from the rent must be below the exemption limit, there must be a minimum continuous letting period (with exceptions), and the room must be in a qualifying residence.
+
+## Who cannot count
+
+The relief cannot be claimed against income from your child or your civil partner's child, from your employer, or from short-term guests, including those who book through online booking sites.
+
+## The limit
+
+The limit applies to the gross amount received before expenses. If gross rental income does not exceed it, no Income Tax, USC or PRSI is paid on that income.",https://revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-a-room-relief/qualifying-conditions.aspx,Revenue,auto,published,/ie/tax/rental-income/rent-a-room-relief-ireland/|/ie/mortgages-and-property/renting/rent-tax-credit/|/ie/tax/income-tax/universal-social-charge/,universal-social-charge|pay-related-social-insurance
+IE,Remote Working Relief,remote-working-relief,eWorking relief,"A relief for the costs of working from home, given at your highest rate of tax. It covers only the days you worked from home as a remote worker.","Remote working is where a person is required to work at home on a full-time or part-time basis, or part of the time at home and the rest in the office. Revenue says the arrangements apply only to remote working and not to work brought home outside normal working hours.
+
+## How it works
+
+The relief is given at the claimant's highest rate of tax. A claim can only be made for the days worked from home as a remote worker. Claims for earlier years are made through an Income Tax Return.
+
+## Related pages
+
+Revenue also deals with how Capital Gains Tax and Local Property Tax are affected by working from home.",https://www.revenue.ie/en/jobs-and-pensions/eworking/index.aspx,Revenue,auto,published,/ie/tax/tax-reliefs/remote-working-relief-ireland/|/ie/tax/capital-taxes/capital-gains-tax-ireland/|/ie/tax/capital-taxes/local-property-tax/,local-property-tax|capital-gains-tax
+IE,Health Expenses Relief,health-expenses-relief,,"Tax relief on the cost of health expenses you have paid for yourself, a family member or any individual, less any amounts you receive from insurance or public bodies.","You can claim relief on the cost of health expenses. Revenue says these can be your own health expenses, those of a family member or any individual's, as long as you paid for them.
+
+## What reduces the claim
+
+No relief is available for amounts already received, or to be received, from an insurance policy, a public or local authority such as the Health Service Executive, or any other source such as a compensation payment.
+
+## At what rate
+
+Relief is generally given at the standard rate of tax. Nursing home expenses are given at the highest rate. The page also covers dental expenses, additional diet expenses and other specific types, and the four year rule applies to refunds.",https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/index.aspx,Revenue,auto,published,/ie/tax/tax-reliefs/health-expenses-relief-ireland/|/ie/tax/income-tax/income-tax-credits-ireland/,tax-credit|paye
+IE,Value-Added Tax (VAT),value-added-tax,VAT,"A tax charged on goods and services. Businesses must register once turnover passes a threshold, and goods and services are charged at one of several rates.","Value-Added Tax, or VAT, is charged on goods and services. Revenue lists several rates: standard, reduced, second reduced, zero and livestock.
+
+## Registration
+
+A person who is an accountable person must register. Generally, registration is required from the moment turnover exceeds the relevant threshold. Businesses below the thresholds may use the SME Scheme, and farmers may use the Flat Rate Farmers' Scheme, and under either scheme there is generally no obligation to register. A person may still choose to register.
+
+## Rates
+
+Which rate applies depends on the goods or services. The rates are on this site's VAT rates page.",https://www.revenue.ie/en/vat/vat-registration/who-should-register-for-vat/vat-thresholds.aspx,Revenue,exact,published,/ie/tax/vat/vat-rates-ireland/|/ie/mortgages-and-property/buying-property/stamp-duty-ireland/,accountable-person|zero-rate-of-vat
+IE,Accountable person,accountable-person,accountable persons,A person who must register for VAT. Generally this applies from the moment turnover passes the registration threshold.,"Revenue says you need to register for VAT if you are an accountable person. You are generally obliged to register from the moment your turnover exceeds the relevant threshold, and you are regarded as an accountable person immediately on completing a transaction that exceeds it.
+
+## Applying
+
+Application must be made to Revenue within a set number of days of completing that transaction.
+
+## Exceptions
+
+Businesses below the thresholds may use the SME Scheme, and farmers the Flat Rate Farmers' Scheme, under which registration is generally not required. A person carrying out only exempt or non-taxable activities is not required to register.",https://www.revenue.ie/en/vat/vat-registration/who-should-register-for-vat/vat-thresholds.aspx,Revenue,off,published,/ie/tax/vat/vat-rates-ireland/|/ie/mortgages-and-property/buying-property/stamp-duty-ireland/,value-added-tax|zero-rate-of-vat
+IE,Zero rate of VAT,zero-rate-of-vat,zero-rated|zero rate,"A VAT rate that applies to certain goods and services, including exports and certain food, books and children's clothing and footwear.","The zero rate of VAT applies to certain goods and services. Revenue lists exports, supplies of goods to VAT-registered persons in other EU Member States, certain food and drink, certain medicines and sanitary products, certain books and newspapers, some animal feed, fertilisers, seeds and plants, solar panel supply and installation on private dwellings and recognised schools, and clothing and footwear appropriate to young children.
+
+## What it means
+
+Zero-rated supplies are within the VAT system, which separates them from exempt supplies. The list is set by Revenue's page and may change.",https://www.revenue.ie/en/vat/vat-rates/what-are-vat-rates/zero-rate-vat.aspx,Revenue,auto,published,/ie/tax/vat/vat-rates-ireland/,value-added-tax|accountable-person
+IE,Personal Retirement Savings Account (PRSA),personal-retirement-savings-account,PRSA|PRSAs,"A type of pension plan whose contributions can qualify for income tax relief. It is one of several plans listed by Revenue, alongside occupational schemes.","Revenue lists Personal Retirement Savings Accounts, or PRSAs, among the pension plans to which contributions may qualify for tax relief, alongside occupational pension schemes, Retirement Annuity Contracts, Pan-European Personal Pension Products and qualifying overseas plans.
+
+## Tax relief
+
+Relief is given against earnings from employment at the marginal, or highest, tax rate, subject to limits. There is no relief from the Universal Social Charge or Pay Related Social Insurance for employee pension contributions.
+
+## Extra contributions
+
+Additional Voluntary Contributions to a PRSA are covered by an age-related percentage limit, and Revenue sets deadlines for treating a late contribution as paid in an earlier tax year.",https://www.revenue.ie/en/jobs-and-pensions/pension/relief/index.aspx,Revenue,exact,published,/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/|/ie/tax/income-tax/universal-social-charge/|/ie/tax/social-insurance/prsi-contribution-rates/,additional-voluntary-contribution|universal-social-charge
+IE,Additional Voluntary Contribution (AVC),additional-voluntary-contribution,AVC|AVCs|Additional Voluntary Contributions,An extra contribution you choose to pay into a pension on top of your regular ones. Tax relief for it is subject to age-related limits.,"Additional Voluntary Contributions, or AVCs, are included in the pension contributions that can qualify for Income Tax relief, according to Revenue.
+
+## AVCs to a PRSA
+
+Revenue says relief for AVCs to a Personal Retirement Savings Account is based on the appropriate age-related percentage limit. That limit is based on income from the employment in question, reduced by any employee contributions to the pension scheme for that employment.
+
+## Timing
+
+A once-off contribution can be paid after the end of a tax year, before a set date in the next year, and the person can choose to have relief given for the earlier year.",https://www.revenue.ie/en/jobs-and-pensions/pension/relief/contributions-to-prsa-avc.aspx,Revenue,exact,published,/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/|/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/|/ie/tax/tax-reliefs/charitable-donation-relief-ireland/,personal-retirement-savings-account
+IE,MyFutureFund,myfuturefund,,"The auto-enrolment pension scheme for employees who do not already pay into a pension. The employee, the employer and the Government all contribute.","MyFutureFund is the pension scheme into which employees may be automatically included. Citizens Information says that if you are an employee and do not pay into a pension, you may be automatically included in the scheme, and that you, your employer and the Government all pay a certain amount into the pension fund.
+
+## Opting out
+
+After a set period you can choose to leave the scheme (opt out) and get a refund of your pension contributions.
+
+## Managing it
+
+You can view and manage your fund through the MyFutureFund portal if you have a verified MyGovID, and employers can register on the employer portal.",https://www.citizensinformation.ie/en/money-and-tax/personal-finance/pensions/auto-enrolment/,Citizens Information,auto,published,/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/|/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/,auto-enrolment|additional-voluntary-contribution
+IE,Auto-enrolment,auto-enrolment,automatic enrolment|auto-enrol|auto-enrolled,A system in which an eligible employee is automatically included in a pension scheme unless they opt out. In Ireland the scheme is MyFutureFund.,"Auto-enrolment means eligible employees are included in a pension scheme automatically, without having to apply. Citizens Information explains that an employee who does not pay into a pension may be auto-enrolled in MyFutureFund.
+
+## Who is included
+
+You are enrolled for an employment if you do not pay into a pension through payroll for that employment and meet the other conditions, such as age and earnings, set out by Citizens Information.
+
+## Leaving
+
+After a set period you can opt out and get a refund of your contributions.",https://www.citizensinformation.ie/en/money-and-tax/personal-finance/pensions/auto-enrolment/,Citizens Information,auto,published,/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/|/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/,myfuturefund|personal-retirement-savings-account
+IE,Means test,means-test,means-tested|means tested,"An assessment of your income and, for some payments, other resources, used to decide whether you qualify for a social welfare payment or how much you receive.","A means test is an assessment of a person's means that decides whether they qualify for a payment. The Department of Social Protection says Jobseeker's Allowance is a means-tested payment and that to qualify for Fuel Allowance you must pass a means test.
+
+## Not every payment is means tested
+
+State Pension (Contributory) is not means tested, so extra income does not affect it, whereas State Pension (Non-Contributory) is assessed on means.
+
+## Partners
+
+For the spouse, civil partner or cohabitant of a person qualifying for Fuel Allowance, their weekly means are included in the means assessment.",https://www.gov.ie/en/department-of-social-protection/services/jobseekers-allowance/,Department of Social Protection,auto,published,/ie/pensions-and-retirement/state-pension/state-pension-contributory/|/ie/work-and-benefits/household-supports/fuel-allowance-ireland/|/ie/pensions-and-retirement/state-pension/state-pension-non-contributory-ireland/|/ie/work-and-benefits/government-payments/jobseekers-allowance-ireland/|/ie/work-and-benefits/disability-and-caring/carers-allowance-ireland/|/ie/work-and-benefits/disability-and-caring/disability-allowance-ireland/|/ie/work-and-benefits/disability-and-caring/domiciliary-care-allowance-ireland/|/ie/work-and-benefits/disability-and-caring/blind-pension-ireland/|/ie/work-and-benefits/families-and-children/one-parent-family-payment-ireland/|/ie/work-and-benefits/families-and-children/back-to-school-clothing-and-footwear-allowance-ireland/|/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/|/ie/work-and-benefits/household-supports/household-benefits-package-ireland/,habitual-residence-condition|pay-related-social-insurance
+IE,Habitual Residence Condition,habitual-residence-condition,HRC|habitually resident,A condition for some social welfare payments that you live in Ireland and have close links to it. It is assessed whatever your nationality.,"The Department of Social Protection describes being habitually resident in Ireland as, in other words, living here and having close links to Ireland. Whether you qualify for Jobseeker's Allowance depends on your income and on being habitually resident.
+
+## For Child Benefit
+
+The Department says that to qualify for Child Benefit you must meet the Habitual Residence Condition, and that this applies to all applicants regardless of nationality.
+
+## Where it applies
+
+The condition applies to several payments, not just these two. The rules for each are on the Department's pages for that payment.",https://www.gov.ie/en/department-of-social-protection/services/jobseekers-allowance/,Department of Social Protection,exact,published,/ie/work-and-benefits/families-and-children/child-benefit-ireland/|/ie/work-and-benefits/disability-and-caring/disability-allowance-ireland/|/ie/work-and-benefits/families-and-children/working-family-payment-ireland/|/ie/work-and-benefits/government-payments/jobseekers-allowance-ireland/|/ie/work-and-benefits/disability-and-caring/carers-allowance-ireland/,means-test|department-of-social-protection
+IE,Jobseeker's Pay-Related Benefit,jobseekers-pay-related-benefit,Jobseeker's Pay-Related Benefit|JPRB,A payment for people who become unemployed and have paid enough PRSI. It is linked to your previous earnings and paid up to a maximum amount.,"Jobseeker's Pay-Related Benefit is a payment for people who have paid enough PRSI contributions, and the income support is directly linked to previous earnings, up to a maximum payment amount, according to the Department of Social Protection.
+
+## Relationship to Jobseeker's Benefit
+
+It replaces Jobseeker's Benefit for people who are fully unemployed and whose last day of employment falls on or after a set date. People already getting Jobseeker's Benefit when it began stay on that payment until they return to work or it runs out.
+
+## Applying
+
+The Department says to apply within a set number of weeks of losing your job or entitlement could be affected.",https://www.gov.ie/en/department-of-social-protection/services/jobseekers-pay-related-benefit/,Department of Social Protection,auto,published,/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/|/ie/work-and-benefits/government-payments/jobseekers-allowance-ireland/|/ie/tax/social-insurance/prsi-contribution-rates/,pay-related-social-insurance|means-test
+IE,Statutory sick leave,statutory-sick-leave,statutory sick pay,"Paid sick leave that employees are entitled to under the Sick Leave Act 2022. It is paid at a share of usual daily earnings up to a daily maximum, and needs certification.","The Workplace Relations Commission says the Sick Leave Act 2022 provides for a statutory sick pay scheme for all employees, in effect since 1 January 2023.
+
+## How it works
+
+The number of paid days has increased in stages since the scheme began. Pay is a share of usual daily earnings up to a daily maximum, for certified leave only. An employee must have completed a minimum period of continuous service to qualify.
+
+## Other payments
+
+Statutory sick leave is paid by the employer. Illness Benefit from the Department of Social Protection is a separate payment based on PRSI contributions.",https://workplacerelations.ie/en/what_you_should_know/leave/sick-leave/,Workplace Relations Commission,auto,published,/ie/work-and-benefits/pay-and-leave/statutory-sick-leave-ireland/|/ie/work-and-benefits/government-payments/illness-benefit-ireland/,pay-related-social-insurance|public-holiday
+IE,Public holiday,public-holiday,public holidays,"A day set by law on which employees are entitled to a benefit: a paid day off, a paid day off within a set time, an extra day of annual leave or an extra day of pay.","The Workplace Relations Commission lists the public holidays in Ireland. It says Good Friday is not a public holiday and is a normal working day.
+
+## What an employee is entitled to
+
+For a public holiday, the employee is entitled to whichever of these the employer decides: a paid day off on that day, a paid day off within a set time, an additional day of annual leave or an additional day of pay.
+
+## Part-time workers
+
+Full-time workers have an immediate entitlement. Part-time workers have an entitlement once they have worked a set number of hours in the preceding weeks.
+
+## Working on the day
+
+An employee who works on a public holiday is paid at their agreed rates and also has an entitlement to the benefit.",https://www.workplacerelations.ie/en/what_you_should_know/public-holidays,Workplace Relations Commission,auto,published,/ie/work-and-benefits/pay-and-leave/minimum-wage-ireland/|/ie/work-and-benefits/pay-and-leave/annual-leave-ireland/|/ie/work-and-benefits/pay-and-leave/statutory-sick-leave-ireland/|/ie/tax/tax-reliefs/remote-working-relief-ireland/,statutory-sick-leave
+IE,Statutory redundancy payment,statutory-redundancy-payment,statutory redundancy|redundancy payment,"A payment to an employee whose job no longer exists, owed by the employer. If the employer cannot pay, it can be paid from the Social Insurance Fund through the Redundancy Payment Scheme.","The Department of Social Protection says the employer has a responsibility to pay statutory redundancy payments to all eligible employees, under the Redundancy Payments Act.
+
+## Redundancy Payment Scheme
+
+Where an employer is unable to pay, the employer can apply on the employee's behalf for payment from the Social Insurance Fund. To qualify, the employee needs a minimum period of continuous employment with the same employer, fully insurable employment under the Social Welfare Acts, a job that no longer exists, and to be over a minimum age.
+
+## Who is covered
+
+The scheme covers employees insured for all benefits under social welfare legislation, which generally means those who pay Class A PRSI.",https://www.gov.ie/en/service/78213a-redundancy-payments,Department of Social Protection,auto,published,/ie/tax/social-insurance/prsi-contribution-rates/|/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/|/ie/work-and-benefits/ending-a-job/redundancy-payments-ireland/|/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/,prsi-class-a|pay-related-social-insurance
+IE,Deposit Guarantee Scheme (DGS),deposit-guarantee-scheme,DGS,"A scheme overseen by the Central Bank of Ireland that protects money held in a bank, building society or credit union that cannot pay back savers.","The Central Bank of Ireland says the Deposit Guarantee Scheme, or DGS, protects you if you have money in a bank, building society or credit union that is unable to pay back your savings. This includes money in a current account.
+
+## Limit
+
+The protection has a maximum per person, per institution. The figure is on this site's Deposit Guarantee Scheme page.
+
+## Whose scheme covers what
+
+The DGS only protects savers who have deposits in firms authorised by the Central Bank of Ireland. Deposits held in institutions authorised by another EU Member State are covered by that country's deposit guarantee scheme.",https://www.centralbank.ie/consumer-hub/explainers/what-compensation-schemes-protect-consumers-of-authorised-firms,Central Bank of Ireland,exact,published,/ie/savings-and-investments/savings-and-interest-rates/deposit-guarantee-scheme-ireland/|/ie/tax/savings-tax/deposit-interest-retention-tax-ireland/|/ie/savings-and-investments/savings-and-interest-rates/ecb-interest-rates/,deposit-interest-retention-tax|deposit-facility-rate
+IE,Mortgage measures,mortgage-measures,Central Bank mortgage measures,"Limits set by the Central Bank of Ireland on how much can be borrowed to buy residential property, to keep mortgage lending sustainable.","The Central Bank of Ireland says the mortgage measures are a macroprudential policy instrument to safeguard economic and financial stability. The Bank aims to prevent an unsustainable relationship between credit and house prices, support the resilience of borrowers, lenders and the wider economy, and weigh the economic benefits and costs.
+
+## The two limits
+
+The measures set limits on borrowing for residential property: a loan-to-income limit and a loan-to-value limit.
+
+## Different buyers
+
+The limits differ for first-time buyers, second and subsequent buyers and buy-to-let buyers. The values are on this site's page on the measures.",https://www.centralbank.ie/consumer-hub/explainers/what-are-the-mortgage-measures,Central Bank of Ireland,auto,published,/ie/mortgages-and-property/buying-property/mortgage-measures-ireland/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/|/ie/mortgages-and-property/first-home-buyers/first-home-scheme/,loan-to-income-limit|loan-to-value-limit
+IE,Loan-to-Income (LTI) limit,loan-to-income-limit,LTI|LTI limit,"A limit on borrowing for a home, set as a multiple of your gross income. The multiple differs for first-time buyers and for second and subsequent buyers.","The Central Bank of Ireland says the loan-to-income limit restricts the amount you can borrow to a maximum multiple of your gross income. The multiple is higher for first-time buyers than for second and subsequent buyers.
+
+## Example
+
+The Bank's own example of a couple's combined income shows how the multiple turns income into a maximum loan. The multiples are on this site's mortgage measures page.
+
+## Related limit
+
+The loan-to-value limit works alongside it and sets a minimum deposit.",https://www.centralbank.ie/consumer-hub/explainers/what-are-the-mortgage-measures,Central Bank of Ireland,exact,published,/ie/mortgages-and-property/buying-property/mortgage-measures-ireland/|/ie/mortgages-and-property/first-home-buyers/first-home-scheme/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/,mortgage-measures|loan-to-value-limit
+IE,Loan-to-Value (LTV) limit,loan-to-value-limit,LTV|LTV limit|loan-to-value,A limit that requires a minimum deposit before you can get a mortgage. The size of the deposit depends on the category of buyer.,"The Central Bank of Ireland says the loan-to-value limit requires you to have a minimum deposit before you can get a mortgage, and that the size of the deposit depends on which category of buyer you are.
+
+## Categories
+
+First-time buyers and second and subsequent buyers have one minimum deposit, and buy-to-let buyers need a different one. The percentages are on this site's mortgage measures page.
+
+## In other schemes
+
+Help to Buy refers to the loan-to-value ratio, and certain shared equity finance can form part of it.",https://www.centralbank.ie/consumer-hub/explainers/what-are-the-mortgage-measures,Central Bank of Ireland,exact,published,/ie/mortgages-and-property/buying-property/mortgage-measures-ireland/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/|/ie/mortgages-and-property/first-home-buyers/first-home-scheme/,mortgage-measures|loan-to-income-limit|shared-equity
+IE,Shared equity,shared-equity,shared equity scheme,An arrangement in which a scheme provides part of the funds to buy a home in return for taking a percentage ownership of the property. It is not a loan.,"The First Home Scheme describes itself as a shared equity scheme. Homebuyers can receive funds from the scheme in return for the First Home Scheme taking a percentage ownership in the property.
+
+## How the scheme describes it
+
+It says that it is not a loan, that price ceilings apply by local authority, that it is available for qualifying properties, and that service charges apply from a set year. It helps bridge the gap between a buyer's deposit and mortgage and the price of the home.
+
+## Other schemes
+
+Under Help to Buy, certain shared equity finance may form part of the loan-to-value ratio.",https://www.firsthomescheme.ie/about-the-scheme/eligibility/,First Home Scheme,auto,published,/ie/mortgages-and-property/first-home-buyers/first-home-scheme/|/ie/mortgages-and-property/first-home-buyers/help-to-buy-ireland/,loan-to-value-limit|mortgage-measures
+IE,Governing Council,governing-council,ECB Governing Council,The decision-making body of the European Central Bank that sets the key interest rates for the euro area.,"The European Central Bank says the Governing Council of the ECB sets the key interest rates for the euro area. Ireland uses the euro, so Irish interest rates follow decisions made for the whole euro area and not by the Central Bank of Ireland alone.
+
+## The rates it sets
+
+The three key rates are the deposit facility rate, the main refinancing operations rate and the marginal lending facility rate.
+
+## Schedule
+
+The ECB publishes the dates of its monetary policy meetings on its own pages.",https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html,European Central Bank,auto,published,/ie/savings-and-investments/savings-and-interest-rates/ecb-interest-rates/|/ie/mortgages-and-property/buying-property/mortgage-measures-ireland/,deposit-facility-rate|main-refinancing-operations-rate|marginal-lending-facility-rate
+IE,Deposit facility rate,deposit-facility-rate,deposit facility,The ECB rate that banks earn when they make overnight deposits with the Eurosystem. It is the rate through which the ECB steers its monetary policy stance.,"The ECB describes the deposit facility as the facility that banks may use to make overnight deposits with the Eurosystem at a pre-set interest rate.
+
+## Role
+
+The ECB's Governing Council decided in March 2024 to continue to steer the monetary policy stance through this rate. It is the lowest of the three key rates.
+
+## The other key rates
+
+The main refinancing operations rate is set above it, and the marginal lending facility rate above that. The figures are on this site's ECB page.",https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html,European Central Bank,auto,published,/ie/savings-and-investments/savings-and-interest-rates/ecb-interest-rates/|/ie/savings-and-investments/savings-and-interest-rates/deposit-guarantee-scheme-ireland/,governing-council|main-refinancing-operations-rate|marginal-lending-facility-rate
+IE,Main refinancing operations rate,main-refinancing-operations-rate,main refinancing operations,The interest rate on the ECB's weekly operations in which banks borrow funds against broad collateral. It is set above the deposit facility rate.,"The ECB describes the main refinancing operations as operations in which banks can borrow funds from the ECB against broad collateral on a weekly basis at a pre-determined interest rate.
+
+## Position among the key rates
+
+The rate is set above the deposit facility rate. The marginal lending facility rate is set above it in turn.
+
+## Where to find the figure
+
+The figures are on this site's ECB page, which does not repeat them in text because they are set on scheduled decision dates.",https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html,European Central Bank,auto,published,/ie/savings-and-investments/savings-and-interest-rates/ecb-interest-rates/|/ie/mortgages-and-property/buying-property/mortgage-measures-ireland/,governing-council|deposit-facility-rate|marginal-lending-facility-rate
+IE,Marginal lending facility rate,marginal-lending-facility-rate,marginal lending facility,The ECB rate on overnight credit offered to banks against broad collateral. It is set above the main refinancing operations rate.,"The ECB describes the marginal lending facility as offering overnight credit to banks against broad collateral at a pre-set interest rate.
+
+## Position among the key rates
+
+The rate is set above the main refinancing operations rate, which makes it the highest of the three key rates.
+
+## Where to find the figure
+
+The rate is on this site's ECB page.",https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html,European Central Bank,auto,published,/ie/savings-and-investments/savings-and-interest-rates/ecb-interest-rates/|/ie/mortgages-and-property/buying-property/mortgage-measures-ireland/,governing-council|deposit-facility-rate|main-refinancing-operations-rate
+IE,Department of Social Protection (DSP),department-of-social-protection,DSP|Department of Social Protection,"The Government department that pays most social welfare payments, including Jobseeker's payments, State Pension, Child Benefit and Fuel Allowance.","The Department of Social Protection, or DSP, runs the social welfare payments described across this site, including Jobseeker's payments, State Pension (Contributory), Child Benefit, Fuel Allowance and the Redundancy Payment Scheme.
+
+## Tax
+
+Revenue says that, in general, payments from the DSP are taxable sources of income unless they are specifically exempt. Taxable payments are subject to Income Tax, but not the Universal Social Charge or Pay Related Social Insurance.
+
+## Information to Revenue
+
+Revenue receives a notification from the DSP when a claim is closed, and then restores any remaining tax credits and rate band.",https://www.revenue.ie/en/jobs-and-pensions/taxation-of-social-welfare-payments/index.aspx,Revenue,exact,published,/ie/pensions-and-retirement/state-pension/state-pension-contributory/|/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/|/ie/work-and-benefits/families-and-children/child-benefit-ireland/|/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/|/ie/tax/income-tax/income-tax-credits-ireland/|/ie/tax/social-insurance/prsi-contribution-rates/|/ie/work-and-benefits/ending-a-job/redundancy-payments-ireland/|/ie/work-and-benefits/pay-and-leave/maternity-leave-ireland/,pay-related-social-insurance|means-test
