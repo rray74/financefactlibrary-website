@@ -1,0 +1,37 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,leave-rights-in-south-africa-annual-sick-family-responsibility-and-maternity,"Leave rights in South Africa: annual, sick, family responsibility and maternity","What the Basic Conditions of Employment Act gives South African workers: how much annual, sick, family responsibility and maternity leave, when it can be taken and what proof an employer can ask for.",Leave Rights in South Africa Compared,"Compare annual, sick, family responsibility and maternity leave in South Africa: how much you get, the leave cycle and what proof an employer can ask for.","The Basic Conditions of Employment Act sets minimum leave for workers in South Africa. A worker must get at least {fact:za_al_days} of annual leave taken consecutively, sick leave equal to the days they normally work in {fact:za_sl_weeks} over a cycle of {fact:za_sl_cycle}, paid family responsibility leave of {fact:za_frl_days} in each annual cycle, and at least {fact:za_ml_months} of maternity leave in one block. An employment contract can give more, but not less.
+
+| Leave | Minimum entitlement | Cycle | Proof an employer can ask for |
+|---|---|---|---|
+| Annual leave | {fact:za_al_days} in a row, or one day for every {fact:za_al_ratio} worked | A 12-month period from the date of employment | None set out |
+| Sick leave | The days normally worked in {fact:za_sl_weeks}, on full pay | {fact:za_sl_cycle} | A medical certificate if absent for more than {fact:za_sl_cert} in a row |
+| Family responsibility leave | {fact:za_frl_days} of paid leave for full-time workers | A 12-month period from the date of employment | Reasonable proof of the birth, illness or death |
+| Maternity leave | At least {fact:za_ml_months} in one block | Each pregnancy | None set out |
+
+## Who is covered?
+
+Outside the Act are members of the three security services (the National Defence Force, the National Intelligence Agency and the South African Secret Service) and unpaid volunteers working for a charity. Workers on fewer than 24 hours a month are outside the leave rules. Family responsibility leave also does not cover workers with less than {fact:za_frl_months} with their employer, or who work fewer than {fact:za_frl_week} a week for one employer.
+
+## How does annual leave work?
+
+Workers get {fact:za_al_days} of consecutive leave a year, or one day for every {fact:za_al_ratio} worked, or the same ratio counted in hours. Timing is settled by agreement between the two, and the employer has the final say if they disagree. The employer has up to {fact:za_al_months} after the annual leave cycle ends to grant it. An employer cannot pay instead of granting leave, except when employment ends, and a public holiday cannot count as annual leave. See the [Annual Leave](/za/work-and-benefits/pay-and-leave/annual-leave-south-africa/) page.
+
+## How does sick leave work?
+
+In a cycle of {fact:za_sl_cycle}, a worker can take paid sick leave equal to the days they would normally work in {fact:za_sl_weeks}. In the first six months of employment, they earn one day of paid sick leave for every {fact:za_sl_first} worked. An employer can ask for a medical certificate before paying a worker who is absent for more than {fact:za_sl_cert} in a row, or who is often absent, meaning more than twice in an 8-week period. Workers receiving compensation for an occupational injury or disease are outside the sick leave rules. See the [Sick Leave](/za/work-and-benefits/pay-and-leave/sick-leave-south-africa/) page.
+
+## How does family responsibility leave work?
+
+Full-time workers can take {fact:za_frl_days} of paid leave in each annual leave cycle, and unused days expire at the end of the cycle. The reasons are the birth of a child, the illness of a child, and the death of a spouse or life partner, a parent or adoptive parent, a grandparent, a child or adopted child, a grandchild or a sibling. An employer may ask for reasonable evidence that the birth, illness or death happened. See the [Family Responsibility Leave](/za/work-and-benefits/pay-and-leave/family-responsibility-leave-south-africa/) page.
+
+## How does maternity leave work?
+
+A pregnant worker is entitled to at least {fact:za_ml_months} of maternity leave taken in one block. Leave may begin {fact:za_ml_before} ahead of the due date, with earlier or later starts by agreement or on health grounds, and a worker cannot go back to work within {fact:za_ml_after} after the birth unless a doctor or midwife says it is safe. Work that is unsafe for a pregnant or nursing worker or her child is not allowed. The Unemployment Insurance Fund can pay a benefit while a contributor is on maternity leave. See the [Maternity Leave](/za/work-and-benefits/pay-and-leave/maternity-leave-south-africa/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out public holidays, leave that a contract or collective agreement gives on top of the minimum, how pay for leave is calculated and the remedies when an employer does not grant leave.
+","Department of Employment and Labour: Basic guide to annual leave | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Annual-Leave.aspx
+Department of Employment and Labour: Basic guide to sick leave | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Sick-Leave.aspx
+Department of Employment and Labour: Basic guide to family responsibility leave | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Family-Responsibility-Leave.aspx
+Department of Employment and Labour: Basic guide to maternity leave | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Maternity-Leave.aspx",/za/work-and-benefits/pay-and-leave/annual-leave-south-africa/|/za/work-and-benefits/pay-and-leave/sick-leave-south-africa/|/za/work-and-benefits/pay-and-leave/family-responsibility-leave-south-africa/|/za/work-and-benefits/pay-and-leave/maternity-leave-south-africa/,published
