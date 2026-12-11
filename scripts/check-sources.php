@@ -163,6 +163,10 @@ try {
     $failures = [];
     // Hosts of unreadable sources whose figures are all parked under a dated note (see below).
     $knownBlocks = [];
+    // Hosts that are blocking us or down (SourceBlockedException) and are NOT parked: counted apart from failures, because
+    // the Review page gives them a 14-day grace period before they need a look (added 11 Dec 2026, after ird.govt.nz
+    // went offline for maintenance and 115 pages turned the dashboard red).
+    $siteDown = [];
 
     // Sites whose published figures are ALL parked by a dated note. A reference source on such a site (an
     // official page the text rests on, with no card of its own) is then known too: it is blocked for the same reason.
@@ -213,6 +217,8 @@ try {
             }
             if ($allParked) {
                 $knownBlocks[] = parse_url($source['url'], PHP_URL_HOST) ?: $source['url'];
+            } elseif ($e instanceof SourceBlockedException) {
+                $siteDown[parse_url($source['url'], PHP_URL_HOST) ?: $source['url']][] = $e->getMessage();
             } else {
                 $failures[] = 'source unavailable: ' . $source['url'] . ' (' . $e->getMessage() . ')';
                 $counts['source_errors']++;
@@ -404,6 +410,15 @@ try {
             $parts[] = "$n on $host";
         }
         $summary .= '. Known and parked by a dated note (not a problem): ' . count($knownBlocks) . ' unreadable sources (' . implode(', ', $parts) . ')';
+    }
+
+    if ($siteDown) {
+        $parts = [];
+        foreach ($siteDown as $host => $msgs) {
+            $parts[] = count($msgs) . " on $host (" . $msgs[0] . ')';
+        }
+        $summary .= '. Site blocked or down, so not counted as failures (listed under "Couldn\'t be checked" for '
+            . ADMIN_BLOCKED_DAYS . ' days): ' . implode(', ', $parts);
     }
 
     if ($failures) {

@@ -31,10 +31,12 @@ const SOURCE_BROWSER_HEADERS = [
 ];
 
 /**
- * Thrown when a site's firewall answered with its block page instead of the real page (Incapsula, the
- * service in front of tenancy.govt.nz, did this to the server from 8 Dec 2026). It is told apart from an
- * ordinary failed read so the source check can record it as "blocked": retrying does not help, and a
- * block can last days, so it is not worth an alert straight away (see loadAttentionFacts()).
+ * Thrown when a site cannot be read for a reason that is the SITE's, not the page's, and that usually lasts days:
+ * its firewall answered with a block page instead of the real page (Incapsula, the service in front of
+ * tenancy.govt.nz, did this to the server from 8 Dec 2026), or the whole site is down (HTTP 502, 503 or 504: ird.govt.nz
+ * showed "offline for maintenance" with a 503 on every page on 11 Dec 2026). It is told apart from an ordinary failed
+ * read so the source check can record it as "blocked": retrying does not help, and it is not worth an alert straight
+ * away (see loadAttentionFacts()). The name says "blocked" because the database value is 'blocked'; the message says which.
  */
 class SourceBlockedException extends RuntimeException
 {
@@ -121,6 +123,11 @@ function fetchPageText(string $url, bool $isRetry = false): string
             }
         }
 
+        // A site that is down answers every page with 502, 503 or 504. That is the site's outage (often planned
+        // maintenance), not a problem with one page, so it is recorded like a block and given the same grace period.
+        if (in_array($status, [502, 503, 504], true)) {
+            throw new SourceBlockedException("site unavailable (HTTP $status)");
+        }
         if ($html === false || $status !== 200) {
             throw new RuntimeException("HTTP $status $error");
         }

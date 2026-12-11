@@ -240,7 +240,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                     <td class="tabular-nums font-semibold"><?= e(formatFactValue($fact)) ?></td>
                     <td class="text-xs">
                         <?php if ($fact['check_result'] === 'source_error' && $fact['check_note'] === 'blocked'): ?>
-                        The source site's firewall has blocked our automatic check for <?= (int) ($fact['blocked_days'] ?? 0) ?> days. Read it by hand
+                        The source site has blocked or not answered our automatic check for <?= (int) ($fact['blocked_days'] ?? 0) ?> days. Read it by hand
                         <?php elseif ($fact['check_result'] === 'source_error'): ?>
                         Source page could not be opened
                         <?php elseif ($fact['check_note'] === 'tax_year_ended'): ?>
@@ -292,7 +292,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
 </section>
 <?php endif; ?>
 
-<?php // Figures whose source's firewall has blocked our automatic check for less than ADMIN_BLOCKED_DAYS (getFactsBlocked()). ?>
+<?php // Figures whose source has blocked our automatic check, or is down, for less than ADMIN_BLOCKED_DAYS (getFactsBlocked()). ?>
 <?php $blockedFacts = getFactsBlocked(); ?>
 <?php if (!empty($blockedFacts)): ?>
 <section class="mb-12">
@@ -302,9 +302,9 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
         </summary>
         <div class="collapse-content">
             <p class="opacity-80 max-w-xl mb-4">
-                The source site's firewall is blocking our automatic check, so these figures could not be
+                The source site is blocking our automatic check (its firewall) or is down (for example for maintenance), so these figures could not be
                 compared with their pages. They are not counted under Needs a look or emailed until the
-                block has lasted <?= (int) ADMIN_BLOCKED_DAYS ?> days. A block usually lifts by itself; the figure can be read by hand
+                block has lasted <?= (int) ADMIN_BLOCKED_DAYS ?> days. A block or outage usually lifts by itself; the figure can be read by hand
                 from a browser in the meantime.
             </p>
             <div class="overflow-x-auto rounded-box border border-base-300">

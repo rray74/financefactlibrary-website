@@ -26,7 +26,7 @@ requireAdmin();
 // always match what you find when you click through.
 $waiting = [
     ['Held for review', count(getHeldChanges()), 'Changes the automated checks didn\'t publish'],
-    ['Needs a look', count(getFactsNeedingAttention()), 'Figures not found on their source page' . (count(getFactsWaiting()) ? ' (' . count(getFactsWaiting()) . ' more are waiting for new data)' : '') . (count(getFactsBlocked()) ? ' (' . count(getFactsBlocked()) . ' could not be checked: source blocked us)' : '')],
+    ['Needs a look', count(getFactsNeedingAttention()), 'Figures not found on their source page' . (count(getFactsWaiting()) ? ' (' . count(getFactsWaiting()) . ' more are waiting for new data)' : '') . (count(getFactsBlocked()) ? ' (' . count(getFactsBlocked()) . ' could not be checked: source blocked or down)' : '')],
     ['Due for review', count(getFactsDueForReview()), 'Past their own review window'],
 ];
 $waitingTotal = array_sum(array_column($waiting, 1));

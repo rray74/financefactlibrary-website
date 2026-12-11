@@ -17,7 +17,9 @@
  *                   no "last review" to compare with.
  *   ai_findings     the latest AI check of the saved text found problems: a
  *                   figure or sentence that contradicts the source or looks
- *                   wrong (only when that check was of the text as saved)
+ *                   wrong (only when that check was of the text as saved, and
+ *                   its findings have not been recorded as handled: from 11 Dec
+ *                   2026 a handled check clears both this flag and ai_notes)
  *   ai_notes        the same check has only notes: a condition left out or a
  *                   heading that doesn't quite match its section
  *                   (TEXT_CHECK_NOTE_KINDS). The text is not wrong, so this
@@ -131,7 +133,21 @@ function reviewFlagReasons(PDO $pdo, array $page): array
     // finding can't be dismissed, so one you've decided to accept would flag
     // the page for good.
     $check = getSubjectTextCheck($subjectId);
-    if ($check && $check['findings'] && $check['text_hash'] === textCheckHash($fields)) {
+    // A check whose findings Claude Code has already dealt with (scripts/mark-check-handled.php, from 1 Dec 2026) is not
+    // flagged. Before 11 Dec 2026 this list ignored that record, so a page whose findings were read against the sources
+    // and judged fine ("no change") stayed at the top of "Needs reviewing" for good. A fixed page needs no such
+    // test: its text no longer matches the check, so it is not flagged either. The handled record counts only for
+    // THIS check and THIS text (same rule as the nightly queue in includes/check-queue.php).
+    $handledRow = null;
+    if ($check) {
+        $h = $pdo->prepare('SELECT handled_hash, check_checked_at FROM subject_check_handled WHERE subject_id = :id');
+        $h->execute(['id' => $subjectId]);
+        $handledRow = $h->fetch() ?: null;
+    }
+    $checkHandled = $check && $handledRow
+        && $handledRow['check_checked_at'] === $check['checked_at']
+        && $handledRow['handled_hash'] === textCheckHash($fields);
+    if ($check && $check['findings'] && $check['text_hash'] === textCheckHash($fields) && !$checkHandled) {
         $accuracy = array_filter($check['findings'], fn($f) => !in_array($f['kind'], TEXT_CHECK_STYLE_KINDS, true));
         // Split what is left: real problems (contradicts the source, likely wrong...) and notes (something left
         // out, a heading that doesn't quite fit), which get the lighter flag.

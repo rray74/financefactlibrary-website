@@ -151,7 +151,7 @@ function collectAdminAlertItems(): array
     // --- Figures whose last check failed. ---
     foreach (getFactsNeedingAttention() as $fact) {
         if ($fact['check_result'] === 'source_error' && $fact['check_note'] === 'blocked') {
-            $why = 'its source site has blocked our automatic check for ' . (int) ($fact['blocked_days'] ?? 0) . ' days or more';
+            $why = 'its source site has blocked or not answered our automatic check for ' . (int) ($fact['blocked_days'] ?? 0) . ' days or more';
         } elseif ($fact['check_result'] === 'source_error') {
             $why = "its source page couldn't be read";
         } elseif ($fact['check_note'] === 'tax_year_ended') {
