@@ -1317,3 +1317,24 @@ function redirectToCanonical(string $canonicalPath): void
         exit;
     }
 }
+
+/**
+ * The contact email address as a link that bots reading the page's HTML can't harvest. The address is not in the
+ * markup: it sits base64-encoded in a data attribute and a few lines of script turn it into a mailto: link in the
+ * browser. Without JavaScript (and for scrapers, which mostly don't run it) readers see "name [at] domain [dot] com".
+ * The script is output once per page, however many links there are.
+ */
+function obfuscatedEmailLink(string $email, string $class = 'link'): string
+{
+    static $scriptDone = false;
+    $plain = str_replace(['@', '.'], [' [at] ', ' [dot] '], $email);
+    $html = '<a data-e="' . e(base64_encode($email)) . '" class="' . e($class) . '">' . e($plain) . '</a>';
+    if (!$scriptDone) {
+        $scriptDone = true;
+        // Runs after the page has loaded; sets the real address and link text on every data-e link.
+        $html .= '<script>document.addEventListener("DOMContentLoaded",function(){'
+            . 'document.querySelectorAll("a[data-e]").forEach(function(a){'
+            . 'var m=atob(a.getAttribute("data-e"));a.href="mailto:"+m;a.textContent=m;});});</script>';
+    }
+    return $html;
+}

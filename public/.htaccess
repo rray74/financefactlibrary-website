@@ -76,6 +76,7 @@ ErrorDocument 404 /404.php
     RewriteRule ^how-we-check-our-figures/?$ how-we-check.php [L,QSA]
     RewriteRule ^disclaimer/?$ disclaimer.php [L,QSA]
     RewriteRule ^privacy/?$ privacy.php [L,QSA]
+    RewriteRule ^contact/?$ contact.php [L,QSA]
 
     # --- Recent changes (per country): the page and its Atom feed. Must come before the generic country rules below,
     # which would read "changes" as a category slug. ---

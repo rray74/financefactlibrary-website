@@ -92,6 +92,7 @@ $infoPages = [
     '/how-we-check-our-figures/' => 'how-we-check.php',
     '/disclaimer/'               => 'disclaimer.php',
     '/privacy/'                  => 'privacy.php',
+    '/contact/'                  => 'contact.php',
 ];
 foreach ($infoPages as $path => $file) {
     $touch($path, date('Y-m-d', filemtime(__DIR__ . '/' . $file)));
