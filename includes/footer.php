@@ -12,6 +12,7 @@
                 <a href="/how-we-check-our-figures/" class="link link-hover py-3">How we check our figures</a>
                 <a href="/disclaimer/" class="link link-hover py-3">Disclaimer</a>
                 <a href="/privacy/" class="link link-hover py-3">Privacy</a>
+                <a href="/about/#contact" class="link link-hover py-3">Contact</a>
             </nav>
             <?php
             // The country's glossary, linked from every page of that country once it has published terms. $country is the

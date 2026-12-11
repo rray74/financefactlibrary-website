@@ -17,6 +17,10 @@
 // has already loaded it.
 require_once __DIR__ . '/site-info.php';
 
+// Agents that ask for Markdown (Accept: text/markdown) get the page's content as Markdown; see includes/markdown-negotiation.php.
+require_once __DIR__ . '/markdown-negotiation.php';
+startMarkdownNegotiation();
+
 /**
  * A site asset's address with its last-changed time on the end, such as
  * /assets/css/tailwind.css?v=1761170000. When the file changes the address

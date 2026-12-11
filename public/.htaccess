@@ -1,5 +1,7 @@
 # Basic security headers
 <IfModule mod_headers.c>
+    # Tells agents where the site's machine-readable map and sitemap are (RFC 8288 Link headers; AI visibility check).
+    Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
     Header set X-Content-Type-Options "nosniff"
     Header set X-Frame-Options "SAMEORIGIN"
     Header set Referrer-Policy "strict-origin-when-cross-origin"

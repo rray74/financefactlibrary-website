@@ -91,7 +91,7 @@ echo jsonLdTag([
     </p>
 
     <?php if (SITE_CONTACT_EMAIL !== ''): ?>
-    <h2 class="font-display text-2xl font-semibold mb-3">Spotted a mistake?</h2>
+    <h2 id="contact" class="font-display text-2xl font-semibold mb-3">Contact: spotted a mistake?</h2>
     <p>
         Please email <a href="mailto:<?= e(SITE_CONTACT_EMAIL) ?>" class="link"><?= e(SITE_CONTACT_EMAIL) ?></a>
         with the page and figure, and it will be checked against its source.

@@ -25,7 +25,16 @@ if (($_GET['country'] ?? '') === '') {
 
     include __DIR__ . '/../includes/header.php';
     // Structured data: the site and its publisher (see jsonLdTag() in includes/functions.php).
-    echo jsonLdTag([schemaWebSite(), schemaOrganization()]);
+    // The home page is also a collection of the live countries (a third schema type for agents to read).
+    $countryEntries = array_map(fn($c) => [$c['name'], countryUrl($c['url_prefix'])], getActiveCountries());
+    echo jsonLdTag([
+        [
+            '@type' => 'CollectionPage', 'url' => absoluteUrl('/'), 'name' => $pageTitle,
+            'isPartOf' => ['@id' => absoluteUrl('/#website')],
+            'mainEntity' => schemaItemList($countryEntries),
+        ],
+        schemaWebSite(), schemaOrganization(),
+    ]);
     ?>
 
     <section class="mb-14">
