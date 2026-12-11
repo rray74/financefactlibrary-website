@@ -327,15 +327,16 @@ include __DIR__ . '/../../includes/admin-nav.php';
                         <?= $badge($it['country_code']) ?>
                         <a href="/admin/subject.php?id=<?= (int) $it['id'] ?>" class="font-semibold link link-hover"><?= e($it['name']) ?></a>
                         <span class="badge badge-sm <?= $tClass ?>"><?= e($tLabel) ?></span>
-                        <?php if ($it['tier'] === 'scored'): ?>
-                        <span class="font-mono text-xs opacity-70" title="Score out of 1.00">score <?= number_format($it['score'], 2) ?></span>
+                        <?php if (in_array($it['tier'], ['scored', 'unlock'], true)): ?>
+                        <span class="font-mono text-xs opacity-70" title="Score out of 1.00<?= $it['tier'] === 'unlock' ? ' (the order inside Unlocks article adds the closeness bonus shown below)' : '' ?>">score <?= number_format($it['score'], 2) ?></span>
                         <?php endif; ?>
                     </div>
                     <p class="text-sm opacity-80 mt-1 sm:ml-15"><?= e($it['why']) ?></p>
-                    <?php if ($it['tier'] === 'scored'): $p = $it['parts']; ?>
+                    <?php if (in_array($it['tier'], ['scored', 'unlock'], true)): $p = $it['parts']; ?>
                     <p class="font-mono text-xs opacity-60 mt-1 sm:ml-15">
                         demand <?= number_format($p['demand'], 2) ?> &middot; country <?= number_format($p['country'], 2) ?>
                         &middot; order <?= number_format($p['order'], 2) ?> &middot; fresh <?= number_format($p['fresh'], 2) ?>
+                        <?php if ($it['tier'] === 'unlock'): ?>&middot; closeness +<?= number_format($p['close'], 2) ?><?php endif; ?>
                     </p>
                     <?php endif; ?>
                     <details class="mt-1 sm:ml-15">

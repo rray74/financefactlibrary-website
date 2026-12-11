@@ -431,7 +431,9 @@ function buildDripPlan(PDO $pdo): array
                 $best = ['i' => $i, 'key' => $key, 'tier' => $tier, 'score' => $score, 'days_left' => $daysLeft,
                          'unlock_title' => $unl['title'] ?? null,
                          'parts' => ['demand' => $demandPart, 'country' => $countryPart, 'order' => $orderPart,
-                                     'fresh' => $freshPart, 'fair' => $fair, 'actual' => $actual]];
+                                     'fresh' => $freshPart, 'fair' => $fair, 'actual' => $actual,
+                                     // Closeness bonus (unlock tier only), shown on the admin page: 0 when not an unlocker.
+                                     'close' => $unl ? DRIP_WEIGHT_CLOSE * ($unl['need'] <= 1 ? 1.0 : 0.5) : 0.0]];
             }
         }
 
