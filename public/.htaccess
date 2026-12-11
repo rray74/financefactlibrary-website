@@ -69,6 +69,7 @@ ErrorDocument 404 /404.php
     # --- Site files and information pages ---
     RewriteRule ^sitemap\.xml$ sitemap.php [L]
     RewriteRule ^robots\.txt$ robots.php [L]
+    RewriteRule ^llms\.txt$ llms.php [L]
     RewriteRule ^about/?$ about.php [L,QSA]
     RewriteRule ^how-we-check-our-figures/?$ how-we-check.php [L,QSA]
     RewriteRule ^disclaimer/?$ disclaimer.php [L,QSA]
