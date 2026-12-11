@@ -53,7 +53,9 @@ in the order set by `docs/drip-rules.md`.
 ## Cron and manual routines
 - hPanel cron: `fetch-search-console` 06:00, `check-page-text` 05:30, `check-sources` 07:30, `send-alerts` 08:00,
   `fetch-boe-rates` 07:00, `check-bank-rate` 13:00, 15:00 and 17:00 (acts only on MPC decision days; emails a draft CSV),
-  `run-jobs.php` every 5 minutes (the global drip). Keep exactly one cron line for `run-jobs.php`.
+  `run-jobs.php` every 5 minutes (the global drip). Keep exactly one cron line for `run-jobs.php` under
+  `domains/financefactlibrary.com`. The same hPanel list also holds a `run-jobs.php` under `domains/pearldesign.co.uk`:
+  that is the separate Pearl Design project (its own repo, copied from this worker), not a duplicate. Leave it alone.
   `check-page-text` is a plain call with no `--pages-file`, so every written page in a switched-on country (hidden drafts
   included) and every reviewed article is in the nightly queue; see `docs/nightly-checks.md` and `/admin/checks.php`.
 - Bank of England base rate: after each MPC decision, update the Bank Rate CSV
