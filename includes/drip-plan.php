@@ -22,9 +22,13 @@
  *                           once it has ARTICLE_MIN_PAGES (2) published fact pages to link to, so without this rule a
  *                           finished article could sit "not queued" for months while its pages wait their turn in the
  *                           score order. For each such article the plan takes the linked ready drafts it still needs
- *                           (the earliest in content-map order), and they go ahead of the scored pages: the article
- *                           that needs the fewest more pages first, then the oldest article. Only articles that can
- *                           really be completed count (enough ready linked drafts). No setting; it is how the drip works.
+ *                           (the earliest in content-map order), and they go ahead of the scored pages. Only articles
+ *                           that can really be completed count (enough ready linked drafts). No setting.
+ *                           ORDER INSIDE THE TIER (changed 11 Dec 2026): by the same score as the scored pages, plus
+ *                           WEIGHT_CLOSE 0.15 x closeness (1.0 if this page completes its article, 0.5 if the article
+ *                           still needs two). Before, it went article by article (fewest pages needed, then article id),
+ *                           and because article ids run in import order, every article of one country came out in a
+ *                           run. The score's country-share part now spreads the countries out, and demand orders topics.
  *             4. SCORED     everything else, highest score first. Score (0 to 1) =
  *                             WEIGHT_DEMAND  0.40  Search Console demand (proxy, see below)
  *                             WEIGHT_COUNTRY 0.30  country share: the country furthest behind its fair share
@@ -57,6 +61,8 @@ const DRIP_WEIGHT_DEMAND = 0.40;
 const DRIP_WEIGHT_COUNTRY = 0.30;
 const DRIP_WEIGHT_ORDER = 0.20;
 const DRIP_WEIGHT_FRESH = 0.10;
+// Added 11 Dec 2026: extra weight inside the UNLOCK tier only, for pages that bring a waiting article nearer to release.
+const DRIP_WEIGHT_CLOSE = 0.15;
 
 const DRIP_URGENT_DAYS = 30;
 const DRIP_COUNTRY_WINDOW_DAYS = 14;
@@ -370,7 +376,8 @@ function buildDripPlan(PDO $pdo): array
             $key = match ($tier) {
                 'pinned' => [0, strtotime($c['pinned_at']), 0, 0],
                 'urgent' => [1, strtotime($c['needed_by']), -$score, 0],
-                'unlock' => [2, $unl['need'], $unl['aid'], -$score],
+                // Same score as the scored pages plus a closeness bonus, so countries mix (see the header comment).
+                'unlock' => [2, -($score + DRIP_WEIGHT_CLOSE * ($unl['need'] <= 1 ? 1.0 : 0.5)), (int) $c['id'], 0],
                 default  => [3, -$score, (int) $c['id'], 0],
             };
             if ($best === null || $key < $best['key']) {
