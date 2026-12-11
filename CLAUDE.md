@@ -2,12 +2,10 @@
 
 A PHP + MySQL (MariaDB) site of country-by-country finance reference pages:
 Category → Subcategory → Subject (page) → figure cards (facts with sources),
-plus an AI-drafted, human-reviewed explanation per page. Tailwind CSS + DaisyUI.
-UK is live, with all 53 UK pages written (24 Nov 2026); Australia launched 19 Nov 2026 and is
-dripping out through the global drip (all 19 planned pages written by 24 Nov 2026; the drafts wait for it).
-Since 30 Nov 2026 one job, `drip_global`, publishes drafts from every country, 2 a day, in the order set by
-`docs/drip-rules.md` (see `/admin/drip.php`).
-New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
+plus a human-reviewed explanation per page, drafted in Claude Code. Tailwind CSS + DaisyUI.
+Each country is built as hidden drafts and launched when ready; its state and plan are in `docs/content-maps/` and
+`docs/TODO.md`. One job, `drip_global`, publishes drafts from every country at the pace set on `/admin/drip.php`,
+in the order set by `docs/drip-rules.md`.
 
 ## Stack, hosting, deploy
 - Hostinger (site, database, admin app, cron). Local dev on MAMP at
@@ -22,7 +20,7 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
 |---|---|
 | `public/` | Web root: pages, `admin/` editor, `assets/` |
 | `includes/` | Shared PHP: the AI source and text checks (`ai-proposer.php`, `text-checks.php`), review flags, jobs (`jobs.php`, `job-handlers/`), placeholders, source fetching |
-| `scripts/` | CLI scripts: `check-bank-rate.php`, `triage-page-text.php`, `import-reference-sources.php`, `import-articles.php`, `import-facts.php`, `import-page-text.php`, `export-page-text.php`, `read-source.php`, `mark-page-reviewed.php`, `check-sources.php`, `import-glossary.php`, `glossary-candidates.php`, `glossary-links.php` (free report of fact pages that use a glossary term but are not in its related list), `check-site.php` (free structure check of every page: headings, JSON-LD, titles, noindex, 404; `--base=https://financefactlibrary.com` for live), `check-page-text.php`, `mark-check-handled.php`, `run-jobs.php`, `send-alerts.php`, `fetch-boe-rates.php`, `report-api-costs.php` (AI spend from our own log, free; `--record-balance=` stores a Console reading), `migrate.php`, plus: `check-source-access.php` (can this machine read the official source pages; run it on the Mac and the server), `debug-sql.php` (wraps another script and prints the SQL statement that failed), `delete-fact-history.php` (deletes named fact_history rows, dry run first), `export-listing-descriptions.php` and `import-listing-descriptions.php` (category and subcategory descriptions as CSV; the import skips a description edited since the CSV was made unless `--overwrite`), `make-admin-password.php` (makes the admin login lines for `database.local.php`), `fetch-search-console.php` (the 06:00 cron) |
+| `scripts/` | CLI scripts (each file's header comment says what it does and how to run it): imports (`import-facts.php`, `import-page-text.php`, `import-reference-sources.php`, `import-articles.php`, `import-glossary.php`, `import-listing-descriptions.php`), exports (`export-page-text.php`, `export-listing-descriptions.php`), reading and checks (`read-source.php`, `triage-page-text.php`, `check-page-text.php`, `check-sources.php`, `check-source-access.php`, `check-site.php` with `--base=https://financefactlibrary.com` for live, `glossary-candidates.php`, `glossary-links.php`), review and fixes (`mark-page-reviewed.php`, `mark-check-handled.php`, `delete-fact-history.php`, `debug-sql.php` to print the SQL that failed), cron and jobs (`run-jobs.php`, `send-alerts.php`, `fetch-boe-rates.php`, `check-bank-rate.php`, `fetch-search-console.php`), and `report-api-costs.php` (AI spend from our own log, free; `--record-balance=` stores a Console reading), `migrate.php`, `make-admin-password.php` (makes the admin login lines for `database.local.php`) |
 | `sql/migrations/` | Schema changes only. Next free number: **059** (check the folder before using) |
 | `data/imports/` | Content CSVs (figures, page text) |
 | `config/` | `database.php` plus `database.local.php` (secrets: never read or committed) |
@@ -53,10 +51,11 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
   `--page=<slug>` also runs the near-copy check, `--close-copies` does it for every page.
 
 ## Cron and manual routines
-- hPanel cron: `fetch-search-console` 06:00, `check-page-text` 05:30 (also checks reviewed articles, first, in the same nightly number, from migration 058: `docs/nightly-checks.md` section 11; the cron line is plain `check-page-text.php` with no `--pages-file` (changed by Richard on 30 Nov 2026), so every written page in a switched-on country, hidden drafts included, is in the queue; the nightly number and the queue are on `/admin/checks.php`, see `docs/nightly-checks.md`), `check-sources` 07:30,
-  `send-alerts` 08:00, `fetch-boe-rates` 07:00,
-  `check-bank-rate` 13:00, 15:00 and 17:00 (acts only on MPC decision days; emails a draft CSV), `run-jobs.php` every 5 minutes
-  (the global drip). Keep exactly one worker row.
+- hPanel cron: `fetch-search-console` 06:00, `check-page-text` 05:30, `check-sources` 07:30, `send-alerts` 08:00,
+  `fetch-boe-rates` 07:00, `check-bank-rate` 13:00, 15:00 and 17:00 (acts only on MPC decision days; emails a draft CSV),
+  `run-jobs.php` every 5 minutes (the global drip). Keep exactly one cron line for `run-jobs.php`.
+  `check-page-text` is a plain call with no `--pages-file`, so every written page in a switched-on country (hidden drafts
+  included) and every reviewed article is in the nightly queue; see `docs/nightly-checks.md` and `/admin/checks.php`.
 - Bank of England base rate: after each MPC decision, update the Bank Rate CSV
   (use `data/imports/mortgages-boe-2026-11.csv` as the template) and run
   `import-facts.php`. The weekly job doesn't update it. The importer refuses a
@@ -101,7 +100,7 @@ The old `ff-website` key is retired.
 - Give terminal commands one at a time and say which terminal (Mac or server).
 
 ## Docs (read on demand)
-- `docs/TODO.md`: running to-do list and key dates.
+- `docs/TODO.md`: running to-do list and key dates. `docs/TODO-done.md`: record of completed work.
 - `docs/archive/handover-2026-11-21-australia-launch.md`: Australia state, pipeline, gotchas.
 - `docs/content-maps/au-content-map.md`: Australia plan, to-do, build log.
 - `docs/drip-rules.md`: the global drip (order rules, pages a day, admin page, cutover).
@@ -111,8 +110,8 @@ The old `ff-website` key is retired.
 - `docs/content-creation-process.md`: end-to-end process for creating content (start here).
 - `docs/claude-code-drafting-test.md`: the test that made Claude Code drafting the default.
 - `docs/page-checklist.md`: per-page finishing routine.
-- `docs/nightly-checks.md`: how the nightly AI check works, the routine for reading, fixing and recording its results, rules, cost and current decisions (start here for any nightly check work).
-- `docs/house-style/core.md`, the country file (`uk.md`, `au.md` and so on) and `lessons.md` (25 numbered lessons from past edits, L1 to L38): writing rules. Claude Code and the AI check read all three. `docs/house-style/glossary.md`: glossary terms (one list per country, no figures, term-page quality bar, slow release of term pages by the `drip_glossary` job, auto-linking; import with `scripts/import-glossary.php`, keep related pages current with `scripts/glossary-links.php`).
-- `docs/articles-plan.md` and `docs/house-style/articles.md`: articles (guides and explainers): plan, first UK batch of five, build order and writing rules. Migration 057, the pages `/xx/guides/` and `scripts/import-articles.php` (CSV in `data/imports/articles-*.csv`, dry run first, `--near-copy` reads the sources, `--reviewed` after approval) and the `drip_articles` job with the Further reading block on fact pages are built (MAMP only until deployed; the job must be enqueued on the server, see `docs/drip-rules.md`).
-- `docs/ai-visibility-2026-12-11.md`: Hostinger AI visibility work (llms.txt, Content-Signal, Link header, Markdown for agents, contact page, WebMCP tool), what was left on purpose and why.
+- `docs/nightly-checks.md`: how the nightly AI check works and the routine for reading, fixing and recording its results (start here for any nightly check work).
+- `docs/house-style/core.md`, the country file (`uk.md`, `au.md` and so on) and `lessons.md` (25 numbered lessons from past edits, numbered up to L38; do not renumber): writing rules. Claude Code and the AI check read all three. `docs/house-style/glossary.md`: glossary terms and the `drip_glossary` job (import with `import-glossary.php`, keep related pages current with `glossary-links.php`).
+- `docs/articles-plan.md` and `docs/house-style/articles.md`: articles (guides and explainers), the pages `/xx/guides/` and the `drip_articles` job. Import with `scripts/import-articles.php` (CSV `data/imports/articles-*.csv`, dry run first, `--near-copy` reads the sources, `--reviewed` after approval).
+- `docs/ai-visibility-2026-12-11.md`: Hostinger AI visibility work (llms.txt, Content-Signal, Markdown for agents, WebMCP tool), what was left on purpose and why.
 - `docs/design-style.md`: visual design guide (theme, type, components). `docs/archive/restyle-plan.md`: step-by-step restyle plan.
