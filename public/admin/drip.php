@@ -219,7 +219,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <h1 class="font-display text-3xl font-semibold mb-2">The drip</h1>
     <p class="opacity-80 max-w-2xl">
         One queue for every country. Each slot publishes the first draft of this list: pinned pages first, then pages
-        with a needed-by date within <?= DRIP_URGENT_DAYS ?> days, then the rest by score (search demand, country balance, content map order,
+        with a needed-by date once there is no slack left to wait (the slots left before the date, less <?= DRIP_URGENT_MARGIN_DAYS ?> days, are all needed), then the rest by score (search demand, country balance, content map order,
         fresh figures). The rules are in <code class="font-mono text-sm">docs/drip-rules.md</code>.
     </p>
 </section>

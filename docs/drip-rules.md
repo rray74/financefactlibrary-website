@@ -12,7 +12,11 @@ Built 30 Nov 2026. Replaces the four per-country drip jobs (`drip_country:AU`, `
   published figure. Anything else is blocked, with the reason on the admin page.
 - **Order at each slot:**
   1. **Pinned** pages (set in admin), oldest pin first. A pin is cleared when the page publishes.
-  2. **Urgent**: a "needed by" date within 30 days of the slot (overdue counts), soonest first.
+  2. **Urgent** (changed 11 Dec 2026): a page with a "needed by" date, but only once a deadline has no slack left. At each
+     slot, for every date d, the pages due on or before d need that many slots; if that is at least the number of slots left
+     before d (less a 3-day safety margin, `DRIP_URGENT_MARGIN_DAYS`), the tightest such date's pages go first, soonest date
+     first, ties by score. Overdue always counts. Until then dated pages wait in the normal tiers, so twelve pages with the same
+     date no longer come out back to back (they did when every page turned urgent 30 days out).
   3. **Unlocks an article** (added 10 Dec 2026, built in, no setting): a reviewed article is only queued once it has two
      published fact pages, so the plan puts the linked drafts it still needs ahead of the scored pages. Only an article that
      can really be completed counts (enough ready linked drafts). Shown as an "Unlocks article" badge. **Order inside the tier

@@ -16,8 +16,14 @@
  *
  *   ORDER     Each time a slot arrives, the next page is the first of:
  *             1. PINNED     pages Richard pinned in admin, oldest pin first. They jump the queue.
- *             2. URGENT     pages with a "needed by" date within URGENT_DAYS (30) of the slot, soonest first
- *                           (an overdue date counts). A tax-year change, a figure about to date, and so on.
+ *             2. URGENT     pages with a "needed by" date, but only once a deadline has NO SLACK LEFT (changed 11 Dec
+ *                           2026; before, every page became urgent 30 days out, so twelve pages sharing one date came
+ *                           out back to back). At each slot, for every needed-by date d: the pages due on or before d
+ *                           need that many slots, and the slots left before d (less DRIP_URGENT_MARGIN_DAYS of safety)
+ *                           are counted. If the pages need as many slots as there are, or more, this slot goes to the
+ *                           earliest-dated page (ties by score); otherwise the dated pages wait in the normal tiers and
+ *                           the other countries are mixed in. An overdue date always counts. A tax-year change, a
+ *                           figure about to date, and so on.
  *             3. UNLOCK     (added 10 Dec 2026) pages that let a waiting article out. A reviewed article is only queued
  *                           once it has ARTICLE_MIN_PAGES (2) published fact pages to link to, so without this rule a
  *                           finished article could sit "not queued" for months while its pages wait their turn in the
@@ -72,7 +78,10 @@ const DRIP_WEIGHT_CLOSE = 0.15;
 const DRIP_RUN_PENALTY_ONE = 0.05;
 const DRIP_RUN_PENALTY_CAP = 1.0;
 
-const DRIP_URGENT_DAYS = 30;
+// Safety margin for the urgent tier, in days of slots: a needed-by date counts as "no slack" this many days before the
+// last possible slot, so a late job run or a blocked page does not make the date slip. (Replaced DRIP_URGENT_DAYS = 30
+// on 11 Dec 2026.)
+const DRIP_URGENT_MARGIN_DAYS = 3;
 const DRIP_COUNTRY_WINDOW_DAYS = 14;
 
 /** The pages-per-day setting. 0 means paused. Falls back to the default before migration 042 is applied. */
@@ -354,6 +363,32 @@ function buildDripPlan(PDO $pdo): array
             }
         }
 
+        // URGENT: is any needed-by deadline out of slack at this slot? Count the dated, unpinned pages due on or
+        // before each date and compare with the slots left before it (earliest-deadline-first scheduling). When one
+        // is, every page due on or before the tightest such date is urgent and goes first, soonest date first.
+        $dueDates = [];
+        foreach ($candidates as $c) {
+            if ($c['needed_by'] !== null && $c['pinned_at'] === null) {
+                $dueDates[$c['needed_by']] = ($dueDates[$c['needed_by']] ?? 0) + 1;
+            }
+        }
+        ksort($dueDates);
+        $urgentUpTo = null; // pages due on or before this date are urgent
+        $cum = 0;
+        foreach ($dueDates as $d => $n) {
+            $cum += $n;
+            if ($slot > 0) {
+                $last = strtotime($d) - DRIP_URGENT_MARGIN_DAYS * 86400; // last slot we want to use for this date
+                $slotsLeft = $last >= $at ? intdiv($last - $at, $slot) + 1 : 0;
+            } else {
+                $slotsLeft = 0; // paused: nothing is released, so treat every dated page as urgent in the display
+            }
+            if ($cum >= $slotsLeft) {
+                $urgentUpTo = $d; // the tightest date wins; later dates cannot be tighter than their own count
+                break;
+            }
+        }
+
         $best = null;
         foreach ($candidates as $i => $c) {
             $cc = $c['country_code'];
@@ -375,7 +410,7 @@ function buildDripPlan(PDO $pdo): array
             }
             if ($c['pinned_at'] !== null) {
                 $tier = 'pinned';
-            } elseif ($daysLeft !== null && $daysLeft <= DRIP_URGENT_DAYS) {
+            } elseif ($urgentUpTo !== null && $c['needed_by'] !== null && $c['needed_by'] <= $urgentUpTo) {
                 $tier = 'urgent';
             } elseif (isset($unlockers[(int) $c['id']])) {
                 $tier = 'unlock';
