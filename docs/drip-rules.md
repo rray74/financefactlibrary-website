@@ -20,15 +20,18 @@ Built 30 Nov 2026. Replaces the four per-country drip jobs (`drip_country:AU`, `
   3. **Unlocks an article** (added 10 Dec 2026, built in, no setting): a reviewed article is only queued once it has two
      published fact pages, so the plan puts the linked drafts it still needs ahead of the scored pages. Only an article that
      can really be completed counts (enough ready linked drafts). Shown as an "Unlocks article" badge. **Order inside the tier
-     (changed 11 Dec 2026):** the same score as the scored pages (rule 4) plus a closeness bonus, `DRIP_WEIGHT_CLOSE` 0.15 ×
-     (1.0 if the page completes its article, 0.5 if the article still needs two). Before, it went article by article (fewest
+     (changed 11 Dec 2026):** the same score as the scored pages (rule 4, closeness bonus included). Before, it went article by article (fewest
      pages needed, then article id), so all of one country's articles came out in a run; the score's country-share part now
      mixes the countries and demand orders the topics. An article may come out a day or two later than before, because its
      two pages are no longer back to back. **Same-country penalty (11 Dec 2026):** inside the tier, the country of the previous release
      loses 0.05 after one in a row and 1.0 after two (`DRIP_RUN_PENALTY_ONE`, `DRIP_RUN_PENALTY_CAP`), so no country comes
      out three times running unless it is the only one left. Pins and needed-by pages are not affected. Reason: five NZ articles sat "not queued" because all their pages were
      hidden drafts due months away.
-  4. **Scored**, highest first: demand 0.40, country share 0.30, content map order 0.20, fresh figures 0.10.
+  4. **Scored**, highest first: demand 0.40, country share 0.30, content map order 0.20, fresh figures 0.10, plus a
+     **closeness bonus** (added 11 Dec 2026, `DRIP_WEIGHT_CLOSE` 0.15) for any page linked to a reviewed, unreleased article:
+     ×1.0 if the article needs one more published page, ×0.5 if two (the best of its articles), 0 otherwise. It is part of
+     the score everywhere (shown on the admin rows as "closeness"), so the score can reach 1.15, and the unlock tier uses
+     the same number.
 - **Demand** (proxy, drafts have no traffic): impressions in `search_console_pages` for the same topic (same slug)
   live in another country (full weight), the same category and country (0.25), the same category elsewhere (0.10);
   log-scaled against the best candidate.

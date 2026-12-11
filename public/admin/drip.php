@@ -328,7 +328,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                         <a href="/admin/subject.php?id=<?= (int) $it['id'] ?>" class="font-semibold link link-hover"><?= e($it['name']) ?></a>
                         <span class="badge badge-sm <?= $tClass ?>"><?= e($tLabel) ?></span>
                         <?php if (in_array($it['tier'], ['scored', 'unlock'], true)): ?>
-                        <span class="font-mono text-xs opacity-70" title="Score out of 1.00<?= $it['tier'] === 'unlock' ? ' (the order inside Unlocks article adds the closeness bonus shown below)' : '' ?>">score <?= number_format($it['score'], 2) ?></span>
+                        <span class="font-mono text-xs opacity-70" title="Out of 1.00, plus up to 0.15 closeness (a page that brings a waiting article nearer to release)">score <?= number_format($it['score'], 2) ?></span>
                         <?php endif; ?>
                     </div>
                     <p class="text-sm opacity-80 mt-1 sm:ml-15"><?= e($it['why']) ?></p>
@@ -336,7 +336,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                     <p class="font-mono text-xs opacity-60 mt-1 sm:ml-15">
                         demand <?= number_format($p['demand'], 2) ?> &middot; country <?= number_format($p['country'], 2) ?>
                         &middot; order <?= number_format($p['order'], 2) ?> &middot; fresh <?= number_format($p['fresh'], 2) ?>
-                        <?php if ($it['tier'] === 'unlock'): ?>&middot; closeness +<?= number_format($p['close'], 2) ?><?php endif; ?>
+                        &middot; closeness +<?= number_format($p['close'], 2) ?>
                     </p>
                     <?php endif; ?>
                     <details class="mt-1 sm:ml-15">

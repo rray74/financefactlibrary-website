@@ -30,9 +30,8 @@
  *                           score order. For each such article the plan takes the linked ready drafts it still needs
  *                           (the earliest in content-map order), and they go ahead of the scored pages. Only articles
  *                           that can really be completed count (enough ready linked drafts). No setting.
- *                           ORDER INSIDE THE TIER (changed 11 Dec 2026): by the same score as the scored pages, plus
- *                           WEIGHT_CLOSE 0.15 x closeness (1.0 if this page completes its article, 0.5 if the article
- *                           still needs two). Before, it went article by article (fewest pages needed, then article id),
+ *                           ORDER INSIDE THE TIER (changed 11 Dec 2026): by the same score as the scored pages, which
+ *                           includes the closeness bonus (see SCORED). Before, it went article by article (fewest pages needed, then article id),
  *                           and because article ids run in import order, every article of one country came out in a
  *                           run. The score's country-share part now spreads the countries out, and demand orders topics.
  *                           Same-country penalty (added 11 Dec 2026): the country of the previous release loses 0.05 after
@@ -43,6 +42,10 @@
  *                             WEIGHT_COUNTRY 0.30  country share: the country furthest behind its fair share
  *                             WEIGHT_ORDER   0.20  content-map order inside the country (lowest subject id first)
  *                             WEIGHT_FRESH   0.10  has a published figure effective this year or later
+ *                             WEIGHT_CLOSE   0.15  closeness bonus (added 11 Dec 2026), for any page linked to a reviewed,
+ *                                                  unreleased article: 1.0 if the article needs one more page, 0.5 if
+ *                                                  two (the best of its articles); 0 for pages with no waiting article.
+ *                                                  Not a share of 1.0, so the score can reach 1.15.
  *
  *   DEMAND    A draft has no traffic of its own, so demand is a proxy from the pages that are live (impressions in
  *             search_console_pages): the same topic (same slug) live in another country counts in full, pages
@@ -70,7 +73,9 @@ const DRIP_WEIGHT_DEMAND = 0.40;
 const DRIP_WEIGHT_COUNTRY = 0.30;
 const DRIP_WEIGHT_ORDER = 0.20;
 const DRIP_WEIGHT_FRESH = 0.10;
-// Added 11 Dec 2026: extra weight inside the UNLOCK tier only, for pages that bring a waiting article nearer to release.
+// Added 11 Dec 2026: bonus for pages that bring a waiting (reviewed, unreleased) article nearer to release. It is added to
+// the score of EVERY candidate linked to such an article, whatever its tier (extended from the unlock tier to scored pages
+// the same day), so the score can reach 1.15.
 const DRIP_WEIGHT_CLOSE = 0.15;
 // Added 11 Dec 2026: inside the UNLOCK tier, a page from the country just released loses DRIP_RUN_PENALTY_ONE after one
 // in a row, and DRIP_RUN_PENALTY_CAP (more than any score gap) after two, so a country comes out at most twice running
@@ -341,10 +346,17 @@ function buildDripPlan(PDO $pdo): array
         // UNLOCK: for every article that still needs pages, the linked ready drafts it needs (earliest first).
         // A draft that serves several articles takes the most urgent one (fewest pages still needed, then oldest).
         $unlockers = [];
+        $closeMap = []; // subject id => closeness 0 to 1, for every candidate linked to a waiting article
         foreach ($articleNeeds as $aid => $a) {
             $need = $minPages - $a['pub'];
             if ($need <= 0) {
                 continue;
+            }
+            // Closeness (all candidates linked to this article, even if it cannot be completed yet).
+            foreach ($candidates as $c) {
+                if (isset($a['subjects'][(int) $c['id']])) {
+                    $closeMap[(int) $c['id']] = max($closeMap[(int) $c['id']] ?? 0.0, $need <= 1 ? 1.0 : 0.5);
+                }
             }
             $linked = [];
             foreach ($candidates as $c) {
@@ -399,8 +411,9 @@ function buildDripPlan(PDO $pdo): array
             $orderPart = count($byCountry[$cc]) > 1 ? 1 - $rank / (count($byCountry[$cc]) - 1) : 1.0;
             $demandPart = $maxRaw > 0 ? log(1 + $c['raw_demand']) / log(1 + $maxRaw) : 0.0;
             $freshPart = (int) $c['has_fresh_figure'] ? 1.0 : 0.0;
+            $closePart = DRIP_WEIGHT_CLOSE * ($closeMap[(int) $c['id']] ?? 0.0);
             $score = DRIP_WEIGHT_DEMAND * $demandPart + DRIP_WEIGHT_COUNTRY * $countryPart
-                   + DRIP_WEIGHT_ORDER * $orderPart + DRIP_WEIGHT_FRESH * $freshPart;
+                   + DRIP_WEIGHT_ORDER * $orderPart + DRIP_WEIGHT_FRESH * $freshPart + $closePart;
 
             // Tier: pinned beats urgent beats scored.
             $tier = 'scored';
@@ -421,8 +434,8 @@ function buildDripPlan(PDO $pdo): array
             $key = match ($tier) {
                 'pinned' => [0, strtotime($c['pinned_at']), 0, 0],
                 'urgent' => [1, strtotime($c['needed_by']), -$score, 0],
-                // Same score as the scored pages plus a closeness bonus, so countries mix (see the header comment).
-                'unlock' => [2, -($score + DRIP_WEIGHT_CLOSE * ($unl['need'] <= 1 ? 1.0 : 0.5)
+                // Same score as the scored pages (closeness included), less the same-country penalty, so countries mix.
+                'unlock' => [2, -($score
                                   - ($cc === $runCountry ? ($runLen >= 2 ? DRIP_RUN_PENALTY_CAP : DRIP_RUN_PENALTY_ONE) : 0.0)),
                              (int) $c['id'], 0],
                 default  => [3, -$score, (int) $c['id'], 0],
@@ -432,8 +445,8 @@ function buildDripPlan(PDO $pdo): array
                          'unlock_title' => $unl['title'] ?? null,
                          'parts' => ['demand' => $demandPart, 'country' => $countryPart, 'order' => $orderPart,
                                      'fresh' => $freshPart, 'fair' => $fair, 'actual' => $actual,
-                                     // Closeness bonus (unlock tier only), shown on the admin page: 0 when not an unlocker.
-                                     'close' => $unl ? DRIP_WEIGHT_CLOSE * ($unl['need'] <= 1 ? 1.0 : 0.5) : 0.0]];
+                                     // Closeness bonus (already inside the score), shown on the admin page.
+                                     'close' => $closePart]];
             }
         }
 
