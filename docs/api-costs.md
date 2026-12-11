@@ -32,7 +32,7 @@ All four sit in the Default workspace with no expiry.
 | `ANTHROPIC_API_KEY` | ffl-pages | **ffl-multicountry** |
 | `ANTHROPIC_API_KEY_MULTICOUNTRY` | ffl-multicountry | ffl-multicountry |
 | `ANTHROPIC_API_KEY_SOURCES` | ffl-sources | ffl-sources |
-| `AI_DRAFT_MODEL` | `claude-sonnet-5-5` | `claude-sonnet-5-5` |
+| `ANTHROPIC_MODEL` | optional; defaults to `claude-sonnet-5-5` (set in `includes/ai-proposer.php`) | same |
 | `AI_PRICES` | set (see section 7) | optional |
 
 The Mac's default key is the multi-country key on purpose: anything run locally bills to ffl-multicountry, and cannot touch the page-writing spend by mistake. (Before 12 Nov it was ffl-pages, which put about $0.41 of local testing on that key. See section 6.)
@@ -131,9 +131,9 @@ Prices (per million tokens, from Anthropic's pricing page, 27 Oct 2026), as set 
 ## 9. Where the cost goes, and the levers
 
 - **A job is about $0.17 to $0.32.** Each AI check and rewrite re-reads all the source pages. The loop is two checks and one rewrite by default (`AI_POLISH_MAX_CHECKS`, 1 to 5). It was five, which cost far more for little improvement.
-- **The editor side is about $0.12 to $0.28.** A check is a few cents. Each Propose fix attempt is a few cents more.
-- **The coverage pass is off** (`AI_COVERAGE_ENABLED`). It added a call and did not reduce the findings.
-- **Model.** Sonnet 5.5 costs a third less per token than 4.6 and is now the default for drafting, rewrites and fixes (`AI_DRAFT_MODEL`).
+- **The editor side is about $0.12 to $0.28** (figure from the old drafting days). Only Check with AI is left in the editor, at a few cents a check; Propose fix was retired on 5 Dec 2026.
+- **The coverage pass was dropped.** It added a call and did not reduce the findings; its code was removed on 5 Dec 2026.
+- **Model.** Sonnet 5.5 costs a third less per token than 4.6 and is now the default for the checks (`ANTHROPIC_MODEL`; the old `AI_DRAFT_MODEL` setting was removed on 5 Dec 2026).
 - **Fewer re-checks.** One Check with AI per page, then stop; ignore style findings unless they are a typed figure, a stated rate or a dating word (see `docs/page-checklist.md`).
 
 ## 10. How to read costs in the Console
