@@ -11,6 +11,19 @@
     Header set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
 </IfModule>
 
+# Long browser caching for static files (the speed check's "efficient cache lifetimes" item; Hostinger's default is 7 days).
+# CSS, JS and the favicons are linked through assetUrl(), which adds ?v=<file time>, so a changed file gets a new address and
+# one year is safe. The fonts have fixed names but rarely change (if one is replaced, give it a new file name). Flags and
+# other images are also unversioned, so they get 30 days. Only files under /assets/ are matched; pages stay uncached.
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js|woff2)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.(svg|png|jpg|jpeg|webp|ico)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+</IfModule>
+
 # Any address nothing else answers (for example /xyz or /old-page.php) shows the site's own 404 page, with the normal
 # navigation, instead of the web server's bare error page. The status stays 404. See public/404.php.
 ErrorDocument 404 /404.php
