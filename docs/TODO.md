@@ -30,6 +30,9 @@ The to-do list lives in this file. Items are added as they come up and removed f
 
 ## 3. What has been completed
 
+### Done in Claude Code, 11 Dec 2026: AI visibility score 71 to 86
+`/llms.txt`, a Content-Signal line, Link headers, Markdown on `Accept: text/markdown`, a `/contact/` page with an encoded email link, home page `CollectionPage` schema and a WebMCP search tool, all live. Left on purpose: MCP Server Card, telephone and address, `sameAs`; the WebMCP check fails in Hostinger's own renderer (not the site). Full list, commits and gotchas: `docs/ai-visibility-2026-12-11.md`. Open: re-scan after a few days to see whether Hostinger's renderer credits the WebMCP tool; decide whether `ai-train=yes` in `public/robots.php` stays.
+
 ### Done in Claude Code, 25 to 29 Nov 2026 (latest): nightly check batches, card notes and loose ends
 
 - **Nightly check batches read, checked against the sources and fixed, one commit per page.** 25 Nov: 24 findings on 5 pages (`67b826e` to `061cd76`). 26 Nov: 26 findings on 5 pages (`cade302`, `76b87db`, `eeb550b`, `a274bc3`, `8c079e8`). 27 Nov: 24 findings on 5 pages (`f53f94a`, `6197381`, `d7856b8`, `4890cbd`; Statutory Sick Pay left as it was). 28 Nov: 28 findings on 5 pages (`5acc26c`, `fe465dc`, `9eb28de`, `45270a8`, `001481f`). 29 Nov: 26 findings on 5 pages (`8900830`, `1dcd728`, `d64caef`, `35fc934`, `a2dcc6d`). 128 findings on 25 pages, none a wrong figure; about half to nine in ten needed a text change. Recorded in `docs/claude-code-drafting-test.md` and `docs/reference-sources-evaluation.md`. 5 pages remain in `data/nightly-check-sample.txt`, checked on 30 Nov (see the open list).
