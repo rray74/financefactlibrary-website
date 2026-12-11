@@ -36,6 +36,25 @@ $pageTitle = $searched ? 'Search results' : 'Search';
 $metaDescription = 'Search the figures and guides on ' . SITE_NAME . '.';
 $noindex = true;
 
+// ?format=json returns the results as JSON instead of the page. Used by the WebMCP search tool (assets/js/webmcp.js),
+// so an AI agent in the browser gets titles, addresses and summaries without parsing HTML. Same query, same ranking.
+if (($_GET['format'] ?? '') === 'json') {
+    header('Content-Type: application/json; charset=UTF-8');
+    header('X-Robots-Tag: noindex'); // Like the page itself, never for search engines.
+    echo json_encode([
+        'query'   => $query,
+        'scope'   => $scopeName,
+        'results' => array_map(fn($r) => [
+            'title'       => $r['name'],
+            'url'         => absoluteUrl($r['url']),
+            'country'     => $r['country_adjective'] ?? null,
+            'topic'       => $r['trail'],
+            'description' => $r['description'],
+        ], $results),
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+    exit;
+}
+
 include __DIR__ . '/../includes/header.php';
 
 // Where the form posts, and the link that widens or narrows the search.

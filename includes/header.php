@@ -204,6 +204,8 @@ if (!empty($metaDescription)) {
     <link rel="preload" href="/assets/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 
     <script src="<?= e(assetUrl('/assets/js/main.js')) ?>" defer></script>
+    <?php // Registers the search tool for AI agents in the browser (WebMCP); does nothing where the browser has no such API. ?>
+    <script src="<?= e(assetUrl('/assets/js/webmcp.js')) ?>" defer></script>
 </head>
 
 <body class="bg-base-100 text-base-content font-sans min-h-screen flex flex-col">
@@ -249,9 +251,11 @@ if (!empty($metaDescription)) {
                 // an icon links to the search page, which has the field (and takes focus). Both are a plain GET, no JavaScript.
                 $headerSearchUrl = !empty($country['url_prefix']) ? searchUrl($country['url_prefix']) : searchUrl();
                 ?>
-                <form role="search" aria-label="Site search" action="<?= e($headerSearchUrl) ?>" method="get" class="hidden md:flex items-center gap-1">
+                <?php // toolname, tooldescription and toolparamdescription: declarative WebMCP, which lets an AI agent in the browser use this form as a tool (see also assets/js/webmcp.js). Ignored by other browsers. ?>
+                <form role="search" aria-label="Site search" action="<?= e($headerSearchUrl) ?>" method="get" class="hidden md:flex items-center gap-1"
+                    toolname="search_finance_facts" tooldescription="Search Finance Fact Library for a personal finance figure, rate, threshold or guide, for example 'state pension age' or 'ISA allowance'.">
                     <label class="sr-only" for="site-search-q">Search the site</label>
-                    <input id="site-search-q" type="search" name="q" maxlength="80" placeholder="Search figures" autocomplete="off" class="input w-48 lg:w-60">
+                    <input id="site-search-q" type="search" name="q" maxlength="80" toolparamdescription="What to look for, in plain words" placeholder="Search figures" autocomplete="off" class="input w-48 lg:w-60">
                     <button type="submit" class="btn btn-ghost btn-square" aria-label="Search"><?= icon('search', 'size-6') ?></button>
                 </form>
                 <a href="<?= e($headerSearchUrl) ?>" class="btn btn-ghost btn-square md:hidden" aria-label="Search"><?= icon('search', 'size-6') ?></a>
