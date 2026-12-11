@@ -25,7 +25,8 @@ require_once __DIR__ . '/../includes/functions.php';
 
 $pdo = getDbConnection();
 $out = fopen('php://output', 'w');
-fputcsv($out, ['country', 'level', 'category_slug', 'subcategory_slug', 'name', 'description', 'chars', 'published', 'pages']);
+// PHP 8.4 wants the escape character stated in every fputcsv() call. '\\' is PHP's own default, so the output is unchanged.
+fputcsv($out, ['country', 'level', 'category_slug', 'subcategory_slug', 'name', 'description', 'chars', 'published', 'pages'], ',', '"', '\\');
 
 $categories = $pdo->query(
     "SELECT c.id, c.slug, c.name, c.description, j.url_prefix
@@ -47,8 +48,8 @@ foreach ($categories as $c) {
         $rows[] = ['subcategory', $c['url_prefix'], $c['slug'], $sc['slug'], $sc['name'], (string) $sc['description'], count($names), implode('; ', $names)];
     }
     fputcsv($out, [$c['url_prefix'], 'category', $c['slug'], '', $c['name'], (string) $c['description'],
-        mb_strlen((string) $c['description']), count($categoryPages), implode('; ', array_slice($categoryPages, 0, 12))]);
+        mb_strlen((string) $c['description']), count($categoryPages), implode('; ', array_slice($categoryPages, 0, 12))], ',', '"', '\\');
     foreach ($rows as [$level, $country, $cs, $ss, $name, $desc, $n, $pages]) {
-        fputcsv($out, [$country, $level, $cs, $ss, $name, $desc, mb_strlen($desc), $n, $pages]);
+        fputcsv($out, [$country, $level, $cs, $ss, $name, $desc, mb_strlen($desc), $n, $pages], ',', '"', '\\');
     }
 }

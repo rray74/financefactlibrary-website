@@ -73,7 +73,8 @@ $updateCategory = $pdo->prepare('UPDATE categories SET description = :d WHERE id
 $updateSub = $pdo->prepare('UPDATE subcategories SET description = :d WHERE id = :id');
 
 $handle = fopen($file, 'r');
-$header = fgetcsv($handle);
+// PHP 8.4 wants the escape character stated. '\\' is PHP's own default, so behaviour is unchanged.
+$header = fgetcsv($handle, 0, ',', '"', '\\');
 $needed = ['country', 'level', 'category_slug', 'subcategory_slug', 'was', 'description'];
 if (!$header || array_diff($needed, $header)) {
     fwrite(STDERR, 'The CSV needs these columns: ' . implode(', ', $needed) . "\n");
@@ -82,7 +83,7 @@ if (!$header || array_diff($needed, $header)) {
 
 $counts = ['updated' => 0, 'unchanged' => 0, 'skipped' => 0, 'errors' => 0];
 $line = 1;
-while (($cells = fgetcsv($handle)) !== false) {
+while (($cells = fgetcsv($handle, 0, ',', '"', '\\')) !== false) {
     $line++;
     if ($cells === [null]) {
         continue; // blank line
