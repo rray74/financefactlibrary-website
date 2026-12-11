@@ -9,9 +9,9 @@
  * readers, and it changes no page and no figure.
  *
  * Usage, from the project root:
- *   php scripts/import-reference-sources.php --dry-run data/imports/reference-sources-2026-11.csv
- *   php scripts/import-reference-sources.php data/imports/reference-sources-2026-11.csv
- *   php scripts/import-reference-sources.php --no-check data/imports/reference-sources-2026-11.csv
+ *   php scripts/import-reference-sources.php --dry-run data/imports/archive/reference-sources-2026-11.csv
+ *   php scripts/import-reference-sources.php data/imports/archive/reference-sources-2026-11.csv
+ *   php scripts/import-reference-sources.php --no-check data/imports/archive/reference-sources-2026-11.csv
  *   php scripts/import-reference-sources.php --list                      every page's reference sources
  *   php scripts/import-reference-sources.php --list=carers-allowance     one page's
  * Always run it with --dry-run first.

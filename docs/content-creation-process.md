@@ -45,7 +45,7 @@ The text refers to the cards with placeholders (`{fact:key}`, `{tax_year}`), so 
 ### Step 3: Add reference sources (if needed)
 If a claim in the text comes from an official page that no card cites (a freeze until 2031, a tax code, how claiming affects other benefits), register it so the AI checks can see it and so correct text is not flagged as unsupported.
 
-- CSV like `data/imports/reference-sources-2026-11.csv`, run with `php scripts/import-reference-sources.php --dry-run <file>`.
+- CSV like `data/imports/archive/reference-sources-2026-11.csv`, run with `php scripts/import-reference-sources.php --dry-run <file>`.
 - Very long pages are cut at 50,000 characters, so give the row an `excerpt_from` phrase.
 - `--list=<slug>` shows a page's reference sources. They are fetched daily by `check-sources.php` so a change is noticed.
 

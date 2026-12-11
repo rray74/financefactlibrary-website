@@ -29,7 +29,7 @@ New Zealand, Canada and the US follow, each launching at about 15 to 20 pages.
 | `docs/` | Handover, costs, house style, content maps |
 
 ## How content gets in
-- Facts: CSV in `data/imports/` → `php scripts/import-facts.php <file>`.
+- Facts: CSV in `data/imports/` → `php scripts/import-facts.php <file>`. Imported and confirmed CSVs go to `data/imports/archive/` (see its README).
   Reference sources (official pages a page's text rests on that no card cites):
   `import-reference-sources.php`; the AI check reads them with the card sources.
   Page text: `import-page-text.php` / `export-page-text.php`. Schema: migrations only.

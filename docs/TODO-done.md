@@ -89,7 +89,7 @@
 - **Meta text guard** (83811c9): the editor allowed 255 characters but the database holds 100 (title) and 200 (description) and is not in strict mode, so text was silently cut off mid-word (Capital Gains Tax and Child Benefit were live with cut-off descriptions). One shared limit counted as typed, refused in the editor and in `import-facts.php`, a live counter in the editor, and the quick checks flag text over or exactly at the limit.
 
 **Reference sources** (migrations 030 and 031, `scripts/import-reference-sources.php`)
-- Official pages a page's text rests on that no figure card cites, read by the AI check and the near-copy check, and fetched daily by `check-sources.php` so a change is noticed. 46 are registered across 23 pages as of 22 Nov night (`data/imports/reference-sources-2026-11.csv`). Allowlisted domains only, and the importer refuses a page the server cannot read.
+- Official pages a page's text rests on that no figure card cites, read by the AI check and the near-copy check, and fetched daily by `check-sources.php` so a change is noticed. 46 are registered across 23 pages as of 22 Nov night (`data/imports/archive/reference-sources-2026-11.csv`). Allowlisted domains only, and the importer refuses a page the server cannot read.
 - `excerpt_from` (migration 031) starts reading a long page at a phrase, because the AI check cuts each source at 50,000 characters.
 - Evaluation and results so far: `docs/reference-sources-evaluation.md`.
 

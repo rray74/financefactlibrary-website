@@ -3,9 +3,9 @@
  * Import glossary terms from a CSV (migration 044). The only way terms get in: no editing in phpMyAdmin.
  *
  * Usage, from the project root:
- *   php scripts/import-glossary.php --dry-run data/imports/glossary-uk-2026-12.csv
- *   php scripts/import-glossary.php data/imports/glossary-uk-2026-12.csv
- *   php scripts/import-glossary.php --reviewed data/imports/glossary-uk-2026-12.csv
+ *   php scripts/import-glossary.php --dry-run data/imports/archive/glossary-uk-2026-12.csv
+ *   php scripts/import-glossary.php data/imports/archive/glossary-uk-2026-12.csv
+ *   php scripts/import-glossary.php --reviewed data/imports/archive/glossary-uk-2026-12.csv
  * Always dry-run first: it reports what each row would do and writes nothing. Test on MAMP, then run on the server.
  *
  * COLUMNS (first row is the header; extra columns are ignored)
