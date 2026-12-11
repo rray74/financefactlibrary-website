@@ -271,6 +271,41 @@ function getDashboardCounts(): array
 }
 
 /**
+ * Content counts per country for the dashboard's "Content by country" table (added 11 Dec 2026, so the count Richard
+ * used to ask for in chat is always on the page and always current: it is worked out live on every load).
+ * One row per country (top-level jurisdictions with a URL prefix), in id order:
+ *   pages_published / pages_total  fact pages (subjects; retired ones are not counted in either number)
+ *   terms_published / terms_total  glossary terms; terms_pages = terms whose own page has been released
+ *   articles_released / articles_total  guides (article_templates); released = released_at is set
+ * Each count is its own small subquery, so a country with nothing of one kind shows 0 and the others cannot
+ * multiply each other the way joined counts would.
+ */
+function getContentCountsByCountry(): array
+{
+    $pdo = getDbConnection();
+    return $pdo->query(
+        "SELECT j.id, j.code, j.name, j.is_active,
+            (SELECT COUNT(*) FROM subjects s JOIN subcategories sc ON sc.id = s.subcategory_id
+                JOIN categories c ON c.id = sc.category_id
+                WHERE c.jurisdiction_id = j.id AND s.status = 'published') AS pages_published,
+            (SELECT COUNT(*) FROM subjects s JOIN subcategories sc ON sc.id = s.subcategory_id
+                JOIN categories c ON c.id = sc.category_id
+                WHERE c.jurisdiction_id = j.id AND s.status IN ('published', 'draft')) AS pages_total,
+            (SELECT COUNT(*) FROM glossary_terms t
+                WHERE t.jurisdiction_id = j.id AND t.status = 'published') AS terms_published,
+            (SELECT COUNT(*) FROM glossary_terms t WHERE t.jurisdiction_id = j.id) AS terms_total,
+            (SELECT COUNT(*) FROM glossary_terms t
+                WHERE t.jurisdiction_id = j.id AND t.page_released_at IS NOT NULL) AS terms_pages,
+            (SELECT COUNT(*) FROM article_templates a
+                WHERE a.jurisdiction_id = j.id AND a.released_at IS NOT NULL) AS articles_released,
+            (SELECT COUNT(*) FROM article_templates a WHERE a.jurisdiction_id = j.id) AS articles_total
+         FROM jurisdictions j
+         WHERE j.parent_id IS NULL AND j.url_prefix IS NOT NULL
+         ORDER BY j.id"
+    )->fetchAll();
+}
+
+/**
  * The most recent real value changes across the whole site, newest
  * first, with how each was made (manual, import, pipeline).
  */

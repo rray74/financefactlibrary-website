@@ -32,6 +32,8 @@ $waiting = [
 $waitingTotal = array_sum(array_column($waiting, 1));
 
 $counts = getDashboardCounts();
+// Pages, glossary terms and articles per country, live on every load (includes/admin-queries.php).
+$countryCounts = getContentCountsByCountry();
 
 // Written pages that need another look, most important first.
 $reviewFlagged = getReviewFlags();
@@ -227,6 +229,54 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 without an explanation &middot; <?= (int) $counts['short_intros'] ?> with a short intro
             </p>
         </<?= $writingQueue ? 'a' : 'div' ?>>
+    </div>
+
+    <?php // Content by country (11 Dec 2026): fact pages, glossary terms and articles side by side, live on every load. ?>
+    <h3 class="font-display text-xl font-semibold mt-8 mb-2">Content by country</h3>
+    <p class="opacity-80 max-w-xl mb-4 text-sm">
+        Published out of written, worked out from the database each time this page loads. Term pages are the glossary
+        terms whose own page has been released; articles are the guides.
+    </p>
+    <div class="overflow-x-auto rounded-box border border-base-300 bg-base-100">
+        <table class="table table-sm">
+            <thead>
+                <tr class="text-left font-mono text-xs uppercase tracking-wide">
+                    <th>Country</th>
+                    <th class="text-right">Fact pages</th>
+                    <th class="text-right">Terms</th>
+                    <th class="text-right">Term pages</th>
+                    <th class="text-right">Articles</th>
+                </tr>
+            </thead>
+            <tbody>
+                <?php
+                $totals = ['pages_published' => 0, 'pages_total' => 0, 'terms_published' => 0, 'terms_total' => 0,
+                           'terms_pages' => 0, 'articles_released' => 0, 'articles_total' => 0];
+                foreach ($countryCounts as $cc):
+                    foreach ($totals as $key => $unused) { $totals[$key] += (int) $cc[$key]; }
+                ?>
+                <tr>
+                    <td>
+                        <span class="inline-flex items-center gap-2"><?= flag($cc['code'], 'size-4') ?><?= e($cc['name']) ?></span>
+                        <?php if (!(int) $cc['is_active']): ?><span class="badge badge-outline badge-sm ml-1">not live</span><?php endif; ?>
+                    </td>
+                    <td class="text-right"><?= (int) $cc['pages_published'] ?> / <?= (int) $cc['pages_total'] ?></td>
+                    <td class="text-right"><?= (int) $cc['terms_published'] ?> / <?= (int) $cc['terms_total'] ?></td>
+                    <td class="text-right"><?= (int) $cc['terms_pages'] ?> / <?= (int) $cc['terms_total'] ?></td>
+                    <td class="text-right"><?= (int) $cc['articles_released'] ?> / <?= (int) $cc['articles_total'] ?></td>
+                </tr>
+                <?php endforeach; ?>
+            </tbody>
+            <tfoot>
+                <tr class="font-semibold">
+                    <td>All countries</td>
+                    <td class="text-right"><?= $totals['pages_published'] ?> / <?= $totals['pages_total'] ?></td>
+                    <td class="text-right"><?= $totals['terms_published'] ?> / <?= $totals['terms_total'] ?></td>
+                    <td class="text-right"><?= $totals['terms_pages'] ?> / <?= $totals['terms_total'] ?></td>
+                    <td class="text-right"><?= $totals['articles_released'] ?> / <?= $totals['articles_total'] ?></td>
+                </tr>
+            </tfoot>
+        </table>
     </div>
 </section>
 
