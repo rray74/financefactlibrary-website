@@ -1,6 +1,6 @@
 # How content is created for the site
 
-*Written 22 November 2026, updated 24 November 2026 after the Claude Code route had written all 30 remaining UK pages (`docs/claude-code-drafting-test.md` has the test; section 9 below lists what was learned and what changes). This is the end-to-end view of how a page goes from nothing to live. It summarises, and points to, the detailed docs rather than replacing them: `docs/page-checklist.md` (per-page finishing routine), `docs/house-style/` (writing rules), `docs/api-costs.md` (keys and spend), `docs/drafting-loop-progress.md` (how the AI loop was built) and `docs/content-maps/au-content-map.md` (the Australia plan and build log).*
+*Written 22 November 2026, updated 24 November 2026 after the Claude Code route had written all 30 remaining UK pages (`docs/claude-code-drafting-test.md` has the test; section 9 below lists what was learned and what changes). This is the end-to-end view of how a page goes from nothing to live. It summarises, and points to, the detailed docs rather than replacing them: `docs/page-checklist.md` (per-page finishing routine), `docs/house-style/` (writing rules), `docs/api-costs.md` (keys and spend), `docs/archive/drafting-loop-progress.md` (how the AI loop was built) and `docs/content-maps/au-content-map.md` (the Australia plan and build log).*
 
 ---
 

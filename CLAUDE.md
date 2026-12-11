@@ -84,7 +84,7 @@ The old `ff-website` key is retired.
 - Code changes: add explanatory comments where code changes.
 - Design: any change to how the site looks (classes, theme, components, fonts, layout) also updates `docs/design-style.md` in
   the same commit, so the guide is never behind the code. If they disagree, the code wins and the guide is fixed. The site
-  is daisyUI (light and dark themes, fully responsive; restyle done 25 to 27 Nov 2026, `docs/restyle-plan.md`). Use daisyUI
+  is daisyUI (light and dark themes, fully responsive; restyle done 25 to 27 Nov 2026, `docs/archive/restyle-plan.md`). Use daisyUI
   components and theme tokens only, never hex colours. After changing a class in a template or `src/input.css`, run
   `npm run build:css` (Node is under nvm: `~/.nvm/versions/node/v24.18.0/bin`) and commit `public/assets/css/tailwind.css`.
   Check the page at 320 to 1440px in both themes (`docs/design-style.md`, "Checks").
@@ -102,10 +102,10 @@ The old `ff-website` key is retired.
 
 ## Docs (read on demand)
 - `docs/TODO.md`: running to-do list and key dates.
-- `docs/handover-2026-11-21-australia-launch.md`: Australia state, pipeline, gotchas.
+- `docs/archive/handover-2026-11-21-australia-launch.md`: Australia state, pipeline, gotchas.
 - `docs/content-maps/au-content-map.md`: Australia plan, to-do, build log.
 - `docs/drip-rules.md`: the global drip (order rules, pages a day, admin page, cutover).
-- `docs/drafting-loop-progress.md`: history of the retired API drafting loop (not current).
+- `docs/archive/drafting-loop-progress.md`: history of the retired API drafting loop (not current).
 - `docs/admin-cleanup-2026-12-05.md`: what the admin cleanup removed (AI drafting, Lessons), what replaced it, and what is left.
 - `docs/api-costs.md`: key setup, wiring checks, spend.
 - `docs/content-creation-process.md`: end-to-end process for creating content (start here).
@@ -115,4 +115,4 @@ The old `ff-website` key is retired.
 - `docs/house-style/core.md`, the country file (`uk.md`, `au.md` and so on) and `lessons.md` (25 numbered lessons from past edits, L1 to L38): writing rules. Claude Code and the AI check read all three. `docs/house-style/glossary.md`: glossary terms (one list per country, no figures, term-page quality bar, slow release of term pages by the `drip_glossary` job, auto-linking; import with `scripts/import-glossary.php`, keep related pages current with `scripts/glossary-links.php`).
 - `docs/articles-plan.md` and `docs/house-style/articles.md`: articles (guides and explainers): plan, first UK batch of five, build order and writing rules. Migration 057, the pages `/xx/guides/` and `scripts/import-articles.php` (CSV in `data/imports/articles-*.csv`, dry run first, `--near-copy` reads the sources, `--reviewed` after approval) and the `drip_articles` job with the Further reading block on fact pages are built (MAMP only until deployed; the job must be enqueued on the server, see `docs/drip-rules.md`).
 - `docs/ai-visibility-2026-12-11.md`: Hostinger AI visibility work (llms.txt, Content-Signal, Link header, Markdown for agents, contact page, WebMCP tool), what was left on purpose and why.
-- `docs/design-style.md`: visual design guide (theme, type, components). `docs/restyle-plan.md`: step-by-step restyle plan.
+- `docs/design-style.md`: visual design guide (theme, type, components). `docs/archive/restyle-plan.md`: step-by-step restyle plan.

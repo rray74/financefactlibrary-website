@@ -5,7 +5,7 @@ tone) see `docs/house-style/`. Written 25 November 2026 from the live code: `src
 `includes/header.php`, `includes/footer.php`, `public/fact.php` and `renderExplanation()` in `includes/functions.php`.
 If this file and the code disagree, the code wins: fix this file.
 
-**Restyle complete (25 to 27 November 2026, `docs/restyle-plan.md`):** the public site and the admin editor are on daisyUI
+**Restyle complete (25 to 27 November 2026, `docs/archive/restyle-plan.md`):** the public site and the admin editor are on daisyUI
 with light and dark themes, checked as listed under "Checks" below. From now on this guide is updated in the same commit as
 any change to how the site looks.
 

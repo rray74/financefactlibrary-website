@@ -39,9 +39,9 @@ A mix on purpose: three hard pages would make the test look worse than the basel
 
 ## Baseline to compare against (API route)
 
-- AI cost: about $0.43 a page (range $0.29 to $0.67, 14 pages, `docs/drafting-loop-progress.md`).
+- AI cost: about $0.43 a page (range $0.29 to $0.67, 14 pages, `docs/archive/drafting-loop-progress.md`).
 - Richard's time: 5 to 25 minutes a page after the draft, aim of about 25 minutes from finished job to saved page.
-- Quality: all 38 written pages needed the full claim-by-claim rewrite after the AI draft; real errors fixed are listed in `docs/TODO.md` section 3. Nightly check baseline: `docs/reference-sources-evaluation.md`, "Third pass".
+- Quality: all 38 written pages needed the full claim-by-claim rewrite after the AI draft; real errors fixed are listed in `docs/TODO-done.md`. Nightly check baseline: `docs/reference-sources-evaluation.md`, "Third pass".
 
 ## Decision after page 3
 
