@@ -20,7 +20,9 @@ Built 30 Nov 2026. Replaces the four per-country drip jobs (`drip_country:AU`, `
      (1.0 if the page completes its article, 0.5 if the article still needs two). Before, it went article by article (fewest
      pages needed, then article id), so all of one country's articles came out in a run; the score's country-share part now
      mixes the countries and demand orders the topics. An article may come out a day or two later than before, because its
-     two pages are no longer back to back. Reason: five NZ articles sat "not queued" because all their pages were
+     two pages are no longer back to back. **Same-country penalty (11 Dec 2026):** inside the tier, the country of the previous release
+     loses 0.05 after one in a row and 1.0 after two (`DRIP_RUN_PENALTY_ONE`, `DRIP_RUN_PENALTY_CAP`), so no country comes
+     out three times running unless it is the only one left. Pins and needed-by pages are not affected. Reason: five NZ articles sat "not queued" because all their pages were
      hidden drafts due months away.
   4. **Scored**, highest first: demand 0.40, country share 0.30, content map order 0.20, fresh figures 0.10.
 - **Demand** (proxy, drafts have no traffic): impressions in `search_console_pages` for the same topic (same slug)

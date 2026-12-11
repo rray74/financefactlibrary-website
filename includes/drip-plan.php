@@ -29,6 +29,9 @@
  *                           still needs two). Before, it went article by article (fewest pages needed, then article id),
  *                           and because article ids run in import order, every article of one country came out in a
  *                           run. The score's country-share part now spreads the countries out, and demand orders topics.
+ *                           Same-country penalty (added 11 Dec 2026): the country of the previous release loses 0.05 after
+ *                           one in a row and 1.0 after two, so no country comes out three times running in this tier
+ *                           (unless nothing else is left in it). Pinned and urgent pages are not affected.
  *             4. SCORED     everything else, highest score first. Score (0 to 1) =
  *                             WEIGHT_DEMAND  0.40  Search Console demand (proxy, see below)
  *                             WEIGHT_COUNTRY 0.30  country share: the country furthest behind its fair share
@@ -63,6 +66,11 @@ const DRIP_WEIGHT_ORDER = 0.20;
 const DRIP_WEIGHT_FRESH = 0.10;
 // Added 11 Dec 2026: extra weight inside the UNLOCK tier only, for pages that bring a waiting article nearer to release.
 const DRIP_WEIGHT_CLOSE = 0.15;
+// Added 11 Dec 2026: inside the UNLOCK tier, a page from the country just released loses DRIP_RUN_PENALTY_ONE after one
+// in a row, and DRIP_RUN_PENALTY_CAP (more than any score gap) after two, so a country comes out at most twice running
+// unless it is the only country left in the tier.
+const DRIP_RUN_PENALTY_ONE = 0.05;
+const DRIP_RUN_PENALTY_CAP = 1.0;
 
 const DRIP_URGENT_DAYS = 30;
 const DRIP_COUNTRY_WINDOW_DAYS = 14;
@@ -302,6 +310,8 @@ function buildDripPlan(PDO $pdo): array
         $articleNeeds = [];
     }
 
+    $runCountry = null; // country of the latest release in the plan, and how many in a row it has had
+    $runLen = 0;
     while ($candidates) {
         $remaining = count($candidates);
         $byCountry = [];
@@ -377,7 +387,9 @@ function buildDripPlan(PDO $pdo): array
                 'pinned' => [0, strtotime($c['pinned_at']), 0, 0],
                 'urgent' => [1, strtotime($c['needed_by']), -$score, 0],
                 // Same score as the scored pages plus a closeness bonus, so countries mix (see the header comment).
-                'unlock' => [2, -($score + DRIP_WEIGHT_CLOSE * ($unl['need'] <= 1 ? 1.0 : 0.5)), (int) $c['id'], 0],
+                'unlock' => [2, -($score + DRIP_WEIGHT_CLOSE * ($unl['need'] <= 1 ? 1.0 : 0.5)
+                                  - ($cc === $runCountry ? ($runLen >= 2 ? DRIP_RUN_PENALTY_CAP : DRIP_RUN_PENALTY_ONE) : 0.0)),
+                             (int) $c['id'], 0],
                 default  => [3, -$score, (int) $c['id'], 0],
             };
             if ($best === null || $key < $best['key']) {
@@ -405,6 +417,8 @@ function buildDripPlan(PDO $pdo): array
             'why' => dripWhy($best, $c),
         ];
         $history[] = [$at, $c['country_code']];
+        $runLen = ($c['country_code'] === $runCountry) ? $runLen + 1 : 1;
+        $runCountry = $c['country_code'];
         // A paused drip has no slot; space the simulated list a day apart so it still reads in order.
         $at += $slot > 0 ? $slot : 86400;
     }
