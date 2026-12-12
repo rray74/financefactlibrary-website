@@ -78,6 +78,22 @@ require_once __DIR__ . '/../includes/source-pages.php';
 const SECONDS_BETWEEN_REQUESTS = 1;
 
 /**
+ * The run stops starting new sources after this many seconds (added 12 Dec 2026). The hPanel cron job is killed after
+ * 30 minutes, and the run had crept from 11 minutes (1 Dec) to 28 to 29 minutes (10 and 11 Dec) as sources were added;
+ * on 12 Dec it was killed at 08:00 with its cron_runs row still "running" and the last sources unread. Stopping at 25
+ * minutes lets it finish cleanly (summary written, row closed). The sources are read oldest-fetched first (see below), so
+ * whatever is left over goes first the next night and nothing is starved.
+ */
+const CHECK_SOURCES_TIME_BUDGET_SECONDS = 25 * 60;
+
+/**
+ * After this many blocked-or-down answers in a row from one site, the rest of that site's pages are not fetched in this
+ * run: they are recorded as blocked without a request (added 12 Dec 2026). ird.govt.nz was down for maintenance with
+ * about 115 pages in the list, each costing a pause and a 200 KB error page, minutes of a run that was already near its limit.
+ */
+const HOST_STRIKES_LIMIT = 3;
+
+/**
  * Facts whose source page also lists OLD values (a history table), so
  * "the number appears somewhere on the page" proves nothing.
  *
@@ -152,6 +168,16 @@ try {
         // No subject_reference_sources table yet.
     }
 
+    // Oldest-fetched first (never-fetched sources lead), so a run that has to stop at the time limit leaves the sources it
+    // fetched most recently for the next night. Before 12 Dec 2026 the order was by id, which always put the same reference
+    // pages last, so those were the ones lost whenever the run was cut off.
+    usort($sources, fn($a, $b) => [(string) ($a['last_fetched_at'] ?? ''), (int) $a['id']] <=> [(string) ($b['last_fetched_at'] ?? ''), (int) $b['id']]);
+    $runStartedAt = time();
+    $sourcesProcessed = 0;
+    $stoppedEarly = false;
+    $hostStrikes = [];   // host => blocked-or-down answers in a row in this run
+    $hostLastMessage = [];
+
     echo $dryRun ? "DRY RUN: nothing will be written.\n" : '';
     echo $useAi
         ? 'AI step on (' . ANTHROPIC_MODEL . ', ' . (AI_AUTO_APPLY ? 'publishes proposals that pass every check' : 'trial mode: holds every proposal') . ").\n\n"
@@ -182,7 +208,16 @@ try {
         if (in_array($source['url'], SKIP_SOURCE_URLS, true)) {
             continue;
         }
-        if ($i > 0) {
+        // Out of time: stop cleanly. The row is closed and the summary says so below.
+        if (time() - $runStartedAt > CHECK_SOURCES_TIME_BUDGET_SECONDS) {
+            $stoppedEarly = true;
+            break;
+        }
+        $sourcesProcessed++;
+        $host = (string) (parse_url($source['url'], PHP_URL_HOST) ?: $source['url']);
+        // A site that has just failed several pages in a row is not asked again (no request, so no pause either).
+        $skipFetch = ($hostStrikes[$host] ?? 0) >= HOST_STRIKES_LIMIT;
+        if ($i > 0 && !$skipFetch) {
             sleep(SECONDS_BETWEEN_REQUESTS);
         }
 
@@ -195,8 +230,17 @@ try {
         $facts = $stmt->fetchAll();
 
         try {
+            if ($skipFetch) {
+                // Recorded exactly like a real blocked/down answer, so the figure's "days blocked" count carries on.
+                throw new SourceBlockedException($hostLastMessage[$host] ?? 'site unavailable');
+            }
             $text = fetchPageText($source['url']);
+            $hostStrikes[$host] = 0;
         } catch (Throwable $e) {
+            if ($e instanceof SourceBlockedException) {
+                $hostStrikes[$host] = ($hostStrikes[$host] ?? 0) + 1;
+                $hostLastMessage[$host] = $e->getMessage();
+            }
             echo '  SOURCE ERROR: ' . $e->getMessage() . "\n\n";
             // A source we already know about is not a problem (added 9 Dec 2026): if every published figure on it
             // is parked by a dated note that has not come round yet (factWaitingUntil()), a person has read the
@@ -421,6 +465,11 @@ try {
             . ADMIN_BLOCKED_DAYS . ' days): ' . implode(', ', $parts);
     }
 
+    if ($stoppedEarly) {
+        $summary .= ". STOPPED at the time limit after $sourcesProcessed of " . count($sources)
+            . ' sources; the rest are read first next run';
+    }
+
     if ($failures) {
         $summary .= '. Failed: ' . implode('; ', $failures);
     }
@@ -435,7 +484,7 @@ try {
             "UPDATE cron_runs SET status = :status, jobs_processed = :done, jobs_failed = :failed,
              error = :note, finished_at = NOW() WHERE id = :id"
         )->execute([
-            'status' => $counts['source_errors'] + $counts['ai_errors'] > 0 ? 'error' : 'ok',
+            'status' => $counts['source_errors'] + $counts['ai_errors'] > 0 || $stoppedEarly ? 'error' : 'ok',
             'done'   => $counts['found'] + $counts['ai_applied'] + $counts['ai_verified'],
             'failed' => $stillNeedALook,
             'note'   => $summary,
