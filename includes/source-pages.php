@@ -38,6 +38,9 @@ const SOURCE_BROWSER_HEADERS = [
  * read so the source check can record it as "blocked": retrying does not help, and it is not worth an alert straight
  * away (see loadAttentionFacts()). The name says "blocked" because the database value is 'blocked'; the message says which.
  */
+/** Sites that get a 2-second pause between requests instead of 1 (their firewall treats a faster run as a burst). */
+const SOURCE_SLOW_HOSTS = ['www.tenancy.govt.nz', 'tenancy.govt.nz'];
+
 class SourceBlockedException extends RuntimeException
 {
 }
@@ -96,11 +99,15 @@ function fetchPageText(string $url, bool $isRetry = false): string
         static $needsBrowserHeaders = [];
         $host = strtolower((string) parse_url($url, PHP_URL_HOST));
 
-        // Wait at least 2 seconds between requests to the same site, so a run that reads many pages from
-        // one site (19 from tenancy.govt.nz) does not look like a burst to its firewall.
+        // Wait between requests to the same site, so a run that reads many pages from one site does not look like a
+        // burst to its firewall. One second is the pace the daily source check always used (11 to 22 minutes for the run
+        // up to 7 Dec 2026). Two seconds, for every site, was added on 8 Dec for tenancy.govt.nz and doubled the time
+        // of a run in which 678 of 899 sources follow another page of the same site: it reached the 30-minute cron
+        // limit (killed 12 Dec, stopped at the 25-minute budget 13 Dec). So only the sites that need it get two seconds.
         static $lastRequestAt = [];
+        $minGap = in_array($host, SOURCE_SLOW_HOSTS, true) ? 2.0 : 1.0;
         if (isset($lastRequestAt[$host])) {
-            $wait = 2.0 - (microtime(true) - $lastRequestAt[$host]);
+            $wait = $minGap - (microtime(true) - $lastRequestAt[$host]);
             if ($wait > 0) {
                 usleep((int) ($wait * 1000000));
             }

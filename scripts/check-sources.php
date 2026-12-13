@@ -74,9 +74,6 @@ require_once __DIR__ . '/../includes/source-pages.php';
 
 // SKIP_SOURCE_URLS (sources handled by another job) is in includes/source-pages.php.
 
-/** Pause between page downloads, to be polite to the sites we read. */
-const SECONDS_BETWEEN_REQUESTS = 1;
-
 /**
  * The run stops starting new sources after this many seconds (added 12 Dec 2026). The hPanel cron job is killed after
  * 30 minutes, and the run had crept from 11 minutes (1 Dec) to 28 to 29 minutes (10 and 11 Dec) as sources were added;
@@ -217,9 +214,9 @@ try {
         $host = (string) (parse_url($source['url'], PHP_URL_HOST) ?: $source['url']);
         // A site that has just failed several pages in a row is not asked again (no request, so no pause either).
         $skipFetch = ($hostStrikes[$host] ?? 0) >= HOST_STRIKES_LIMIT;
-        if ($i > 0 && !$skipFetch) {
-            sleep(SECONDS_BETWEEN_REQUESTS);
-        }
+        // No pause here any more (13 Dec 2026): fetchPageText() already keeps a gap between requests to the SAME site,
+        // which is the only politeness that matters. The old fixed pause came on top of it after every source, including
+        // when the next source was on a different site, and added up to about 14 minutes a run.
 
         echo $source['publisher'] . "\n  " . $source['url'] . "\n";
 
