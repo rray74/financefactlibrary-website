@@ -1,0 +1,50 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,tax-on-shares-dividends-and-capital-gains,How are shares taxed in the UK: dividends and capital gains?,"How dividends and profits from selling shares are taxed outside an ISA, what the dividend and capital gains allowances cover, and how losses and reporting work.",Tax on Shares: Dividends and Capital Gains,"Shares held outside an ISA can create two taxes. See the {fact:dividend_allowance} dividend allowance, the {fact:cgt_annual_exempt_amount} gains allowance, rates by tax band and how losses are used.","Owning shares outside an ISA can lead to two separate taxes. **Dividend tax** is charged on payments a company makes to its shareholders. **Capital Gains Tax** is charged on the profit made when shares are sold. Each has its own yearly allowance and its own rates, and the two are reported separately.
+
+## How are dividends taxed?
+
+Whatever dividends you receive inside your Personal Allowance are tax-free. Past that point there is a dividend allowance of {fact:dividend_allowance} a year, and tax is due only on dividends above it. Dividends from shares held in an ISA are never taxed.
+
+For dividends over the allowance, the rate depends on your Income Tax band: {fact:dividend_basic_rate} in the basic rate band, {fact:dividend_higher_rate} in the higher rate band and {fact:dividend_additional_rate} in the additional rate band. Your band is set by adding the dividends on top of the rest of your income. Dividend income can straddle two bands, in which case the two rates apply to the two parts. The [Dividend Tax Rates](/uk/tax/investment-taxes/dividend-tax-rates/) page lists the figures for {tax_year}.
+
+HMRC must be told about dividends that are above both your unused Personal Allowance and the dividend allowance.
+
+## How is the profit from selling shares taxed?
+
+Capital Gains Tax applies to the gain, not the sale proceeds. Selling, giving away, swapping or being paid compensation for an asset all count as disposing of it. Shares and investments held outside an ISA or a Personal Equity Plan (PEP) are included, as are units in a unit trust and some bonds.
+
+The steps are to work out the gain on each disposal, add them up for the tax year, and take off any allowable losses. Tax is due only if what is left is above the annual allowance of {fact:cgt_annual_exempt_amount}. Under that amount nothing is payable, though if your total sale proceeds are above a set amount you have to report the disposals on a tax return even where no tax is owed.
+
+## Which rate of Capital Gains Tax applies?
+
+It depends on your income. For a basic rate taxpayer, the gain left after the allowance is added to taxable income. The part that fits within the basic rate band is taxed at {fact:cgt_basic_rate}, and anything above it at {fact:cgt_higher_rate}. Higher and additional rate taxpayers pay {fact:cgt_higher_rate} on all of their gains. Your Personal Allowance and any other Income Tax reliefs come off your income first, and what is left is the taxable income used in this test.
+
+When gains fall into more than one rate, the allowance can be set against the gains taxed at the highest rate. Business Asset Disposal Relief and other reliefs are separate. The [Capital Gains Tax Rates](/uk/tax/investment-taxes/capital-gains-tax-rates/) page has the full list.
+
+## What happens if you sell at a loss?
+
+A loss on shares can be reported to reduce your gains. It comes off gains made in the same tax year first. If the total is still above the allowance, unused losses from earlier years can be used until it reaches the allowance, and anything left carries forward. There is no need to report one at once: the deadline is 4 years after the end of the tax year in which you sold.
+
+Losses can't be claimed on assets passed to a spouse or civil partner, and not usually on assets transferred to other family members or connected people.
+
+## What doesn't count?
+
+Several things are outside Capital Gains Tax altogether:
+
+- shares and funds held inside an ISA or PEP
+- gifts of shares to a spouse, civil partner or charity
+- shares in employer Share Incentive Plans
+- UK government gilts and Qualifying Corporate Bonds
+
+Shares already in your name can't be moved into an ISA, except those that come from an employee share scheme. The [ISA allowance](/uk/savings/isas/cash-isa-allowance/) page covers the yearly limit on what can be paid in.
+
+## What this guide doesn't cover
+
+It doesn't cover cryptoassets, employee share schemes, the rules for working out the cost of shares you bought at different times, or property. The [Capital Gains Tax Rates](/uk/tax/investment-taxes/capital-gains-tax-rates/) page covers the other rates and reliefs.
+","GOV.UK: Tax on dividends | https://www.gov.uk/tax-on-dividends
+GOV.UK: Tax when you sell shares | https://www.gov.uk/tax-sell-shares
+GOV.UK: Capital Gains Tax | https://www.gov.uk/capital-gains-tax
+GOV.UK: Capital Gains Tax: work out if you need to pay | https://www.gov.uk/capital-gains-tax/work-out-need-to-pay
+GOV.UK: Capital Gains Tax rates | https://www.gov.uk/capital-gains-tax/rates
+GOV.UK: Capital Gains Tax: if you make a loss | https://www.gov.uk/capital-gains-tax/losses
+GOV.UK: Individual Savings Accounts (ISAs): how ISAs work | https://www.gov.uk/individual-savings-accounts/how-isas-work",/uk/tax/investment-taxes/dividend-tax-rates/|/uk/tax/investment-taxes/capital-gains-tax-rates/|/uk/savings/isas/cash-isa-allowance/,published
