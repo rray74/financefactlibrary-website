@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,pensions-and-retirement,long-term-care,careshield-life-singapore,CareShield Life,"How CareShield Life gives monthly cash payouts for life if you develop a severe disability in Singapore, who is covered, how claims work and what help with premiums exists.","## Cash for life if you develop a severe disability
+
+CareShield Life is long-term care insurance under the Central Provident Fund (CPF) Board. It is paid monthly, for life, to people who develop a severe disability and need personal care over a long period. Because the payout is cash, you can spend it on the care arrangement you prefer. Cover continues for life once your premiums are fully paid, and it applies wherever in the world you live.
+
+## Who is covered
+
+Singapore Citizens and Permanent Residents are all eligible, with the starting point set by year of birth.
+
+- Born in 1980 or after: you are covered automatically from age {fact:sg_csl_join}, whatever any earlier medical condition or disability.
+- Born in 1979 or earlier: joining is optional. Those born between 1970 and 1979 who held ElderShield 400 cover and had no severe disability were moved into the scheme automatically from 1 December 2021.
+
+Anyone who gains Singapore Citizen or Permanent Resident status from 1 October 2020 must join, as long as they do not have severe disability. For status granted from 1 January 2026, they must not have any disability.
+
+## What triggers a payout
+
+You can claim when a Ministry of Health-accredited assessor finds that you cannot do {fact:sg_csl_adl} of 6 activities of daily living: washing, dressing, feeding, toileting, walking or moving around, and transferring. Payouts last for as long as that remains true. A clinic assessment is charged at {fact:sg_csl_fee_clinic}, and a house call at {fact:sg_csl_fee_home}. Your first CareShield Life assessment carries no fee, and if a later assessment finds severe disability, the fee you paid is refunded with your first payout.
+
+## How the payout is set
+
+The payout is higher the older you are when you make a successful claim. Payouts also rise every year until the policyholder turns {fact:sg_csl_end} or makes a successful claim, whichever comes first. For a person born in 1980, a successful claim in 2026 pays {fact:sg_csl_payout} a month for life.
+
+## Premiums and help with them
+
+Premiums are paid until you are {fact:sg_csl_end}, or for 10 years after you join if that is later, and can be paid in full from MediSave, yours or a family member's. Help includes means-tested subsidies of up to {fact:sg_csl_sub} for lower and middle income households, participation incentives of up to {fact:sg_csl_incentive} over 10 years for some people born in 1979 or before, and Additional Premium Support for those who still cannot pay. Nobody loses cover because they cannot afford premiums.
+",Singapore CareShield Life Payouts,CareShield Life pays a monthly cash payout for life if you cannot do {fact:sg_csl_adl} of 6 daily activities. See who is covered and the help with premiums.,,
