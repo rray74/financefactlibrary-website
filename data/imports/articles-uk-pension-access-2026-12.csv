@@ -1,0 +1,44 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,taking-money-from-a-pension-tax-free-lump-sum-and-tax-on-the-rest,How is a pension taxed when you start taking money from it?,"How much of a private pension can be taken tax-free, how the rest is taxed as income, what the earliest age for access is, and how taking flexible withdrawals lowers the annual allowance.",How Pension Withdrawals Are Taxed in the UK,"You can usually take {fact:pension_tax_free_lump_sum_share} of a pension tax-free. See how the rest is taxed, the earliest age to start and the effect on the annual allowance.","A private pension normally lets you withdraw {fact:pension_tax_free_lump_sum_share} of the pot as a lump sum free of tax, up to a ceiling of {fact:pension_lump_sum_allowance}. Anything else you withdraw is taxed as income. The earliest age at which a private pension can normally be accessed is {fact:nmpa_current}, and a protected age can mean earlier.
+
+## How does the tax-free lump sum work?
+
+The tax-free part is capped by the **lump sum allowance**, which is {fact:pension_lump_sum_allowance} across all your pensions combined. What you can take free of tax is whichever is lower: the {fact:pension_tax_free_lump_sum_share} share or that cap. Taking it does not use up any of your Personal Allowance.
+
+You have to add up what you have used in every scheme you belong to, and your provider can tell you how much of the allowance is used. A lump sum that goes above the allowance is taxed as income on the excess, with the provider deducting the tax before paying you.
+
+Three kinds of lump sum count towards the allowance: a pension commencement lump sum, the tax-free part of an uncrystallised funds pension lump sum, and a standalone lump sum.
+
+## What happens to the rest?
+
+The remaining pension is taxed as income, along with your other income for the tax year. Tax is due only if your total taxable income is above the Personal Allowance. Other income that counts includes the State Pension, earnings, taxable benefits and income from property, savings or investments.
+
+Most pension providers collect the tax through PAYE and deduct it before paying you. Take a large amount in one go and you may be taxed at a higher rate on it. You could also owe extra at the end of the tax year. If you pay too much, a refund can be claimed.
+
+## When can you start taking money?
+
+A private pension can usually be accessed once you are {fact:nmpa_current} old, though the scheme's own rules decide. Access before that age is possible if you retire because of ill health, or if you joined your scheme before 6 April 2006 and it gave you an earlier right. From 6 April 2028 the minimum age is due to be {fact:nmpa_from_2028}. The [Minimum Pension Age](/uk/pensions/private-pensions/minimum-pension-age/) page has the details and the protected-age exception.
+
+Anything paid outside the tax rules is an **unauthorised payment**, which can be taxed at up to 55%. Most payments before the minimum age fall into this group, and so do some offers of loans or cash advances against a pension.
+
+## What are the other ways to take a pension?
+
+Besides the usual tax-free share, the rules allow a few other lump sums.
+
+- **Small pots.** A pension worth up to £10,000 can usually be taken in one go, and {fact:pension_tax_free_lump_sum_share} of a small pot lump sum is tax-free if the pension hasn't been accessed before.
+- **Trivial commutation.** If all your private pensions are worth £30,000 or less, certain types, usually defined benefit, can be paid out as a lump sum, with {fact:pension_tax_free_lump_sum_share} tax-free if the pension is untouched.
+- **Serious ill health.** If you are expected to live less than a year and are under 75, the whole pension can be taken tax-free as long as it fits within the lump sum and death benefit allowance of {fact:pension_lsdba}.
+
+## What does flexible access do to the annual allowance?
+
+Taking cash from a defined contribution pot, or income from a drawdown fund, may lower your annual allowance for later contributions to the **money purchase annual allowance** of {fact:pension_mpaa}. Money put into a pension after a withdrawal can also bring a tax charge. The [Annual Allowance](/uk/pensions/pension-allowances/pension-annual-allowance/) page shows how it compares with the standard allowance.
+
+## What this guide doesn't cover
+
+It doesn't cover buying an annuity, how drawdown investments are managed, or tax on pensions inherited from someone who has died. The [Tax-Free Pension Lump Sum](/uk/pensions/private-pensions/tax-free-pension-lump-sum/) page has the allowance figures.
+","GOV.UK: Tax on your private pension: lump sum allowance | https://www.gov.uk/tax-on-your-private-pension/lump-sum-allowance
+GOV.UK: Tax on your private pension: annual allowance | https://www.gov.uk/tax-on-your-private-pension/annual-allowance
+GOV.UK: Tax on your pension | https://www.gov.uk/tax-on-pension
+GOV.UK: Tax on your pension: how your tax is paid | https://www.gov.uk/tax-on-pension/how-your-tax-is-paid
+GOV.UK: Early retirement, your pension and benefits | https://www.gov.uk/early-retirement-pension
+HMRC: Increasing normal minimum pension age | https://www.gov.uk/government/publications/increasing-normal-minimum-pension-age/increasing-normal-minimum-pension-age",/uk/pensions/private-pensions/tax-free-pension-lump-sum/|/uk/pensions/private-pensions/minimum-pension-age/|/uk/pensions/pension-allowances/pension-annual-allowance/,published
