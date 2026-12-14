@@ -1,0 +1,18 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,government-support,baby-bonus-child-development-account-singapore,Baby Bonus and the Child Development Account,"What the Baby Bonus Scheme pays in Singapore, the cash gift and the Child Development Account, who qualifies, how co-matching works and what the money can be used for.","## Two parts: a cash gift and a savings account
+
+Support for the cost of bringing up a child comes in two forms under the Baby Bonus Scheme: the Baby Bonus Cash Gift (BBCG) and the benefits of a Child Development Account (CDA). Both depend on birth order, which counts the mother's Singapore Citizen children, including adopted-in children, stillbirths and children who have died. Twins count as separate birth orders. The cash gift totals {fact:sg_bb_cash_12} for a first or second child and {fact:sg_bb_cash_3} for a third or later child. It is paid in instalments every six months over the child's first six and a half years, into a Child Savings Account (CSA) that opens at the same time as the CDA.
+
+## Who qualifies
+
+The child must be a Singapore Citizen. For the cash gift, the parents must also be lawfully married. For the CDA, the birth must be on or after 24 March 2016, or on or after 1 September 2016 for a child of single unwed parents. Where neither parent is a Singapore Citizen at the birth, the child can still qualify by gaining citizenship in time: by the child's second birthday for the cash gift and by age {fact:sg_bb_cda_age} for the CDA. Benefits are then pro-rated from the date citizenship is obtained.
+
+## How the CDA works
+
+The Government pays a First Step Grant into the CDA when it is opened at DBS/POSB, OCBC or UOB, with no initial deposit needed: {fact:sg_bb_fsg_12} for a first and second child, and {fact:sg_bb_fsg_3} for a third or later child born on or after 18 February 2025 (a third or later child born before that date receives the same {fact:sg_bb_fsg_12} as a first or second child). Parents do not have to deposit anything, but whatever they do deposit is matched dollar for dollar by the Government, up to a cap that depends on birth order: {fact:sg_bb_match_1} for a first child, {fact:sg_bb_match_2} for a second, {fact:sg_bb_match_34} for a third or fourth and {fact:sg_bb_match_5} for a fifth or later. Interest earned is not matched, and neither are savings above the cap.
+
+CDA money cannot be withdrawn as cash. It can be used only at approved institutions, for the child or their siblings, for items such as childcare and kindergarten fees, special education and early intervention, medical expenses, MediShield Life premiums, assistive technology devices and childminding fees. Deposits and spending are allowed until the end of the year in which the child reaches age {fact:sg_bb_cda_age}. Whatever remains then moves to a Post-Secondary Education Account, up to that account's cap, and any balance above the cap is refunded.
+
+## What may change
+
+Existing payouts continue as usual. The 2026 National Day Rally announced the SG Child Support Package as the successor to both the Baby Bonus Scheme and the Large Families Scheme, and children already enrolled will be moved across without having to apply again.",Singapore Baby Bonus and CDA,"The Baby Bonus Cash Gift is {fact:sg_bb_cash_12} for a first or second child, with a {fact:sg_bb_fsg_12} CDA First Step Grant. See who qualifies and how co-matching works.",,2026-12-14 12:32:44

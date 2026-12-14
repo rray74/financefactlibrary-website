@@ -135,6 +135,13 @@ function fetchPageText(string $url, bool $isRetry = false): string
         if (in_array($status, [502, 503, 504], true)) {
             throw new SourceBlockedException("site unavailable (HTTP $status)");
         }
+        // HTTP 405 (Method Not Allowed) on a plain page read is never the page's fault: it is the site's CDN or firewall
+        // refusing the request. gov.ie did this on 14 Dec 2026 for 7 pages at the 07:30 run (all read fine by hand and from
+        // the server minutes later), which turned the whole job red. Treated like a block, so it waits in "Couldn't be
+        // checked" and only reaches Needs a look if it lasts the 14 days.
+        if ($status === 405) {
+            throw new SourceBlockedException("refused by the site's firewall or CDN (HTTP 405)");
+        }
         if ($html === false || $status !== 200) {
             throw new RuntimeException("HTTP $status $error");
         }
