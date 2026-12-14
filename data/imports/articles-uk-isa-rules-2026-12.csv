@@ -1,0 +1,53 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,how-isa-allowances-work,How do ISA allowances work across different ISAs?,"How one yearly ISA allowance is shared between cash, stocks and shares, innovative finance and Lifetime ISAs, what Junior ISAs are, and how withdrawals and transfers work.",How the ISA Allowance Works Across ISAs,"One ISA allowance is shared across every adult ISA you pay into. See how the Lifetime ISA fits inside it, how Junior ISAs differ and how withdrawals work.","There is one allowance for all adult ISAs, not one for each type. In {tax_year} you can put up to {fact:isa_allowance} into ISAs in total, and you decide how it is divided between cash, stocks and shares, innovative finance and Lifetime ISAs. A **Junior ISA** is separate: it is for children and has a limit of its own.
+
+## What counts towards the {fact:isa_allowance} allowance?
+
+Every payment into an adult ISA in the tax year (6 April to 5 April) counts, whichever type it goes into. You can use the whole allowance in one account, or spread it across several accounts, including more than one of the same type. The four types are:
+
+- **Cash ISA:** holds savings, for example in a bank or building society account.
+- **Stocks and shares ISA:** investments such as company shares, funds and bonds.
+- **Innovative finance ISA:** peer-to-peer loans and similar lending.
+- **Lifetime ISA:** cash or investments, saved towards a first home or later life.
+
+Interest, income and gains inside any of them are free of tax, and you don't report them on a tax return. A balance carries on tax-free after the tax year ends: only further payments are limited.
+
+## How does a Lifetime ISA fit inside the allowance?
+
+In any one tax year, payments can go into a single Lifetime ISA only, and the most you can pay is {fact:lisa_annual_limit}. That payment is part of the overall allowance rather than extra to it, so paying in the full Lifetime ISA limit leaves the rest of the allowance for other ISAs. The government adds a bonus of {fact:lisa_bonus_rate} on what you pay in, up to {fact:lisa_max_bonus} a year.
+
+Only adults can open a Lifetime ISA, and you have to open it before you reach {fact:lisa_opening_age_limit}. Payments and the bonus stop at {fact:lisa_contribution_end_age}, though the account stays open. The [Lifetime ISA](/uk/savings/isas/lifetime-isa/) page has the figures.
+
+## Why are Lifetime ISA withdrawals different?
+
+Taking money out of most ISAs doesn't cost you the tax benefits, and you can do it whenever you like. A Lifetime ISA does not. A withdrawal is free of charge only when it pays towards a first home, when you are {fact:lisa_penalty_free_age} old or over, or when you are terminally ill with less than 12 months to live. For any other reason, a charge of {fact:lisa_withdrawal_charge} applies to the amount taken out, and that amount includes the bonus.
+
+A first-home purchase has its own conditions. The first payment into the account must be at least 12 months old, you must be buying with a mortgage, and a conveyancer or solicitor must act for you so the provider can pay them directly. If the property costs more than {fact:lisa_property_price_limit}, a charge applies to the withdrawal instead.
+
+## What can you do if you take money out of a regular ISA?
+
+Some ISAs are described as ""flexible"". With one of those, cash you withdraw can be paid back in before the tax year ends without eating further into your allowance. Ask your provider which kind you hold. With a non-flexible ISA, putting the money back counts as an extra payment.
+
+To move savings to a different provider, ask the provider you are moving to for a transfer form instead of withdrawing the money yourself. If you withdraw it first, that part of your allowance can't be used again. Providers are expected to complete a switch between two cash ISAs within 15 working days, and any other kind of switch within 30 calendar days. The rules are tighter for Lifetime ISAs: moving one to another type of ISA before you are {fact:lisa_penalty_free_age} old is treated as a withdrawal.
+
+## How are Junior ISAs different?
+
+A child can have a Junior ISA while they are younger than {fact:jisa_age_limit} and living in the UK. Anyone can pay in, but the total for the tax year is limited to {fact:jisa_annual_allowance}, and that limit applies to the child's cash and stocks and shares Junior ISAs together.
+
+Whoever has parental responsibility opens the account and looks after it, yet the money is the child's. From 16 a child can take over running the account, but nothing can be withdrawn until the holder is {fact:jisa_access_age} old, when the account converts to an adult ISA automatically. Moving money from a Junior ISA into an adult ISA, or the other way round, isn't allowed. A child can't hold a Junior ISA and a Child Trust Fund together.
+
+## A lower cash ISA limit is due for people under 65
+
+The government has made regulations that come into force on 6 April 2027. From then, anyone aged under 65 can put no more than {fact:cash_isa_limit_under_65_2027} a year into cash ISAs. The overall allowance stays at {fact:isa_allowance}, and people aged 65 or over can still put all of it into cash ISAs. The [Cash ISA Allowance](/uk/savings/isas/cash-isa-allowance/) page keeps the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover ISA rates, which change often, or the rules on inheriting an ISA from a spouse or civil partner. The [Junior ISA Allowance](/uk/savings/isas/junior-isa-allowance/) page covers the child's account in more detail.
+","GOV.UK: Individual Savings Accounts (ISAs) | https://www.gov.uk/individual-savings-accounts
+GOV.UK: Individual Savings Accounts: how ISAs work | https://www.gov.uk/individual-savings-accounts/how-isas-work
+GOV.UK: Individual Savings Accounts: withdrawing your money | https://www.gov.uk/individual-savings-accounts/withdrawing-your-money
+GOV.UK: Individual Savings Accounts: transferring your ISA | https://www.gov.uk/individual-savings-accounts/transferring-your-isa
+GOV.UK: Lifetime ISA | https://www.gov.uk/lifetime-isa
+GOV.UK: Lifetime ISA: withdrawing money | https://www.gov.uk/lifetime-isa/withdrawing-money-from-your-lifetime-isa
+GOV.UK: Junior Individual Savings Accounts (ISA) | https://www.gov.uk/junior-individual-savings-accounts
+GOV.UK: Junior ISA: add money to an account | https://www.gov.uk/junior-individual-savings-accounts/add-money-to-an-account",/uk/savings/isas/cash-isa-allowance/|/uk/savings/isas/lifetime-isa/|/uk/savings/isas/junior-isa-allowance/,published
