@@ -1,0 +1,41 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,how-working-affects-universal-credit,How does working affect your Universal Credit?,"How Universal Credit falls as earnings rise, what a work allowance is, how savings reduce a payment, and what happens to the amount when pay changes from month to month.",How Earnings Affect Universal Credit,"Universal Credit drops by {fact:uc_taper_rate} of each extra pound earned, after any work allowance. See who gets one, how savings count and what happens when pay varies.","There is no cap on the hours you can work while claiming Universal Credit, but the monthly payment shrinks as your wages grow. Once any work allowance is used up, each extra pound you earn takes {fact:uc_taper_rate} of that pound off the payment. Savings reduce a payment in a separate way.
+
+## How does the reduction work?
+
+The reduction is called the **taper rate**, and it is {fact:uc_taper_rate}. Your payment starts from your full entitlement, which is your standard allowance plus any extra amounts that apply to you, such as help with housing costs. The reduction is then taken off as your earnings rise. When earnings are high enough, the payment falls to nothing and stops. If your pay drops later, you can become entitled again: within 6 months of your last payment it restarts automatically, and after that you need to reapply.
+
+It is worked out on a monthly basis. If you live with a partner, a single payment is made for the household, and both your earnings are counted.
+
+## What is a work allowance?
+
+A **work allowance** is an amount you can earn each month before the reduction begins. It is only given to people who are responsible for a child or young person, or who have a disability or health condition that limits their ability to work. There are two levels:
+
+- **Housing help included:** {fact:uc_work_allowance_with_housing} a month, for those whose Universal Credit includes housing costs, or who live in temporary accommodation their council arranged because they are homeless.
+- **No housing help:** {fact:uc_work_allowance_no_housing} a month, for everyone else who qualifies.
+
+The [Universal Credit Rates](/uk/work-benefits/low-income-support/universal-credit-rates/) page gives the standard allowance and the other monthly amounts.
+
+## How do savings affect Universal Credit?
+
+Money, savings and investments of up to {fact:uc_savings_lower_limit} have no effect on your payment. Above that, the payment is reduced in steps as savings rise between {fact:uc_savings_lower_limit} and {fact:uc_savings_upper_limit}, with an amount taken off for each full slice and for any part-slice left over. To make a claim at all you must have {fact:uc_savings_upper_limit} or less.
+
+## Why can your payment change from month to month?
+
+Universal Credit is assessed over monthly assessment periods, and payment follows about 7 days after each one ends. A payment holds steady when your pay is the same each month, arrives on the same date and nothing else in your life changes. It moves if no pay reaches you in one period, if you are paid twice in one, or if the sums differ from month to month.
+
+Most employers report wages to the Department for Work and Pensions (DWP) directly. Self-employed people usually have to report their earnings each month, under different rules.
+
+## What else is taken off a payment?
+
+Other money received can also lower the payment, including certain benefits. Carer's Allowance, for example, is taken off the Universal Credit payment pound for pound, and the carer element isn't added automatically when Carer's Allowance starts, so a change of circumstances has to be reported. A payment can also be reduced to repay an advance, to recover an overpayment or to pay certain debts, and the benefit cap can limit it.
+
+The [Carer's Allowance](/uk/work-benefits/disability-and-caring/carers-allowance/) page covers that benefit.
+
+## What this guide doesn't cover
+
+It doesn't cover how self-employed earnings are assessed, the benefit cap in detail, or the move from older benefits to Universal Credit.
+","GOV.UK: Universal Credit: how your wages affect your payments | https://www.gov.uk/universal-credit/how-your-wages-affect-your-payments
+GOV.UK: Universal Credit: what you'll get | https://www.gov.uk/universal-credit/what-youll-get
+GOV.UK: Universal Credit: who can get Universal Credit | https://www.gov.uk/universal-credit/eligibility
+GOV.UK: Universal Credit: how you're paid | https://www.gov.uk/universal-credit/how-youre-paid",/uk/work-benefits/low-income-support/universal-credit-rates/|/uk/work-benefits/disability-and-caring/carers-allowance/,published
