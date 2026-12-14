@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,training-and-skills,skillsfuture-credit-singapore,SkillsFuture Credit,"What the SkillsFuture Credit is in Singapore, who gets the opening credit and the Mid-Career credit, the courses each covers and how to use it.","## Two credits, by age
+
+SkillsFuture Credit is a Government balance that Singapore Citizens spend on approved course fees. There are two tiers. The opening credit is {fact:sg_sfc_open} for every Singapore Citizen aged {fact:sg_sfc_age} and above. Singapore Citizens aged {fact:sg_sfc_mc_age} and above also get a Mid-Career credit of {fact:sg_sfc_mc}. Neither expires.
+
+## The opening credit covers all listed courses
+
+The opening credit works for every course on the MySkillsFuture portal, and it stacks with the subsidies the Government already gives on course fees. Covered courses range from those the Skills and Workforce Development Agency subsidises or approves, to selected programmes at the Institute of Technical Education, the polytechnics, the autonomous universities and other Ministry of Education-funded institutions, and courses backed by lead agencies. It can also pay for online subscriptions such as Coursera and Udemy.
+
+## The Mid-Career credit covers selected courses only
+
+The Mid-Career credit pays fees you would otherwise bear yourself, but only for chosen courses with better job outcomes. These are full qualifications at Institutes of Higher Learning and the shorter modules that build towards one, and Ministry of Education-subsidised qualifications at the University of the Arts Singapore and other arts institutions. They also include SkillsFuture Career Transition Programmes, which retrain people for sectors that are hiring, courses for Progressive Wage Model sectors, and Workplace Literacy and Numeracy courses.
+
+For course runs starting on or after 1 December 2026, Workforce Skills Qualification full qualifications and selected sector agency-funded courses are also included. A balance from the one-off Additional SkillsFuture Credit (Mid-Career Support) has been added to the Mid-Career credit and no longer expires. That extra credit went to Singapore Citizens who were aged {fact:sg_sfc_mc_age} to 60 on 31 December 2020.
+
+## Checking and claiming
+
+To use it, sign in with Singpass to see your balance, pick a listed course and file the claim online before the course begins. It can sit alongside any other Government subsidy for the same course. If a course supports your work but is not on the portal, you can ask SkillsFuture Singapore to consider it for the opening credit. It reviews only courses completed no more than 6 months before the request, and replies within 10 working days.
+",Singapore SkillsFuture Credit,SkillsFuture Credit gives Singapore Citizens {fact:sg_sfc_open} from age 25 and {fact:sg_sfc_mc} more from age 40. See which courses each covers and how to claim.,,
