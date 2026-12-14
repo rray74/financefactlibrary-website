@@ -1,0 +1,41 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,inheritance-tax-allowances-nil-rate-band-and-home,"What is the inheritance tax allowance, and how does the home allowance work?","How the inheritance tax threshold, the extra allowance for a home left to children or grandchildren, and unused allowances passed to a spouse or civil partner fit together.",Inheritance Tax Allowance: Nil-Rate Bands,Inheritance Tax is {fact:iht_rate} above the {fact:iht_nil_rate_band} threshold. See how the extra home allowance and a partner's unused allowance raise the tax-free amount.,"Inheritance Tax is a tax on what someone leaves when they die. It is charged at {fact:iht_rate} on the part of an estate above the tax-free threshold, which is called the **nil-rate band**, and it is {fact:iht_nil_rate_band}. Nothing is due if the estate is worth less than the threshold, or if everything above it goes to a spouse, civil partner or charity. A second allowance for a home left to children or grandchildren can raise the amount that passes tax-free.
+
+## What counts as the estate?
+
+The estate is everything the person owned when they died: property, money and possessions, less their debts. The tax is paid out of the estate by whoever is dealing with it, the executor if there is a will. People who inherit don't normally pay Inheritance Tax on what they receive, although they can owe other taxes, such as tax on rent from a house left to them.
+
+An estate below the threshold can still need to be reported to HM Revenue and Customs (HMRC), so a low value doesn't always mean there is nothing to do.
+
+## How does the home allowance work?
+
+The **residence nil-rate band** is an extra allowance of {fact:iht_residence_nil_rate_band} that sits on top of the ordinary threshold. It applies when the estate is above the threshold and the person's home, or a share of it, is inherited by a direct descendant. Three points often catch people out.
+
+- **Direct descendants are a defined group.** They include children, grandchildren and other lineal descendants, their spouses or civil partners, and step, adopted and foster children. Nephews, nieces and siblings don't count.
+- **The allowance is capped by the home's value.** If the home is worth less than the allowance, only that smaller amount is used. The balance can't be set against other assets, though it may be passed to a spouse or civil partner.
+- **It covers the whole estate.** The allowance is taken off the taxable estate as a whole, not just the home's value, so the other assets share the benefit.
+
+If the home goes to someone who isn't a direct descendant, the residence allowance isn't available for it. A home held in a trust may or may not qualify, depending on the type of trust.
+
+## What happens to the home allowance in a large estate?
+
+For estates worth more than {fact:iht_rnrb_taper_threshold}, the residence allowance falls by £1 for every £2 the estate is above that level. A big enough estate loses it altogether, even when the home is left to children.
+
+## Can a spouse or civil partner use what's left over?
+
+Yes. When the first of a married couple or civil partners dies, any unused part of their nil-rate band can be added to the survivor's threshold when they die. The same goes for an unused part of the residence allowance. Each person's estate is looked at separately when they die, with their share of any jointly owned home.
+
+Anything left to a spouse or civil partner is outside the tax, which is why part of an allowance can go unused on a first death. Leaving 10% or more of the net estate to charity brings a reduced rate of {fact:iht_charity_rate} on part of the rest.
+
+## Do gifts use the same allowance?
+
+Gifts made in life can be taxed after death if the giver dies within {fact:iht_gift_survival_period}. They use up the ordinary nil-rate band first, and only the excess is taxed, on a sliding scale. The residence allowance doesn't apply to gifts and lifetime transfers. Anything left in a will is part of the estate, not a gift.
+
+The [Inheritance Tax Gifts](/uk/tax/inheritance-tax/inheritance-tax-gifts/) page covers the yearly exemptions and the sliding scale.
+
+## What this guide doesn't cover
+
+It doesn't cover trusts, Business Relief or Agricultural Relief, or the rules for people who live outside the UK. [Inheritance Tax Thresholds](/uk/tax/inheritance-tax/inheritance-tax-thresholds/) has the allowance figures.
+","GOV.UK: Inheritance Tax | https://www.gov.uk/inheritance-tax
+GOV.UK: Inheritance Tax: rules on giving gifts | https://www.gov.uk/inheritance-tax/gifts
+HMRC: Work out and apply the residence nil rate band for Inheritance Tax | https://www.gov.uk/guidance/inheritance-tax-residence-nil-rate-band",/uk/tax/inheritance-tax/inheritance-tax-thresholds/|/uk/tax/inheritance-tax/inheritance-tax-gifts/,published
