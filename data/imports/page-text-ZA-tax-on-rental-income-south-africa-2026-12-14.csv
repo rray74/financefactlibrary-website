@@ -1,0 +1,34 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,tax-on-rental-income-south-africa,Tax on Rental Income,"How SARS taxes rent from a house, flat or room, which costs can be deducted, what happens when costs are more than the rent, and how a married couple's profit is split.","## Rent is added to your other income
+
+When an individual rents out residential accommodation, the rent is subject to income tax. SARS lists holiday homes, bed-and-breakfast establishments, guesthouses, a room or garden flat in your own home, and dwelling houses and similar dwellings. The rent is added to your other income and reduced by the permitted expenses.
+
+Other amounts paid for the accommodation are taxed too. A lease premium, which is typically a lump sum paid when the lease starts, is taxed in full, in whichever tax year it is received or accrues first. A rental deposit need not be included when it is paid if the landlord must refund it later. It becomes income when the landlord applies it. SARS says each case turns on its facts.
+
+## Costs that can be deducted
+
+You can claim a cost only if it was incurred to earn the rent while the property was let. SARS lists these as examples:
+
+- rates and taxes
+- bond interest
+- advertisements
+- estate agents' fees
+- insurance on the home itself, but not on household contents, and not bond insurance
+- garden services
+- repairs to the area let
+- security and property levies
+
+Capital and private expenses are not allowed. Repairs restore an asset after damage or deterioration and can be claimed. Improvements create a better asset and cannot, although their value can be added to the base cost of the property to reduce a later capital gain. Value-Added Tax (VAT) paid on costs cannot be deducted, because supplying accommodation in a dwelling is an exempt supply.
+
+## Letting only part of a home
+
+If only part of the property is let, costs are shared by comparing the let area with the total area of the dwelling. An expense that arises wholly from letting, such as advertising, or repairs to the area let, needs no apportionment.
+
+## When costs are more than the rent
+
+A loss can be set against your other income, unless it is ring-fenced by anti-avoidance rules. SARS also has to be convinced that the letting is a genuine trade.
+
+## Married couples and the return
+
+A couple married in community of property, with the property in the joint estate, each report {fact:za_rent_split} of the profit or loss. The full amount after expenses is shown on the return, and SARS apportions it. A rental profit is entered under source code 4210 on the Income Tax Return (ITR12), and a rental loss under 4211.
+",Tax on Rental Income in South Africa,"How rental income is taxed in South Africa: costs you can deduct, what happens to a loss, and the {fact:za_rent_split} split for couples married in community of property.",,
