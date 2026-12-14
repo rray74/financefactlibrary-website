@@ -1,0 +1,26 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,income-tax,home-office-expenses-south-africa,Home Office Expenses,"When an employee who works from home can deduct home office costs from taxable income, the tests SARS applies to the room and the work, and how the floor-area share is worked out.","## A deduction, and only if the tests are met
+
+An employee who works from home may be allowed to deduct the cost of keeping a home office from taxable income. The legal basis is section 11(a) of the Income Tax Act, together with the limits in sections 23(b) and 23(m). A deduction lowers the income that is taxed. It is not a rebate or a credit.
+
+## The room and the work
+
+SARS will only consider a deduction for a room that you use regularly and only for your work, and that is set up with the equipment that work needs. A second test is about where your duties are done:
+
+- Salary-type pay only: the home office must be where you do over {fact:za_ho_duties} of your duties.
+- Commission or variable payments that make up more than {fact:za_ho_commission} of your remuneration: more than {fact:za_ho_duties} of your duties must be carried out away from any office your employer provides.
+
+## How the claim is worked out
+
+Expenses tied to the property itself (rent, repairs, rates and taxes, cleaning and electricity) are divided by floor area. Take the floor area of the home office as a fraction of the whole residence (outbuildings and the work area included) and apply that fraction to those costs. Costs of a capital nature are left out. SARS says its lists of typical expenses do not mean each item is deductible.
+
+Wear and tear on office equipment and furniture, and repairs to them, are not linked to the premises, so they are not shared out by floor area.
+
+On the Income Tax Return (ITR12), enter the amount against source code 4028 (Home Office Expenses) under 'Other Deductions'. If the form wizard does not show it, answer yes to the question about expenditure you wish to claim that the earlier questions did not cover.
+
+## Mortgage interest and capital gains tax
+
+SARS says that, from 2023, an employee can no longer claim interest on a mortgage bond as a home office expense, following the updated Interpretation Note 28 published on 4 March 2022.
+
+Using part of a home as a home office also affects a later sale. That part 'taints' the primary residence exclusion for Capital Gains Tax. The gain or loss is split between the tainted and untainted parts by floor area and by the period the room was used as an office. The exclusion covers only the untainted share, so the whole of the tainted share counts as gain.
+",Home Office Tax Deduction South Africa,"Working from home in South Africa? Employees must do over {fact:za_ho_duties} of their duties in a work-only room to claim. How costs are shared by floor area.",,
