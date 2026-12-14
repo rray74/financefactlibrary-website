@@ -6,6 +6,13 @@
 
 ## 3. What has been completed
 
+### Done in Claude Code, 14 Dec 2026: 50 more UK glossary terms, related pages for every country, two new terms
+- **UK batch 4:** 50 terms (`51d3fa0`, fixed `4a07262`), each read from its GOV.UK page, imported on MAMP and the server, stamped reviewed. Candidates dropped because the official page does not define them: Savings Credit, qualifying earnings, net pay arrangement, drawdown, annuity, triple lock, work allowance, Council Tax Reduction.
+- **Related pages, all countries:** `glossary-links.php` read in context; pages added: Canada 21, Australia 19, New Zealand 19, United States 42, South Africa 12, Singapore 9 (Ireland none). Commits `938acd3`, `d94a052`, `2e68079`, `682bf74`, `c379f30`.
+- **Two new terms** (`d2e2eca`): Assured periodic tenancy (UK) and Prime rate (Canada), stamped reviewed. "Assured shorthold tenancy" was dropped because those tenancies ended on 1 May 2026.
+- **Review dates:** all 452 terms reviewed on the server and on MAMP.
+- **Lessons:** (1) rewriting a CSV in PHP with `foreach ($rows as &$r)` and then `foreach ($rows as $r)` overwrites the last row with the one before it (the UK batch 4 file lost its last term this way; the server dry run caught it because the term list differed from MAMP). Compare parsed content before and after any scripted CSV rewrite. (2) `import-glossary.php` prints "unchanged" for a related-page or review-date change, so check the database or `glossary-links.php`, not the importer line.
+
 ### Done in Claude Code, 11 Dec 2026: AI visibility score 71 to 86
 `/llms.txt`, a Content-Signal line, Link headers, Markdown on `Accept: text/markdown`, a `/contact/` page with an encoded email link, home page `CollectionPage` schema and a WebMCP search tool, all live. Left on purpose: MCP Server Card, telephone and address, `sameAs`; the WebMCP check fails in Hostinger's own renderer (not the site). Full list, commits and gotchas: `docs/ai-visibility-2026-12-11.md`. Open: re-scan after a few days to see whether Hostinger's renderer credits the WebMCP tool; decide whether `ai-train=yes` in `public/robots.php` stays.
 

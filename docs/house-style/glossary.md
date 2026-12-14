@@ -37,7 +37,7 @@ thin pages never reach search engines. The importer says which terms qualify.
 (`drip_glossary`, `includes/job-handlers/drip-glossary.php`), which sets `glossary_terms.page_released_at` for the best
 qualifying term at the pace set on `/admin/drip.php` (default 4 a day, 0 pauses). Order: most published fact pages, then most
 related terms, then oldest. Until a term is released, auto-links to it go to its entry on the A-Z page. The importer never
-sets the date. The terms that existed on 4 Dec 2026 (UK 50, Australia 50) were stamped released, so their pages stayed live. Ireland's and Singapore's 50 terms (both imported 10 Dec 2026) are not stamped: they wait for the drip like any later batch.
+sets the date. The terms that existed on 4 Dec 2026 (UK 50, Australia 50) were stamped released, so their pages stayed live. Ireland's and Singapore's 50 terms (both imported 10 Dec 2026), the 50 UK terms of batch 4 and the two terms of 14 Dec 2026 (Assured periodic tenancy, Prime rate) are not stamped: they wait for the drip like any later batch.
 Start the job on a machine with `php scripts/run-jobs.php --enqueue=drip_glossary --payload='{}' --unique=drip_glossary`.
 
 ## Keeping related pages current
