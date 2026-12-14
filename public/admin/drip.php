@@ -288,15 +288,28 @@ include __DIR__ . '/../../includes/admin-nav.php';
 <section class="mb-10">
     <h2 class="font-display text-2xl font-semibold mb-3">By country</h2>
     <div class="space-y-3 max-w-3xl">
-        <?php foreach ($plan['countries'] as $co):
+        <?php
+        // Glossary terms and articles per country (14 Dec 2026), from the same function as the dashboard's "Content by
+        // country" table, so this list shows all three kinds of content and not only fact pages.
+        $contentByCode = [];
+        foreach (getContentCountsByCountry() as $cc) { $contentByCode[$cc['code']] = $cc; }
+        foreach ($plan['countries'] as $co):
             $all = $co['published'] + $co['drafts'];
-            if ($all === 0) { continue; } ?>
+            if ($all === 0) { continue; }
+            $more = $contentByCode[$co['code']] ?? null; ?>
         <div>
             <div class="flex flex-col sm:flex-row sm:justify-between gap-x-4 text-sm mb-1">
                 <span><?= $badge($co['code']) ?> <?= e($co['name']) ?><?= $co['live'] ? '' : ' (not live)' ?></span>
                 <span class="opacity-80"><?= $co['published'] ?> published, <?= $co['ready'] ?> ready, <?= $co['drafts'] - $co['ready'] ?> blocked</span>
             </div>
             <progress class="progress progress-primary w-full" value="<?= $co['published'] ?>" max="<?= $all ?>" aria-label="<?= e($co['name']) ?> published"></progress>
+            <?php if ($more): ?>
+            <p class="text-xs opacity-70 mt-1">
+                Terms <?= (int) $more['terms_published'] ?> / <?= (int) $more['terms_total'] ?>
+                &middot; term pages <?= (int) $more['terms_pages'] ?> / <?= (int) $more['terms_total'] ?>
+                &middot; articles <?= (int) $more['articles_released'] ?> / <?= (int) $more['articles_total'] ?>
+            </p>
+            <?php endif; ?>
         </div>
         <?php endforeach; ?>
     </div>
