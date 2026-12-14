@@ -1,0 +1,41 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,how-pension-tax-relief-works,How does tax relief on pension contributions work?,"How pension tax relief is added automatically or claimed back, when higher and additional rate taxpayers claim extra, and how the annual allowance limits tax-free pension saving.",How Pension Tax Relief Works in the UK,"Pension contributions get tax relief up to {fact:pension_relief_earnings_limit} of earnings. See how relief at source and net pay work, what higher-rate payers claim and the allowance.","Money paid into a private pension gets tax relief: the state either doesn't tax it or gives the tax back. The way relief reaches you varies with the kind of pension scheme you belong to and with the rate of Income Tax you pay. There are two limits to know about: the amount of relief you can get, which is capped by your earnings, and the **annual allowance**, which caps how much can go into your pension pots in a tax year before a tax charge arises.
+
+## How do you get relief automatically?
+
+Two kinds of scheme give relief without you doing anything.
+
+- **Net pay arrangement.** Your employer takes the workplace pension contribution out of your pay before deducting Income Tax, so that money isn't taxed.
+- **Relief at source.** You pay from income that has already been taxed. Your provider then reclaims tax from the government at the basic rate of {fact:pension_relief_basic_rate} and puts it in your pot. Personal and stakeholder pensions all work this way, along with some workplace schemes.
+
+With relief at source you give your provider some personal details first, such as your National Insurance number and employment status. If you're automatically enrolled, your employer may supply these for you. In Scotland, where some taxpayers pay a rate below the basic one, the provider still claims at {fact:pension_relief_basic_rate} and you pay nothing extra to cover the difference.
+
+## Who has to claim extra relief?
+
+With relief at source, a person who pays tax above the basic rate has more relief to claim, because the provider only claims the first {fact:pension_relief_basic_rate}. In England, Wales and Northern Ireland, you claim a further {fact:pension_relief_higher_rate_extra} on the part of your contributions that matches income taxed at the higher rate, and {fact:pension_relief_additional_rate_extra} on the part that matches income taxed at the additional rate. You do this on a Self Assessment return, or by contacting HMRC if you don't file one. Scotland has its own set of extra amounts.
+
+Claiming is also left to you when your scheme isn't set up to give relief automatically, and in some cases when another person makes the payments into your pension. When a partner pays in, though, relief at the basic rate still arrives automatically if the provider claims it at source. Relief is only available on schemes registered with HMRC.
+
+## What is the limit on relief?
+
+The most you can get relief on is {fact:pension_relief_earnings_limit} of what you earn in the year. Staying inside that limit is your responsibility, and HMRC can demand repayment of relief on anything above it.
+
+If you have no earnings, a provider can claim relief at {fact:pension_relief_basic_rate} on contributions up to {fact:pension_relief_non_earner_limit} a year. The [Pension Tax Relief](/uk/pensions/private-pensions/pension-tax-relief/) page has the other relief figures.
+
+## What does the annual allowance add?
+
+The annual allowance is {fact:pension_annual_allowance} in {tax_year}. It covers all your private pensions together, and counts what you, your employer and anyone else pay into a defined contribution scheme, along with any build-up in a defined benefit scheme. Unused allowance from the previous 3 tax years may be carried forward.
+
+Your allowance can be lower in two cases:
+
+- **You have flexibly accessed a pension pot.** The lower amount is then called the money purchase annual allowance, and it is {fact:pension_mpaa}.
+- **Your income is high.** The allowance is tapered if both your threshold income is over {fact:pension_taper_threshold_income} and your adjusted income is over {fact:pension_taper_adjusted_income}.
+
+Going over the allowance leads to a tax charge, which you or the provider pays and which is reported in the pension savings section of your tax return. Relief on your own contributions can still be claimed. There is no charge for going over in the year someone dies, or in the year someone retires and takes all their pension pots because of serious ill health. See [Annual Allowance](/uk/pensions/pension-allowances/pension-annual-allowance/) for the other allowance figures.
+
+## What this guide doesn't cover
+
+It doesn't cover how to work out a tapered allowance, defined benefit schemes in detail, or the minimum contributions in automatic enrolment, which are on the [Auto-Enrolment Pension](/uk/pensions/workplace-pensions/auto-enrolment-pension/) page.
+","GOV.UK: Tax on your private pension | https://www.gov.uk/tax-on-your-private-pension
+GOV.UK: Tax on your private pension: tax relief | https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief
+GOV.UK: Tax on your private pension: annual allowance | https://www.gov.uk/tax-on-your-private-pension/annual-allowance",/uk/pensions/private-pensions/pension-tax-relief/|/uk/pensions/pension-allowances/pension-annual-allowance/|/uk/pensions/workplace-pensions/auto-enrolment-pension/,published
