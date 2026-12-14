@@ -1,0 +1,291 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+GB,"Nil-rate band",,"nil rate band|Inheritance Tax threshold|IHT threshold","The part of an estate that can pass on without Inheritance Tax. Tax is charged only on the value above it, and a surviving spouse or civil partner can often use any part that was left unused.","The nil-rate band is the tax-free threshold for Inheritance Tax. There is normally no Inheritance Tax to pay if the estate is worth less than the threshold, or if everything above it is left to a spouse, civil partner, charity or community amateur sports club. The estate's value may still need to be reported even when no tax is due.
+
+## Unused threshold
+
+If someone is married or in a civil partnership and their estate is worth less than their threshold, any unused part can be added to their partner's threshold when they die.
+
+## What is charged above it
+
+Inheritance Tax is charged only on the part of the estate above the threshold, at the standard rate. A reduced rate can apply to some assets where enough of the estate is left to charity.",https://www.gov.uk/inheritance-tax,GOV.UK,auto,published,/uk/tax/inheritance-tax/inheritance-tax-thresholds/|/uk/tax/inheritance-tax/inheritance-tax-gifts/,inheritance-tax|residence-nil-rate-band|estate
+GB,"Residence nil-rate band",,"RNRB|residence nil rate band","An extra Inheritance Tax threshold that can apply when a home is passed on to direct descendants such as children or grandchildren. It sits on top of the standard nil-rate band.","The residence nil-rate band (RNRB) can apply when an estate is worth more than the standard Inheritance Tax threshold and a home is left to direct descendants, including adopted, foster and stepchildren and grandchildren.
+
+## How it works
+
+HMRC has a calculator for working out how much residence nil-rate band an estate may get, how it applies if a person downsized or sold their home, and how much unused band can be transferred.
+
+## Changes over time
+
+The threshold goes up every year in line with inflation, measured by the Consumer Price Index. For larger estates it tapers, so the band available can be reduced or lost. HMRC's guidance sets out how tapering works, including when a transfer to a surviving partner is affected.",https://www.gov.uk/guidance/inheritance-tax-residence-nil-rate-band,GOV.UK,auto,published,/uk/tax/inheritance-tax/inheritance-tax-thresholds/|/uk/tax/inheritance-tax/inheritance-tax-gifts/,nil-rate-band|inheritance-tax|estate
+GB,Estate,,,"Everything a person owns when they die: property, money and possessions. Its value is used to work out whether Inheritance Tax is due.","For Inheritance Tax, a person's estate is their property, money and possessions at the time of death. Its value, less debts, is what is tested against the tax-free threshold.
+
+## What is not in it
+
+Gifts made while the person was alive are not part of the estate, though some can still be taxed after death. Anything left in a will does count as part of the estate.",https://www.gov.uk/inheritance-tax/gifts,GOV.UK,off,published,/uk/tax/inheritance-tax/inheritance-tax-thresholds/|/uk/tax/inheritance-tax/inheritance-tax-gifts/,inheritance-tax|nil-rate-band|seven-year-rule
+GB,"Seven-year rule",,"7 year rule|seven year rule","The rule that no Inheritance Tax is due on a gift if the person who gave it lives for seven years afterwards, unless the gift is part of a trust.","Under the seven-year rule, a gift is free of Inheritance Tax if the giver lives for seven years after making it. If the giver dies within that time and there is Inheritance Tax to pay on the gift, how much depends on when it was given.
+
+## Gifts close to death
+
+Gifts given in the three years before death are taxed at the full rate. Gifts given between three and seven years before death are taxed on a sliding scale known as taper relief.
+
+## Gifts that keep a benefit
+
+If someone gives something away but still benefits from it, it is called a gift with reservation and counts towards the value of the estate.",https://www.gov.uk/inheritance-tax/gifts,GOV.UK,auto,published,/uk/tax/inheritance-tax/inheritance-tax-gifts/|/uk/tax/inheritance-tax/inheritance-tax-thresholds/,taper-relief|gift-with-reservation|inheritance-tax
+GB,"Taper relief",,,"A sliding scale that lowers the Inheritance Tax charged on a gift given between three and seven years before the giver died.","Taper relief reduces the Inheritance Tax due on a gift when the giver dies within seven years of making it. Gifts given in the three years before death are taxed at the full rate, and the rate then falls for each further year between the gift and the death.
+
+## When it applies
+
+It applies only if the total value of gifts made in the seven years before death is over the standard Inheritance Tax threshold. It reduces the tax on the gift, not the value of the gift itself.",https://www.gov.uk/inheritance-tax/gifts,GOV.UK,auto,published,/uk/tax/inheritance-tax/inheritance-tax-gifts/|/uk/tax/inheritance-tax/inheritance-tax-thresholds/,seven-year-rule|nil-rate-band|inheritance-tax
+GB,"Gift with reservation",,"gifts with reservation","A gift where the giver still benefits from what was given away. It counts towards the value of the estate when the giver dies.","A gift with reservation is something a person gives away while continuing to benefit from it. For Inheritance Tax it is treated as still part of the person's estate.
+
+## Examples
+
+Giving away a home while continuing to live in it is a gift with reservation.",https://www.gov.uk/inheritance-tax/gifts,GOV.UK,auto,published,/uk/tax/inheritance-tax/inheritance-tax-gifts/|/uk/tax/inheritance-tax/inheritance-tax-thresholds/,seven-year-rule|estate
+GB,"Annual Exempt Amount",,"CGT allowance|Capital Gains Tax allowance|Capital Gains Tax tax-free allowance","The amount of gains that can be made in a tax year before Capital Gains Tax is due. It is set separately for individuals and for trusts.","The Annual Exempt Amount is the Capital Gains Tax tax-free allowance. Tax is paid only on overall gains above it. Trusts have their own, lower allowance.
+
+## Losses and reliefs
+
+Tax bills may also be reduced by deducting losses or claiming reliefs, depending on the asset. Allowances for previous tax years are listed on GOV.UK.",https://www.gov.uk/capital-gains-tax/allowances,GOV.UK,auto,published,/uk/tax/investment-taxes/capital-gains-tax-rates/|/uk/tax/income-tax/income-tax-rates-and-bands/,capital-gains-tax|disposal|tax-year
+GB,Disposal,,"disposing of an asset|dispose of an asset","For Capital Gains Tax, selling an asset, giving it away, swapping it, or receiving compensation for it. A disposal is what can trigger a tax charge on any gain.","Capital Gains Tax is charged on the gain made when something that has gone up in value is disposed of. Disposing of an asset includes selling it, giving it away or transferring it to someone else, swapping it for something else, and getting compensation for it, such as an insurance payout when it was lost or destroyed.
+
+## Gain, not proceeds
+
+It is the gain that is taxed, not the amount of money received. Some assets are tax-free, and no tax is due when total gains in a year are within the tax-free allowance.",https://www.gov.uk/capital-gains-tax,GOV.UK,off,published,/uk/tax/investment-taxes/capital-gains-tax-rates/|/uk/tax/inheritance-tax/inheritance-tax-gifts/,capital-gains-tax|annual-exempt-amount
+GB,"Trading allowance",,,"A tax-free allowance for income from self-employment or a small trade. Income at or below it need not normally be declared, and larger amounts can use it in place of claiming expenses.","The trading allowance is a tax-free allowance for gross trading income each tax year. It is separate from the property allowance, and someone with both types of income gets an allowance for each.
+
+## Full relief
+
+If gross trading income from one or more trades is at or below the allowance, it may not need to be reported to HMRC. There are cases where Self Assessment registration is still needed, and records of the income must be kept.
+
+## Partial relief
+
+If gross income is above the allowance, the allowance can be deducted instead of claiming expenses. If expenses are higher than the income, claiming expenses can be better.",https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income,GOV.UK,auto,published,/uk/tax/self-employment-and-property/trading-and-property-allowances/|/uk/tax/self-employment-and-property/making-tax-digital-income-tax/,property-allowance|gross-income|self-assessment
+GB,"Property allowance",,,"A tax-free allowance for income from property, such as rent. Income at or below it need not normally be declared, and larger amounts can use it in place of claiming expenses.","The property allowance is a tax-free allowance for gross property income each tax year. It is separate from the trading allowance.
+
+## Full relief
+
+If gross property income from one or more property businesses is at or below the allowance, there is no need to tell HMRC or declare it on a tax return, although a return may still be needed for other income.
+
+## Partial relief
+
+If gross income is above the allowance, the allowance can be deducted instead of claiming expenses.",https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income,GOV.UK,auto,published,/uk/tax/self-employment-and-property/trading-and-property-allowances/|/uk/tax/self-employment-and-property/making-tax-digital-income-tax/,trading-allowance|gross-income|self-assessment
+GB,"Gross income",,,"For the trading and property allowances, the total amount that would go on a tax return before any allowances or expenses are taken off.","Gross income means the total amount that would be put on a tax return before any allowances or expenses are taken off. The trading and property allowances are tested against gross income, not profit.
+
+## Why it matters
+
+Whether income is at or above the allowance decides whether it needs to be reported, so the figure compared is the total received, before costs.",https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income,GOV.UK,off,published,/uk/tax/self-employment-and-property/trading-and-property-allowances/|/uk/tax/self-employment-and-property/making-tax-digital-income-tax/,trading-allowance|property-allowance|taxable-profit
+GB,"Taxable profit",,,"What is left of a self-employed person's turnover after allowable expenses are taken off. Income Tax is paid on this figure.","For a self-employed person, taxable profit is turnover less allowable expenses. Income Tax is paid on the profit, not on the full amount received.
+
+## Money taken for personal use
+
+Allowable expenses do not include money taken from the business for personal use.",https://www.gov.uk/expenses-if-youre-self-employed,GOV.UK,auto,published,/uk/tax/self-employment-and-property/trading-and-property-allowances/|/uk/tax/national-insurance/self-employed-national-insurance/,allowable-expenses|sole-trader|self-assessment
+GB,"Allowable expenses",,"allowable expense|business expenses","Business running costs that a self-employed person can deduct from income to work out taxable profit, as long as they meet the rules.","If you are self-employed, your business has running costs, also known as expenses. Those that are allowable can be deducted to work out taxable profit before Income Tax is paid.
+
+## Limited companies
+
+A limited company is not self-employed, even if the owner is its only employee. Different rules apply to what a company can deduct.",https://www.gov.uk/expenses-if-youre-self-employed,GOV.UK,auto,published,/uk/tax/self-employment-and-property/trading-and-property-allowances/|/uk/tax/self-employment-and-property/making-tax-digital-income-tax/|/uk/work-benefits/disability-and-caring/carers-allowance/,taxable-profit|sole-trader|trading-allowance
+GB,"Sole trader",,"sole traders","A self-employed person who runs their own business as an individual rather than through a company. Partners in a business partnership are also self-employed.","A sole trader is an individual who runs their own business. GOV.UK treats a sole trader, or an individual in a business partnership, as self-employed. Someone running a limited company is not self-employed, even if they own it and are its only employee.
+
+## Telling HMRC
+
+People must tell HMRC when they become self-employed, and most pay Class 2 and Class 4 National Insurance through Self Assessment.",https://www.gov.uk/self-employed-national-insurance-rates,GOV.UK,auto,published,/uk/tax/national-insurance/self-employed-national-insurance/|/uk/tax/self-employment-and-property/trading-and-property-allowances/|/uk/tax/investment-taxes/capital-gains-tax-rates/|/uk/tax/self-employment-and-property/making-tax-digital-income-tax/,class-2-national-insurance|class-4-national-insurance|self-assessment
+GB,"Class 2 National Insurance",,"Class 2 contributions|Class 2","A National Insurance class for self-employed people. Above a certain level of profit it is treated as paid, and below that level it can be paid voluntarily.","Class 2 National Insurance is paid by self-employed people. Where profits are at or above a set level, Class 2 contributions are treated as having been paid to protect the National Insurance record, so nothing has to be paid.
+
+## Below that level
+
+Below that level, nothing has to be paid, but voluntary Class 2 contributions can be chosen. Most people pay Class 2 and Class 4 through Self Assessment.",https://www.gov.uk/self-employed-national-insurance-rates,GOV.UK,auto,published,/uk/tax/national-insurance/employee-national-insurance/|/uk/tax/national-insurance/self-employed-national-insurance/|/uk/tax/self-employment-and-property/trading-and-property-allowances/,class-4-national-insurance|national-insurance-classes|national-insurance
+GB,"Class 4 National Insurance",,"Class 4 contributions|Class 4","A National Insurance class paid by self-employed people on profits above a set level, at one rate up to an upper limit and a lower rate above it.","Class 4 National Insurance is paid by self-employed people whose profits are above a set level. A main rate applies to profits up to an upper limit and a lower rate to profits over it.
+
+## How it is paid
+
+Most people pay Class 4 through Self Assessment. Examiners, moderators, invigilators and people who set exam questions pay a different type, called Special Class 4 National Insurance, in a different way.
+
+## Landlords
+
+People who rent out property should check whether National Insurance applies to them.",https://www.gov.uk/self-employed-national-insurance-rates,GOV.UK,auto,published,/uk/tax/national-insurance/self-employed-national-insurance/|/uk/tax/national-insurance/employee-national-insurance/,class-2-national-insurance|national-insurance-classes|self-assessment
+GB,"Primary Threshold",,"primary threshold","The level of earnings above which an employee starts paying National Insurance at the main rate. It is set per week, per month and per year.","The Primary Threshold is the level of earnings above which employees pay Class 1 National Insurance at the main rate. It is set as a weekly, monthly and yearly figure.
+
+## How it is used
+
+Employers deduct employee (primary) contributions from pay through PAYE. Rates differ by National Insurance category letter, and the rate falls again above the Upper Earnings Limit.",https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026,GOV.UK,auto,published,/uk/tax/national-insurance/employee-national-insurance/|/uk/work-benefits/employer-costs/employer-payroll-costs/,upper-earnings-limit|secondary-threshold|national-insurance
+GB,"Secondary Threshold",,"secondary threshold","The level of earnings above which an employer starts paying National Insurance on an employee's pay. It is set per week, per month and per year.","The Secondary Threshold is the level of earnings above which employers pay secondary Class 1 National Insurance for an employee. It is set as a weekly, monthly and yearly figure.
+
+## How it is paid
+
+Employers pay employer's National Insurance to HMRC as part of their PAYE bill. Different upper secondary thresholds apply to certain groups, including employees under 21, apprentices under 25 and veterans.",https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026,GOV.UK,auto,published,/uk/work-benefits/employer-costs/employer-payroll-costs/|/uk/tax/national-insurance/employee-national-insurance/,primary-threshold|employment-allowance|paye
+GB,"Upper Earnings Limit",,"upper earnings limit|UEL","The level of earnings above which an employee pays National Insurance at a lower rate.","The Upper Earnings Limit is the point in an employee's earnings where the Class 1 National Insurance rate drops. Earnings between the Primary Threshold and the Upper Earnings Limit are charged at the main rate. Earnings above it are charged at a lower rate.",https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026,GOV.UK,exact,published,/uk/tax/national-insurance/employee-national-insurance/|/uk/work-benefits/employer-costs/employer-payroll-costs/,primary-threshold|secondary-threshold|national-insurance
+GB,"Employment Allowance",,,"An allowance that lets eligible employers reduce their yearly employer National Insurance bill, up to a maximum each tax year.","The Employment Allowance lets eligible employers reduce their annual National Insurance liability. Employers pay less employer Class 1 National Insurance each time they run payroll until the allowance has been used up or the tax year ends, whichever is sooner.
+
+## Claiming
+
+It can only be claimed against employer Class 1 National Insurance, up to a maximum each tax year. An employer whose bill is smaller than the maximum can still claim it.",https://www.gov.uk/claim-employment-allowance,GOV.UK,auto,published,/uk/work-benefits/employer-costs/employer-payroll-costs/|/uk/tax/national-insurance/employee-national-insurance/,secondary-threshold|paye|national-insurance
+GB,"Full Payment Submission",,FPS,"The report an employer sends to HMRC each time they pay staff. It shows what each employee was paid and what was deducted.","A Full Payment Submission (FPS) is sent using payroll software. It tells HMRC about payments to employees and the deductions made from their pay.
+
+## When to send it
+
+It is sent on or before the employees' payday, even where the employer pays HMRC quarterly instead of monthly. It includes everyone the employer pays, even those who earn little.",https://www.gov.uk/running-payroll/reporting-to-hmrc,GOV.UK,exact,published,/uk/work-benefits/employer-costs/employer-payroll-costs/|/uk/tax/national-insurance/employee-national-insurance/,employer-payment-summary|paye|tax-month
+GB,"Employer Payment Summary",,EPS,"A report an employer must send to HMRC when they have not paid any employees in a tax month.","An Employer Payment Summary (EPS) is a report to HMRC that must be sent if no employees were paid in a tax month.
+
+## Why it exists
+
+It sits alongside the Full Payment Submission, which reports pay and deductions each time staff are paid.",https://www.gov.uk/running-payroll,GOV.UK,exact,published,/uk/work-benefits/employer-costs/employer-payroll-costs/|/uk/tax/national-insurance/employee-national-insurance/,full-payment-submission|paye|tax-month
+GB,"Tax month",,,"For payroll, the period from the 6th of one month to the 5th of the next. Employer tasks such as reporting and paying HMRC are timed by it.","Payroll tax months run from the 6th of one month to the 5th of the next, which differs from a calendar month. Employers running PAYE complete certain tasks in each tax month.
+
+## Why it matters
+
+A report may be due in a tax month even when no one was paid, because the Employer Payment Summary must be sent when no employees were paid in that month.",https://www.gov.uk/running-payroll,GOV.UK,off,published,/uk/work-benefits/employer-costs/employer-payroll-costs/|/uk/tax/national-insurance/employee-national-insurance/,employer-payment-summary|paye|tax-year
+GB,"Postgraduate Loan",,"postgraduate loans","A student loan for postgraduate study that is repaid separately and at a different rate and threshold from the other student loan plans.","A Postgraduate Loan is repaid as a percentage of income over an income threshold, like other student loans, but it has its own threshold and its own lower percentage.
+
+## How repayments work
+
+What is repaid depends on income, including things like bonuses and overtime, before tax and other deductions. The amount owed has no effect on how much is repaid each year. Thresholds are set by loan plan and by how often a person is paid.",https://www.gov.uk/repaying-your-student-loan/what-you-pay,GOV.UK,auto,published,/uk/work-benefits/student-loans/student-loan-repayment-thresholds/|/uk/work-benefits/employer-costs/employer-payroll-costs/,student-loan-repayment-plan|paye
+GB,"Pension Protection Fund",,PPF,"A fund that usually protects people in defined benefit pension schemes if their employer goes bust and cannot pay the pension.","The Pension Protection Fund usually protects members of a defined benefit pension scheme if their employer goes bust and cannot pay their pension. In a defined benefit scheme the employer must make sure there is enough money to pay each member the promised amount, and cannot touch the scheme's money if they are in financial trouble.
+
+## Defined contribution pensions
+
+These are usually run by pension providers, not employers, so a pot is not lost if the employer goes bust. If the provider was authorised by the Financial Conduct Authority and cannot pay, compensation may be available from the Financial Services Compensation Scheme.",https://www.gov.uk/workplace-pensions/protection-for-your-pension,GOV.UK,exact,published,/uk/pensions/workplace-pensions/auto-enrolment-pension/|/uk/pensions/pension-allowances/pension-annual-allowance/,defined-benefit-pension|defined-contribution-pension|workplace-pension
+GB,"Carry forward",,"carry over|carry forward unused annual allowance","Using annual allowance left over from the three previous tax years once the current year's allowance has been used up.","Carry forward lets someone who has used all of their annual allowance for the current tax year use any annual allowance they did not use in the previous three tax years.
+
+## Why it matters
+
+The annual allowance applies to all private pensions together. It counts the total paid into a defined contribution scheme by the person or anyone else, such as an employer, and any increase in a defined benefit scheme.",https://www.gov.uk/tax-on-your-private-pension/annual-allowance,GOV.UK,auto,published,/uk/pensions/pension-allowances/pension-annual-allowance/,annual-allowance|tapered-annual-allowance|money-purchase-annual-allowance
+GB,"Tapered annual allowance",,"tapered annual allowance","A reduced annual allowance for pension savings that applies to people with a high income.","The annual allowance can be lower for people with a high income. The reduced allowance is described as tapered. It is separate from the money purchase annual allowance, which can apply after flexibly accessing a pension.
+
+## Working it out
+
+HMRC publishes guidance on how to work out the annual allowance for the tax year, including when it is reduced.",https://www.gov.uk/tax-on-your-private-pension/annual-allowance,GOV.UK,auto,published,/uk/pensions/pension-allowances/pension-annual-allowance/,annual-allowance|carry-forward|adjusted-net-income
+GB,"New State Pension",,"new State Pension","The State Pension for people who reach State Pension age on or after 6 April 2016. How much is paid depends on the person's National Insurance record.","The new State Pension is the State Pension for people who reach State Pension age on or after 6 April 2016. A full rate is paid weekly, and the amount a person gets can be different depending on their National Insurance record.
+
+## What affects the amount
+
+The amount can depend on whether the person was contracted out before 2016, the number of National Insurance qualifying years they have, and whether they paid into the Additional State Pension before 2016. A State Pension forecast shows the National Insurance record and what could be paid at State Pension age.",https://www.gov.uk/new-state-pension/what-youll-get,GOV.UK,auto,published,/uk/pensions/state-pension/state-pension-amount/|/uk/pensions/state-pension/state-pension-age/,qualifying-years|contracted-out|basic-state-pension
+GB,"Basic State Pension",,"basic State Pension","The older type of State Pension, paid to men born before 6 April 1951 and women born before 6 April 1953. People born later claim the new State Pension.","The basic State Pension is for people who reached State Pension age before the new State Pension began. Everyone eligible has now reached State Pension age.
+
+## Qualifying years
+
+To get it, a person needs enough National Insurance qualifying years. A qualifying year is one in which they worked and paid National Insurance, got National Insurance credits, or paid voluntary National Insurance contributions.
+
+## Deferring
+
+A person who delayed claiming it has deferred their State Pension.",https://www.gov.uk/basic-state-pension,GOV.UK,auto,published,/uk/pensions/state-pension/state-pension-amount/|/uk/pensions/state-pension/state-pension-age/,new-state-pension|qualifying-years|national-insurance-credits
+GB,"Contracted out",,"contracting out|contracted-out","Before April 2016, when some people paid less National Insurance towards their State Pension because they, or their employer, paid more into a workplace or private pension.","While a person was contracted out, they or their employer paid more into a workplace or private pension and less into their State Pension. It could affect the new State Pension later.
+
+## Effect on the new State Pension
+
+People who were contracted out will usually need more than the standard number of qualifying years to get the full rate of the new State Pension.",https://www.gov.uk/new-state-pension/what-youll-get,GOV.UK,auto,published,/uk/pensions/state-pension/state-pension-amount/|/uk/pensions/state-pension/state-pension-age/|/uk/tax/national-insurance/self-employed-national-insurance/,new-state-pension|qualifying-years|workplace-pension
+GB,"Attendance Allowance",,,"A benefit for people at State Pension age or over who have a disability or health condition severe enough that they need help with personal care. It is paid at two rates.","Attendance Allowance helps with personal support for people who have a physical disability, a mental disability or a health condition and are State Pension age or older. It is paid at two different rates, depending on the level of care needed.
+
+## What it does not cover
+
+It does not cover mobility needs. A person does not need someone caring for them in order to claim, and a carer may be able to claim Carer's Allowance if there are substantial caring needs.
+
+## Other help
+
+Getting it can lead to extra Pension Credit, Housing Benefit or Council Tax Reduction.
+
+## In Scotland
+
+People in Scotland apply for Pension Age Disability Payment instead.",https://www.gov.uk/attendance-allowance,GOV.UK,auto,published,/uk/pensions/retirement-benefits/pension-credit/|/uk/work-benefits/disability-and-caring/pip-and-attendance-allowance/|/uk/work-benefits/disability-and-caring/carers-allowance/,personal-independence-payment|carers-allowance|pension-credit
+GB,"Statutory Adoption Pay",,,"Pay for an employee who takes time off to adopt a child or have a child through surrogacy. It comes with Statutory Adoption Leave.","Employees taking time off to adopt a child, or to have a child through a surrogacy arrangement, may be eligible for Statutory Adoption Leave and Statutory Adoption Pay. There are rules on when and how to claim and on changing dates.
+
+## Employment rights
+
+Employment rights are protected during leave, including pay rises, building up holiday and the right to return to work. Shared Parental Leave and Pay may also be available.",https://www.gov.uk/adoption-pay-leave,GOV.UK,auto,published,/uk/work-benefits/pay/statutory-maternity-paternity-pay/|/uk/work-benefits/employer-costs/employer-payroll-costs/,statutory-maternity-pay|shared-parental-pay|statutory-sick-pay
+GB,"Shared Parental Pay",,"Statutory Shared Parental Pay|ShPP","Pay that parents can share between them in the first year after a child is born or placed with them.","Shared Parental Pay (ShPP) goes with Shared Parental Leave (SPL). Two parents can share leave and pay between them in the first year after a child is born or placed with the family.
+
+## Who can use it
+
+It is open to parents having a baby, using a surrogate, adopting, or fostering a child they plan to adopt. Each parent must meet eligibility criteria and give notice to their employer.
+
+## Maternity or adoption leave
+
+To use it, one parent must reduce their maternity or adoption leave and pay by the amount they want to take as shared parental leave and pay. Paternity Leave and Pay can be taken before or after.",https://www.gov.uk/shared-parental-leave-and-pay,GOV.UK,auto,published,/uk/work-benefits/pay/statutory-maternity-paternity-pay/|/uk/work-benefits/employer-costs/employer-payroll-costs/,statutory-maternity-pay|statutory-adoption-pay|statutory-sick-pay
+GB,"Statutory Redundancy Pay",,"statutory redundancy|redundancy pay","Money an employee is normally entitled to if they are made redundant after working for their employer for long enough. It depends on age, length of service and weekly pay.","Employees are normally entitled to statutory redundancy pay if they have worked for their current employer for two years or more. It is worked out from age, length of service and weekly pay, with a cap on each.
+
+## When it is not due
+
+It is not due if the employer offers to keep the employee on, or offers suitable alternative work that is refused without good reason. Dismissal for misconduct does not count as redundancy. Some groups, such as members of the armed forces and police, are excluded.
+
+## Claiming
+
+A claim must be made within six months of the job ending.",https://www.gov.uk/redundancy-your-rights/redundancy-pay,GOV.UK,auto,published,/uk/work-benefits/pay/statutory-redundancy-pay/|/uk/work-benefits/employer-costs/employer-payroll-costs/,national-minimum-wage|statutory-sick-pay|paye
+GB,"Statutory leave entitlement",,"statutory annual leave|annual leave entitlement|statutory holiday entitlement","The minimum paid holiday that almost all workers are legally entitled to each year. Employers can count bank holidays towards it.","Almost all workers are legally entitled to paid holiday each year, known as statutory leave entitlement or annual leave. It covers agency workers, workers with irregular hours and part-year workers.
+
+## Bank holidays
+
+An employer can include bank holidays as part of statutory annual leave.
+
+## Part-time workers
+
+Part-time workers who work regular hours for the whole year are entitled to the same number of weeks of paid holiday, but this comes to fewer days.",https://www.gov.uk/holiday-entitlement-rights,GOV.UK,auto,published,/uk/work-benefits/pay/statutory-holiday-entitlement/,national-minimum-wage|statutory-sick-pay
+GB,"Help to Save",,,"A government-backed savings account for some people receiving Universal Credit. It pays a bonus on what is saved over four years.","Help to Save is a type of savings account that allows certain people receiving Universal Credit to get a bonus on what they save over four years. All savings in the scheme are secure because it is government-backed.
+
+## How payments and bonuses work
+
+A small amount can be saved each calendar month, by debit card, standing order or bank transfer, and it does not have to be paid in every month. Bonuses are paid at the end of the second and fourth years. Money can only be withdrawn to the saver's bank account.",https://www.gov.uk/get-help-savings-low-income,GOV.UK,auto,published,/uk/savings/savings-accounts/help-to-save/|/uk/work-benefits/low-income-support/universal-credit-rates/,universal-credit|isa
+GB,"Benefit cap",,,"A limit on the total amount of benefit that most people aged 16 or over, and under State Pension age, can get.","The benefit cap is a limit on the total amount of benefit someone can get. It applies to most people aged 16 or over who have not reached State Pension age.
+
+## Benefits it affects
+
+It affects Universal Credit, Child Benefit, Housing Benefit, Jobseeker's Allowance, Employment and Support Allowance, Maternity Allowance and several others.
+
+## When it does not apply
+
+Some people are not affected, for example if they get certain benefits or are over State Pension age. For people on Universal Credit it might not start for nine months, depending on earnings.",https://www.gov.uk/benefit-cap,GOV.UK,auto,published,/uk/work-benefits/family/child-benefit/|/uk/work-benefits/low-income-support/universal-credit-rates/|/uk/work-benefits/disability-and-caring/carers-allowance/,universal-credit
+GB,"Flat Rate Scheme",,"VAT Flat Rate Scheme","A VAT scheme for small businesses in which they pay HMRC a fixed percentage of their turnover instead of working out VAT on each sale and purchase.","With the Flat Rate Scheme, a business pays a fixed rate of VAT to HMRC and keeps the difference between what it charges customers and what it pays to HMRC. It cannot reclaim the VAT on its purchases, apart from certain capital assets over a set value.
+
+## Who can join
+
+A business may be able to join if its VAT turnover is below a set limit, excluding VAT. It must apply to HMRC, and talking to an accountant or tax adviser is suggested.",https://www.gov.uk/vat-flat-rate-scheme,GOV.UK,auto,published,/uk/tax/business-taxes/vat-rates-and-thresholds/|/uk/tax/national-insurance/self-employed-national-insurance/,vat|vat-registration-threshold
+GB,"VAT registration threshold",,"VAT threshold|VAT registration","The level of taxable turnover over which a business must register for VAT. A business below it can choose to register voluntarily.","A business must register for VAT if its total taxable turnover for the last twelve months goes over the VAT threshold, or if it expects turnover to go over the threshold in the next 30 days.
+
+## Businesses outside the UK
+
+A business based outside the UK that supplies goods or services to the UK must register whatever its turnover.
+
+## Voluntary registration
+
+A business can choose to register for VAT when its turnover is below the threshold.",https://www.gov.uk/register-for-vat,GOV.UK,auto,published,/uk/tax/business-taxes/vat-rates-and-thresholds/|/uk/tax/national-insurance/self-employed-national-insurance/,vat|flat-rate-scheme
+GB,"Scottish Income Tax",,"Scottish rates of Income Tax|Scottish income tax","Income Tax paid by people who live in Scotland, with its own rates and bands set by the Scottish Government, on wages, pensions and most other taxable income.","People who live in Scotland pay Scottish Income Tax, which is paid to the Scottish Government. It applies to wages, pensions and most other taxable income.
+
+## What is the same as the rest of the UK
+
+Dividends and savings interest are taxed at the same rates as in the rest of the UK.
+
+## Rates and bands
+
+Scotland has more bands than the rest of the UK, from a starter rate to a top rate.",https://www.gov.uk/scottish-rate-income-tax,GOV.UK,auto,published,/uk/tax/income-tax/income-tax-rates-and-bands/|/uk/tax/income-tax/scottish-income-tax-rates/|/uk/pensions/private-pensions/pension-tax-relief/,personal-allowance|paye|tax-code
+GB,"Pension Age Disability Payment",,,"The Scottish benefit that replaces Attendance Allowance for people in Scotland who are at State Pension age or older.","People in Scotland who would otherwise claim Attendance Allowance apply for Pension Age Disability Payment instead. It is run in Scotland, separately from the UK benefit.",https://www.gov.uk/attendance-allowance,GOV.UK,auto,published,/uk/work-benefits/disability-and-caring/pip-and-attendance-allowance/,attendance-allowance|personal-independence-payment
+GB,"National Living Wage",,,"The minimum hourly pay rate for workers aged 21 and over. Younger workers and apprentices have lower National Minimum Wage rates.","The National Living Wage is the higher minimum hourly rate that applies to older workers, while the National Minimum Wage rates apply to younger workers and apprentices.
+
+## Why it matters
+
+Workers must be paid at least the rate for their age. The rates change on 1 April every year.",https://www.gov.uk/national-minimum-wage-rates,GOV.UK,auto,published,/uk/work-benefits/pay/minimum-wage-rates/|/uk/work-benefits/employer-costs/employer-payroll-costs/,national-minimum-wage|statutory-sick-pay
+GB,"Voluntary National Insurance contributions",,"voluntary contributions|voluntary Class 2|voluntary Class 3","National Insurance contributions that a person chooses to pay, usually to fill gaps in their record so a year counts towards their State Pension.","Voluntary National Insurance contributions are paid by choice rather than because of work. A year in which a person paid them counts as a qualifying year for the State Pension.
+
+## Self-employed people
+
+Self-employed people with low profits can choose to pay voluntary Class 2 contributions.",https://www.gov.uk/basic-state-pension,GOV.UK,auto,published,/uk/tax/national-insurance/self-employed-national-insurance/|/uk/pensions/state-pension/state-pension-amount/|/uk/tax/self-employment-and-property/trading-and-property-allowances/,qualifying-years|national-insurance-credits|class-2-national-insurance
+GB,"Taxable turnover",,,"The total value of what a business sells that is subject to VAT. For the last twelve months, it decides whether the business must register for VAT.","For VAT, a business tests its taxable turnover for the last twelve months against the registration threshold. It must register if the figure goes over the threshold, or is expected to in the next 30 days.
+
+## Turnover and profit
+
+Turnover is what a business takes in, not what is left after costs, so it is not the same as taxable profit.",https://www.gov.uk/register-for-vat,GOV.UK,auto,published,/uk/tax/business-taxes/vat-rates-and-thresholds/|/uk/tax/national-insurance/self-employed-national-insurance/,vat-registration-threshold|taxable-profit|vat
+GB,"Non-established taxable person",,"NETP|non-established taxable persons","A business based outside the UK that supplies goods or services to the UK. It must register for VAT whatever its turnover.","A non-established taxable person (NETP) is a business that is not based in the UK but supplies goods or services to the UK, or expects to within the next 30 days. It must register for VAT regardless of taxable turnover.
+
+## Further guidance
+
+HMRC publishes VAT notice guidance on who counts as an NETP.",https://www.gov.uk/register-for-vat,GOV.UK,exact,published,/uk/tax/business-taxes/vat-rates-and-thresholds/,vat-registration-threshold|vat
+GB,"Reduced rate of Inheritance Tax for charity",,"charity rate of Inheritance Tax|reduced Inheritance Tax rate","A lower Inheritance Tax rate on some assets when enough of an estate is left to charity in a will.","The estate can pay Inheritance Tax at a reduced rate on some assets if a set share of the net value of the estate is left to charity in a will. The net value is the estate's total value minus any debts.
+
+## Charity gifts
+
+Gifts to charity are also exempt from Inheritance Tax in their own right.",https://www.gov.uk/inheritance-tax,GOV.UK,auto,published,/uk/tax/inheritance-tax/inheritance-tax-thresholds/|/uk/tax/inheritance-tax/inheritance-tax-gifts/,inheritance-tax|nil-rate-band|estate
+GB,"Transferable nil-rate band",,"unused nil-rate band|unused threshold","The unused part of a person's Inheritance Tax threshold that can be added to a surviving spouse or civil partner's threshold.","When someone who was married or in a civil partnership dies and their estate is worth less than their threshold, any unused part can be added to the surviving partner's threshold. This can raise the amount that passes free of Inheritance Tax when the partner dies.
+
+## Residence nil-rate band
+
+Any unused residence nil-rate band can also be transferred, using a separate form.",https://www.gov.uk/inheritance-tax,GOV.UK,auto,published,/uk/tax/inheritance-tax/inheritance-tax-thresholds/|/uk/tax/inheritance-tax/inheritance-tax-gifts/,nil-rate-band|residence-nil-rate-band|estate
+GB,"Part-year worker",,"part-year workers","A worker who has periods of at least a week in a leave year when they do not need to work and are not paid.","Part-year workers have periods of at least a week in a leave year when they do not need to work and are not paid. They are classed as workers for holiday purposes and are entitled to statutory paid holiday.",https://www.gov.uk/holiday-entitlement-rights,GOV.UK,off,published,/uk/work-benefits/pay/statutory-holiday-entitlement/,statutory-leave-entitlement|national-minimum-wage
+GB,"Special Class 4 National Insurance",,,"A type of Class 4 National Insurance for examiners, moderators, invigilators and people who set exam questions. It cannot be paid through Self Assessment.","Examiners, moderators, invigilators and people who set exam questions who need to pay Class 4 National Insurance cannot pay through Self Assessment. They pay Special Class 4 National Insurance instead. The eligibility is the same, but it has to be paid in a different way.",https://www.gov.uk/self-employed-national-insurance-rates,GOV.UK,auto,published,/uk/tax/national-insurance/self-employed-national-insurance/|/uk/tax/national-insurance/employee-national-insurance/,class-4-national-insurance|class-2-national-insurance|self-assessment
+GB,"Special Class 4 National Insurance",,,"A type of Class 4 National Insurance for examiners, moderators, invigilators and people who set exam questions. It cannot be paid through Self Assessment.","Examiners, moderators, invigilators and people who set exam questions who need to pay Class 4 National Insurance cannot pay through Self Assessment. They pay Special Class 4 National Insurance instead. The eligibility is the same, but it has to be paid in a different way.",https://www.gov.uk/self-employed-national-insurance-rates,GOV.UK,auto,published,/uk/tax/national-insurance/self-employed-national-insurance/|/uk/tax/national-insurance/employee-national-insurance/,class-4-national-insurance|class-2-national-insurance|self-assessment
