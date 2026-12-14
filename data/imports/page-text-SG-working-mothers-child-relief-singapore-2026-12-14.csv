@@ -1,0 +1,21 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,income-tax,working-mothers-child-relief-singapore,Working Mother's Child Relief,"Who can claim Working Mother's Child Relief in Singapore, how the amount depends on a child's order and birth date, and how it combines with Qualifying Child Relief.","## A relief for working mothers, set by each child
+
+Working Mother's Child Relief (WMCR) reduces the income that Singapore taxes. The claimant must be a mother in work: married, divorced or widowed, and with taxable earned income from a job, a pension, a business or a profession. Single and male taxpayers are not eligible. For the Year of Assessment (YA) 2026, which covers income earned in 2025, the conditions are tested against 2025.
+
+## The child must be a Singapore Citizen
+
+You must have maintained a child who was a Singapore Citizen on 31 December and who meets every condition for Qualifying Child Relief or Child Relief (Disability). The date of citizenship affects which amount applies. A child born or adopted before 1 January 2024 who gained citizenship only afterwards is treated under the fixed dollar amounts.
+
+## The amount depends on child order and birth date
+
+For a child born or adopted on or after 1 January 2024, WMCR is a fixed amount: {fact:sg_wmcr_1} for the first child, {fact:sg_wmcr_2} for the second and {fact:sg_wmcr_3} for the third and each later child.
+
+For a child born or adopted before that date, WMCR is a share of the mother's earned income: {fact:sg_wmcr_p1} for the first child, {fact:sg_wmcr_p2} for the second and {fact:sg_wmcr_p3} for the third and later children.
+
+The order comes from the child's date of birth on the birth certificate. A child born before the parents' marriage is placed by the date of marriage, and a legally adopted child by the date of adoption. A child who has died or was stillborn still counts when the order is worked out.
+
+## Limits on the total claimed
+
+When you claim for several children, the amounts are added together, and the total cannot be more than all of your earned income. WMCR can be claimed on a child for whom Qualifying Child Relief or Child Relief (Disability) has also been claimed, by you or by the child's father. That claim is allowed first, and the two reliefs together are capped at {fact:sg_wmcr_cap_child} for each child, so WMCR is limited to what is left. All the reliefs you claim in a year are also subject to an overall cap of {fact:sg_wmcr_cap_all}. The [Qualifying Child Relief](/sg/tax/income-tax/qualifying-child-relief-singapore/) page covers the conditions a child must meet.
+",Singapore Working Mother's Child Relief,Working Mother's Child Relief is {fact:sg_wmcr_1} for a first child born from 1 January 2024. See who qualifies and how it works with other child reliefs.,,
