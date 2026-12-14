@@ -181,6 +181,30 @@ Things learned:
 - A claim that Singapore has no capital gains tax was left out: no IRAS page read said it in words.
 - A "second band" fact is the top of the band, not its width: write "up to S$30,000", never "next S$30,000" (the same trap as the other bracket pages).
 
+## Second batch: UK (10), written 14 Dec 2026
+
+Asked for by Richard as "10 articles for the UK". Topics chosen from the published UK pages and the Search Console signals (ISA allowance queries, inheritance tax allowance, self-employed National Insurance, Stamp Duty). All sources read live from the Mac on gov.uk (GOV.UK multi-page guides sometimes return the overview for a sub-page address: add `/print` to read the whole guide). Imported on MAMP only (ids 41 to 50), not reviewed, awaiting Richard's read in `/admin/preview-guide.php?id=`. No new facts were needed. CSVs are `data/imports/articles-uk-<name>-2026-12.csv`.
+
+| MAMP id | Article (slug) | CSV name | Links to |
+|---|---|---|---|
+| 41 | How ISA allowances work across different ISAs (`how-isa-allowances-work`) | `isa-rules` | Cash ISA, Lifetime ISA, Junior ISA |
+| 42 | Inheritance tax allowance and the home allowance (`inheritance-tax-allowances-nil-rate-band-and-home`) | `iht-allowances` | IHT thresholds, IHT gifts |
+| 43 | Self-employed tax and National Insurance (`self-employed-tax-and-national-insurance-explained`) | `self-employed` | Self-employed NI, Trading and property allowances, Making Tax Digital |
+| 44 | How Stamp Duty is worked out in England (`how-stamp-duty-is-worked-out-in-england`) | `sdlt` | SDLT rates, Buying your first home |
+| 45 | Tax on shares: dividends and capital gains (`tax-on-shares-dividends-and-capital-gains`) | `shares-tax` | Dividend tax, CGT rates, Cash ISA |
+| 46 | How working affects Universal Credit (`how-working-affects-universal-credit`) | `uc-earnings` | Universal Credit rates, Carer's Allowance |
+| 47 | High Income Child Benefit Charge (`high-income-child-benefit-charge-explained`) | `hicbc` | Child Benefit, Personal Allowance, Pension tax relief |
+| 48 | How pension tax relief works (`how-pension-tax-relief-works`) | `pension-relief` | Pension tax relief, Annual allowance, Auto-enrolment |
+| 49 | How a pension is taxed when you take money from it (`taking-money-from-a-pension-tax-free-lump-sum-and-tax-on-the-rest`) | `pension-access` | Tax-free lump sum, Minimum pension age, Annual allowance |
+| 50 | National Insurance years and the State Pension (`how-national-insurance-years-build-your-state-pension`) | `state-pension-years` | State Pension amount, State Pension age, Employee NI |
+
+Things to re-check later:
+- The ISA article's section "A lower cash ISA limit is due for people under 65" (from 6 April 2027): re-read after April 2027.
+- The pension access article says the minimum pension age is due to be 57 from 6 April 2028 (re-read after that date).
+- Typed legal figures with no card: small pot lump sum, trivial commutation limit, the age 75 test, the 40,000 higher-rate SDLT property value, 36 months, 183 days, payments on account (the 1,000 limit, 80%), the 4-year loss deadline. All stated by the source page on 14 Dec 2026.
+- The Universal Credit savings step (4.35 per 250) is deliberately not typed: no card.
+- The IHT residence allowance source page was last updated by HMRC in 2019; the rule (taper at 2 million, direct descendants) was confirmed there, the amounts come from cards.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
