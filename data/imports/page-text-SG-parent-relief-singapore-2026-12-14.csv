@@ -1,0 +1,23 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,income-tax,parent-relief-singapore,Parent Relief,"Who can claim Parent Relief and Parent Relief (Disability) in Singapore for supporting a parent or grandparent, the amounts, the income limit and how siblings share it.","## A relief for supporting an older relative
+
+Parent Relief reduces the income that Singapore taxes when you support a parent, grandparent, parent-in-law or grandparent-in-law. Step-parents, step-grandparents and adoptive parents and grandparents are included. For the Year of Assessment (YA) 2026, which covers income earned in 2025, the conditions are tested against 2025.
+
+## What makes a dependant qualify
+
+You must have supported the dependant, who must have been aged {fact:sg_pr_age} or above and have had annual income of no more than {fact:sg_pr_income}. The dependant must also have either lived in the same household as you in Singapore, or lived in a separate household in Singapore while you spent {fact:sg_pr_support} or more supporting them. For Parent Relief (Disability), a dependant who is physically disabled or mentally impaired need not meet the age or income test.
+
+'Living in Singapore' means residing there permanently, with only short absences such as holidays. For a foreign dependant, that generally means staying for at least 8 months of the year.
+
+## The amount depends on where the dependant lives
+
+The relief is {fact:sg_pr_with} for a dependant who lives with you and {fact:sg_pr_apart} for one who does not. Parent Relief (Disability) is {fact:sg_pr_dis_with} and {fact:sg_pr_dis_apart}. You can claim for up to {fact:sg_pr_max} dependants.
+
+## Only one relief for each dependant
+
+More than one person can support the same dependant, and the relief can then be shared in whatever split they agree. If you claim Parent Relief for a dependant, no one else can claim other reliefs on the same person that IRAS lists as exclusive. In one IRAS example, a father claims spouse relief on the mother, and the children then cannot claim Parent Relief for her. A working mother is treated differently: she may claim both Grandparent Caregiver Relief and Parent Relief on one dependant when each set of conditions is met.
+
+## When a dependant has died
+
+You can still claim the full relief for the Year of Assessment that follows the year the dependant died, as long as every condition was met. You cannot claim for that dependant from the year after that.
+",Singapore Parent Relief,"Parent Relief in Singapore is {fact:sg_pr_with} for a dependant living with you, or {fact:sg_pr_apart} if not. See who qualifies, the income limit and how siblings share it.",,
