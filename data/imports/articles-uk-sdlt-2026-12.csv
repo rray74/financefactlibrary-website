@@ -1,0 +1,43 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,how-stamp-duty-is-worked-out-in-england,How is Stamp Duty worked out when you buy a home in England?,"How Stamp Duty Land Tax is charged slice by slice, what first-time buyer relief changes, and when the higher rate for an extra property or the surcharge for non-residents applies.",How Stamp Duty Is Worked Out in England,"Stamp Duty is charged in slices, not on the whole price. See how first-time buyer relief, the {fact:sdlt_additional_property_surcharge} extra-property surcharge and replacing a home work.","Stamp Duty Land Tax (SDLT) is charged in slices. Each slice of the price has its own rate, and only the part of the price inside a slice is taxed at that slice's rate. This guide covers homes in England and Northern Ireland. Scotland and Wales have their own taxes.
+
+## How are the slices applied?
+
+Under the standard rates for a single home, the first part of the price, up to {fact:sdlt_nil_rate_threshold}, carries no tax. Above that, rates rise in steps of {fact:sdlt_band_2pct}, {fact:sdlt_band_5pct}, {fact:sdlt_band_10pct} and {fact:sdlt_band_12pct} on successive slices of the price. The [Stamp Duty Land Tax Rates](/uk/tax/stamp-duty/stamp-duty-land-tax-rates/) page shows where each slice starts and ends.
+
+To work out a bill, take each slice, apply its rate and add the results together. HMRC offers an SDLT calculator that does this for you. What you owe turns on the purchase date, the price and any relief or exemption you can claim.
+
+## What changes for first-time buyers?
+
+First-time buyers can claim a relief that raises the starting point for tax. With it, there is no tax up to {fact:sdlt_ftb_nil_rate_threshold}, and the slice above that, up to {fact:sdlt_ftb_relief_cap}, is taxed at {fact:sdlt_band_5pct}.
+
+Two conditions apply:
+
+- **Everyone on the purchase must be a first-time buyer.** The relief isn't available if any one of the buyers has owned a home before.
+- **The price must not go over {fact:sdlt_ftb_relief_cap}.** Above that, the relief is lost entirely and the ordinary rates apply to the whole purchase, not just the excess.
+
+The [Buying Your First Home](/uk/mortgages/buying-a-home/buying-your-first-home/) page covers first-time buyer schemes beyond Stamp Duty.
+
+## When is the higher rate for extra properties charged?
+
+A surcharge of {fact:sdlt_additional_property_surcharge} is added to every slice when buying leaves you owning more than one residential property worth £40,000 or more. It applies to you and your spouse or civil partner together, even if only one of you is buying, and it counts property anywhere in the world. When you buy with someone else, each buyer and their spouse is tested, and if any one of them has to pay the higher rates, the whole purchase does.
+
+A few points often cause surprise:
+
+- **Your existing home counts** whenever it is still yours at the close of the day you complete the purchase.
+- **Replacing your main home may avoid the surcharge.** The extra amount isn't charged if the property replaces your main residence and the old one is sold within 36 months of completing the purchase. If it hasn't sold by completion day you pay the higher rates first and can apply for a refund once it has.
+- **Property owned for children** under 18 counts as the parents' property for this test.
+
+## What is the surcharge for buyers who aren't UK residents?
+
+A buyer who wasn't in the UK for at least 183 days in the year before the purchase is treated as non-resident for SDLT. Buying residential property in England or Northern Ireland then usually adds a surcharge of {fact:sdlt_non_resident_surcharge}, on top of whatever other rates apply, such as the extra-property rate or first-time buyer relief. Some buyers and transactions are exempt, and a refund route exists.
+
+## Which purchases follow different rules?
+
+Companies and trusts, shared ownership homes, linked purchases between the same buyer and seller, and a single deal for six or more homes each follow separate calculations. Buying a leasehold home adds a charge on the total rent over the life of the lease, where that total is above a set threshold.
+
+## What this guide doesn't cover
+
+It doesn't cover non-residential property or land. For Scotland, see [Scottish Stamp Duty (LBTT)](/uk/tax/stamp-duty/scottish-stamp-duty-lbtt/), and for Wales, [Welsh Stamp Duty (LTT)](/uk/tax/stamp-duty/welsh-stamp-duty-ltt/).
+","GOV.UK: Stamp Duty Land Tax: residential property rates | https://www.gov.uk/stamp-duty-land-tax/residential-property-rates
+HMRC: Higher rates of Stamp Duty Land Tax | https://www.gov.uk/guidance/stamp-duty-land-tax-buying-an-additional-residential-property",/uk/tax/stamp-duty/stamp-duty-land-tax-rates/|/uk/mortgages/buying-a-home/buying-your-first-home/,published
