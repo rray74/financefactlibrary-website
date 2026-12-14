@@ -1,0 +1,14 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+CA,"Prime rate",,"prime lending rate|prime rates","The interest rate a financial institution uses as the base for pricing loan products such as variable-rate mortgages and lines of credit. Each institution sets its own, and the Bank of Canada's policy interest rate influences it.","The prime rate, also called the prime lending rate, is the interest rate a financial institution uses as a base to determine the interest rates on its loan products. Commercial banks use it to price loans such as mortgages and lines of credit.
+
+## Who sets it
+
+Each financial institution sets its own prime rate. It depends on the institution's cost of funding, which is in turn influenced by the target for the overnight rate set by the Bank of Canada. The Bank of Canada does not set the prime rate or mortgage rates.
+
+## How it connects to the policy interest rate
+
+Changes in the Bank of Canada's policy interest rate lead to similar changes in short-term interest rates. These include the prime rate, which banks use as the basis for pricing variable-rate mortgages. A mortgage rate that is tied to a lender's prime rate is therefore exposed to changes in it over the life of the mortgage.
+
+## Where it is published
+
+The Bank of Canada publishes a weekly series of posted interest rates from the six major chartered banks, including the prime rate. The figure shown is the most typical rate among those banks. It is a published benchmark, not a rate any borrower is necessarily offered.",https://www.bankofcanada.ca/rates/banking-and-financial-statistics/posted-interest-rates-offered-by-chartered-banks/,"Bank of Canada",auto,published,/ca/savings-and-investments/interest-rates/bank-of-canada-policy-rate/,policy-interest-rate
