@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,filing-and-returns,auto-assessment-south-africa,SARS Auto-Assessment,"How SARS auto-assessment works: who may receive one, the information it uses, how you are told, and what to do if the assessment is right or wrong.","## SARS works out the return for you
+
+In an auto-assessment SARS fills in the return itself, from data it has received from employers, banks, medical schemes, retirement funds and insurers. Those who receive one may be spared completing a return of their own. They go to taxpayers with less complicated tax affairs.
+
+## How you find out
+
+SARS sends an SMS or email to selected taxpayers between {fact:za_aa_open} and {fact:za_aa_close}. It tells you if SARS owes you a refund or you owe tax. SARS advises waiting for that notice before logging in to eFiling or the SARS MobiApp.
+
+You can also look yourself up early on SOQS, SARS's online query system, in its 'My Auto Assessment Status' section. If nothing has arrived by {fact:za_aa_close}, SARS has not auto-assessed you. Filing your own Personal Income Tax Return (ITR12) is then the next step, on eFiling or the MobiApp, and it opens on {fact:za_fs_open}. The filing season deadlines apply.
+
+## If you are auto-assessed
+
+SARS says to review the assessment on eFiling or the MobiApp and check that the information is correct.
+
+- If it is correct, no further action is needed. You do not have to 'accept' it and no ITR12 is needed. Any refund is paid into your bank account.
+- If something is wrong or missing, add the information and submit an updated ITR12.
+
+A Notice of Assessment (ITA34) can also be received on WhatsApp by a taxpayer who is auto-assessed and does not use email or eFiling.
+",SARS Auto-Assessment South Africa,SARS auto-assessment: notices go out from {fact:za_aa_open} to {fact:za_aa_close}. No notice means you file from {fact:za_fs_open}. How to check and what to do.,,
