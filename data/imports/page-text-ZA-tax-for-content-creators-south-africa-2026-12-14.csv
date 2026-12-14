@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,business-taxes,tax-for-content-creators-south-africa,Tax for Influencers and Content Creators,"How SARS treats income from content, sponsorships and platform payments, which returns and registrations may apply, and the VAT and turnover tax limits.","## Content income is taxable income
+
+In SARS's view, making content can be a business. Anything you are given for content, promotion or publicity, whether money, products, services or another benefit, has to be declared. The obligation depends on the income earned, not on the number of followers.
+
+SARS names content, promotions, affiliate marketing, advertising revenue, sponsorships, subscriptions and brand partnerships as the kinds of income that are normally taxable. It generally regards a creator earning in their own name as a sole proprietor: the person and the business are legally the same, and one Income Tax Return (ITR12) shows both the business income and other income such as a salary, rent or interest.
+
+## Provisional tax
+
+Earning outside a salary can make you a provisional taxpayer. SARS says an influencer or creator will probably have provisional tax obligations, and that income from brand partnerships, sponsored content, affiliate marketing, platform payments or subscriptions needs a provisional tax registration. Provisional tax is not a separate tax. It lets you pay income tax ahead of the assessment, and is reported on a provisional tax return (IRP6).
+
+## VAT and turnover tax
+
+A sole proprietor must register for Value-Added Tax (VAT) once taxable supplies in a 12-month period are more than {fact:za_vat_reg}.
+
+A creator whose income is less than {fact:za_tt_limit} a year and who qualifies can register for turnover tax, a simplified tax that combines other taxes such as company income tax and VAT. SARS says it is not the default for every creator. Whether it suits depends on costs, the sources of income, receipts from foreign platforms, capital equipment, management fees and possible VAT obligations.
+
+## When the business is a company
+
+If the activity grows and becomes more formal, it may be run through a company registered with the Companies and Intellectual Property Commission (CIPC). The company then gets its own company income tax number and files company returns (ITR14), with provisional tax returns where they are required. The company registers for VAT if it passes the compulsory threshold. If it takes on staff it also registers for Pay As You Earn (PAYE).
+
+## Registering
+
+Registration for personal income tax can be done through SARS eFiling, the SARS MobiApp, the SARS Online Query System, USSD, WhatsApp or at a SARS branch. A person without a tax number is issued one automatically.
+",Influencer and Creator Tax in South Africa,"How SARS taxes South African influencers and creators: sole proprietors, provisional tax, and the {fact:za_vat_reg} VAT and {fact:za_tt_limit} turnover tax limits.",,
