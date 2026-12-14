@@ -1,0 +1,46 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,self-employed-tax-and-national-insurance-explained,How do tax and National Insurance work if you're self-employed?,"What a sole trader pays in Income Tax and National Insurance, how the trading allowance and Self Assessment fit in, and when payments on account fall due.",Self-Employed Tax and National Insurance,"Self-employed profit is taxed through Self Assessment, with Class 4 National Insurance above {fact:ni_lower_profits_limit}. See the allowance, due dates and payments on account.","A self-employed person pays Income Tax on their profit, not on what they take in. They also pay National Insurance, and both are normally settled through a Self Assessment tax return rather than through a payslip. The profit is the self-employed income left after deducting allowable expenses. Which class of National Insurance applies, and whether any is due, depends on the size of that profit.
+
+## What National Insurance does a sole trader pay?
+
+Two classes can apply. **Class 4** is the class that is charged on profits. It starts when profits go above {fact:ni_lower_profits_limit} a year and is {fact:ni_class4_main_rate} on profits up to {fact:ni_upper_profits_limit}, then {fact:ni_class4_upper_rate} on anything above that. The [Self-Employed National Insurance](/uk/tax/national-insurance/self-employed-national-insurance/) page lists the rates for {tax_year}.
+
+**Class 2** works differently. With profits of {fact:ni_small_profits_threshold} or more, Class 2 is treated as paid, so you don't pay it, and your National Insurance record is protected for that year. Below that level you don't have to pay, but you can choose to pay Class 2 voluntarily, at {fact:ni_class2_voluntary_rate} a week, to protect your record.
+
+Some jobs have their own rules, among them landlords, ministers of religion, and examiners and invigilators. Examiners pay a special form of Class 4 outside Self Assessment.
+
+## How does the trading allowance work?
+
+The **trading allowance** is up to {fact:trading_allowance} of tax-free income a year from self-employment, casual services such as gardening or babysitting, or hiring out personal equipment. It is measured against gross income, meaning before any expenses.
+
+- If gross trading income is within the allowance, HMRC doesn't have to be told, unless you cannot use the allowance or have another reason to register.
+- If it is above the allowance, you can deduct the allowance from your income, up to the amount of the income, instead of deducting your actual expenses.
+- You can't use it on income from a company you control, a partnership you belong to, or your employer or your spouse's or civil partner's employer.
+
+Where expenses are bigger than the allowance, claiming expenses is the other route. You choose one or the other for the same income, not both.
+
+## When do you have to register for Self Assessment?
+
+You have to tell HMRC if your gross trading income is above the allowance. You must register by 5 October after the end of the tax year you need to report. Registering gets you a Unique Taxpayer Reference. Missing the date can bring a penalty.
+
+You may also want to file even when income is within the allowance: to claim relief for a loss, to pay voluntary Class 2, to claim Tax Free Childcare, or to claim Maternity Allowance based on self-employment.
+
+## When is the money due?
+
+An online return is due by 31 January after the tax year ends (the year runs from 6 April to 5 April), and so is the payment of tax. A paper return is due by 31 October. Filing online by 30 December is the cut-off for asking to have the bill collected through your tax code.
+
+Many people also make **payments on account**, which are two instalments towards the next year's bill, each usually half of the last bill, due on 31 January and 31 July. Class 4 National Insurance is included. They aren't required if last year's bill was under £1,000 or if more than 80% of it was already paid outside Self Assessment. Once the actual figures are known, a **balancing payment** covers any shortfall on the following 31 January, or you may be due a refund. You can ask HMRC to reduce the instalments if you expect a lower bill, but interest is charged on the difference if you turn out to owe more.
+
+## What is Making Tax Digital for Income Tax?
+
+It is HMRC's digital way of doing Self Assessment for sole traders and landlords, using compatible software and quarterly updates instead of one yearly return. Who has to use it depends on income from self-employment and property, with the limit stepping down in stages. The [Making Tax Digital for Income Tax](/uk/tax/self-employment-and-property/making-tax-digital-income-tax/) page has the thresholds.
+
+## What this guide doesn't cover
+
+It doesn't cover partnerships, limited companies, VAT, or how to work out allowable expenses. The [Trading and Property Allowances](/uk/tax/self-employment-and-property/trading-and-property-allowances/) page covers the property allowance and Rent a Room.
+","GOV.UK: Self-employed National Insurance rates | https://www.gov.uk/self-employed-national-insurance-rates
+GOV.UK: Tax-free allowances on property and trading income | https://www.gov.uk/guidance/tax-free-allowances-on-property-and-trading-income
+GOV.UK: Understand your Self Assessment bill: payments on account | https://www.gov.uk/understand-self-assessment-bill/payments-on-account
+GOV.UK: Self Assessment tax returns: deadlines | https://www.gov.uk/self-assessment-tax-returns/deadlines
+GOV.UK: Register for Self Assessment | https://www.gov.uk/register-for-self-assessment
+GOV.UK: Voluntary National Insurance contributions | https://www.gov.uk/voluntary-national-insurance-contributions",/uk/tax/national-insurance/self-employed-national-insurance/|/uk/tax/self-employment-and-property/trading-and-property-allowances/|/uk/tax/self-employment-and-property/making-tax-digital-income-tax/,published
