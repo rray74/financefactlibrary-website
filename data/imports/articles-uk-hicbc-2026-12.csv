@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,high-income-child-benefit-charge-explained,How does the High Income Child Benefit Charge work?,"Who has to pay the High Income Child Benefit Charge, which income counts towards it, how pension contributions can lower it, and the choice between paying it and opting out of payments.",High Income Child Benefit Charge Explained,The Child Benefit charge starts when one of you has income above {fact:hicbc_start} and takes it all back at {fact:hicbc_full}. See whose income counts and how to pay.,"The High Income Child Benefit Charge is a tax that claws back some or all of Child Benefit when one person in a household has a high income. It starts once the income of either partner is above {fact:hicbc_start}, and by {fact:hicbc_full} all of the Child Benefit has to be paid back. Between those two figures the amount repaid grows gradually as income rises.
+
+## Whose income decides it?
+
+The charge looks at each person's income separately, not the household total. It can apply when you or your partner receives Child Benefit and at least one of you has income above the starting level.
+
+If both partners are above it, the one with the higher income is the person responsible for paying. For this purpose a partner is a spouse, a civil partner, or someone you live with as though you were married, unless you've permanently separated.
+
+It can reach you even if you aren't the claimant: when another person receives Child Benefit for a child who lives with you, and you pay at least an equal share of that child's upkeep, the charge may fall on you. It makes no difference whether the child is yours.
+
+## Which income counts?
+
+The test uses **adjusted net income**. It starts from all of your taxable income, savings interest and dividends included. The Personal Allowance isn't deducted, but some reliefs are, among them pension contributions and Gift Aid donations.
+
+That has two practical effects. Income that doesn't look like earnings, such as interest or dividends, still counts. And a pension contribution or a charitable gift can lower the figure the charge is measured against. The [Pension Tax Relief](/uk/pensions/private-pensions/pension-tax-relief/) page explains how relief on contributions works, and the [Income Tax Personal Allowance](/uk/tax/income-tax/income-tax-personal-allowance/) page covers another allowance that depends on the same measure of income.
+
+## What are the two choices?
+
+If income is over the starting level, you can pick one of two routes.
+
+1. **Receive Child Benefit and pay the charge.** The payments carry on and you repay some or all of them as tax.
+2. **Opt out of the payments.** You stay registered for Child Benefit but receive no money, and there is no charge to pay.
+
+Opting out doesn't cost you the other benefits of being registered. The National Insurance credits that build towards your State Pension carry on, and your child can have a National Insurance number without a separate application close to their 16th birthday. The [Child Benefit](/uk/work-benefits/family/child-benefit/) page has the weekly rates, and Child Benefit can be restarted later if circumstances change.
+
+## How is the charge paid?
+
+There are two ways to pay: through your tax code with PAYE, or through Self Assessment. Self Assessment is compulsory in two cases. One is when you already have to send a tax return for some other reason, such as self-employment or savings and investment income. The other is when the 31 January after the tax year has passed without the charge being paid.
+
+If you filed a return only to pay the charge and had no other reason to, you can switch to PAYE by phoning HMRC, which takes you off Self Assessment.
+
+## What this guide doesn't cover
+
+It doesn't cover how Child Benefit is claimed, how the charge was worked out for earlier tax years, or what to do when circumstances change during the year. The [Child Benefit](/uk/work-benefits/family/child-benefit/) page has the payment rates and the rest of the rules.
+",GOV.UK: High Income Child Benefit Charge | https://www.gov.uk/child-benefit-tax-charge,/uk/work-benefits/family/child-benefit/|/uk/tax/income-tax/income-tax-personal-allowance/|/uk/pensions/private-pensions/pension-tax-relief/,published
