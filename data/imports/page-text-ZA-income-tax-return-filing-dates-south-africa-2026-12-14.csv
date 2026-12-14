@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,filing-and-returns,income-tax-return-filing-dates-south-africa,Income Tax Return Filing Dates,"When individuals, provisional taxpayers and trusts file income tax returns in a South African filing season, and what separates the different groups.","## The deadline depends on the kind of taxpayer
+
+SARS sets the dates of each filing season, and the dates differ by group. Individuals who are not provisional taxpayers can file between {fact:za_fs_open} and {fact:za_fs_close}. Provisional taxpayers start on the same day and have until {fact:za_fs_prov_close}. Trusts are on their own timetable: {fact:za_fs_trust_open} is the opening day and {fact:za_fs_trust_close} the last.
+
+## Provisional and non-provisional taxpayers
+
+SARS's typical non-provisional taxpayer is paid a regular salary or wage, has Pay As You Earn (PAYE) taken off during the year and has simple affairs with no other income.
+
+A provisional taxpayer has income beyond a salary, or entirely from another source, for example a business, freelancing, investments or rental. They pay their tax ahead of time, in instalments based on an estimate of their income, normally two or more in a year.
+
+## An auto-assessment may come first
+
+Before filing opens, SARS assesses some taxpayers with simpler affairs itself. Someone who is not auto-assessed submits an ITR12 through SARS eFiling or the SARS MobiApp during the filing season.
+
+## The dates change from season to season
+
+The dates on this page are the ones SARS published for its 2026 filing season. SARS announces dates for each season, so check them on SARS's filing season page.
+",Income Tax Filing Dates South Africa,"South African income tax filing season: individuals file from {fact:za_fs_open} to {fact:za_fs_close}, and provisional taxpayers until {fact:za_fs_prov_close}.",,
