@@ -1,0 +1,25 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,work-and-benefits,work-injury,work-injury-compensation-singapore,Work Injury Compensation,"What a Singapore employee can claim for a work injury or illness: wages while on medical leave, medical bills, and lump sums for lasting incapacity or death.","## Three kinds of compensation
+
+An employee covered by the Work Injury Compensation Act (WICA) can claim three kinds of compensation for a work injury or work-related illness: medical leave wages for the days of medical leave, hospitalisation leave or light duty, medical expenses, and a lump sum for permanent incapacity, current incapacity or death.
+
+## Medical leave wages are tied to average monthly earnings
+
+Wages during medical leave are worked out from average monthly earnings (AME), which are your earnings over the year before the accident, so the figure may not match your gross monthly salary. Overtime pay and bonuses are generally included, and transport allowances and reimbursements are not. Medical leave wages are compensation, not income, so they are not taxable and no CPF contributions are due on them.
+
+For hospitalisation leave, you get full AME for up to {fact:sg_wica_hosp} and two-thirds of AME after that, up to one year from the accident. For outpatient medical leave or light duty, you get full AME for up to {fact:sg_wica_mc} and two-thirds after that. Rest days and public holidays are not paid, since only working days covered by leave count. Your employer must pay by the next pay day.
+
+## Medical expenses have a limit and a time limit
+
+Employers cover accident-related medical costs until either {fact:sg_wica_med} has been spent or a year has passed, whichever happens first. They include consultations, ward charges, treatment, medicine, ambulance transport, artificial limbs and dental charges. Physiotherapy, occupational therapy and Traditional Chinese Medicine count only if a Singapore-registered doctor or dentist prescribed and billed the treatment.
+
+## Lump sums for permanent incapacity and death
+
+For permanent incapacity, the amount is average monthly earnings, multiplied by an age multiplying factor and by the percentage of permanent incapacity. It is held between {fact:sg_wica_pi_min} and {fact:sg_wica_pi_max}, each multiplied by that percentage. When a doctor or dentist awards 100% incapacity, a further {fact:sg_wica_extra} is added. The insurer must pay within {fact:sg_wica_pay} of the notice of assessment or computation being served.
+
+For death, the amount is worked out from average monthly earnings and the age multiplying factor, and it lies between {fact:sg_wica_d_min} and {fact:sg_wica_d_max}. It goes to the family or dependants.
+
+## The limits depend on the accident date
+
+The figures above are for accidents from 1 November 2025. Accidents before that date have lower limits, which MOM lists on its page.
+",Singapore Work Injury Compensation,Work injury compensation in Singapore pays medical expenses up to {fact:sg_wica_med} and lump sums up to {fact:sg_wica_pi_max} for incapacity or {fact:sg_wica_d_max} for death.,,
