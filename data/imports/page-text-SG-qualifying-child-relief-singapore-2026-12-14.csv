@@ -1,0 +1,27 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,income-tax,qualifying-child-relief-singapore,Qualifying Child Relief,"Who can claim Qualifying Child Relief and Child Relief (Disability) in Singapore, the conditions a child must meet, the income limit and how parents share the relief.","## A relief for each child you support
+
+Qualifying Child Relief (QCR) reduces the income that Singapore taxes, and the amount is {fact:sg_qcr_amount} for each qualifying child. For a child who is physically disabled or mentally impaired, Child Relief (Disability) of {fact:sg_qcr_dis} applies instead. The conditions are tested against the year before the Year of Assessment (YA): for YA 2026, which covers income earned in 2025, the conditions are tested against 2025.
+
+## What makes a child qualify
+
+The child must be unmarried, and be one of these:
+
+- your child with your spouse or ex-spouse
+- your step-child
+- a child you have legally adopted
+
+You must also have maintained the child. The child must either have been under {fact:sg_qcr_age}, or have been {fact:sg_qcr_age} or older and in full-time study at a university, college or similar institution at some point in the year. These conditions do not apply to Child Relief (Disability) for a child who is physically disabled or mentally impaired.
+
+## A child's own income can end the claim
+
+A child who earns more than {fact:sg_qcr_income} in the year does not qualify. That includes allowances and salaries from National Service, an internship, a school attachment and part-time work, which is why a full-time student with a holiday job can lose the relief for that year. Scholarships, bursaries and similar allowances are left out of the count.
+
+## Sharing the relief
+
+Where you and your spouse or ex-spouse both qualify for the same child, you can divide one relief between you by agreement. The two claims together cannot exceed what is allowed for that child.
+
+## Working mothers can claim a second relief
+
+A working mother who meets every condition can claim Working Mother's Child Relief on the same child as well. The Qualifying Child Relief or Child Relief (Disability) claim is allowed first, whoever makes it, and the two reliefs together cannot be more than {fact:sg_qcr_wmcr_cap} for each child. Every relief claimed in a year also counts towards the overall cap described on the [Personal Income Tax Reliefs](/sg/tax/income-tax/tax-reliefs-singapore/) page.
+",Singapore Qualifying Child Relief,"Qualifying Child Relief in Singapore is {fact:sg_qcr_amount} per child, or {fact:sg_qcr_dis} with a disability. See who qualifies, the income limit and how parents share it.",,
