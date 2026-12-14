@@ -1,0 +1,52 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,how-national-insurance-years-build-your-state-pension,How many National Insurance years do you need for the full State Pension?,"How qualifying years on your National Insurance record decide your State Pension, what counts as a year, how credits and voluntary contributions fill gaps, and the effect of deferring.",National Insurance Years for the State Pension,"Any State Pension needs {fact:nsp_qualifying_years_minimum} qualifying years and the full rate needs {fact:nsp_qualifying_years_full}. See what counts, how gaps are filled and what deferring does.","The size of your State Pension turns on the number of **qualifying years** your National Insurance record shows. The minimum for any pension is {fact:nsp_qualifying_years_minimum}, and the full rate needs {fact:nsp_qualifying_years_full}. The full rate is {fact:new_state_pension_full_weekly} a week for {tax_year}, and a record between the two lengths gives less than that. The rules here cover men born from 6 April 1951 and women born from 6 April 1953. Those born earlier are paid the basic State Pension.
+
+## What counts as a qualifying year?
+
+A tax year counts if, in it, you did at least one of the following:
+
+- worked and paid National Insurance contributions
+- were credited with National Insurance, for instance during unemployment, illness, or time as a parent or carer
+- paid voluntary National Insurance contributions
+
+Years spent living or working abroad, or paying the reduced rate that some married women once paid, may also count towards qualifying.
+
+You can see which years count by checking your State Pension forecast, which also shows your National Insurance record.
+
+## Do you always have to pay in to earn a year?
+
+No. Employees earning between the Lower Earnings Limit and the Primary Threshold get a year treated as paid without paying anything. A self-employed person whose profits reach {fact:ni_small_profits_threshold} also gets a year without Class 2 having to be paid. The [Employee National Insurance](/uk/tax/national-insurance/employee-national-insurance/) page has the thresholds for employees.
+
+Credits fill other gaps. They are given automatically or by application in situations such as illness, unemployment, claiming certain benefits, or registering for Child Benefit. Credits earned by registering for Child Benefit can be handed to a spouse or partner who lives with you, but only if that person has paid contributions for a full year.
+
+## Why can the full rate need more years, and who gets more than it?
+
+A record that began before April 2016 works a little differently. Contracting out was an arrangement in which extra money went into a workplace or private pension, from you or your employer, in place of part of the State Pension. If that applied to you, reaching the full rate usually takes more qualifying years than the standard number. A record that started after April 2016 needs {fact:nsp_qualifying_years_full}.
+
+A few people get more than the full rate. A protected payment, added on top, goes to anyone whose Additional State Pension payments before 2016 would have produced a bigger pension under the old rules.
+
+## Can gaps be filled?
+
+Gaps appear when someone has low earnings, is unemployed without claiming benefits, has been self-employed on small profits, or lived abroad. Sometimes a gap can be closed by making **voluntary contributions**, which top up the pension. Before paying, check three things:
+
+- whether you could get National Insurance credits for the gap instead
+- whether the deadline for the year with the gap has passed, since after the cut-off it can't be filled
+- whether it would raise the pension at all, which it doesn't always do, for example if you were contracted out
+
+Married women and widows paying reduced rate National Insurance can't pay voluntary contributions. A self-employed person with profits below {fact:ni_small_profits_threshold} can choose to pay Class 2 at {fact:ni_class2_voluntary_rate} a week.
+
+The [State Pension Amount](/uk/pensions/state-pension/state-pension-amount/) page has the weekly rates for the full State Pension and for the basic State Pension.
+
+## What does waiting to claim do?
+
+A State Pension that you don't claim at State Pension age is deferred automatically. When you do claim, the deferred amount can be paid as extra weekly pension or a one-off payment. Any extra can be taxable. The [State Pension Age](/uk/pensions/state-pension/state-pension-age/) page shows the age you reach it.
+
+## What this guide doesn't cover
+
+It doesn't cover claiming a pension based on a spouse's or civil partner's record, the basic State Pension and Additional State Pension rules for people born earlier, or how living abroad affects an entitlement.
+","GOV.UK: The new State Pension: eligibility | https://www.gov.uk/new-state-pension/eligibility
+GOV.UK: The new State Pension: what you'll get | https://www.gov.uk/new-state-pension/what-youll-get
+GOV.UK: National Insurance credits | https://www.gov.uk/national-insurance-credits
+GOV.UK: Voluntary National Insurance contributions | https://www.gov.uk/voluntary-national-insurance-contributions
+GOV.UK: National Insurance: how much you pay | https://www.gov.uk/national-insurance/how-much-national-insurance-you-pay
+GOV.UK: Deferring your State Pension | https://www.gov.uk/deferring-state-pension",/uk/pensions/state-pension/state-pension-amount/|/uk/pensions/state-pension/state-pension-age/|/uk/tax/national-insurance/employee-national-insurance/,published
