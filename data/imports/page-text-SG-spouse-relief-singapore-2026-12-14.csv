@@ -1,0 +1,19 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,income-tax,spouse-relief-singapore,Spouse Relief,"Who can claim Spouse Relief and Spouse Relief (Disability) in Singapore, the income limit for a spouse, and how it works for legally separated and divorced couples.","## A relief for supporting your spouse
+
+Spouse Relief reduces the income that Singapore taxes when you support your spouse. It is up to {fact:sg_sr_amount}, or up to {fact:sg_sr_dis} as Spouse Relief (Disability) for a spouse who is physically disabled or mentally impaired. Male and female taxpayers can both claim. For the Year of Assessment (YA) 2026, which covers income earned in 2025, the conditions are tested against 2025.
+
+## Two conditions
+
+First, you must have lived with your spouse or been supporting them. Second, your spouse's annual income cannot have been more than {fact:sg_sr_income}. That limit counts taxable income, such as employment and rental income and Supplementary Retirement Scheme withdrawals, along with tax-exempt income such as bank interest, dividends and pensions, and foreign-sourced income whether or not it comes to Singapore. CPF payouts are left out. The income condition does not apply to Spouse Relief (Disability) for a spouse who is physically disabled or mentally impaired.
+
+## Separated and divorced couples
+
+A legally separated taxpayer qualifies by paying maintenance to the spouse, as a court order or deed of separation requires. The relief is then the lower of what you paid in the year and the maximum. Until YA 2025, this covered only a husband paying maintenance to his wife. From YA 2026, it also covers a wife paying maintenance to her husband.
+
+If you are divorced and pay alimony to your former spouse, you cannot claim the relief.
+
+## Others cannot claim for your spouse
+
+If you claim Spouse Relief, no one else can claim Parent Relief or sibling relief (disability) on your spouse. A working mother can still claim Grandparent Caregiver Relief. The [Parent Relief](/sg/tax/income-tax/parent-relief-singapore/) page explains the other side of this rule.
+",Singapore Spouse Relief,"Spouse Relief in Singapore is up to {fact:sg_sr_amount}, or {fact:sg_sr_dis} for a spouse with a disability. See the income limit and what changes for separated spouses.",,
