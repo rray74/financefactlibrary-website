@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-AU,capital-gains-tax-when-you-sell-property-australia,Capital gains tax when you sell a property in Australia,"Whether you pay capital gains tax on a sale depends on whether the property was your main residence, how long you owned it and how it was used. This guide sets out how those rules fit together.",CGT When You Sell Property in Australia,A sale of your main residence is usually free of capital gains tax. Investment property gets a discount after 12 months. See how the rules fit together.,"Selling the home you live in is usually free of capital gains tax (CGT), because of the main residence exemption. Selling any other property, such as a rental or a holiday home, usually produces a capital gain that is part of your taxable income, but an Australian resident who has owned it for {fact:au_cgt_min_ownership} or more can cut the gain by {fact:au_cgt_discount_rate} with the CGT discount. Which rules apply depends on how the property was used while you owned it.
+AU,capital-gains-tax-when-you-sell-property-australia,Capital gains tax when you sell a property in Australia,"Whether you pay capital gains tax on a sale depends on whether the property was your main residence, how long you owned it and how it was used. This guide sets out how those rules fit together.",CGT When You Sell Property in Australia,A sale of your main residence can be free of capital gains tax. Investment property gets a discount after 12 months. See how the rules fit together.,"Selling the home you live in is free of capital gains tax (CGT) when the main residence exemption applies. Selling any other property, such as a rental or a holiday home, can produce a capital gain that is part of your taxable income, but an Australian resident who has owned it for {fact:au_cgt_min_ownership} or more can cut the gain by {fact:au_cgt_discount_rate} with the CGT discount. Which rules apply depends on how the property was used while you owned it.
 
 ## When is selling your home free of CGT?
 
@@ -13,7 +13,7 @@ If you rent out the home, run a business from it or buy it to renovate and sell 
 
 ## What if you move out or buy another home?
 
-When you move out, the property usually stops being your main residence. Two rules can keep it exempt for longer.
+Once you move out, the property is no longer your actual main residence, but two rules can keep it exempt for longer.
 
 - **Rented out after you move out:** the exemption can be extended by choice for as long as {fact:au_mre_income}, ending when you decide, and a later absence starts a period of its own.
 - **Not used to earn income:** if you leave it vacant or use it as a holiday house, you can treat it as your main residence indefinitely, as long as you do not treat another property as your main residence at the same time.
