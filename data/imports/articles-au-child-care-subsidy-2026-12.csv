@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-child-care-subsidy-works-income-hours-and-fees,"How Child Care Subsidy works: income, hours and fees","How the Child Care Subsidy percentage is set by family income, what the hourly rate cap and subsidised hours mean, and how an estimate is balanced against your actual income after the year ends.",How Child Care Subsidy Is Worked Out,"Child Care Subsidy depends on family income, the hourly rate cap and subsidised hours. See how the percentage falls with income and the year-end balance.","Child Care Subsidy (CCS) pays part of the fees for approved child care. Services Australia pays it straight to the child care service, which lowers the fees you are charged. Your family's income sets the percentage of the fees that is subsidised, and the percentage is applied to your actual hourly fee or the hourly rate cap, whichever is lower. Each cap is set according to the kind of approved care used and how old the child is.
+
+## Who can get Child Care Subsidy?
+
+The child must be {fact:au_ccs_age} old or younger and not attending secondary school, unless an exemption applies, and you must be the one caring for them. The care must come from an approved service, the fees must be yours to pay, and residence and immunisation requirements apply as well.
+
+## How does family income change the percentage?
+
+Services Australia works out your percentage from your family income estimate. Up to {fact:au_ccs_inc_start} the percentage is {fact:au_ccs_pct}. Above that it falls by one percentage point for each {fact:au_ccs_step} of extra family income, until it reaches nothing at {fact:au_ccs_inc_end}. A family can claim CCS even when its estimate is over that amount, and if actual income turns out lower, the entitlement is paid when the year is balanced.
+
+For example (illustrative figures only), a family with an estimate of $20,000 above the {fact:au_ccs_inc_start} point would have a percentage 4 points lower than {fact:au_ccs_pct}, because $20,000 is four steps of {fact:au_ccs_step}.
+
+A higher rate may apply to one or more children when a family has several in care who are aged 5 or younger.
+
+## What are the hourly rate cap and subsidised hours?
+
+The subsidy is not worked out on whatever the service charges. It applies to the lower of the fee you are charged and the hourly rate cap for your type of care and your child's age. Any part of the fee above the cap is not subsidised. Subsidised hours also matter. Each child of an eligible family can have a minimum of {fact:au_ccs_hours} of subsidised care in every fortnight. Services Australia also looks at the recognised activity that you and your partner do when working out how much you can get.
+
+## What is the gap fee?
+
+The gap fee is the out-of-pocket cost left after the subsidy comes off the fee. It has to be paid electronically.
+
+## Why is some of the subsidy withheld?
+
+Each fortnight Services Australia keeps {fact:au_ccs_withhold} of the subsidy to lower the chance of an overpayment, and you can change the share online up to 2 times in a financial year. At the end of the year it compares your estimate with your actual adjusted taxable income. If you underestimated your income, you may owe a debt, which the withheld money helps to cover. If you overestimated it, the withheld money and any further subsidy owing is paid to you.
+
+Services Australia uses the same family income estimate for Family Tax Benefit. See [Family Tax Benefit](/au/work-and-benefits/government-payments/family-tax-benefit/) for how that payment works.
+
+## What this guide doesn't cover
+
+It leaves out the hourly rate caps themselves, the activity test, how to claim, the detail of how adjusted taxable income is worked out, and fee discounts for people who work at a child care service. The [Child Care Subsidy](/au/work-and-benefits/government-payments/child-care-subsidy/) page has the figures.
+","Services Australia: Child Care Subsidy | https://www.servicesaustralia.gov.au/child-care-subsidy
+Services Australia: How much Child Care Subsidy you can get | https://www.servicesaustralia.gov.au/how-much-child-care-subsidy-you-can-get
+Services Australia: Your income can affect Child Care Subsidy | https://www.servicesaustralia.gov.au/your-income-can-affect-child-care-subsidy",/au/work-and-benefits/government-payments/child-care-subsidy/|/au/work-and-benefits/government-payments/family-tax-benefit/,published
