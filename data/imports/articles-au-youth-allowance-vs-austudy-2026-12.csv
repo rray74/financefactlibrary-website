@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,youth-allowance-or-austudy-which-payment-for-students,Youth Allowance or Austudy: which payment applies to students,"Youth Allowance and Austudy both support full-time students and apprentices. Age is the main dividing line, and this guide sets out who gets which payment and how the rates are set.",Youth Allowance vs Austudy Explained,"Students and apprentices aged 24 or under claim Youth Allowance, and those 25 or older claim Austudy. See who qualifies for each and how the rates differ.","Youth Allowance and Austudy are Centrelink payments for people who study full time in an approved course or do a full-time Australian Apprenticeship. Age is the main thing that decides which one applies. Youth Allowance is for students and apprentices up to {fact:au_ya_age} old, and Austudy is for people {fact:au_au_age} old or over. Both use an income test and an assets test, and the amount you receive depends on your circumstances.
+
+## Who can get Youth Allowance?
+
+Youth Allowance for students and Australian Apprentices has four routes in. The first is full-time study between 18 and {fact:au_ya_age}. The second is a full-time Australian Apprenticeship between 16 and {fact:au_ya_age}. The other two are for 16 and 17 year olds: those who are independent or must live away from home to study, and those who study full time after finishing year 12 or its equivalent. Whatever the route, you also need to meet the residence rules, pass the income and assets tests, and be in an approved course or a full-time apprenticeship.
+
+Turning {fact:au_au_age} old part-way through does not end Youth Allowance: you can stay on it until the course or apprenticeship is finished. Someone under 18 who is studying full time in secondary school normally cannot get it, unless they qualify for the away from home rate, meet the independence criteria or moved straight over from Youth Allowance for job seekers.
+
+Services Australia assesses each person as dependent or independent, which affects the rate. It also sets an allowable time limit on payment, based on the shortest time a full-time student would normally take to finish the course.
+
+## Who can get Austudy?
+
+Austudy is for people aged {fact:au_au_age} or over who are a full-time student in an approved course or an Australian Apprentice, and who are under the income test limits.
+
+## How do the rates compare?
+
+Maximum fortnightly rates are set for different situations, and the rates for Austudy and Youth Allowance match in several of them. For example:
+
+| Situation | Austudy | Youth Allowance |
+|---|---|---|
+| Single, no children | {fact:au_au_single} | {fact:au_ya_18_away} for people 18 or over living away from a parent's home, or {fact:au_ya_18_home} if living at a parent's home |
+| Single, with children | {fact:au_au_single_kids} | {fact:au_ya_single_kids} |
+| Couple, no children | {fact:au_au_couple} | {fact:au_ya_couple} |
+| Couple, with children | {fact:au_au_couple_kids} | {fact:au_ya_couple_kids} |
+
+Your own and your partner's income and assets reduce these amounts. For Austudy, higher rates also exist, for example for a single person who has been on another income support payment for a long time before starting study and for some students of an English language course.
+
+## What else is affected?
+
+Austudy is a taxable payment. A student on Austudy may also be able to get a Low Income Health Care Card, or a VET Student Loan for higher level vocational qualifications.
+
+## What this guide doesn't cover
+
+It leaves out study load rules, approved courses and providers, the waiting periods, Youth Allowance for job seekers, the Department of Veterans' Affairs payments that can rule out a claim, and Pensioner Education Supplement. The [Youth Allowance for Students and Apprentices](/au/work-and-benefits/government-payments/youth-allowance-students-and-apprentices/) and [Austudy](/au/work-and-benefits/government-payments/austudy/) pages have the figures.
+","Services Australia: Who can get Youth Allowance for students and Australian Apprentices | https://www.servicesaustralia.gov.au/who-can-get-youth-allowance-for-students-and-apprentices
+Services Australia: How much Youth Allowance for students and Australian Apprentices you can get | https://www.servicesaustralia.gov.au/how-much-youth-allowance-for-students-and-apprentices-you-can-get
+Services Australia: Austudy | https://www.servicesaustralia.gov.au/austudy
+Services Australia: How much Austudy you can get | https://www.servicesaustralia.gov.au/how-much-austudy-you-can-get",/au/work-and-benefits/government-payments/youth-allowance-students-and-apprentices/|/au/work-and-benefits/government-payments/austudy/,published
