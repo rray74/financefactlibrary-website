@@ -7,7 +7,7 @@
  * An article is imported as a draft or published row and has no page until this job stamps article_templates.released_at.
  * That also brings its sitemap entry and the "Further reading" links on the fact pages it supports. Only a READY article is
  * released (includes/articles.php, articleReleaseQueue()): published, reviewed by a person, with its text, meta fields,
- * a source and at least two published fact pages. Release order mixes the countries.
+ * a source and at least two published fact pages. Release order is scored (includes/articles.php) so the countries mix.
  *
  * EACH RUN
  *   1. Articles a day is 0?  Paused. Check again in 6 hours.
@@ -47,7 +47,7 @@ function handleDripArticles(PDO $pdo, array $payload, array $job, array $context
     }
 
     $next = $queue[0];
-    $why = $next['page_count'] . ' published fact page(s) linked';
+    $why = $next['page_count'] . ' published fact page(s) linked, score ' . number_format($next['score'], 2);
     if ($dryRun) {
         return 'WOULD release "' . $next['title'] . '" (' . $next['code'] . '): ' . $why . '. Then wait ' . dripDuration($slot) . '.';
     }

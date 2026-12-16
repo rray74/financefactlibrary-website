@@ -96,7 +96,10 @@ on fact pages.
 - **Preview:** every article in the queue, in the "Not queued" list and in "Released in the last 14 days" has a Preview link to `/admin/preview-guide.php?id=` (admin only, noindex, with a banner), so an article can be read before it is released.
 - **Ready (queued):** published, reviewed by a person (`reviewed_at`), with text, meta title and description, a source and at least two published
   fact pages. A published article that is not ready shows as "not queued" on the admin page.
-- **Order:** the country with the fewest releases in the last 14 days first, then the article with the most published fact pages, then the oldest.
-  No pins or needed-by dates.
+- **Order (changed 16 Dec 2026):** scored like terms and fact pages, one pick at a time. Score = demand 0.45 (published fact pages the
+  article supports, log-scaled) + country share 0.35 (same formula as the pages drip: share of articles waiting vs share of article
+  releases in the last 14 days) + traffic 0.20 (Search Console impressions of those fact pages, log-scaled); ties go to the oldest.
+  Weights are `ARTICLES_WEIGHT_*` in `includes/articles.php`. The admin queue shows each score and its parts. No pins or needed-by dates.
+  Before this it was "fewest recent releases in the country, then most pages, then oldest".
 - **Start it:** `php scripts/run-jobs.php --enqueue=drip_articles --payload='{}' --unique=drip_articles` (one worker row only).
 

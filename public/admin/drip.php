@@ -480,7 +480,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
     <p class="text-sm opacity-80 mb-4 max-w-2xl">
         An article has no page until it is released here, which also adds its sitemap entry and its "Further reading" links on the
         fact pages it supports. Only a ready article is queued: published, reviewed by a person, with its text, meta fields, a source and
-        at least <?= ARTICLE_MIN_PAGES ?> published fact pages. Countries are mixed.
+        at least <?= ARTICLE_MIN_PAGES ?> published fact pages. Scored like terms and fact pages (demand, country share, traffic), so countries are mixed.
         <?= $articleNotReady > 0 ? $articleNotReady . ' published article' . ($articleNotReady === 1 ? '' : 's') . ' not queued: not reviewed yet, or missing something above.' : '' ?>
     </p>
     <?php if (!$articlesJob): ?>
@@ -507,8 +507,13 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <?= $badge($q['code']) ?>
             <span class="font-semibold"><?= e($q['title']) ?></span>
             <span class="text-xs opacity-70"><?= (int) $q['page_count'] ?> fact page<?= (int) $q['page_count'] === 1 ? '' : 's' ?></span>
+            <span class="font-mono text-xs opacity-70" title="Out of 1.00: demand 0.45, country 0.35, traffic 0.20">score <?= number_format($q['score'], 2) ?></span>
             <?php // Admin-only preview of the unreleased article (noindex, with a banner): public/admin/preview-guide.php. ?>
             <a href="/admin/preview-guide.php?id=<?= (int) $q['id'] ?>" target="_blank" rel="noopener" class="link link-primary text-sm ml-auto">Preview</a>
+            <p class="font-mono text-xs opacity-60 w-full">
+                demand <?= number_format($q['parts']['demand'], 2) ?> &middot; country <?= number_format($q['parts']['country'], 2) ?>
+                &middot; traffic <?= number_format($q['parts']['traffic'], 2) ?> (<?= (int) $q['impressions'] ?> impressions)
+            </p>
         </li>
         <?php endforeach; ?>
     </ul>
