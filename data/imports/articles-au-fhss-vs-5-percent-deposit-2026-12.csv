@@ -1,0 +1,41 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,first-home-super-saver-scheme-vs-5-percent-deposit-scheme,First Home Super Saver Scheme or 5% Deposit Scheme: how they differ,"Two federal schemes help first home buyers, one by letting you save through super and one by guaranteeing part of the loan. This guide sets out how each works and how they differ.",FHSS vs 5% Deposit Scheme Explained,The FHSS lets you save for a deposit through super. The 5% Deposit Scheme guarantees part of your home loan. See how each works and how they differ.,"Two federal schemes help first home buyers: the First Home Super Saver (FHSS) scheme and the Australian Government 5% Deposit Scheme. They tackle different problems. The FHSS scheme is a way of saving: you add voluntary contributions to super and later release them towards your deposit. The 5% Deposit Scheme is a guarantee: the government backs part of your loan so a lender can approve it with a smaller deposit.
+
+## How does the FHSS scheme work?
+
+You make personal voluntary contributions to your super fund, then ask to release them, with a notional amount of earnings, when you are ready to buy. The ATO counts up to {fact:au_fhss_annual_limit} of contributions in any one financial year and up to {fact:au_fhss_total_limit} in total. Of what counts, {fact:au_fhss_nonconcessional_share} of after-tax contributions and {fact:au_fhss_concessional_share} of before-tax contributions can be released, because the before-tax kind has already had tax taken out in the fund.
+
+Released amounts that are assessable are added to your income for the year of the release request. They come with a tax offset, and tax is withheld when the money is paid out. Before you settle, you must ask the ATO for a determination of how much you can release, and you must do that before ownership of any real property is transferred to you.
+
+## How does the 5% Deposit Scheme work?
+
+Nothing is released from super. A participating lender assesses you, and the government guarantees part of the loan, so the lender can go ahead with a deposit of only {fact:au_5pc_deposit_first_home_buyer} for a first home buyer, or {fact:au_5pc_deposit_single_parent} for a single parent or legal guardian. There is no income cap and no waitlist, and lenders mortgage insurance is not charged. Only a participating lender can lodge the application, and it forms part of your home loan request. Housing Australia does not take applications from buyers directly.
+
+Each location has a price cap on the home. They differ by state and territory and between capital cities and the rest of a state, so check the cap for the area you plan to buy in, and again with your lender. As examples, the cap for the Australian Capital Territory is {fact:au_5pc_cap_act} and for capital city and regional centres in New South Wales it is {fact:au_5pc_cap_nsw_capital}.
+
+## How do the two schemes differ?
+
+| | FHSS scheme | 5% Deposit Scheme |
+|---|---|---|
+| What it does | Lets you release voluntary super contributions towards a deposit | Guarantees part of the loan so a smaller deposit is enough |
+| Who deals with you | Australian Taxation Office | A participating lender |
+| Where the money comes from | Your own super contributions and their earnings | Your own savings, with the loan guaranteed |
+| Who it is for | First home buyers aged 18 or over who have never owned property in Australia | First home buyers, and single parents or legal guardians |
+| What you must do after | Sign a contract to buy or build, or put the money back | Keep meeting the conditions, such as living in the home as an owner-occupier |
+
+## What conditions apply after you buy?
+
+Under the FHSS scheme you must plan to move in as soon as you reasonably can, and then live in the home for at least 6 of the first 12 months after that point. If you do not sign a contract to buy or build within the time allowed, and do not put the amount back into super, you pay FHSS tax of 20% of the assessable amount released, on top of ordinary income tax. Vacant land alone does not qualify, though you can use the scheme to build a home on land you do not yet own.
+
+Keeping the 5% Deposit Scheme guarantee means staying within its conditions, for example by living in the home yourself rather than renting it out. If you stop meeting them, the guarantee can lapse, and the lender may then ask you to pay lenders mortgage insurance or other charges.
+
+## What this guide doesn't cover
+
+It does not cover state and territory grants and stamp duty concessions for first home buyers, the Help to Buy scheme, or whether you can combine the two schemes. See the [First Home Super Saver Scheme](/au/mortgages-and-property/first-home-buyers/first-home-super-saver-scheme/) and [Australian Government 5% Deposit Scheme](/au/mortgages-and-property/first-home-buyers/five-percent-deposit-scheme/) pages for the figures.
+","ATO: About the FHSS scheme | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/first-home-super-saver-scheme/about-the-fhss-scheme
+ATO: Eligibility for the FHSS scheme | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/first-home-super-saver-scheme/eligibility-for-the-fhss-scheme
+ATO: About FHSS release amounts | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/first-home-super-saver-scheme/about-fhss-release-amounts
+ATO: Is the FHSS scheme right for me? | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/first-home-super-saver-scheme/is-the-fhss-scheme-right-for-me
+ATO: FHSS tax assessment | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/first-home-super-saver-scheme/fhss-tax-assessment
+First Home Buyers: Australian Government 5% Deposit Scheme | https://firsthomebuyers.gov.au/australian-government-5-percent-deposit-scheme
+First Home Buyers: Property price caps | https://firsthomebuyers.gov.au/australian-government-5-percent-deposit-scheme/property-price-caps",/au/mortgages-and-property/first-home-buyers/first-home-super-saver-scheme/|/au/mortgages-and-property/first-home-buyers/five-percent-deposit-scheme/,published
