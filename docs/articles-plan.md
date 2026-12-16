@@ -205,6 +205,30 @@ Things to re-check later:
 - The Universal Credit savings step (4.35 per 250) is deliberately not typed: no card.
 - The IHT residence allowance source page was last updated by HMRC in 2019; the rule (taper at 2 million, direct descendants) was confirmed there, the amounts come from cards.
 
+## Second batch: Australia (10), written 16 Dec 2026
+
+Asked for by Richard as "10 AUS articles". Topics chosen from the AU fact pages that had no article (the first batch covered the tax, HELP, minimum wage and Age Pension tests). All sources read live from the Mac (ato.gov.au, fairwork.gov.au, servicesaustralia.gov.au, firsthomebuyers.gov.au). Imported on MAMP only (ids 51 to 60), not reviewed, awaiting Richard's read in `/admin/preview-guide.php?id=`. No new facts were needed. CSVs are `data/imports/articles-au-<name>-2026-12.csv`.
+
+| MAMP id | Article (slug) | CSV name | Links to |
+|---|---|---|---|
+| 58 | Concessional and non-concessional super contributions (`concessional-and-non-concessional-super-contributions`) | `super-caps-concessional-non-concessional` | Super Contribution Caps, Division 293 Tax, Super Contribution Age Limits |
+| 55 | FHSS or 5% Deposit Scheme (`first-home-super-saver-scheme-vs-5-percent-deposit-scheme`) | `fhss-vs-5-percent-deposit` | First Home Super Saver Scheme, 5% Deposit Scheme |
+| 52 | Capital gains tax when you sell a property (`capital-gains-tax-when-you-sell-property-australia`) | `cgt-selling-property` | Main Residence Exemption, Capital Gains Tax Discount |
+| 57 | Redundancy pay and notice of termination (`redundancy-pay-and-notice-of-termination-australia`) | `redundancy-and-notice` | Redundancy Pay, Notice of Termination, Annual Leave |
+| 56 | Annual, sick and carer's leave (`annual-leave-sick-leave-and-carers-leave-in-australia`) | `leave-entitlements` | Annual Leave, Personal and Carer's Leave, Casual Employment |
+| 51 | Carer Payment or Carer Allowance (`carer-payment-or-carer-allowance-which-applies`) | `carer-payment-vs-allowance` | Carer Payment, Carer Allowance |
+| 59 | How super withdrawals are taxed by age (`how-super-withdrawals-are-taxed-by-age`) | `taking-super` | Tax on Super Lump Sums, Preservation Age, Super Pension Minimum Payments |
+| 54 | Super co-contribution or LISTO (`super-co-contribution-or-low-income-super-tax-offset`) | `cocontribution-vs-listo` | Super Co-Contribution, LISTO, Super Contribution Caps |
+| 60 | Youth Allowance or Austudy (`youth-allowance-or-austudy-which-payment-for-students`) | `youth-allowance-vs-austudy` | Youth Allowance, Austudy |
+| 53 | How Child Care Subsidy works (`how-child-care-subsidy-works-income-hours-and-fees`) | `child-care-subsidy` | Child Care Subsidy, Family Tax Benefit |
+
+Things to know:
+- The ATO "Tax on super benefits" and "Super co-contribution" and LISTO pages are dated August 2023; the low rate cap text on the first is out of date, so the super withdrawal article takes the cap from the card ({fact:au_lump_low_cap}, matching the "Payments from super" page dated 16 Sep 2026) and says nothing else about it.
+- The CGT article mentions the 1 July 2027 reform in one section, as the ATO's reform page words it, and says the main residence exemption is not changing. Re-read it after 1 July 2027.
+- Carer Allowance is indexed on 1 January and Centrelink payments on 20 March and 20 September; all figures are placeholders.
+- Typed legal figures with no card: 6 of the first 12 months and 20% FHSS tax (FHSS article), 12 months and 8 May 2012 (CGT), the $20 and $10 minimums (top-ups), the ages 16 and 17 (student payments).
+- Unsourced points left out: whether FHSS and the 5% Deposit Scheme can be combined, FHSS price limits, how a student payment interacts with Rent Assistance.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
