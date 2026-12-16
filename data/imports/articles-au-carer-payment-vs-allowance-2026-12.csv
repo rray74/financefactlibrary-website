@@ -15,7 +15,7 @@ AU,carer-payment-or-carer-allowance-which-applies,Carer Payment or Carer Allowan
 
 Both you and the person you care for have to be eligible. The person you look after must need care for at least {fact:au_cp_care_months} and you must give it constantly, or you must be caring for someone who is dying. Constant care means care for a large amount of time every day, roughly a normal working day, so that you cannot work full time. It can be physical help, guidance such as support with shopping and medication, or supervision for safety and independence.
 
-Paid work or self-employment does not rule you out, provided it stays within {fact:au_cp_work_hours} across any 4 week period. The maximum rate is {fact:au_cp_single} each fortnight for a single person and {fact:au_cp_couple_each} each for a person in a couple, and the actual amount depends on your income and assets. You can claim at any time, but Services Australia usually pays only from the day you lodge the claim.
+Paid work or self-employment does not rule you out, provided it stays within {fact:au_cp_work_hours} across any 4 week period. The maximum rate is {fact:au_cp_single} each fortnight for a single person and {fact:au_cp_couple_each} each for a person in a couple, and the actual amount depends on your income and assets. You can claim at any time, so there is no claim window to miss.
 
 ## What does Carer Allowance require?
 
