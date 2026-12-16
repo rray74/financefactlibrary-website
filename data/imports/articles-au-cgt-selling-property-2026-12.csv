@@ -1,0 +1,40 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,capital-gains-tax-when-you-sell-property-australia,Capital gains tax when you sell a property in Australia,"Whether you pay capital gains tax on a sale depends on whether the property was your main residence, how long you owned it and how it was used. This guide sets out how those rules fit together.",CGT When You Sell Property in Australia,A sale of your main residence is usually free of capital gains tax. Investment property gets a discount after 12 months. See how the rules fit together.,"Selling the home you live in is usually free of capital gains tax (CGT), because of the main residence exemption. Selling any other property, such as a rental or a holiday home, usually produces a capital gain that is part of your taxable income, but an Australian resident who has owned it for {fact:au_cgt_min_ownership} or more can cut the gain by {fact:au_cgt_discount_rate} with the CGT discount. Which rules apply depends on how the property was used while you owned it.
+
+## When is selling your home free of CGT?
+
+A home is exempt if you are an Australian resident and three things hold for the whole time you owned it: you and your family lived there, it earned no income, and the land is {fact:au_mre_land} or smaller. Meeting all three means a gain is not taxed and a loss is ignored.
+
+A dwelling is a house, apartment, strata unit or similar place used for living in. The exemption does not cover a vacant block, and a foreign resident is unlikely to qualify for it. The [Main Residence Exemption](/au/tax/capital-gains-tax/main-residence-exemption/) page lists the tests the ATO uses to decide whether a place is your main residence, such as where you live, where your belongings are and the address on the electoral roll.
+
+## What if you use part of your home to earn income?
+
+If you rent out the home, run a business from it or buy it to renovate and sell at a profit, you may get only a partial exemption. The ATO has a CGT property exemption tool that works out the exempt share.
+
+## What if you move out or buy another home?
+
+When you move out, the property usually stops being your main residence. Two rules can keep it exempt for longer.
+
+- **Rented out after you move out:** the exemption can be extended by choice for as long as {fact:au_mre_income}, ending when you decide, and a later absence starts a period of its own.
+- **Not used to earn income:** if you leave it vacant or use it as a holiday house, you can treat it as your main residence indefinitely, as long as you do not treat another property as your main residence at the same time.
+
+When one home is bought before the other is sold, both can count as your main residence for a stretch of up to {fact:au_mre_overlap}. This needs a continuous stay of at least {fact:au_mre_prior} in the old home during the 12 months before it was sold, no income from it in any part of those 12 months when it was not your main residence, and the replacement must become your main residence. If the overlap runs longer than that, you choose which home is treated as your main residence for the earlier time, and the other is exposed to CGT for that stretch.
+
+## How does the CGT discount work on other property?
+
+For a rental or other investment property, you add up your capital gains, subtract any capital losses, and then apply the discount to what is left if you qualify. To qualify you must be an Australian resident for tax purposes and have owned the property for at least {fact:au_cgt_min_ownership}. The ATO counts that period from the day after you acquire the property to the day before the CGT event. Where a contract exists, the date on it, rather than settlement, is when the CGT event happens.
+
+Foreign and temporary residents cannot use the full discount on gains made after 8 May 2012, and companies cannot use it. A home that you first used to earn rent or income less than 12 months before you sold it also misses the discount.
+
+## What changes from 1 July 2027?
+
+The ATO's CGT reform page says that, from 1 July 2027, the CGT discount for resident individuals is to be replaced with indexation of the cost base for gains that accrue from that date, along with a minimum tax rate of {fact:au_cgt_new_minimum_tax} on certain net capital gains. It says the main residence exemption is not changing. A property owned before that date and sold after it is split: earlier gains follow the current rules and later gains follow the changed ones. The [Capital Gains Tax Discount](/au/tax/capital-gains-tax/capital-gains-tax-discount/) page tracks the detail.
+
+## What this guide doesn't cover
+
+It leaves out how to calculate the cost base, the affordable housing discount, property bought before 20 September 1985, inherited property and the way gains are reported in a tax return. State taxes on property, such as stamp duty and land tax, are separate from CGT.
+","ATO: Eligibility for main residence exemption | https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/property-and-capital-gains-tax/your-main-residence-home/eligibility-for-main-residence-exemption
+ATO: Moving to a new main residence | https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/property-and-capital-gains-tax/your-main-residence-home/moving-to-a-new-main-residence
+ATO: Treating former home as main residence | https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/property-and-capital-gains-tax/your-main-residence-home/treating-former-home-as-main-residence
+ATO: CGT discount | https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/calculating-your-cgt/cgt-discount
+ATO: Capital gains tax reform | https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/capital-gains-tax-reform",/au/tax/capital-gains-tax/main-residence-exemption/|/au/tax/capital-gains-tax/capital-gains-tax-discount/,published
