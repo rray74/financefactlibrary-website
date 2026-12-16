@@ -1,0 +1,28 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,consumption-tax,gst-registration-singapore,GST Registration,"When a business in Singapore must register for GST, how the turnover tests work, what counts as taxable turnover, the deadlines to apply and the exceptions.","## Two tests decide whether registration is compulsory
+
+A business must register for Goods and Services Tax (GST) when its taxable turnover is above {fact:sg_gstreg_threshold}. The Inland Revenue Authority of Singapore (IRAS) applies the limit in two ways. The retrospective view measures the past calendar year, and the prospective view measures the coming 12 months. A business below the limit may still register voluntarily after careful thought. Turnover is not the only route to compulsory registration. Two other regimes can also make a business liable. The reverse charge regime applies to one that buys services from abroad or brings in low-value goods and would not be able to recover all of the GST as input tax even when registered. The overseas vendor regime applies to overseas suppliers, and to marketplace operators and redeliverers that supply services. This page covers the turnover tests only.
+
+## What counts as taxable turnover
+
+Taxable turnover adds up the value of all taxable supplies a business makes in Singapore as part of its trade. It includes standard-rated supplies, such as local sales of goods and services, and zero-rated supplies, such as exports and international services. Three things stay out of the total: exempt supplies, supplies outside the scope of GST, and the proceeds of selling capital assets such as plant, premises or furniture.
+
+## The retrospective view
+
+If taxable turnover for a calendar year, 1 January to 31 December, was more than {fact:sg_gstreg_threshold}, the business must apply in the window of {fact:sg_gstreg_retro_apply} of the next year. Registration then takes effect on {fact:sg_gstreg_retro_effective}. A business that went over during the year, but does not expect the next 12 months to exceed the limit, does not have to register at once. It can wait for the window after the year ends or register voluntarily at any time.
+
+## The prospective view
+
+The forward-looking test can be triggered on any day. If a business reasonably expects to pass {fact:sg_gstreg_threshold} in the coming 12 months, the application is due within {fact:sg_gstreg_pro_apply} of the forecast, and GST has to be charged from {fact:sg_gstreg_pro_effective} after the forecast date. A forecast counts only if documents back it up. Firm commitments from customers qualify: a signed contract, an accepted quotation, a confirmed purchase order, or invoices at a fixed monthly fee. So do accounts showing that the last 12 months were already close to the limit and that turnover is trending upward. A hope rather than a commitment, such as a projection built on a view of the market, a business plan or a sales target, does not oblige the business to register.
+
+## Some businesses over the limit do not have to register
+
+Registration is not needed where the business earns all or most of its taxable turnover from zero-rated supplies and has applied for exemption. It also does not have to register if it is liable only under the retrospective view and is certain that its turnover in the next 12 months will not exceed the limit, because of specific circumstances such as large-scale downsizing. It needs documents to support this, and it must keep monitoring its turnover at the end of the next calendar year.
+
+## Turnover is added up across related businesses
+
+How turnover is added up depends on the type of business. A sole proprietor combines the turnover of all their sole proprietorships, whether or not they are registered with the Accounting and Corporate Regulatory Authority, together with any income from a trade, profession or vocation. IRAS adds together the turnover of partnerships that have the same partners, while a business run with different partners is tested separately. A company counts its own turnover plus that of any sole proprietorships it owns.
+
+## Registering late
+
+A business that should have registered but did not must pay GST on its sales from the date registration should have taken effect, even if it did not charge customers. Late notification can bring a fine of as much as {fact:sg_gstreg_fine}, plus {fact:sg_gstreg_penalty} on top of the GST owed, and prosecution action may also apply. A business that applies and discloses that it is late will generally have the fine and penalties waived, but it must still pay the GST on past sales, and IRAS may allow that to be paid in instalments if it is hard to pay at once.",Singapore GST Registration: {fact:sg_gstreg_threshold},"A business in Singapore must register for GST when its taxable turnover is over {fact:sg_gstreg_threshold}. See the two tests, the deadlines to apply and the exceptions.",2026-12-10 22:45:49,2026-12-16 14:30:00
