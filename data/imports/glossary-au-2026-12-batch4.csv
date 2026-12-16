@@ -1,0 +1,257 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+AU,"Concessional contributions cap",concessional-contributions-cap,"concessional cap|concessional contributions limit","The yearly limit on concessional super contributions. Contributions above it are treated as excess concessional contributions, which can mean extra tax.","The concessional contributions cap is the most that can go into super as concessional contributions in a financial year before the excess rules apply. Concessional contributions made by an employer, such as super guarantee, count towards it.
+
+## When the cap can be higher
+
+Someone with unused concessional cap amounts from earlier years may be able to carry them forward to raise the cap in later years. The ATO applies unused amounts automatically once the general cap is exceeded.
+
+## If the cap is exceeded
+
+Contributions over the cap, after any unused amounts are applied, are excess concessional contributions. They are included in assessable income and taxed at the person's marginal rate, with a tax offset for the tax the fund has already paid.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/concessional-contributions-cap,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/division-293-tax/|/au/super-and-retirement/superannuation/super-guarantee-rate/,concessional-contributions|unused-concessional-cap-amounts|excess-concessional-contributions|total-super-balance
+AU,"Non-concessional contributions cap",non-concessional-contributions-cap,"non-concessional cap|non-concessional contributions limit","The yearly limit on non-concessional super contributions, which are made from after-tax money. Contributions above it can lead to extra tax, and the cap can change for someone eligible for the bring-forward arrangement.","The non-concessional contributions cap limits how much a person can add to super from money that has already been taxed. A person's total super balance affects whether they can make these contributions, so the balance and the cap are checked together.
+
+## Keeping track
+
+The cap applies to the total of all non-concessional contributions made by the person, their employer or others on their behalf. A person with more than one job, or with more than one super fund, has to count the contributions to every fund.
+
+The ATO shows the contributions it holds in ATO online services.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/non-concessional-contributions-cap,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/super-contribution-age-limits/|/au/super-and-retirement/superannuation/downsizer-contribution/|/au/super-and-retirement/superannuation/transfer-balance-cap/,non-concessional-contributions|bring-forward-arrangement|total-super-balance
+AU,"Bring-forward arrangement",bring-forward-arrangement,"bring-forward rule|bring forward rule|bring-forward period","A rule that lets an eligible person bring forward the equivalent of one or two future years of the non-concessional contributions cap, so they can contribute more in the first year without extra tax.","Under the bring-forward arrangement, a person who is eligible can contribute up to two or three times the annual non-concessional cap in the first year of the bring-forward period. The extra comes from the caps of the following years, so those years have less room.
+
+## Eligibility
+
+Eligibility depends on the person's total super balance, and contributions above the annual cap can give access to future year caps. A person who is not eligible is limited to the annual cap.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/non-concessional-contributions-cap,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/super-contribution-age-limits/,non-concessional-contributions-cap|non-concessional-contributions|total-super-balance
+AU,"Unused concessional cap amounts",unused-concessional-cap-amounts,"carry-forward concessional contributions|carry-forward cap|carry forward unused cap amounts|unused cap amounts","The part of the concessional contributions cap that was not used in an earlier year and can be carried forward, for a limited time, to raise the cap in later years for someone whose total super balance is under a set level.","Unused concessional cap amounts can be carried forward for up to five financial years, including years when the person was not a member of a super fund. After five years an unused amount expires.
+
+## How they are used
+
+The oldest unused amounts are applied first, and they apply automatically once the person goes over the general cap in a year. The ATO shows the available carry-forward amounts in ATO online services.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/concessional-contributions-cap,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/super-contribution-caps/,concessional-contributions-cap|excess-concessional-contributions|total-super-balance|concessional-contributions
+AU,"Excess concessional contributions",excess-concessional-contributions,"ECC|excess concessional contribution","Concessional super contributions above a person's cap after any unused cap amounts are applied. They are included in assessable income, taxed at the person's marginal rate with a tax offset, and some can be released from super.","When a person has excess concessional contributions (ECC), the ATO sends an ECC determination. The person can choose to release part of the excess from their super fund to help pay the income tax it causes.
+
+## What happens to the excess
+
+Excess that is not released counts towards the non-concessional contributions cap. For Division 293 tax purposes the ATO counts concessional contributions but not the excess. The separate excess concessional contributions charge no longer applies.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/concessional-contributions-cap,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/division-293-tax/|/au/super-and-retirement/superannuation/super-co-contribution/,concessional-contributions-cap|unused-concessional-cap-amounts|non-concessional-contributions-cap|division-293-tax
+AU,"Taxable component",taxable-component,"taxable components","The part of a super benefit that is not tax-free. It is made up of a taxed element, an untaxed element or both, and how it is taxed depends on the type of payment and the person's age.","A super benefit generally has both a tax-free component and a taxable component. When a person withdraws money, the fund works out the components in proportion to the total value of the account.
+
+## How it is taxed
+
+The tax on the taxable component depends on whether it is a taxed or untaxed element, whether the payment is a lump sum or income stream, and the person's age. The fund sends a payment summary showing the taxable and tax-free parts, and the person includes the taxable component as assessable income in the tax return.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/tax-on-super-benefits,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/tax-on-super-lump-sums/|/au/super-and-retirement/superannuation/preservation-age/,tax-free-component|taxed-element|untaxed-element|low-rate-cap
+AU,"Tax-free component",tax-free-component,"tax-free components","The part of a super account that can be withdrawn without tax. A super benefit usually has both a tax-free and a taxable component, and the fund works out the share of each when a payment is made.","No tax is paid on the tax-free component when it is taken as a lump sum or received through an account-based income stream.
+
+## How the share is worked out
+
+The fund calculates the components in proportion to the whole account, and for a lump sum it does this just before the payment is made.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/tax-on-super-benefits,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/tax-on-super-lump-sums/|/au/super-and-retirement/superannuation/transfer-balance-cap/,taxable-component|taxed-element|untaxed-element|account-based-pension
+AU,"Taxed element",taxed-element,"taxed elements","The part of the taxable component of a super benefit on which the super fund has already paid tax.","The taxed element is the part of the taxable component that comes from money the fund has already paid tax on. 
+
+## How it is paid out
+
+The tax on the taxed element when it is paid depends on the type of payment and the person's age. It differs for lump sums and income streams, and for people under their preservation age, between preservation age and 60, and aged 60 or over.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/tax-on-super-benefits,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/tax-on-super-lump-sums/|/au/super-and-retirement/superannuation/preservation-age/,taxable-component|untaxed-element|low-rate-cap|preservation-age
+AU,"Untaxed element",untaxed-element,"untaxed elements","The part of the taxable component of a super benefit on which the fund has not paid tax. It is most commonly found in public sector funds.","A super benefit has an untaxed element when it is paid from an untaxed source, which is most commonly a public sector fund. 
+
+## How it is paid out
+
+Untaxed elements are taxed differently from taxed elements, and the tax depends on whether the payment is a lump sum or income stream and on the person's age. A fund can tell a member how much of their benefit is an untaxed element.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/tax-on-super-benefits,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/tax-on-super-lump-sums/,taxable-component|taxed-element|low-rate-cap|tax-free-component
+AU,"Low rate cap",low-rate-cap,"low rate cap amount","A lifetime limit on the taxable component of super lump sums that can be taxed at a lower rate, or not at all, for people who are past their preservation age but under 60.","The low rate cap is a lifetime limit on how much of the taxable component (taxed and untaxed elements) of a super lump sum can receive a lower or nil rate of tax. It applies to members who are older than their preservation age but younger than 60.
+
+## Lifetime limit
+
+The cap is reduced by any amount previously applied to the low rate threshold, so it is used up over time.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/tax-on-super-benefits,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/tax-on-super-lump-sums/|/au/super-and-retirement/superannuation/preservation-age/,preservation-age|taxable-component|super-lump-sum
+AU,"Super lump sum",super-lump-sum,"super lump sums|lump sum super withdrawal","A withdrawal of some or all of a person's super in one payment, where the fund allows it. Regular payments from super are usually a super income stream.","When a person meets a condition of release such as retirement, they can usually choose to withdraw super as a super lump sum, a super income stream or a combination of both. The choice can affect the tax paid, including tax on investment earnings, and the money left for retirement.
+
+## Check with the fund
+
+What is allowed depends on the fund, so the fund is the place to confirm the options. A person who asks a fund for regular payments may be treated as receiving an income stream rather than a lump sum.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/retirement-withdrawal-lump-sum-or-income-stream,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/tax-on-super-lump-sums/|/au/super-and-retirement/superannuation/super-pension-minimum-payments/|/au/super-and-retirement/superannuation/preservation-age/|/au/super-and-retirement/superannuation/division-293-tax/,super-income-stream|condition-of-release|taxable-component
+AU,"Super income stream",super-income-stream,"super income streams|retirement income stream","A series of regular payments from a super fund, such as an account-based pension, taken instead of or alongside a lump sum.","A super income stream is a series of regular payments from a person's super fund. It is one of the options available once a person meets the retirement condition of release, alongside a lump sum or a combination of both.
+
+## Tax offsets
+
+A tax offset can apply to some super income streams. A person claims it in the offset section of the tax return.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/retirement-withdrawal-lump-sum-or-income-stream,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/super-pension-minimum-payments/|/au/super-and-retirement/superannuation/transfer-balance-cap/,account-based-pension|super-lump-sum|condition-of-release|super-income-stream-tax-offset
+AU,"Notice of intent",notice-of-intent,"notice of intent to claim a deduction|notice of intent form","The form a person gives their super fund to say they intend to claim a tax deduction for a personal super contribution. The fund must acknowledge it before the deduction can be claimed.","A person who makes a personal super contribution and wants a tax deduction for it must first give their fund a valid notice of intent in the approved form. The fund validates it and sends back an acknowledgment.
+
+## Deadlines
+
+Time limits apply. The notice has to be given by the earlier of the day the person lodges the tax return for the income year of the contribution and a later cut-off date set by the ATO. The deduction is then claimed in the tax return.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/how-to-save-more-in-your-super/personal-super-contributions,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/super-contribution-age-limits/,concessional-contributions|salary-sacrifice|concessional-contributions-cap
+AU,"Work test for super contributions",work-test-for-super-contributions,"super work test|work test exemption","A test an older person may have to meet before their fund can accept some voluntary contributions, or before they can claim a deduction for a personal contribution. It looks at paid work in a short run of consecutive days.","The work test requires a person to be gainfully employed, which includes self-employed, for a minimum number of hours in a consecutive 30-day period in the financial year the contribution is made. It is an annual test: once it is met, contributions can be made for the rest of that year.
+
+## Where it applies
+
+Whether the test applies depends on the person's age and the type of contribution. Compulsory employer contributions and downsizer contributions do not need it. A work test exemption can apply in some cases.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/restrictions-on-voluntary-contributions,"Australian Taxation Office",off,published,/au/super-and-retirement/superannuation/super-contribution-age-limits/|/au/super-and-retirement/superannuation/super-contribution-caps/,downsizer-contribution|non-concessional-contributions|concessional-contributions
+AU,"FHSS maximum release amount",fhss-maximum-release-amount,"FHSS release amount|maximum release amount","The most a person can have released from super under the First Home Super Saver Scheme. It is based on eligible voluntary contributions and associated earnings, within the scheme's yearly and overall limits.","The FHSS maximum release amount is the total of the eligible non-concessional contributions, part of the eligible concessional contributions and the associated earnings on them.
+
+## Limits
+
+The scheme has an annual limit and an overall limit on the contributions that count. To work out how much of each limit has been used, all voluntary contributions are counted in full, whatever the amount that is eligible for release.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/first-home-super-saver-scheme/about-fhss-release-amounts,"Australian Taxation Office",off,published,/au/mortgages-and-property/first-home-buyers/first-home-super-saver-scheme/|/au/super-and-retirement/superannuation/super-contribution-caps/,associated-earnings|non-concessional-contributions|concessional-contributions
+AU,"Associated earnings",associated-earnings,"FHSS associated earnings","A notional amount of earnings, worked out at the shortfall interest charge rate, that is counted with eligible contributions when working out the First Home Super Saver Scheme maximum release amount.","Associated earnings are not the actual investment returns on a person's super. They are a notional amount calculated at the shortfall interest charge rate on the contributions that count towards the scheme.
+
+## Why they matter
+
+They are added to the eligible contributions to make up the FHSS maximum release amount, so the amount that can be released is usually higher than the contributions alone.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/first-home-super-saver-scheme/about-fhss-release-amounts,"Australian Taxation Office",off,published,/au/mortgages-and-property/first-home-buyers/first-home-super-saver-scheme/|/au/super-and-retirement/superannuation/super-contribution-caps/,fhss-maximum-release-amount|non-concessional-contributions|concessional-contributions
+AU,"Resident for tax purposes",resident-for-tax-purposes,"Australian resident for tax purposes|tax residency|resident for tax","A person's tax status in Australia, worked out using the ATO's residency tests. It does not depend on citizenship or visa, and it affects how a person is taxed, including whether the CGT discount can be used.","The ATO uses its own residency tests, not the Department of Home Affairs rules. A person can be an Australian resident for tax purposes without being an Australian citizen or permanent resident, and can hold a visa without being a resident for tax purposes.
+
+## The tests
+
+The main test is the resides test, and there are other residency tests too. A person can be an Australian resident, a foreign resident or a temporary resident for tax purposes.",https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/your-tax-residency,"Australian Taxation Office",auto,published,/au/tax/income-tax/income-tax-rates-australia/|/au/tax/income-tax/foreign-resident-tax-rates/|/au/tax/capital-gains-tax/capital-gains-tax-discount/|/au/tax/capital-gains-tax/main-residence-exemption/|/au/tax/income-tax/tax-free-threshold/,foreign-resident-for-tax-purposes|resides-test|capital-gains-tax-discount
+AU,"Resides test",resides-test,"resides test of tax residency","The main test of tax residency. A person who resides in Australia is an Australian resident for tax purposes and does not need to apply the other residency tests.","The resides test looks at the facts of a person's life. The ATO lists physical presence, intention and purpose, family, business or employment ties, and the maintenance and location of assets among the factors.
+
+## Other tests
+
+A person who does not reside in Australia under this test can still be a resident under one of the other tests, so the ATO has tools to help work out residency status.",https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/your-tax-residency,"Australian Taxation Office",auto,published,/au/tax/income-tax/income-tax-rates-australia/|/au/tax/income-tax/foreign-resident-tax-rates/,resident-for-tax-purposes|foreign-resident-for-tax-purposes
+AU,"Working holiday maker",working-holiday-maker,"working holiday makers|working holiday maker income","A person on a Working Holiday or Work and Holiday visa. Their working holiday maker income has its own set of tax rates when they are a foreign resident or an Australian resident not from a non-discriminatory article country.","The working holiday maker rates are used for working holiday maker income by a person on either of the two visa types. The rates differ from the ordinary rates for Australian residents and foreign residents.
+
+## Which rates apply
+
+The ATO publishes the rates by income year, so a person should use the table for the year in which the income was earned. The ATO's income tax estimator and simple tax calculator help work out the tax.",https://www.ato.gov.au/tax-rates-and-codes/tax-rates-working-holiday-makers,"Australian Taxation Office",auto,published,/au/tax/income-tax/foreign-resident-tax-rates/|/au/tax/income-tax/income-tax-rates-australia/,foreign-resident-for-tax-purposes|resident-for-tax-purposes
+AU,"GST turnover",gst-turnover,"GST turnover calculation","A business's gross income from all its business activities, minus any GST. It is the figure compared with the GST registration threshold to decide whether registration is required.","GST turnover is measured across all of a person's businesses, not only one. It is used to decide whether a business must register for GST, and different registration thresholds apply to some organisations, such as non-profit organisations.
+
+## When to check
+
+A business that is not registered for GST should check each month whether its GST turnover has reached the threshold or is likely to exceed it, and must register within a set number of days after exceeding it.",https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst,"Australian Taxation Office",auto,published,/au/tax/gst/gst-registration-threshold/,gst|fringe-benefits-tax
+AU,"GST-free sales",gst-free-sales,"GST-free|GST-free supplies|GST free","Sales of some goods and services that have no GST included in the price, even though GST applies to most goods, services and other items sold or consumed in Australia.","GST is a broad-based tax on most goods, services and other items sold or consumed in Australia. Some items carry no GST, and these sales are called GST-free.
+
+## For businesses
+
+A registered business works out whether each sale is subject to GST and includes it in the price if it is.",https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/how-gst-works,"Australian Taxation Office",auto,published,/au/tax/gst/gst-registration-threshold/,gst|gst-credit|gst-turnover
+AU,"GST credit",gst-credit,"GST credits|input tax credit|input tax credits","A credit a GST-registered business can claim for the GST included in the price of its business purchases.","A business registered for GST adds GST to its taxable sales and can claim GST credits for the GST included in the price of what it buys for the business. It needs a tax invoice for its purchases to do so.
+
+## Reporting
+
+The business reports its sales and purchases, including GST credits, in its activity statement or annual return. The GST collected has to be put aside and paid to the ATO when it is due.",https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/how-gst-works,"Australian Taxation Office",auto,published,/au/tax/gst/gst-registration-threshold/|/au/tax/business-tax/instant-asset-write-off/,gst|gst-turnover|gst-free-sales
+AU,"CGT event",cgt-event,"CGT events|capital gains tax event","An event, usually disposing of an asset by ceasing to be its owner, that can trigger capital gains tax and the need to report a capital gain or loss in the tax return.","A CGT event generally happens when a person disposes of an asset, which usually means they stop being its owner. Property, shares and crypto assets are among the assets covered.
+
+## Why it matters
+
+The time of the CGT event is used to test the 12-month ownership requirement for the CGT discount. It is also when a capital gain or capital loss has to be worked out and reported.",https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/what-is-capital-gains-tax,"Australian Taxation Office",auto,published,/au/tax/capital-gains-tax/capital-gains-tax-discount/|/au/tax/capital-gains-tax/main-residence-exemption/,capital-gains-tax|capital-gains-tax-discount|capital-gain|capital-loss
+AU,"Capital gain",capital-gain,"capital gains","The gain made when a CGT event happens to an asset. It increases the tax a person pays, and the capital gains tax discount can reduce it for eligible assets.","A capital gain is reported in the tax return for the year of the CGT event, and it adds to the tax a person has to pay. Because capital gains tax is part of income tax, it is not a separate tax.
+
+## Reducing a gain
+
+If an asset has been owned for long enough and the person is an Australian resident for tax purposes, the CGT discount can reduce the gain. Capital losses can also be used to reduce capital gains.",https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/what-is-capital-gains-tax,"Australian Taxation Office",auto,published,/au/tax/capital-gains-tax/capital-gains-tax-discount/|/au/tax/capital-gains-tax/main-residence-exemption/|/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/division-293-tax/|/au/super-and-retirement/superannuation/downsizer-contribution/|/au/tax/company-tax/company-tax-rate/,capital-gains-tax|capital-gains-tax-discount|cgt-event|capital-loss
+AU,"Capital loss",capital-loss,"capital losses","A loss made when a CGT event happens to an asset. Capital losses can be used to reduce capital gains.","A capital loss is reported in the tax return in the same way as a capital gain. It can be used to reduce capital gains.
+
+## Using losses
+
+The ATO's guidance on calculating capital gains tax explains when capital losses can be used to reduce capital gains.",https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/what-is-capital-gains-tax,"Australian Taxation Office",auto,published,/au/tax/capital-gains-tax/capital-gains-tax-discount/|/au/tax/capital-gains-tax/main-residence-exemption/,capital-gains-tax|capital-gain|cgt-event
+AU,"6-year rule",six-year-rule,"six-year rule|6 year rule|six year rule","A rule that lets a person keep treating a former home as their main residence for capital gains tax after they stop living in it, for a limited period if it is used to produce income and with no time limit if it is not.","A main residence is generally exempt from capital gains tax, but a property usually stops being the main residence when the owner stops living in it. The 6-year rule lets the owner choose to keep treating it as the main residence for up to six years if they use it to produce income, for example by renting it out.
+
+## Choosing the period
+
+The owner can choose when to stop the period covered by the choice. If the property is not used to produce income, the choice can continue with no time limit.",https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/property-and-capital-gains-tax/your-main-residence-home/treating-former-home-as-main-residence,"Australian Taxation Office",auto,published,/au/tax/capital-gains-tax/main-residence-exemption/,main-residence-exemption|capital-gains-tax|cgt-event
+AU,"Medicare levy reduction",medicare-levy-reduction,"medicare levy reduction for low-income earners","A reduction in the Medicare levy for low-income earners whose taxable income falls between two thresholds. A person at or below the lower threshold does not pay the levy.","The reduction applies to a single low-income earner whose taxable income is between the lower and upper Medicare levy thresholds. Below the lower threshold there is no levy.
+
+## Different thresholds
+
+The ATO publishes the thresholds that apply for each income year.",https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-reduction/medicare-levy-reduction-for-low-income-earners,"Australian Taxation Office",auto,published,/au/tax/income-tax/medicare-levy/|/au/tax/income-tax/medicare-levy-surcharge/,medicare-levy|medicare-levy-surcharge|medicare-levy-exemption
+AU,"Medicare levy exemption",medicare-levy-exemption,"Medicare levy exemptions","A full or partial exemption from the Medicare levy for people with some medical conditions, for foreign residents or for people not entitled to Medicare benefits.","The ATO describes three main routes to an exemption: a medical exemption, being a foreign resident, or not being entitled to Medicare benefits.
+
+## Claiming
+
+Which exemption applies depends on the person's circumstances.",https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-exemption,"Australian Taxation Office",auto,published,/au/tax/income-tax/medicare-levy/|/au/tax/income-tax/medicare-levy-surcharge/,medicare-levy|medicare-levy-reduction|foreign-resident-for-tax-purposes
+AU,"Private patient hospital cover",private-patient-hospital-cover,"appropriate level of private patient hospital cover|private hospital cover|hospital cover","Hospital insurance that covers a person as a private patient. An appropriate level of cover, with an excess no higher than a set limit, can avoid the Medicare levy surcharge.","A person who does not have an appropriate level of private patient hospital cover may have to pay the Medicare levy surcharge. One test of an appropriate level is the size of the excess on the policy.
+
+## Excess limits
+
+The limit on the excess is lower for a single person than for a couple or family. The insurer can say whether a policy meets the test.",https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy-surcharge/paying-the-medicare-levy-surcharge/appropriate-level-of-private-patient-hospital-cover,"Australian Taxation Office",auto,published,/au/tax/income-tax/medicare-levy-surcharge/|/au/tax/income-tax/medicare-levy/,medicare-levy-surcharge|medicare-levy
+AU,"FBT year",fbt-year,"fringe benefits tax year","The period from 1 April to 31 March for which an employer works out the fringe benefits tax it owes.","An employer self-assesses its fringe benefits tax liability for each FBT year. An employer with a liability must lodge an FBT return and pay what it owes.
+
+## What it is calculated on
+
+FBT is calculated on the taxable value of the fringe benefit and is separate from income tax.",https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/fringe-benefits-tax/how-fringe-benefits-tax-works,"Australian Taxation Office",auto,published,/au/tax/business-tax/fringe-benefits-tax-australia/,fringe-benefits-tax
+AU,"Compulsory repayment",compulsory-repayment,"compulsory repayments|compulsory HELP repayment","The amount of a HELP or other study and training loan that a person has to repay through the tax system once their repayment income is above the minimum repayment threshold.","If a person has a study or training loan when they lodge their tax return and their repayment income is above the minimum repayment threshold, the ATO works out the compulsory repayment and shows it on the notice of assessment. This can happen even for an income year before the person started studying.
+
+## How it changes
+
+The compulsory repayment rises as income rises. Voluntary repayments can also be made, and they do not change the compulsory repayment while a loan is outstanding and repayment income stays above the threshold.",https://www.ato.gov.au/individuals-and-families/study-and-training-support-loans/compulsory-repayments,"Australian Taxation Office",auto,published,/au/tax/study-loans/help-loan-repayments/,help-loan
+AU,Deeming,deeming,"deeming rules|deemed income","The rules used to work out income from a person's financial assets. The deemed income is added to the person's other income, and the income test is then applied to set the payment rate.","Deeming rules are used to work out income from financial assets. Services Australia adds the result to other income and applies the income test to determine the payment rate.
+
+## Which payments
+
+Deeming applies to several Centrelink payments, including Age Pension, JobSeeker Payment, Youth Allowance, Carer Payment and Disability Support Pension, as well as to the Commonwealth Seniors Health Card and Low Income Health Care Card.",https://www.servicesaustralia.gov.au/deeming,"Services Australia",auto,published,/au/super-and-retirement/retirement/age-pension/|/au/super-and-retirement/retirement/age-pension-income-and-assets-tests/|/au/work-and-benefits/government-payments/jobseeker-payment/,age-pension-income-test|age-pension|jobseeker-payment
+AU,"Pension Supplement",pension-supplement,,"A payment added to some pensions on top of the basic rate. Services Australia lists its maximum amount alongside the maximum basic rate and the Energy Supplement.","For Age Pension the maximum Pension Supplement is one of the parts of the total maximum rate, together with the maximum basic rate and the Energy Supplement.
+
+## Where to find the amounts
+
+Services Australia shows each part of the rate separately on its payment-rate pages. The amounts differ for singles and couples.",https://www.servicesaustralia.gov.au/how-much-age-pension-you-can-get,"Services Australia",auto,published,/au/super-and-retirement/retirement/age-pension/|/au/super-and-retirement/retirement/age-pension-income-and-assets-tests/,age-pension|energy-supplement
+AU,"Energy Supplement",energy-supplement,,"A supplement paid with some Centrelink payments. Services Australia lists it as a separate part of the rate, next to the basic rate and the Pension Supplement.","Services Australia shows the Energy Supplement as its own line in the rate tables. For Age Pension it is part of the total, and a smaller amount is listed for people on transitional rates.
+
+## Other payments
+
+It can also affect other payments, for example family payments, where income limits can be higher for a person getting the Energy Supplement.",https://www.servicesaustralia.gov.au/how-much-age-pension-you-can-get,"Services Australia",auto,published,/au/super-and-retirement/retirement/age-pension/|/au/work-and-benefits/government-payments/family-tax-benefit/|/au/work-and-benefits/government-payments/parenting-payment/,age-pension|pension-supplement|family-tax-benefit
+AU,"Work Bonus",work-bonus,,"A scheme that reduces the amount of an eligible pensioner's employment income counted in the income test, to help them keep more of their pension while working.","The Work Bonus is an incentive for older Australians to take part in the workforce. It offsets some employment income, so less of it counts in the income test for the pension.
+
+## Eligibility
+
+A person has to meet eligibility requirements to get the Work Bonus. Services Australia explains who can get it and how it works.",https://www.servicesaustralia.gov.au/work-bonus,"Services Australia",exact,published,/au/super-and-retirement/retirement/age-pension/|/au/super-and-retirement/retirement/age-pension-income-and-assets-tests/,age-pension-income-test|age-pension
+AU,"Mutual obligation requirements",mutual-obligation-requirements,"mutual obligations|mutual obligation","Tasks and activities a person agrees to do while getting some payments from Services Australia. A penalty may apply if they are not met.","Mutual obligation requirements are part of the conditions for some payments, including JobSeeker Payment. They are agreed to by the person getting the payment.
+
+## If they are not met
+
+A penalty may apply when a person does not meet their mutual obligation requirements. Services Australia explains how requirements work for each payment on its pages.",https://www.servicesaustralia.gov.au/mutual-obligation-requirements,"Services Australia",auto,published,/au/work-and-benefits/government-payments/jobseeker-payment/|/au/work-and-benefits/government-payments/parenting-payment/|/au/work-and-benefits/government-payments/disability-support-pension/,jobseeker-payment|youth-allowance
+AU,"Adjusted taxable income",adjusted-taxable-income,ATI,"A measure of income that Services Australia uses to work out eligibility for some payments, concessions and services, including family payments. What a person claims determines how it is worked out.","Services Australia uses adjusted taxable income as part of the income test for family assistance, including Family Tax Benefit and Child Care Subsidy.
+
+## How it is used
+
+The figures used depend on the person's claims in their tax return, so a change to a claim changes the result. Family income estimates are compared with actual income after the end of the year.",https://www.servicesaustralia.gov.au/your-income-can-affect-child-care-subsidy,"Services Australia",exact,published,/au/work-and-benefits/government-payments/family-tax-benefit/|/au/work-and-benefits/government-payments/child-care-subsidy/,family-tax-benefit|child-care-subsidy
+AU,"Hourly rate cap",hourly-rate-cap,"CCS hourly rate cap|child care hourly rate cap","The limit on the hourly fee that Child Care Subsidy is paid on. It depends on the type of approved child care a family uses and the age of the child.","To work out Child Care Subsidy, Services Australia looks at the family's income, the hourly rate cap for the type of approved child care and the child's age, the family circumstances and recognised participation, and the number of children in care.
+
+## How it is used
+
+The cap is one of the things Services Australia looks at before working out the subsidy.",https://www.servicesaustralia.gov.au/how-much-child-care-subsidy-you-can-get,"Services Australia",auto,published,/au/work-and-benefits/government-payments/child-care-subsidy/,child-care-subsidy|adjusted-taxable-income
+AU,"Age Pension free area",age-pension-free-area,"free area|income free area|asset free area","The amount of income or assets a person can have before their Age Pension starts to reduce. Above it, the pension reduces until it reaches the limit or cut-off point.","The Age Pension has income and asset free areas and limits. A person over the free area gets a lower pension until they reach the limit or cut-off point.
+
+## Tests
+
+The income test and assets test each have their own free area and limit.",https://www.servicesaustralia.gov.au/income-test-for-age-pension,"Services Australia",off,published,/au/super-and-retirement/retirement/age-pension/|/au/super-and-retirement/retirement/age-pension-income-and-assets-tests/|/au/work-and-benefits/government-payments/family-tax-benefit/,age-pension-income-test|age-pension-assets-test
+AU,"Commonwealth Seniors Health Card",commonwealth-seniors-health-card,CSHC,"A concession card that gives cheaper health care to eligible people.","The Commonwealth Seniors Health Card is a concession card from Services Australia. Services Australia has pages on who can get it, how to claim and how to manage the card.
+
+## Income and deeming
+
+Deeming rules are used to work out income from financial assets for this card.",https://www.servicesaustralia.gov.au/commonwealth-seniors-health-card,"Services Australia",auto,published,/au/work-and-benefits/government-payments/pensioner-concession-card/|/au/super-and-retirement/retirement/age-pension/,pensioner-concession-card|deeming|age-pension
+AU,"Low Income Health Care Card",low-income-health-care-card,,"A concession card that gives cheaper health care to some people on a low income.","The Low Income Health Care Card is a concession card from Services Australia. The agency sets out who can get a card, how to claim and how to manage it.
+
+## Income and deeming
+
+Deeming is used to work out income from financial assets for this card.",https://www.servicesaustralia.gov.au/low-income-health-care-card,"Services Australia",auto,published,/au/work-and-benefits/government-payments/pensioner-concession-card/|/au/work-and-benefits/government-payments/jobseeker-payment/,pensioner-concession-card|deeming
+AU,"Payment in lieu of notice",payment-in-lieu-of-notice,"payment in lieu|pay in lieu of notice","A payment an employer makes instead of the employee working out their notice period. Employment ends on the day notice is given, and the employee is paid what they would have been paid for the notice period.","An employee has to be given the minimum notice period. It can be worked, or the employer can make a payment in lieu of notice.
+
+## What it covers
+
+The payment is worked out as the pay the employee would have received had they worked the notice period. It forms part of the employee's final pay.",https://www.fairwork.gov.au/ending-employment/notice-and-final-pay,"Fair Work Ombudsman",auto,published,/au/work-and-benefits/ending-employment/notice-of-termination/|/au/work-and-benefits/ending-employment/redundancy-pay-australia/,notice-of-termination|final-pay|national-employment-standards
+AU,"Final pay",final-pay,"final pay entitlements","The amount an employer owes an employee when employment ends. It includes pay for hours worked, any payment in lieu of notice, and unused annual leave accumulated up to the last day.","An employee's final pay is made up of what they are owed at the end of employment. The Fair Work Ombudsman's example includes payment for the hours worked, payment in lieu of notice, and unused annual leave accumulated up to the last day.
+
+## Other entitlements
+
+Other entitlements can also be owed, such as redundancy pay for a redundant employee.",https://www.fairwork.gov.au/ending-employment/notice-and-final-pay,"Fair Work Ombudsman",auto,published,/au/work-and-benefits/ending-employment/notice-of-termination/|/au/work-and-benefits/ending-employment/redundancy-pay-australia/,payment-in-lieu-of-notice|annual-leave|redundancy-pay
+AU,"Casual loading",casual-loading,"casual loadings","An extra amount on the pay rate of a casual employee, set by an award, registered agreement or employment contract, that is part of what makes someone a casual employee.","A person is a casual employee if there is no firm advance commitment to ongoing work and they are entitled to a casual loading or a specific casual pay rate under an award, registered agreement or employment contract.
+
+## Why it matters
+
+The loading is part of the pay of a casual employee, who does not get some entitlements such as paid annual leave. Whether a person is casual depends on the real substance of the employment, not on what the arrangement is called.",https://www.fairwork.gov.au/employee-entitlements/types-of-employees/casual-part-time-and-full-time/casual-employees,"Fair Work Ombudsman",auto,published,/au/work-and-benefits/pay-and-leave/casual-employment-australia/|/au/work-and-benefits/pay-and-leave/maximum-weekly-hours-australia/,casual-employee|employee-choice-pathway|annual-leave
+AU,"Employee choice pathway",employee-choice-pathway,"employee choice|casual conversion","The way a casual employee can give notice to change to permanent employment if they have been employed for a minimum period and believe they no longer meet the definition of a casual employee.","The pathway to permanent employment under the National Employment Standards changed from casual conversion to the employee choice pathway. A casual who qualifies can give their employer a notice to change to permanent employment.
+
+## Waiting time
+
+The minimum period of employment before a casual can give notice is longer for a small business. Employment before the change date is not counted for the pathway, and the earlier casual conversion rules continued for some casuals for a limited time.",https://www.fairwork.gov.au/employeechoice,"Fair Work Ombudsman",auto,published,/au/work-and-benefits/pay-and-leave/casual-employment-australia/,casual-employee|casual-loading|national-employment-standards
+AU,"Minimum notice period",minimum-notice-period,"minimum notice|notice period","The least notice an employee must be given when their employer ends their employment. It can be worked, or the employer can pay in lieu of notice.","Under the National Employment Standards an employee must be given the minimum notice period that applies. The notice period starts the day after the employer tells the employee that employment is ending and ends on the last day of employment.
+
+## Longer notice
+
+An award, agreement or employment contract can require a longer period, but an employment contract cannot provide for less than the National Employment Standards, the award or the agreement.",https://www.fairwork.gov.au/ending-employment/notice-and-final-pay,"Fair Work Ombudsman",auto,published,/au/work-and-benefits/ending-employment/notice-of-termination/|/au/work-and-benefits/ending-employment/redundancy-pay-australia/,notice-of-termination|payment-in-lieu-of-notice|national-employment-standards
+AU,"Reasonable additional hours",reasonable-additional-hours,"additional hours","Hours beyond the maximum weekly hours that an employer can ask an employee to work only where they are reasonable.","The maximum weekly hours limit what an employer can ask. An employee can be required to work more hours than the limit only if the extra hours are reasonable.
+
+## Different employees
+
+The weekly limit differs for full-time employees and for others, and an award or enterprise agreement can set different average weekly hours if the extra hours are considered reasonable.",https://www.fairwork.gov.au/how-we-will-help/templates-and-guides/fact-sheets/minimum-workplace-entitlements/maximum-weekly-hours,"Fair Work Ombudsman",auto,published,/au/work-and-benefits/pay-and-leave/maximum-weekly-hours-australia/,national-employment-standards|enterprise-agreement|casual-employee
+AU,"Monetary policy",monetary-policy,,"The Reserve Bank's national policy, which involves setting a target for the cash rate.","The Reserve Bank of Australia determines monetary policy for the country, which involves setting a target for the cash rate. The cash rate target is the key monetary policy decision.
+
+## Effect
+
+The cash rate is the interest rate on unsecured overnight loans between banks, and it influences other interest rates in the economy, including mortgage and deposit rates.",https://www.rba.gov.au/cash-rate-target-overview.html,"Reserve Bank of Australia",auto,published,/au/savings-and-investments/savings-and-interest-rates/cash-rate-target/,cash-rate-target
+AU,"Seniors and pensioners tax offset",seniors-and-pensioners-tax-offset,SAPTO,"A tax offset for older people that is only available to someone who qualifies for the Age Pension.","The ATO lists the seniors and pensioners tax offset among the offsets that may apply to a person receiving super in retirement. It is only available to a person who qualifies for the Age Pension.
+
+## Other offsets
+
+Which offsets apply depends on the person's income and assets, where the income comes from and whether they are fully or partly retired.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/retirement-withdrawal-lump-sum-or-income-stream,"Australian Taxation Office",exact,published,/au/super-and-retirement/retirement/age-pension/|/au/super-and-retirement/superannuation/tax-on-super-lump-sums/,tax-offset|age-pension|super-income-stream-tax-offset
+AU,"Super income stream tax offset",super-income-stream-tax-offset,,"A tax offset that can apply to tax on a super income stream, which is claimed in the offset section of the tax return.","The offset applies to income streams, which are a series of regular payments from a super fund. It is claimed in the tax offset section of the tax return, while tax offsets on super lump sums are worked out by the ATO.
+
+## Fund payment summary
+
+The fund sends a payment summary that shows the taxed element, tax withheld and any offset that applies, and the person includes the taxable component as assessable income.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/tax-on-super-benefits,"Australian Taxation Office",auto,published,/au/super-and-retirement/superannuation/tax-on-super-lump-sums/|/au/super-and-retirement/superannuation/super-pension-minimum-payments/,super-income-stream|tax-offset|taxable-component
