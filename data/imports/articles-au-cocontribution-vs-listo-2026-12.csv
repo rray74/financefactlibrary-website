@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,super-co-contribution-or-low-income-super-tax-offset,Super co-contribution or LISTO: government super top-ups compared,Two government payments add to the super of lower-income workers. One matches your own after-tax contributions and the other refunds tax on before-tax contributions. This guide compares them.,Super Co-Contribution vs LISTO,The co-contribution matches your own after-tax super payments. The LISTO refunds tax on before-tax contributions. See who qualifies and how each is paid.,"The super co-contribution and the low income super tax offset (LISTO) are both government payments into the super of lower-income workers, but they reward different contributions. The co-contribution matches personal after-tax contributions you make yourself, up to {fact:au_cocon_max}. The LISTO returns tax paid on before-tax contributions, including the compulsory ones your employer makes, up to {fact:au_listo_max}. You do not apply for either one. The ATO assesses both from your tax return and what your fund reports.
+
+## How do they differ?
+
+| | Super co-contribution | Low income super tax offset |
+|---|---|---|
+| What triggers it | Personal after-tax contributions you make | Before-tax contributions, including employer super guarantee |
+| Size | Matches {fact:au_cocon_match} of what you put in, up to {fact:au_cocon_max} | {fact:au_listo_rate} of your before-tax contributions, up to {fact:au_listo_max} |
+| Income limit | Total income under {fact:au_cocon_higher} | Adjusted taxable income of {fact:au_listo_income} or less |
+| Smallest payment | $20 | {fact:au_listo_min} |
+| Work income test | {fact:au_cocon_eligible} or more of total income from employment or business | {fact:au_cocon_eligible} or more of total income from employment or business |
+| Temporary visa holders | Not eligible, apart from New Zealand citizens and some visa types | Not eligible, apart from New Zealand citizens |
+
+## How does the co-contribution work?
+
+To qualify, you pay money from your after-tax income into a complying super fund within the financial year, lodge your tax return and be under {fact:au_cocon_age} old at the end of that year. If your total income is at or under {fact:au_cocon_lower} and you contribute {fact:au_cocon_contrib}, you receive the maximum of {fact:au_cocon_max}. Between the two income limits the maximum falls steadily, and from {fact:au_cocon_higher} no co-contribution is paid. If the amount works out at under $20, the ATO pays $20.
+
+Your total superannuation balance must also be under the general transfer balance cap at the end of 30 June of the previous financial year, and you must not have gone over your non-concessional cap. Salary sacrifice and personal contributions you claim as a deduction do not count, because they are before-tax contributions. The money must reach your fund by 30 June, and the fund needs your tax file number (TFN).
+
+## How does the LISTO work?
+
+Before-tax contributions are taxed in the fund. The LISTO is a payment into your super that makes up for that tax for low earners, so they do not pay more tax on their super than on their take-home pay. It is {fact:au_listo_rate} of the before-tax contributions you or your employer paid in a year, within the {fact:au_listo_min} minimum and {fact:au_listo_max} maximum. If you do not lodge a tax return, the ATO can still work it out from your fund's information, provided at least {fact:au_cocon_eligible} of your income came from employment.
+
+As an example (the figures are illustrative), if an employer paid $2,000 of super guarantee contributions for someone under the income limit, the offset would be {fact:au_listo_rate} of $2,000, or $300, which sits under the maximum.
+
+## Can you receive both?
+
+The ATO notes that low-income earners can also get super co-contributions when they make personal after-tax payments, so the two can apply in the same year. They are assessed separately on different kinds of contribution.
+
+## What this guide doesn't cover
+
+It leaves out how total income is worked out in detail, deceased estates, releasing a LISTO payment to a retired person who has reached preservation age and the rules for people who hold a temporary visa. The [Super Co-Contribution](/au/super-and-retirement/superannuation/super-co-contribution/) and [Low Income Super Tax Offset](/au/super-and-retirement/superannuation/low-income-super-tax-offset/) pages hold the figures, and [Super Contribution Caps](/au/super-and-retirement/superannuation/super-contribution-caps/) explains the caps.
+","ATO: Super co-contribution | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/how-to-save-more-in-your-super/government-super-contributions/super-co-contribution
+ATO: Low income super tax offset | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/how-to-save-more-in-your-super/government-super-contributions/low-income-super-tax-offset
+ATO: Government contributions | https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/government-contributions",/au/super-and-retirement/superannuation/super-co-contribution/|/au/super-and-retirement/superannuation/low-income-super-tax-offset/|/au/super-and-retirement/superannuation/super-contribution-caps/,published
