@@ -1,0 +1,48 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,concessional-and-non-concessional-super-contributions,Concessional and non-concessional super contributions,"How before-tax and after-tax super contributions differ, how each annual cap works, what carry-forward and bring-forward allow and what happens if you go over a cap.",Concessional vs Non-Concessional Super,"Concessional contributions are before tax, non-concessional are after tax. See how each cap works, carry-forward, bring-forward and excess tax.","Concessional contributions are the before-tax kind: money paid into super that has not already been taxed in your hands, mainly employer contributions and personal contributions you claim as a deduction. Non-concessional contributions are after-tax money. Each type has its own yearly cap. For {tax_year} the concessional cap is {fact:au_concessional_cap} and the non-concessional cap is {fact:au_non_concessional_cap}.
+
+## What counts towards each cap?
+
+Concessional contributions include employer contributions, such as the super guarantee and salary sacrifice, and personal contributions you claim as a tax deduction. Non-concessional contributions are personal contributions you do not claim, or cannot claim, as a deduction.
+
+Contributions made to all of your funds are added together and counted against the one cap for each type. A contribution counts in the year your fund receives it, not the year you sent it, so a payment made close to 30 June can fall into the next year if it arrives late. Fees and insurance premiums that your employer covers for you at the fund count as concessional contributions too.
+
+## Which cap is bigger, and why?
+
+Indexation to average weekly ordinary time earnings moves the concessional cap in $2,500 steps. The after-tax cap is then set as a whole multiple of that figure. Both are reviewed each year, so the table below uses the {tax_year} figures.
+
+| | Concessional | Non-concessional |
+|---|---|---|
+| Money paid in | Before tax | After tax |
+| Typical source | Employer contributions, salary sacrifice, deducted personal contributions | Personal contributions you do not claim |
+| Cap for {tax_year} | {fact:au_concessional_cap} | {fact:au_non_concessional_cap} |
+| Unused cap | Carry-forward may apply | Bring-forward may apply |
+
+## How does carry-forward work?
+
+If your total super balance was under {fact:au_carry_forward_balance_limit} on 30 June of the previous financial year, you can use unused concessional cap from earlier years on top of the cap for a later year. Unused amounts last {fact:au_carry_forward_years} and then expire. Older unused amounts are drawn on before newer ones, and nothing needs to be claimed: they apply by themselves once contributions pass the cap.
+
+For example, suppose someone has left $10,000 of their cap unused in each of the last three years and their balance is under the limit. That is $30,000 of unused cap, which they could add to the cap for the current year before any excess arises. The amounts in this example are illustrative only.
+
+## How does bring-forward work?
+
+Bring-forward applies to the non-concessional cap. If you are eligible, you can contribute up to 2 or 3 times the annual cap in the first year, and the amount you have not used remains available for the next one or two years. Whether you qualify turns on how old you are and how large your balance is. In general, you cannot use it in a year if you are {fact:au_agelim_all} old or over for the whole of that year.
+
+Where your balance at the end of the previous financial year reached the general transfer balance cap, you have no non-concessional cap at all for the year. The [Transfer Balance Cap](/au/super-and-retirement/superannuation/transfer-balance-cap/) page has the figure.
+
+## What happens if you go over a cap?
+
+- **Over the concessional cap:** the excess counts as part of your assessable income and is taxed at your marginal rate, with an offset for the tax the fund has already paid on it. You can usually elect to release some of the excess from your fund. Any excess you do not release also counts towards your non-concessional cap.
+- **Over the non-concessional cap:** you may have to pay extra tax on the excess, unless you release the excess and the earnings linked to it.
+
+## Do high earners pay more on concessional contributions?
+
+Division 293 tax applies when your income and your concessional contributions together are over {fact:au_div293_threshold}. It is charged at {fact:au_div293_rate} on the lesser of the excess over the threshold and your taxable contributions. The [Division 293 Tax](/au/super-and-retirement/superannuation/division-293-tax/) page explains how it is worked out.
+
+## What this guide doesn't cover
+
+It leaves out the bring-forward balance bands, defined benefit funds, self-managed fund adjustments and the rules on which contributions a fund can accept at older ages. The [Super Contribution Caps](/au/super-and-retirement/superannuation/super-contribution-caps/) and [Super Contribution Age Limits](/au/super-and-retirement/superannuation/super-contribution-age-limits/) pages cover the figures and age limits.
+","ATO: Concessional contributions cap | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/concessional-contributions-cap
+ATO: Non-concessional contributions cap | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/non-concessional-contributions-cap
+ATO: Contributions caps | https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/contributions-caps
+ATO: Division 293 tax on concessional contributions by high-income earners | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/division-293-tax-on-concessional-contributions-by-high-income-earners",/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/division-293-tax/|/au/super-and-retirement/superannuation/super-contribution-age-limits/,published
