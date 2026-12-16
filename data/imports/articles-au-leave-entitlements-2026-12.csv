@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,annual-leave-sick-leave-and-carers-leave-in-australia,"Annual leave, sick leave and carer's leave in Australia","How much paid leave an employee gets under the National Employment Standards, how it builds up and carries over, and which kinds of leave casual employees can take.","Annual, Sick and Carer's Leave Explained","Full-time and part-time employees get paid annual leave, sick and carer's leave and more. See how much, how it builds up and what casuals can take.","Employees covered by the national workplace relations system get minimum leave under the National Employment Standards (NES). A full-time or part-time employee gets {fact:au_annual_leave_weeks} of paid annual leave a year and {fact:au_sick_leave_days} of paid sick and carer's leave a year, plus {fact:au_fdv_leave_days} of paid family and domestic violence leave. Casual employees get no paid annual leave or paid sick leave, but they have some other rights to time off. Awards and agreements can give more than these minimums, never less.
+
+## How much annual leave is there?
+
+The annual leave entitlement for full-time and part-time staff is {fact:au_annual_leave_weeks} paid, measured in their ordinary hours of work. A part-time employee who works 20 hours a week builds up 80 hours of leave over a year, which is four weeks of their own working time. Some shiftworkers get {fact:au_annual_leave_shift_extra} more, if their award or enterprise agreement has shiftwork provisions and defines them as entitled to it.
+
+Leave builds up gradually from the first day of work, including during a probation period, and unused leave rolls over from one year to the next. It keeps building while the employee is on paid leave, such as paid sick leave or long service leave. It stops building during unpaid leave, including unpaid parental leave, and during any period of annual leave that has been cashed out.
+
+## How does sick and carer's leave work?
+
+Each year a full-time employee can take {fact:au_sick_leave_days} of paid sick and carer's leave, and a part-time employee gets a proportion based on their hours. One pool of leave covers the employee's own illness or injury, and also time spent caring for an immediate family member or household member who is ill, hurt or caught up in an unexpected emergency. Unused leave carries over to the next year, and an employer can ask for reasonable evidence that the employee was not fit for work.
+
+An immediate family member includes a spouse, de facto partner, child, parent, grandparent, grandchild or sibling, and the same relatives of a spouse or de facto partner. The definition takes in step and adoptive relatives, and anyone living in the same home counts as a household member. An unexpected emergency is not limited to illness, and it can include something like having to collect a child from school, depending on the circumstances.
+
+## What other leave is there?
+
+- **Unpaid carer's leave:** {fact:au_unpaid_carers_days} for each occasion. Full-time and part-time employees can use it once their paid sick and carer's leave has run out, and casual employees can use it too.
+- **Compassionate leave:** {fact:au_compassionate_days} when needed. This is unpaid for casual employees.
+- **Family and domestic violence leave:** paid leave of up to {fact:au_fdv_leave_days}, available to casual employees too and counted over a 12-month period.
+
+## What can casual employees take?
+
+A casual employee has no right to paid annual leave or to paid sick and carer's leave. The NES entitlements that do apply to them include unpaid carer's leave and compassionate leave per occasion, the paid family and domestic violence leave above, community service leave (jury service pay excepted), public holidays, and the pathways to becoming a permanent employee in some cases. Casuals who have worked regularly for at least 12 months with an expectation of ongoing work can also ask for flexible working arrangements and take parental leave. The [Casual Employment](/au/work-and-benefits/pay-and-leave/casual-employment-australia/) page has more on casual work.
+
+## What this guide doesn't cover
+
+It leaves out long service leave, which comes from state and territory laws and awards, parental leave, public holidays, how leave is paid, cashing out leave and what an employer must do when leave is requested. See the [Annual Leave](/au/work-and-benefits/pay-and-leave/annual-leave-australia/) and [Personal and Carer's Leave](/au/work-and-benefits/pay-and-leave/personal-and-carers-leave/) pages for the figures.
+","Fair Work Ombudsman: Introduction to the National Employment Standards fact sheet | https://www.fairwork.gov.au/tools-and-resources/fact-sheets/minimum-workplace-entitlements/introduction-to-the-national-employment-standards
+Fair Work Ombudsman: Annual leave | https://www.fairwork.gov.au/leave/annual-leave
+Fair Work Ombudsman: Sick and carer's leave | https://www.fairwork.gov.au/leave/sick-and-carers-leave",/au/work-and-benefits/pay-and-leave/annual-leave-australia/|/au/work-and-benefits/pay-and-leave/personal-and-carers-leave/|/au/work-and-benefits/pay-and-leave/casual-employment-australia/,published
