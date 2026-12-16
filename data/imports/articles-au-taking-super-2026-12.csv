@@ -1,0 +1,45 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-super-withdrawals-are-taxed-by-age,How super withdrawals are taxed by age,"How the tax on money taken out of super depends on your age, whether the money is tax-free or taxable, and whether you take a lump sum or a pension, including the low rate cap.",How Super Withdrawals Are Taxed by Age,"Tax on super depends on your age, the tax-free and taxable parts, and whether you take a lump sum or pension. See the three age bands and the low rate cap.","Tax on money taken out of super depends mainly on your age when you are paid. Before you reach your preservation age a taxable lump sum is taxed at up to {fact:au_lump_under_taxed}. From preservation age until 60, a taxable lump sum is tax-free up to the low rate cap of {fact:au_lump_low_cap} and taxed at up to {fact:au_lump_cap_taxed} above it. At 60 or older, money that was taxed in the fund comes out tax-free, whether it is a lump sum or a pension. The rates here include the Medicare levy and apply to money you can lawfully take out.
+
+## Which part of your super is taxable?
+
+Your super generally includes two parts, and your fund can tell you how much of each you hold.
+
+- **The tax-free component** generally comes from after-tax contributions that you made and did not claim a deduction for. Taking it as a lump sum or as an account-based pension attracts no tax.
+- **The taxable component** generally comes from before-tax contributions, such as employer contributions, salary sacrifice and deducted personal contributions, along with their earnings. Its **taxed element** is the part on which the fund has paid tax. Its **untaxed element** is the part on which it has not, which is most commonly found in public sector funds.
+
+Each payment you take contains both parts in the same proportions as your whole balance. You cannot pick out only the tax-free part unless the whole account is tax-free.
+
+## How are taxed-element lump sums taxed by age?
+
+| Your age when you are paid | Taxable component, taxed element, as a lump sum |
+|---|---|
+| Under your preservation age | The lower of your marginal rate and {fact:au_lump_under_taxed} |
+| From your preservation age to under 60 | Nothing up to the low rate cap, then the lower of your marginal rate and {fact:au_lump_cap_taxed} |
+| 60 or older | Nothing |
+
+The low rate cap is a lifetime limit that applies between preservation age and 60. Each taxable component you receive in those years uses up part of it. The ATO says you must still report a taxable lump sum in your tax return when it falls under the cap and no tax was withheld. See [Preservation Age](/au/super-and-retirement/superannuation/preservation-age/) for the age that applies to your date of birth, and [Tax on Super Lump Sums](/au/super-and-retirement/superannuation/tax-on-super-lump-sums/) for each rate.
+
+## How does an untaxed element differ?
+
+Tax on an untaxed element, such as one held in a public sector fund, is heavier. Under preservation age the rate is up to {fact:au_lump_under_untaxed}. Between preservation age and 60, the rate is up to {fact:au_lump_cap_taxed} within the low rate cap and up to {fact:au_lump_cap_untaxed_above} above it. At 60 or older it is up to {fact:au_lump_60_untaxed}. Each super plan paying you lump sums has its own untaxed plan cap of {fact:au_lump_untaxed_cap}, and anything above it is taxed at the top marginal rate.
+
+## What about taking a pension instead?
+
+An account-based pension is taxed differently from a lump sum.
+
+- **60 or older:** the tax-free component and the taxed element are not taxed.
+- **Preservation age to under 60:** the tax-free component is not taxed, and the taxed element is taxed at your marginal rate less a 15% offset.
+- **Under preservation age:** the taxed element is taxed at your marginal rate, with a 15% offset only when it is paid as a disability super benefit.
+
+A pension must pay out at least a set percentage of the account balance each year. It starts at {fact:au_minpay_u65} for people under 65 and rises with age, reaching {fact:au_minpay_95} for those aged 95 or more. The [Super Pension Minimum Payments](/au/super-and-retirement/superannuation/super-pension-minimum-payments/) page lists each age band.
+
+## Do you need a condition of release first?
+
+Yes. Reaching your preservation age is not enough on its own: a condition of release must also be met before you can access your super. The tax treatment above assumes both have happened. If you take money out before meeting a condition of release, the ATO treats all of it as taxable, even any tax-free component.
+
+## What this guide doesn't cover
+
+It leaves out the conditions of release themselves, defined benefit pensions and the defined benefit income cap, death benefits, disability super benefits in full, the transfer balance cap on moving money into a pension, and how to report a payment in a tax return. The [Transfer Balance Cap](/au/super-and-retirement/superannuation/transfer-balance-cap/) page covers the cap.
+","ATO: Tax on super benefits | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/early-access-to-super/tax-on-super-benefits
+ATO: Payments from super | https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/payments-from-super",/au/super-and-retirement/superannuation/tax-on-super-lump-sums/|/au/super-and-retirement/superannuation/preservation-age/|/au/super-and-retirement/superannuation/super-pension-minimum-payments/,published
