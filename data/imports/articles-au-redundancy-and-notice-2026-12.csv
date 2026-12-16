@@ -1,0 +1,45 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,redundancy-pay-and-notice-of-termination-australia,Redundancy pay and notice of termination in Australia,"How notice of termination and redundancy pay work together when a job ends, who is entitled to each, how the amounts depend on service and the common cases where neither applies.",Redundancy Pay and Notice Explained,"Redundancy pay and notice are separate entitlements. See how length of service sets each one, who misses out and what a small business must pay.","When a job is made redundant, an employee can be owed two separate things: notice of termination, and redundancy pay. Notice is time, or pay instead of time, that lets the employee prepare for the job ending. Redundancy pay is a payment on top of it. Both are set by the National Employment Standards (NES) as a minimum, and both grow with the employee's length of continuous service. This guide covers employees under the national workplace relations system.
+
+## Who gets redundancy pay?
+
+An employee is entitled to redundancy pay if they have at least {fact:au_red_service} of continuous service, are covered by the national workplace relations system and work for an employer with at least {fact:au_red_small}. An award or enterprise agreement can also set an entitlement, and a few awards, including the Building and Construction Award and the Manufacturing Award, have industry-specific rules that replace the NES ones.
+
+## How much redundancy pay is it?
+
+The NES scale rises with each completed year of continuous service on the day the job ends. It starts at {fact:au_red_w1} for an employee with at least a year of service but less than two, and reaches {fact:au_red_w9} at nine years. The scale for 10 years or more is {fact:au_red_w10}. The [Redundancy Pay](/au/work-and-benefits/ending-employment/redundancy-pay-australia/) page shows every step.
+
+Pay is calculated on the base rate for ordinary hours only, so bonuses, incentive payments, loadings, allowances, overtime and penalty rates do not feed into it. Unused annual leave and any long service leave are paid out as well, in the final pay. Unpaid leave does not count towards continuous service for redundancy pay, but it does not break service either.
+
+## How much notice must an employer give?
+
+Minimum notice is measured by continuous service on the day notice is given. It is {fact:au_notice_1} for an employee with a year or less of service, {fact:au_notice_3} for more than one year and up to three, {fact:au_notice_5} for more than three years and up to five, and {fact:au_notice_5plus} beyond five years.
+
+An employee over {fact:au_notice_age} with at least {fact:au_notice_service} of continuous service gets an additional {fact:au_notice_extra}. For notice, continuous service includes unpaid leave such as unpaid parental leave, which makes it count differently from redundancy pay. An award, agreement or contract can give longer notice but not less.
+
+The employer can let the employee work the notice period, or end the job at once and pay what the employee would have earned over the period. That payment in lieu includes loadings, allowances, overtime and penalty rates. Notice starts the day after the employee is told. Employees get notice even during a probation period.
+
+## Who misses out?
+
+Redundancy pay does not apply to an employee who:
+
+- has less than {fact:au_red_service} of continuous service
+- is employed for a set period, a project or a season
+- is dismissed for serious misconduct
+- is a casual employee
+- is an apprentice, or a trainee whose job lasts only as long as the training.
+
+A small business, meaning fewer than {fact:au_red_small} when the redundancy happens, does not have to pay NES redundancy pay. The count includes casuals engaged regularly and systematically and employees of associated entities. There are exceptions, such as a business that becomes small through downsizing in some situations of bankruptcy or liquidation, and employers under industry-specific schemes.
+
+Notice is also not owed to every employee. The employer need not give notice when dismissing someone for serious misconduct, and casual employees are not entitled to written notice under the NES.
+
+## Can an employer pay less?
+
+Only where the NES is the source of the entitlement can an employer ask the Fair Work Commission to lower it, either because other acceptable work has been found for the employee or because the full amount is unaffordable. This route is not open where the entitlement comes from an award or agreement.
+
+## What this guide doesn't cover
+
+It leaves out redundancy pay after more than 10 years of service in detail, redundancy when a business changes owners, relocation, how to challenge a dismissal and the tax on redundancy payments. The [Redundancy Pay](/au/work-and-benefits/ending-employment/redundancy-pay-australia/), [Notice of Termination](/au/work-and-benefits/ending-employment/notice-of-termination/) and [Annual Leave](/au/work-and-benefits/pay-and-leave/annual-leave-australia/) pages have the figures and related rules.
+","Fair Work Ombudsman: Redundancy pay | https://www.fairwork.gov.au/ending-employment/redundancy/redundancy-pay
+Fair Work Ombudsman: Who doesn't get redundancy pay | https://www.fairwork.gov.au/ending-employment/redundancy/who-doesnt-get-redundancy-pay
+Fair Work Ombudsman: Dismissal | https://www.fairwork.gov.au/ending-employment/notice-and-final-pay",/au/work-and-benefits/ending-employment/redundancy-pay-australia/|/au/work-and-benefits/ending-employment/notice-of-termination/|/au/work-and-benefits/pay-and-leave/annual-leave-australia/,published
