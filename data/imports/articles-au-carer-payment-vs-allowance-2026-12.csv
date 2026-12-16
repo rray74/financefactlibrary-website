@@ -1,0 +1,37 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,carer-payment-or-carer-allowance-which-applies,Carer Payment or Carer Allowance: which one applies,"Carer Payment is an income support payment for constant care, and Carer Allowance is a smaller extra payment for daily care. This guide compares them and explains when someone can get both.",Carer Payment vs Carer Allowance,Carer Payment is income support for constant care. Carer Allowance is a fortnightly extra with no assets test. See how they differ and if you can get both.,"Carer Payment and Carer Allowance both support people who care for someone with disability, a medical condition or frailty, but they do different jobs. Carer Payment is an income support payment for people whose constant care stops them from working full time. Carer Allowance is a smaller payment for people who give daily care, and it has no assets test. Many carers qualify for both, and Services Australia lets them claim both together.
+
+## How do the two payments differ?
+
+| | Carer Payment | Carer Allowance |
+|---|---|---|
+| Purpose | Income support for constant care | An extra payment for daily care |
+| Amount | Higher, set at different rates for single and partnered people | A set rate of {fact:au_ca_rate} each fortnight |
+| Care needed | Constant care for a large part of each day, roughly a normal working day | Daily care and attention in your home or the home of the person you care for |
+| Income test | Yes, for you and your partner | Yes: combined adjusted taxable income must be under {fact:au_ca_income_limit} a year |
+| Assets test | Yes, and the person you care for is tested too | None |
+
+## What does Carer Payment require?
+
+Both you and the person you care for have to be eligible. The person you look after must need care for at least {fact:au_cp_care_months} and you must give it constantly, or you must be caring for someone who is dying. Constant care means care for a large amount of time every day, roughly a normal working day, so that you cannot work full time. It can be physical help, guidance such as support with shopping and medication, or supervision for safety and independence.
+
+Paid work or self-employment does not rule you out, provided it stays within {fact:au_cp_work_hours} across any 4 week period. The maximum rate is {fact:au_cp_single} each fortnight for a single person and {fact:au_cp_couple_each} each for a person in a couple, and the actual amount depends on your income and assets. You can claim at any time, but Services Australia usually pays only from the day you lodge the claim.
+
+## What does Carer Allowance require?
+
+You need to satisfy the residence rules and give someone daily care and attention, either at their home or at yours. There is an income test but no assets test, and no income test for the person you care for. If you care for a child under 16, Services Australia sends you a Health Care Card. If two carers share the care and they are not partners, each may get a part payment based on their share of the care.
+
+Carer Allowance is left out of your taxable income. Each year, if you receive it for a period that includes 1 July, Services Australia pays the Carer Supplement automatically, and the Child Disability Assistance Payment as well if you care for a child with disability or a severe medical condition.
+
+## Can you get both?
+
+Yes. According to Services Australia, some carers receive Carer Payment and Carer Allowance together, depending on their circumstances, and one combined claim covers both. The rules for each payment are assessed separately, so being refused one does not decide the other. If you do not meet the rules for either, Services Australia says other payments and supports may be available.
+
+## What this guide doesn't cover
+
+It leaves out the waiting periods, the detail of the income and assets tests, caring for more than one person, payments from the Department of Veterans' Affairs and the rules for the person being cared for. The [Carer Payment](/au/work-and-benefits/government-payments/carer-payment/) and [Carer Allowance](/au/work-and-benefits/government-payments/carer-allowance/) pages have the figures.
+","Services Australia: Carer Payment | https://www.servicesaustralia.gov.au/carer-payment
+Services Australia: Who can get Carer Payment | https://www.servicesaustralia.gov.au/who-can-get-carer-payment
+Services Australia: How much Carer Payment you can get | https://www.servicesaustralia.gov.au/how-much-carer-payment-you-can-get
+Services Australia: Who can get Carer Allowance | https://www.servicesaustralia.gov.au/who-can-get-carer-allowance
+Services Australia: How much Carer Allowance you can get | https://www.servicesaustralia.gov.au/how-much-carer-allowance-you-can-get",/au/work-and-benefits/government-payments/carer-payment/|/au/work-and-benefits/government-payments/carer-allowance/,published
