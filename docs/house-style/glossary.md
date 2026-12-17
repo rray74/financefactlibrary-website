@@ -26,6 +26,29 @@ each definition is written from that country's own official source.
 - **Write it yourself, from the official page.** Read the source live (`scripts/read-source.php`), then paraphrase.
   The near-copy check applies as for pages. A web search summary is not a source.
 
+## Copy check (added 17 Dec 2026)
+
+An audit on 16 Dec 2026 found that about 330 of roughly 500 terms followed their source page closely (some word for word), so
+all seven non-US countries were rewritten in their own words (`data/imports/glossary-*-2026-12-rewrite*.csv`). To keep it
+that way:
+
+- **`scripts/import-glossary.php` now runs the near-copy check on every row.** It reads the cited source page once and runs
+  `findCloseCopies()` on the short definition and body. A close sentence is an ERROR and that row is not imported. An
+  unreadable source page is only a warning, so the check did not run for that row. `--skip-copy-check` skips it and is only for
+  re-imports where the text has not changed (link-only changes, or stamping `--reviewed`).
+- **`scripts/audit-glossary-copies.php --country=XX [--slug=...]`** (free, read only) scores every term in the CSVs against its
+  source and writes `data/glossary-audit/XX.csv`. Later files win per slug, and files with "rewrite" in the name always count last.
+  Run it after any batch, and after a source page changes.
+- **Rewriting a term:** read the source live, then restate it. Reorder clauses (the scorer counts words in the same order),
+  turn lists into bullets, split long sentences and drop "what the X's pages cover" sections. Official names and stock phrases
+  are hard to avoid, so rewrite around them. Do not make the text claim more than the source: no new figures, rules or
+  generalisations (check every extra detail against the cited page).
+- **No need to name the source in the text** ("Revenue says...", "according to the CPF Board"). The term already carries its
+  source link. Keep an attribution only where it does work: naming a term ("which Revenue calls..."), a pointer to a page for the
+  figures, or a source's own judgment.
+- A term whose source URL has gone dead (it happened with GOV.UK's `/basic-state-pension`) cannot be checked: find the live page,
+  rewrite the term from it and put the new address in `source_url`.
+
 ## When a term gets its own page
 
 A term has its own page only when it has all of: a body, an official source, and at least two related published pages or
@@ -66,6 +89,13 @@ with `scripts/import-glossary.php` (dry run first, MAMP first, then the server).
 possible terms from the pages already written, free.
 
 ## Gotchas
+- The importer's near-copy check cannot read some source pages from the server (Tenancy Services, Bank of Canada), so the
+  server prints "the source page could not be read" for those rows. Run the check on the Mac (MAMP) before importing on the
+  server: the Mac reads them.
+- A term page that returns 404 on a country site is usually just waiting for the glossary drip (see above), not broken. The term
+  still shows on the A-Z page. Its body text cannot be seen on screen until the page is released.
+- Do not re-import an older batch file to stamp terms reviewed: it can carry superseded wording and overwrite a rewrite. Build a
+  small CSV with the terms' current text (check with `--dry-run`: every row should be SAME) and stamp that.
 
 - `--reviewed` also stamps a term whose text is unchanged but that has never been reviewed, even though the importer prints SAME for the row. Check the result in the database, not from the output.
 - On MAMP and on the server every fact page of a country that has not launched is a draft, so `glossary-links.php` counts 0 published pages for each term. A term still qualifies for its own page through related terms; re-run the report once pages are published.

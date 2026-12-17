@@ -71,6 +71,11 @@ The record of completed work is in `docs/TODO-done.md` (moved out on 11 Dec 2026
 - [x] **17 Dec 2026: done, no import needed.** The Bank of England held Bank Rate at 4% (next decision 4 Feb 2027); the watch emailed "unchanged". Original steps: check the email arrived, review the draft CSV, then run `php scripts/import-facts.php <file>` on the Mac (MAMP) and then the server. The importer refuses a future `effective_from`, so run it on or after the announcement day. The weekly job does not update Bank Rate.
 - [ ] Add the 2028 MPC dates to `BANK_RATE_MPC_DATES` when the Bank publishes them.
 
+### Glossary copy check (17 Dec 2026)
+- [x] **Done 17 Dec 2026:** the audit of 16 Dec found copied wording in about 330 of roughly 500 terms. All seven non-US countries were rewritten, fact-read against the old text and sources, imported on MAMP and the server, and stamped reviewed. The importer now blocks near-copies. Details in `docs/TODO-done.md` and `docs/house-style/glossary.md` ("Copy check").
+- [ ] After each new glossary batch, run `php scripts/audit-glossary-copies.php --country=XX` (the importer already blocks near-copies on rows it can read; run the audit for the rest) and look at `data/glossary-audit/XX.csv`.
+- [ ] When GOV.UK pages change, re-check terms that rest on them. A GOV.UK page can lag behind policy: the Residence nil-rate band page still said the threshold "increases every year in line with inflation" while the thresholds are held fixed (the glossary now says so and points to this site's Inheritance Tax thresholds page, which carries the date).
+
 ### New Zealand follow-ups (added 25 Nov 2026)
 NZ is live with 50 pages built (25 more on 2 to 3 Dec 2026, all imported on the server and stamped reviewed; they wait as hidden drafts for the global drip). Work on the calendar:
 - [ ] **Link Tenancy to Boarding houses once Boarding houses is live:** the Tenancy bonds and rent increases page now has a plain-text sentence about boarding houses (26 Nov 2026) because Boarding houses was still a hidden draft. When the drip publishes it, make the sentence a link to it (check the NZ internal link path format first).
