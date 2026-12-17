@@ -1,0 +1,64 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+AU,Adjusted taxable income,adjusted-taxable-income,ATI,"A measure of income that Services Australia uses to work out eligibility for some payments, concessions and services, including family payments. What a person claims determines how it is worked out.","Services Australia uses adjusted taxable income as part of the income test for family assistance, including Family Tax Benefit and Child Care Subsidy.
+
+## How it is used
+
+The figures used depend on the person's claims in their tax return, so a change to a claim changes the result. Family income estimates are compared with actual income after the end of the year.",https://www.servicesaustralia.gov.au/your-income-can-affect-child-care-subsidy,Services Australia,exact,published,/au/work-and-benefits/government-payments/family-tax-benefit/|/au/work-and-benefits/government-payments/child-care-subsidy/,family-tax-benefit|child-care-subsidy
+AU,Capital loss,capital-loss,capital losses,A loss made when a CGT event happens to an asset. Capital losses can be used to reduce capital gains.,"A capital loss has to be included in the tax return. It can be used to reduce capital gains.
+
+## Using losses
+
+The ATO's guidance on calculating capital gains tax explains when capital losses can be used to reduce capital gains.",https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/what-is-capital-gains-tax,Australian Taxation Office,auto,published,/au/tax/capital-gains-tax/capital-gains-tax-discount/|/au/tax/capital-gains-tax/main-residence-exemption/,capital-gains-tax|capital-gain|cgt-event
+AU,CGT event,cgt-event,CGT events|capital gains tax event,"An event, usually disposing of an asset by ceasing to be its owner, that can trigger capital gains tax and the need to report a capital gain or loss in the tax return.","A CGT event generally happens when a person disposes of an asset, which usually means they stop being its owner. Property, shares and crypto assets are among the assets covered.
+
+## Why it matters
+
+The time of the CGT event is used to test the ownership period for the CGT discount. It is also when a capital gain or capital loss has to be worked out and reported.",https://www.ato.gov.au/individuals-and-families/investments-and-assets/capital-gains-tax/what-is-capital-gains-tax,Australian Taxation Office,auto,published,/au/tax/capital-gains-tax/capital-gains-tax-discount/|/au/tax/capital-gains-tax/main-residence-exemption/,capital-gains-tax|capital-gains-tax-discount|capital-gain|capital-loss
+AU,Energy Supplement,energy-supplement,,"A supplement paid with some Centrelink payments. Services Australia lists it as a separate part of the rate, next to the basic rate and the Pension Supplement.","Services Australia shows the Energy Supplement as its own line in the rate tables. For Age Pension it is part of the total maximum rate, and it also appears in the table for transitional rates.",https://www.servicesaustralia.gov.au/how-much-age-pension-you-can-get,Services Australia,auto,published,/au/super-and-retirement/retirement/age-pension/|/au/work-and-benefits/government-payments/family-tax-benefit/|/au/work-and-benefits/government-payments/parenting-payment/,age-pension|pension-supplement|family-tax-benefit
+AU,GST turnover,gst-turnover,GST turnover calculation,"A business's gross income from all its business activities, minus any GST. It is the figure compared with the GST registration threshold to decide whether registration is required.","GST turnover is measured across all of a person's businesses, not only one. It is used to decide whether a business must register for GST, and different registration thresholds apply to some organisations, such as non-profit organisations.
+
+## When to check
+
+A business that is not registered for GST should check each month whether its GST turnover has reached the threshold or is likely to exceed it, and must register within a set number of days after exceeding it.",https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst,Australian Taxation Office,auto,published,/au/tax/gst/gst-registration-threshold/,gst|fringe-benefits-tax
+AU,Medicare levy exemption,medicare-levy-exemption,Medicare levy exemptions,"A full or partial exemption from the Medicare levy for people with some medical conditions, for foreign residents or for people not entitled to Medicare benefits.","The ATO describes three main routes to an exemption: a medical exemption, being a foreign resident, or not being entitled to Medicare benefits.
+
+## Claiming
+
+Which exemption applies depends on the person's circumstances.",https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-exemption,Australian Taxation Office,auto,published,/au/tax/income-tax/medicare-levy/|/au/tax/income-tax/medicare-levy-surcharge/,medicare-levy|medicare-levy-reduction|foreign-resident-for-tax-purposes
+AU,Medicare levy reduction,medicare-levy-reduction,medicare levy reduction for low-income earners,A reduction in the Medicare levy for low-income earners whose taxable income falls between two thresholds. A person at or below the lower threshold does not pay the levy.,"The reduction applies to a single low-income earner whose taxable income is between the lower and upper Medicare levy thresholds. Below the lower threshold there is no levy.
+
+## Different thresholds
+
+The ATO publishes the thresholds that apply for each income year.",https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy/medicare-levy-reduction/medicare-levy-reduction-for-low-income-earners,Australian Taxation Office,auto,published,/au/tax/income-tax/medicare-levy/|/au/tax/income-tax/medicare-levy-surcharge/,medicare-levy|medicare-levy-surcharge|medicare-levy-exemption
+AU,Mutual obligation requirements,mutual-obligation-requirements,mutual obligations|mutual obligation,Tasks and activities a person agrees to do while getting some payments from Services Australia. A penalty may apply if they are not met.,"Mutual obligation requirements are part of the conditions for some payments, including JobSeeker Payment. They are agreed to by the person getting the payment.
+
+## If they are not met
+
+A penalty may apply when a person does not meet their mutual obligation requirements. Services Australia explains how requirements work for each payment on its pages.",https://www.servicesaustralia.gov.au/mutual-obligation-requirements,Services Australia,auto,published,/au/work-and-benefits/government-payments/jobseeker-payment/|/au/work-and-benefits/government-payments/parenting-payment/|/au/work-and-benefits/government-payments/disability-support-pension/,jobseeker-payment|youth-allowance
+AU,Non-concessional contributions cap,non-concessional-contributions-cap,non-concessional cap|non-concessional contributions limit,"The yearly limit on non-concessional super contributions, which are made from after-tax money. Contributions above it can lead to extra tax, and the cap can change for someone eligible for the bring-forward arrangement.","The non-concessional contributions cap limits how much a person can add to super from money that has already been taxed. A person's total super balance affects whether they can make these contributions, so the balance and the cap are checked together.
+
+## Keeping track
+
+The cap applies to the total of all non-concessional contributions made by the person, their employer or others on their behalf. A person with more than one job, or with more than one super fund, has to count the contributions to every fund.
+
+ATO online services show whether a bring-forward arrangement has already been triggered.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/non-concessional-contributions-cap,Australian Taxation Office,auto,published,/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/super-contribution-age-limits/|/au/super-and-retirement/superannuation/downsizer-contribution/|/au/super-and-retirement/superannuation/transfer-balance-cap/,non-concessional-contributions|bring-forward-arrangement|total-super-balance
+AU,Notice of intent,notice-of-intent,notice of intent to claim a deduction|notice of intent form,The form a person gives their super fund to say they intend to claim a tax deduction for a personal super contribution. The fund must acknowledge it before the deduction can be claimed.,"A person who makes a personal super contribution and wants a tax deduction for it must first give their fund a valid notice of intent in the approved form. The fund validates it and sends back an acknowledgment.
+
+## Deadlines
+
+Time limits apply. Whichever comes first sets the deadline: lodging the tax return for the contribution's income year, or the end of the following income year. The deduction is then claimed in the tax return.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/how-to-save-more-in-your-super/personal-super-contributions,Australian Taxation Office,auto,published,/au/super-and-retirement/superannuation/super-contribution-caps/|/au/super-and-retirement/superannuation/super-contribution-age-limits/,concessional-contributions|salary-sacrifice|concessional-contributions-cap
+AU,Pension Supplement,pension-supplement,,A payment added to some pensions on top of the basic rate. Services Australia lists its maximum amount alongside the maximum basic rate and the Energy Supplement.,"For Age Pension the maximum Pension Supplement is one of the parts of the total maximum rate, together with the maximum basic rate and the Energy Supplement.
+
+## Where to find the amounts
+
+Services Australia shows each part of the rate separately on its payment-rate pages. The amounts differ for singles and couples.",https://www.servicesaustralia.gov.au/how-much-age-pension-you-can-get,Services Australia,auto,published,/au/super-and-retirement/retirement/age-pension/|/au/super-and-retirement/retirement/age-pension-income-and-assets-tests/,age-pension|energy-supplement
+AU,Reasonable additional hours,reasonable-additional-hours,additional hours,Hours beyond the maximum weekly hours that an employer can ask an employee to work only where they are reasonable.,"The maximum weekly hours limit what an employer can ask. An employee can be required to work more hours than the limit only if the extra hours are reasonable.
+
+## Different employees
+
+The weekly limit differs for full-time employees and for others, and an award or enterprise agreement can set different average weekly hours if the extra hours are considered reasonable.",https://www.fairwork.gov.au/how-we-will-help/templates-and-guides/fact-sheets/minimum-workplace-entitlements/maximum-weekly-hours,Fair Work Ombudsman,auto,published,/au/work-and-benefits/pay-and-leave/maximum-weekly-hours-australia/,national-employment-standards|enterprise-agreement|casual-employee
+AU,Work test for super contributions,work-test-for-super-contributions,super work test|work test exemption,"A test an older person may have to meet before their fund can accept some voluntary contributions, or before they can claim a deduction for a personal contribution. It looks at paid work in a short run of consecutive days.","The work test requires a person to be gainfully employed, which includes self-employed, for a minimum number of hours in a consecutive 30-day period in the financial year the contribution is made. It is an annual test: once it is met, contributions can be made for the rest of that year.
+
+## Where it applies
+
+Whether the test applies depends on the person's age and the type of contribution. Compulsory employer contributions and downsizer contributions do not need it. A work test exemption can apply in some cases.",https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/caps-limits-and-tax-on-super-contributions/restrictions-on-voluntary-contributions,Australian Taxation Office,off,published,/au/super-and-retirement/superannuation/super-contribution-age-limits/|/au/super-and-retirement/superannuation/super-contribution-caps/,downsizer-contribution|non-concessional-contributions|concessional-contributions
