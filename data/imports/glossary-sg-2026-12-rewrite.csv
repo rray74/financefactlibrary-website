@@ -56,7 +56,7 @@ SG,Supplementary Retirement Scheme (SRS),supplementary-retirement-scheme,SRS,"A 
 
 ## Benefits
 
-The Ministry of Finance lists three:
+There are three:
 
 - tax savings, because contributions reduce taxable income (within a yearly contribution cap and an overall relief cap)
 - investment returns that grow free of tax until withdrawn
@@ -83,7 +83,7 @@ SG,Taxable turnover,taxable-turnover,,The combined value of a business's taxable
 ## Why it matters
 
 A business has to register for GST once taxable turnover goes over the registration level. IRAS tests this at the end of the calendar year and also looks ahead over the next 12 months. A business under the level can still register if it wants to.",https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/do-i-need-to-register-for-gst,Inland Revenue Authority of Singapore,auto,published,/sg/tax/consumption-tax/gst-registration-singapore/|/sg/tax/consumption-tax/gst-singapore/,goods-and-services-tax|standard-rated-supplies|zero-rated-supplies
-SG,Standard-rated supplies,standard-rated-supplies,standard-rated,Goods or services supplied in Singapore that carry GST at the standard rate. They cover local sales and low-value imports sold to unregistered buyers.,"Standard-rated supplies are the ordinary GST-bearing sales of a business. IRAS names two kinds:
+SG,Standard-rated supplies,standard-rated-supplies,standard-rated,Goods or services supplied in Singapore that carry GST at the standard rate. They cover local sales and low-value imports sold to unregistered buyers.,"Standard-rated supplies are the ordinary GST-bearing sales of a business. There are two kinds:
 
 - goods or services supplied locally
 - cheap goods brought in from overseas and sold to Singaporean buyers who have not registered for GST
@@ -258,7 +258,7 @@ SG,Enhanced Retirement Sum (ERS),enhanced-retirement-sum,ERS,"The largest of the
 - The Full Retirement Sum serves as a guide to how much to have saved for retirement.
 
 The amounts are on this site's CPF Retirement Sums page.",https://www.cpf.gov.sg/member/infohub/educational-resources/what-is-the-cpf-retirement-sum,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/|/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/,basic-retirement-sum|full-retirement-sum|retirement-account
-SG,CPF LIFE,cpf-life,,"A CPF annuity that pays you every month until you die. It is insurance rather than an investment, guarding against outliving your savings.","CPF LIFE is lifelong insurance, according to the CPF Board, and not an investment. Its purpose is to deal with the worry of outliving your savings. Whatever plan you pick, payouts arrive monthly for the rest of your life.
+SG,CPF LIFE,cpf-life,,"A CPF annuity that pays you every month until you die. It is insurance rather than an investment, guarding against outliving your savings.","CPF LIFE is lifelong insurance, not an investment. Its purpose is to deal with the worry of outliving your savings. Whatever plan you pick, payouts arrive monthly for the rest of your life.
 
 ## Plans
 
@@ -271,7 +271,7 @@ There are three:
 ## When you die
 
 If you die, any premium balance left in CPF LIFE is paid out to your loved ones. So are your other remaining CPF savings.",https://www.cpf.gov.sg/member/retirement-income/monthly-payouts/cpf-life,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-life-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,escalating-plan|standard-plan|retirement-account
-SG,Ordinary Wages,ordinary-wages,Ordinary Wage|OW,"Pay for a month's work, due no later than the 14th of the next month, such as a monthly salary. CPF is charged on them up to a ceiling.","Wages count as Ordinary Wages for a month only if both of these are true, as the CPF Board sets out:
+SG,Ordinary Wages,ordinary-wages,Ordinary Wage|OW,"Pay for a month's work, due no later than the 14th of the next month, such as a monthly salary. CPF is charged on them up to a ceiling.","Wages count as Ordinary Wages for a month only if both of these are true:
 
 - they are paid for the employee's work in that month
 - the payment date falls no later than the 14th of the next month
@@ -281,7 +281,7 @@ Monthly salary is the standard example.
 ## The ceiling
 
 A monthly cap limits the Ordinary Wages on which CPF contributions are charged. The figure is on this site's CPF wage ceilings page.",https://www.cpf.gov.sg/employer/employer-obligations/what-constitutes-wages-for-cpf-contributions,Central Provident Fund Board,auto,published,/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/|/sg/pensions-and-retirement/cpf/cpf-contribution-rates-singapore/,additional-wages|ordinary-wage-ceiling
-SG,Additional Wages,additional-wages,Additional Wage|AW,"Pay that falls outside Ordinary Wages for the month, such as an annual performance bonus. CPF is charged on them up to a yearly ceiling.","Any wage that does not qualify as an Ordinary Wage for the month is an Additional Wage, says the CPF Board. An annual performance bonus is the example it gives.
+SG,Additional Wages,additional-wages,Additional Wage|AW,"Pay that falls outside Ordinary Wages for the month, such as an annual performance bonus. CPF is charged on them up to a yearly ceiling.","Any wage that does not qualify as an Ordinary Wage for the month is an Additional Wage. An annual performance bonus is the example it gives.
 
 ## The ceiling
 
@@ -314,7 +314,7 @@ SG,Retirement Sum Topping-Up Scheme (RSTU),retirement-sum-topping-up-scheme,RSTU
 
 ## Tax relief link
 
-CPF Cash Top-up Relief is only available for cash top-ups made under this scheme, according to IRAS.",https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/top-up-to-enjoy-higher-retirement-payouts,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,cpf-cash-top-up-relief|special-account|retirement-account
+CPF Cash Top-up Relief is only available for cash top-ups made under this scheme.",https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/top-up-to-enjoy-higher-retirement-payouts,Central Provident Fund Board,exact,published,/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,cpf-cash-top-up-relief|special-account|retirement-account
 SG,Employment Act,employment-act,,"The law that sets basic employment terms for the employees it covers, including paid leave, rest days, how salary is paid and retrenchment notification.","MOM points to the Employment Act for the rules on:
 
 - paying salary
@@ -337,7 +337,7 @@ SG,Tripartite Alliance for Dispute Management (TADM),tripartite-alliance-for-dis
 ## When it comes up
 
 Typical disputes are about late salary or none at all. The rules on when salary is due are on this site's page on paying salary.",https://www.mom.gov.sg/employment-practices/salary/paying-salary,Ministry of Manpower,exact,published,/sg/work-and-benefits/ending-employment/notice-period-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/|/sg/pensions-and-retirement/working-in-later-life/retirement-and-re-employment-age-singapore/,employment-act
-SG,Rest day,rest-day,rest days,"A weekly day off work. Pay for working on one varies with who asked for it, the employer or the employee.","A rest day is the day your employer sets aside each week for you not to work. The employer chooses the day, and Sunday is not compulsory. MOM stresses that other days you happen to be off are not rest days.
+SG,Rest day,rest-day,rest days,"A weekly day off work. Pay for working on one varies with who asked for it, the employer or the employee.","A rest day is the day your employer sets aside each week for you not to work. The employer chooses the day, and Sunday is not compulsory. Other days you happen to be off are not rest days.
 
 ## Rosters
 
@@ -346,11 +346,11 @@ When the rest day is a weekday other than Sunday, a roster is drawn up month by 
 ## Pay for working on a rest day
 
 Two things set the pay: who asked for the work (employer or employee) and how many hours are worked. The rates are on this site's page on overtime and rest days.",https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days,Ministry of Manpower,auto,published,/sg/work-and-benefits/working-hours/overtime-and-rest-days-singapore/|/sg/work-and-benefits/public-holidays/public-holidays-singapore/|/sg/work-and-benefits/leave/annual-leave-and-sick-leave-singapore/,overtime|employment-act
-SG,Retrenchment benefit,retrenchment-benefit,,"Money paid to an employee who loses their job in a retrenchment. Staff with enough service qualify, and the amount comes from the contract or agreement.","A retrenchment benefit is compensation for losing a job when an employer lets staff go. MOM says an employee must have worked for the company for a minimum period to be eligible. Someone with shorter service might still get an ex-gratia payment, given as a gesture of goodwill.
+SG,Retrenchment benefit,retrenchment-benefit,,"Money paid to an employee who loses their job in a retrenchment. Staff with enough service qualify, and the amount comes from the contract or agreement.","A retrenchment benefit is compensation for losing a job when an employer lets staff go. An employee must have worked for the company for a minimum period to be eligible. Someone with shorter service might still get an ex-gratia payment, given as a gesture of goodwill.
 
 ## Amount
 
-The employment contract or collective agreement sets what is paid. MOM also points out that retrenchment is only one way to cut excess manpower.",https://www.mom.gov.sg/employment-practices/retrenchment/responsible-retrenchment,Ministry of Manpower,auto,published,/sg/work-and-benefits/ending-employment/retrenchment-singapore/|/sg/work-and-benefits/ending-employment/notice-period-singapore/|/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/,mandatory-retrenchment-notification|employment-act
+The employment contract or collective agreement sets what is paid. Retrenchment is only one way to cut excess manpower.",https://www.mom.gov.sg/employment-practices/retrenchment/responsible-retrenchment,Ministry of Manpower,auto,published,/sg/work-and-benefits/ending-employment/retrenchment-singapore/|/sg/work-and-benefits/ending-employment/notice-period-singapore/|/sg/pensions-and-retirement/cpf/cpf-wage-ceilings-singapore/,mandatory-retrenchment-notification|employment-act
 SG,Mandatory Retrenchment Notification,mandatory-retrenchment-notification,retrenchment notification,A notice that employers above a size limit must send MOM after retrenching staff. It has to be filed within a set number of working days.,"Under the Employment Act, an employer that has retrenched any employee must tell MOM, but only if it has at least a minimum number of employees. The notice is the Mandatory Retrenchment Notification.
 
 ## Timing
@@ -376,7 +376,7 @@ MOM's page also covers:
 - the criteria, including diversity and support for local employment
 - COMPASS tools and resources
 - case studies",https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility,Ministry of Manpower,exact,published,/sg/work-and-benefits/work-passes/employment-pass-singapore/,employment-pass-qualifying-salary|ministry-of-manpower
-SG,Child Development Account (CDA),child-development-account,CDA,"A special co-savings account for a child. The Government pays in a first grant, then matches what the family saves.","The CDA is a children's savings account opened by parents, with Government support. It is part of the Baby Bonus Scheme, and Made for Families explains how it works.
+SG,Child Development Account (CDA),child-development-account,CDA,"A special co-savings account for a child. The Government pays in a first grant, then matches what the family saves.","The CDA is a children's savings account opened by parents, with Government support. It is part of the Baby Bonus Scheme.
 
 ## How money gets in
 

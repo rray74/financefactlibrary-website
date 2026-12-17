@@ -136,7 +136,7 @@ AU,Superannuation guarantee,,super guarantee|SG,"Minimum super that employers pa
 ## How it is calculated
 
 The percentage of qualifying earnings that sets the minimum is on the Super Guarantee Rate page here.",https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/super-guarantee,Australian Taxation Office,auto,published,/au/super-and-retirement/superannuation/super-guarantee-rate/|/au/super-and-retirement/superannuation/super-contribution-caps/|/au/work-and-benefits/government-payments/parental-leave-pay/|/au/super-and-retirement/superannuation/low-income-super-tax-offset/|/au/super-and-retirement/superannuation/super-contribution-age-limits/|/au/super-and-retirement/superannuation/division-293-tax/,salary-sacrifice|concessional-contributions
-AU,Foreign resident for tax purposes,,foreign resident|foreign residents,"Someone outside Australian tax residency. The ATO's own residency tests decide who is in or out, and they are not the immigration rules.","The ATO uses residency tests to place a person in one of these groups: Australian resident, foreign resident or temporary resident, all for tax purposes. Temporary resident status can overlap with either of the other two.
+AU,Foreign resident for tax purposes,,foreign resident|foreign residents,"Someone outside Australian tax residency. The ATO's own residency tests decide who is in or out, and they are not the immigration rules.","Residency tests place a person in one of these groups: Australian resident, foreign resident or temporary resident, all for tax purposes. Temporary resident status can overlap with either of the other two.
 
 ## Not the same as immigration status
 
@@ -660,7 +660,7 @@ AU,Resident for tax purposes,resident-for-tax-purposes,Australian resident for t
 ## The tests
 
 The resides test is the main one, and other residency tests exist. Tax status falls into one of three groups: Australian resident, foreign resident, or temporary resident.",https://www.ato.gov.au/individuals-and-families/coming-to-australia-or-going-overseas/your-tax-residency,Australian Taxation Office,auto,published,/au/tax/income-tax/income-tax-rates-australia/|/au/tax/income-tax/foreign-resident-tax-rates/|/au/tax/capital-gains-tax/capital-gains-tax-discount/|/au/tax/capital-gains-tax/main-residence-exemption/|/au/tax/income-tax/tax-free-threshold/,foreign-resident-for-tax-purposes|resides-test|capital-gains-tax-discount
-AU,Resides test,resides-test,resides test of tax residency,The primary test of tax residency. Anyone who resides in Australia is a resident for tax purposes and need not apply the other tests.,"The resides test considers the facts of a person's life. Among the factors the ATO lists are physical presence, intention and purpose, family, business or employment ties, and where assets are kept and maintained.
+AU,Resides test,resides-test,resides test of tax residency,The primary test of tax residency. Anyone who resides in Australia is a resident for tax purposes and need not apply the other tests.,"The resides test considers the facts of a person's life. Relevant factors cover physical presence, what the person intends and why, family ties, business or work ties, and where assets are kept and maintained.
 
 ## Other tests
 
@@ -770,7 +770,7 @@ AU,Monetary policy,monetary-policy,,"The national policy set by the Reserve Bank
 ## Effect
 
 Unsecured overnight loans between banks carry the cash rate. Other interest rates in the economy follow it, mortgage and deposit rates included.",https://www.rba.gov.au/cash-rate-target-overview.html,Reserve Bank of Australia,auto,published,/au/savings-and-investments/savings-and-interest-rates/cash-rate-target/,cash-rate-target
-AU,Seniors and pensioners tax offset,seniors-and-pensioners-tax-offset,SAPTO,"A tax offset for older people, available only to someone who qualifies for the Age Pension.","Among the offsets that may apply to a person receiving super in retirement, the ATO lists the seniors and pensioners tax offset. Only people who qualify for the Age Pension can have it.
+AU,Seniors and pensioners tax offset,seniors-and-pensioners-tax-offset,SAPTO,"A tax offset for older people, available only to someone who qualifies for the Age Pension.","The seniors and pensioners tax offset is among the offsets that may apply to a person receiving super in retirement. Only people who qualify for the Age Pension can have it.
 
 ## Other offsets
 
