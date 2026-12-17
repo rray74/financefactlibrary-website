@@ -68,7 +68,7 @@ The record of completed work is in `docs/TODO-done.md` (moved out on 11 Dec 2026
 - [x] **Category and subcategory descriptions: done 1 Dec 2026.** 101 drafted in Claude Code (no API cost), committed as `7b57d87`, imported on MAMP and on the server (dry run: 101 would update, 0 skipped, 0 errors; second run: all unchanged). Live `check-site.php` passes on 129 pages. The files are `data/imports/listing-descriptions-2026-12.csv`, `scripts/export-listing-descriptions.php` and `scripts/import-listing-descriptions.php`. To change a description later, edit the CSV (set `was` to the text it replaces) and re-import. `seoListingText()` no longer pads any of them.
 
 ### Bank Rate (17 Dec 2026)
-- [ ] **17 Dec 2026:** check the email arrived, review the draft CSV, then run `php scripts/import-facts.php <file>` on the Mac (MAMP) and then the server. The importer refuses a future `effective_from`, so run it on or after the announcement day. The weekly job does not update Bank Rate.
+- [x] **17 Dec 2026: done, no import needed.** The Bank of England held Bank Rate at 4% (next decision 4 Feb 2027); the watch emailed "unchanged". Original steps: check the email arrived, review the draft CSV, then run `php scripts/import-facts.php <file>` on the Mac (MAMP) and then the server. The importer refuses a future `effective_from`, so run it on or after the announcement day. The weekly job does not update Bank Rate.
 - [ ] Add the 2028 MPC dates to `BANK_RATE_MPC_DATES` when the Bank publishes them.
 
 ### New Zealand follow-ups (added 25 Nov 2026)
@@ -205,7 +205,8 @@ Decided 2 Dec 2026: one glossary per country, nothing shared. Official terms onl
 | **9 Dec 2026** | Federal Reserve and Bank of Canada decisions. Update the Bank of Canada rate by hand (`ca_boc_rate`, its note runs to 10 Dec) and the Fed cards |
 | **About 14 Dec 2026** | Retest of the held NZ pages |
 | **8 Dec 2026** | RBA cash rate decision (2.30 pm Sydney time): the Australian cash rate card is source-checked daily, so check it updates |
-| **17 Dec 2026** | MPC decision: the Bank Rate watch should email you; update Bank Rate |
+| **17 Dec 2026** | MPC decision: done. Held at 4%, no update needed. Next: 4 Feb 2027 |
+| **On or after 23 Dec 2026 (Ireland, ECB rates)** | The ECB raised its three key rates by 0.25 points, effective 23 Dec 2026 (read live from the ECB key rates page on 17 Dec): deposit facility 2.75, main refinancing operations 2.90, marginal lending facility 3.15. The `ie_ecb_dfr`, `ie_ecb_mro` and `ie_ecb_mlf` cards still hold 2.50, 2.65 and 2.90 (from 16 Sep 2026). Update them with `data/imports/ie-32-ecb-interest-rates.csv` as the template (new value, `previous_value`, `effective_from` 2026-12-23) on or after 23 Dec, because the importer refuses a future date. The text carries no rate, so only the cards change |
 | **6 Apr 2027** | ISA reform rules come into force: update the ISA page wording. Also: Making Tax Digital threshold drops to £30,000, cash ISA limit for under-65s becomes £12,000, new savings tax rates apply. |
 | **After 6 April 2027** | Personal Savings Allowance text: the paragraph saying savings tax rates are "due to rise from April 2027" needs rewording; also the Cash ISA wording noted above |
 | **After 6 April 2027 (Making Tax Digital)** | Making Tax Digital for Income Tax text names the 2026, 2027 and 2028 stages and says partnerships have no start date yet, and says no penalty points apply to late quarterly updates in 2026 to 2027 (the penalty paragraph needs rewording from April 2027); reword once the 2027 stage has started or the partnership date is set |
