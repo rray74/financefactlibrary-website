@@ -1,0 +1,606 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+NZ,Tax code,,tax codes,"The code an employer or payer relies on to deduct the right amount of tax from wages, benefits or pensions. The biggest source of income needs one.","How much tax an employer or payer should deduct is set by the tax code, which the person supplies. Taxable income here covers wages, benefits and pensions, along with extras like Student Allowance, ACC compensation and paid parental leave.
+
+## Choosing one
+
+Several codes exist, and the one that fits prevents a surprise tax bill when the year ends. A single code is chosen for the main, or largest, income, depending on what kind of income it is and how much. Inland Revenue (IRD) provides a tax code declaration, the IR330, with a flowchart for finding the right code. The person completes it and hands it to the employer or payer. Without one, tax is deducted at the non-declaration rate.
+
+## How tax is taken
+
+Tax comes out of income when the person is paid, and the employer or payer passes it to IRD, so the person receives the after-tax amount. The ACC earners' levy comes out with it. A person who pays tax directly works out the amount owed at the end of the tax year and pays IRD themselves.",https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/about-tax-codes,Inland Revenue,auto,published,/nz/tax/income-tax/tax-codes-new-zealand/|/nz/tax/income-tax/income-tax-rates-new-zealand/|/nz/tax/income-tax/acc-earners-levy/|/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/|/nz/kiwisaver-and-retirement/nz-super/veterans-pension/|/nz/tax/income-tax/independent-earner-tax-credit/,secondary-tax-code|resident-withholding-tax
+NZ,Secondary tax code,,secondary tax codes,"A tax code for a second source of taxable income received alongside a main one, such as a pension, an ACC payment or a benefit.","Two sources of taxable income at once call for a secondary tax code on the second. The extra earnings can lift the person into a higher tax bracket, and the code has to reflect that. Pensions, ACC and Work and Income benefits are among the possible sources.
+
+## How the layers work
+
+Income is taxed in layers, each at its own rate, with higher layers at higher rates. Which secondary code applies is decided by the person's estimated total annual income across every source. The codes and rates are on the Tax Codes page here, and each band's rates are on the Income Tax Rates page.
+
+## Declaring it
+
+The tax code declaration, the IR330, is used to work out which code applies, and it goes to the employer or payer of the second source of income.",https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/about-tax-codes,Inland Revenue,auto,published,/nz/tax/income-tax/tax-codes-new-zealand/|/nz/tax/income-tax/income-tax-rates-new-zealand/,tax-code|new-zealand-superannuation
+NZ,GST,,Goods and Services Tax,"A tax charged on most goods and services. Businesses above a turnover level, or that add GST to their prices, register for it, charge it and file returns.","Registered businesses charge goods and services tax (GST) on what they sell. Registration is not automatic when a business starts. An entity must register if it carries out a taxable activity and either its turnover reaches a set level, or it adds GST to what it sells.
+
+## What registered businesses do
+
+At registration the business chooses how often to file GST returns (its filing frequency) and how GST is recorded (its accounting basis). A registered business then:
+
+- charges GST to customers
+- files GST returns
+- pays any GST owing to Inland Revenue (IRD)
+- keeps GST records
+
+## How it works
+
+GST is collected from customers on sales, and paid to suppliers on purchases made for the taxable activity. In every return the two totals are set against each other: GST collected on sales, GST paid on purchases. A surplus collected goes to IRD, while paying out more than was collected earns a refund. The registration threshold is on the GST page here.",https://www.ird.govt.nz/gst/registering-for-gst,Inland Revenue,exact,published,/nz/tax/gst-and-property-tax/gst-new-zealand/|/nz/tax/employer-tax/fringe-benefit-tax/|/nz/tax/gst-and-property-tax/rental-income-tax-new-zealand/|/nz/tax/income-tax/provisional-tax-new-zealand/|/nz/tax/income-tax/schedular-payments-new-zealand/,fringe-benefit-tax|schedular-payments
+NZ,Provisional tax,,,"A way of paying income tax in instalments across the year, and not in one sum at the end. It applies to people whose tax bill at year end was above a set amount.","Provisional tax spreads income tax across the year in instalments, in place of a single payment at year end. It is payable if the bill at the end of the year, shown on the last return, was above a set amount, and it falls due in the year after that return.
+
+## Who pays it
+
+Provisional taxpayers often have income from self-employment, rental, contracting, a partnership, or overseas. Provisional tax can also be needed on reportable income in other situations:
+
+- the wrong code or rate applied to PAYE, interest or dividends
+- lump sum payments paid without tax deducted
+- employee share scheme income paid without tax deducted
+- property sales covered by the bright-line property rule
+
+## Options
+
+Provisional tax can be paid under different options: standard, estimation and ratio, plus instalments under the accounting income method (AIM). Payments fall due on set dates through the year, and Inland Revenue (IRD) charges interest on provisional tax in certain situations. New businesses pay tax from the first year. Paying voluntarily ahead of the due date can earn an early payment discount.",https://www.ird.govt.nz/income-tax/provisional-tax,Inland Revenue,auto,published,/nz/tax/income-tax/provisional-tax-new-zealand/|/nz/tax/income-tax/schedular-payments-new-zealand/|/nz/tax/gst-and-property-tax/rental-income-tax-new-zealand/,schedular-payments|bright-line-test
+NZ,Schedular payments,,schedular payment,"Pay to contractors whose work is mostly labour of particular kinds. Tax comes off, yet the pay is not treated as wages.","Some contractors, chiefly those supplying labour, are paid through schedular payments. Tax is taken off them, but they are a different thing from salary or wages.
+
+## Getting them
+
+A contractor getting schedular payments has to work out and declare a tax rate for them. It is worth knowing who can receive them, and what to weigh up before choosing this way of being paid.
+
+## Making them
+
+The payer normally deducts tax and files employment information. In certain cases Inland Revenue (IRD) fixes a prescribed withholding rate for a contractor so that unmet liabilities can be managed. A few special cases exist:
+
+- voluntary schedular payments
+- schedular payments for shareholder employees
+- tailored tax rates",https://www.ird.govt.nz/income-tax/withholding-taxes/schedular-payments,Inland Revenue,auto,published,/nz/tax/income-tax/schedular-payments-new-zealand/|/nz/tax/income-tax/provisional-tax-new-zealand/|/nz/tax/income-tax/tax-codes-new-zealand/|/nz/tax/employer-tax/fringe-benefit-tax/|/nz/tax/income-tax/income-tax-rates-new-zealand/,provisional-tax|tax-code
+NZ,Fringe benefit tax,,FBT,"Tax an employer pays on non-cash benefits it gives employees, such as private use of a vehicle, low-interest loans and some discounted goods.","A non-cash benefit from an employer, or from someone else on the employer's behalf, is a fringe benefit. An employer providing them may have to pay fringe benefit tax (FBT). It also applies where the employer arranges for a third party to supply a non-cash benefit to its staff.
+
+## Who counts as an employee
+
+Employees for FBT purposes are people who get, or have a right to get, any of: salary, wages, lump sums, schedular payments. So are several other groups:
+
+- shareholder-employees and major shareholder-employees
+- past employees
+- future employees, meaning people whose signed agreement has yet to begin
+
+## Types of benefit
+
+Types of benefit include:
+
+- motor vehicles available for private use
+- low-interest loans
+- subsidised transport
+- employer contributions to employee funds and schemes
+- other benefits that fit no category, like goods and services given free or at a discount or subsidy
+- gift cards
+
+Registering for FBT includes choosing how often to file returns, and the registration is cancelled when no more fringe benefits are provided. A charity can also need to register, if it gives employees certain benefits or runs a business that is not part of its charitable purpose. The rates and limits are on the Fringe Benefit Tax page here.",https://www.ird.govt.nz/employing-staff/deductions-from-other-payments/fringe-benefit-tax,Inland Revenue,auto,published,/nz/tax/employer-tax/fringe-benefit-tax/|/nz/tax/gst-and-property-tax/gst-new-zealand/,gst|schedular-payments
+NZ,Tax residency,,tax resident|tax residence,"How New Zealand classes someone for tax: as a tax resident, or as a non-resident taxpayer. It has nothing to do with immigration status.","Tax residency decides how New Zealand's tax laws apply to a person, and it is not the same as immigration status. Staying in New Zealand, and what a person may do here, is a matter of immigration status. Tax residency settles which taxes are payable here. Nobody falls outside the two groups.
+
+## Becoming a tax resident
+
+Whichever of two things happens first makes a person a New Zealand tax resident:
+
+- more than a set number of days in New Zealand within any one-year period, unless the person is a non-resident visitor
+- a permanent home here, which the IRD calls a place of abode
+
+Arrival and departure days, though part-days, are counted as full days. The days need not be consecutive, and residency is backdated to the first of them.
+
+## Permanent place of abode and visitors
+
+The place of abode is simply where the person usually lives in New Zealand, a house for example. A non-resident visitor is someone who visits for a limited time and meets a list of conditions. Examples: not working for or being paid by a New Zealand resident, not selling goods or services to people or businesses in New Zealand, and being required to pay tax in a country where they are a tax resident.",https://www.ird.govt.nz/international-tax/individuals/tax-residency-status-for-individuals,Inland Revenue,auto,published,/nz/tax/overseas-tax/tax-residency-new-zealand/|/nz/tax/overseas-tax/foreign-investment-funds-new-zealand/|/nz/tax/income-tax/donation-tax-credits-new-zealand/,foreign-investment-fund|tax-code
+NZ,Bright-line test,,brightline test|bright-line,"A rule taxing the profit on a residential property sold within a set period after purchase, unless an exclusion or rollover relief applies.","The bright-line test is a tax rule for residential property. Selling a residential property inside a set span of time, the bright-line period, makes the profit taxable. An exclusion or rollover relief can change that. New Zealand tax residents who trade in residential property abroad come under it too.
+
+## The bright-line period
+
+A start date and an end date mark the period, and the test checks whether the end date comes within the set time after the start date. In a standard purchase, the period starts when title to the property is transferred to the buyer, generally at settlement. In a standard sale it ends on entering a binding sale and purchase agreement. Other purchases (off the plan, for instance) and other disposals (such as gifting) follow different rules. The length of the period is different for properties sold before 1 July 2024.
+
+## Reporting
+
+Inland Revenue (IRD) offers a property tax decision tool for working out whether a sale is taxable under any of the property rules. Taxable sales are reported on a Bright-line property sale information form, the IR833, and in the income tax return.",https://www.ird.govt.nz/property/buying-and-selling/when-you-need-to-pay/the-brightline-test,Inland Revenue,auto,published,/nz/tax/gst-and-property-tax/bright-line-test/|/nz/tax/gst-and-property-tax/rental-income-tax-new-zealand/|/nz/tax/gst-and-property-tax/rental-property-interest-deductions-new-zealand/|/nz/tax/income-tax/provisional-tax-new-zealand/,provisional-tax|tax-residency
+NZ,Prescribed investor rate,,PIR|prescribed investor rates,"The rate of tax chosen on income from a portfolio investment entity, based on the last two years' earnings.","A prescribed investor rate (PIR) is what taxes income from a portfolio investment entity (PIE). Investing in a PIE usually means choosing a PIR too. The past two years' earnings decide which rate applies, and Inland Revenue (IRD) has a tool for finding it.
+
+## Choosing and giving it
+
+A small number of set rates exist, and zero is not one of them. If the PIE is not given the PIR, the default rate, which is the highest, applies. Giving a PIR that is wrong may mean extra tax when the year ends. The PIE also needs the investor's IRD number.
+
+## Withdrawing
+
+Taking out the whole investment partway through a quarter could mean tax at year end. The cause is a PIE that files each quarter and applies a zero rate when it calculates the tax.",https://www.ird.govt.nz/income-tax/income-tax-for-individuals/types-of-individual-income/portfolio-investment-entity-income-for-individuals/nz-residents,Inland Revenue,auto,published,/nz/savings-and-investments/investing/pie-tax-rates/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/,portfolio-investment-entity|kiwisaver
+NZ,Imputation credits,,imputation credit|imputed dividends,Credits attached to a company's dividends that stand for income tax the company has already paid. Shareholders use them to pay tax on the dividend.,"Dividends from a company usually carry imputation credits. Those credits stand for income tax the company has paid, and a shareholder uses them towards the tax on the dividends.
+
+## Fully and partly imputed dividends
+
+If the company has not paid enough tax to impute the dividend fully, resident withholding tax should come off it. Tax residents of New Zealand are taxed on interest and dividends wherever they arise, at home or abroad, from bank accounts and investments.
+
+## For companies
+
+A company records the tax it has paid, and the tax it has passed on to shareholders or had refunded, in an imputation credit account. Credits can go on each dollar of dividend up to a maximum ratio. The first dividend paid in a tax year fixes the ratio for the rest of that year.",https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/types-of-business-income/interest-and-dividends,Inland Revenue,auto,published,/nz/savings-and-investments/investing/dividends-and-imputation-credits-new-zealand/|/nz/savings-and-investments/savings-accounts/resident-withholding-tax-on-interest/,resident-withholding-tax|portfolio-investment-entity
+NZ,Portfolio investment entity,,PIE|PIEs|portfolio investment entities,"A managed fund with special tax rules. It pays tax on the investor's behalf at a rate they choose, and a KiwiSaver scheme might be one.","Retirement saving is what a portfolio investment entity (PIE) is meant to encourage. It is a managed fund, and a KiwiSaver scheme may be a PIE. Investors give the PIE their IRD number, and for new investments there is a set time to do it before the account is closed.
+
+## How tax works
+
+A prescribed investor rate (PIR) is usually also chosen, and the PIE pays tax on the investor's income at that rate. The past two years' earnings decide the rate. A default rate applies if no PIR is given, and a wrong PIR may mean further tax at year end.
+
+## Withdrawing
+
+Tax can be owing at the end of the year after withdrawing a whole investment during a quarter. This happens where the PIE files quarterly and works out the tax at a zero rate.",https://www.ird.govt.nz/income-tax/income-tax-for-individuals/types-of-individual-income/portfolio-investment-entity-income-for-individuals/nz-residents,Inland Revenue,auto,published,/nz/savings-and-investments/investing/pie-tax-rates/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/|/nz/savings-and-investments/savings-accounts/resident-withholding-tax-on-interest/,prescribed-investor-rate|kiwisaver|imputation-credits
+NZ,Resident withholding tax,,RWT,"Tax that the payer of interest or dividends deducts before paying you. The bank or fund manager withholds it, and income is squared up at the end of the year.","Before paying interest or dividends, the payer withholds resident withholding tax (RWT). For a New Zealand tax resident, bank and investment interest and dividends are taxable, home or abroad. The payer, a bank or fund manager for example, takes RWT off the payment before it reaches the person.
+
+## How much is deducted
+
+Three things set the RWT deduction: the person's tax status, what sort of interest or dividends they receive, and what they have told the payer. For an individual, interest from a savings account or term deposit is taxed at an RWT rate that depends on income and is chosen by the person; failing a choice, the default rate applies. Dividends and unit trust distributions share one RWT rate. For portfolio investment entities the rate changes with the kind of fund. A higher non-declaration rate applies where the interest payer has not been given the IRD number.
+
+## Reporting
+
+The year's end is when income is squared up to check the right tax was paid. Payers report all investment income to Inland Revenue (IRD) at regular intervals, and myIR shows the income and tax withheld.",https://www.ird.govt.nz/income-tax/withholding-taxes/resident-withholding-tax-rwt,Inland Revenue,auto,published,/nz/savings-and-investments/savings-accounts/resident-withholding-tax-on-interest/|/nz/savings-and-investments/investing/dividends-and-imputation-credits-new-zealand/,imputation-credits|portfolio-investment-entity|tax-code
+NZ,Foreign investment fund,,FIF|FIFs|foreign investment funds,"An overseas investment, a foreign company or unit trust for instance, that has its own tax rules. An investor can be treated as having income before any money arrives.","Offshore investments that have their own tax rules are called foreign investment funds (FIFs). Four kinds exist:
+
+- a foreign company
+- a foreign unit trust
+- a foreign superannuation scheme
+- the insurer of a foreign life policy
+
+## FIF income
+
+FIF income is attributed to the investor, so FIF income can arise before any money is received. Several exemptions exist. If none applies, one of several methods is used to work out FIF income:
+
+- the fair dividend rate method
+- the comparative value method
+- the cost method
+- the deemed rate of return
+- the revenue account method
+- the attributable FIF income method
+
+## Disclosing an interest
+
+Disclosure of a FIF interest is often required, normally in the tax return. Three details go with it. The first is the investment's name. The second is where it is incorporated or tax resident. Finally comes value: what the interest was worth in New Zealand dollars when the income year began or ended. Exemptions may remove the duty to disclose.",https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/types-of-business-income/foreign-investment-funds-fifs,Inland Revenue,auto,published,/nz/tax/overseas-tax/foreign-investment-funds-new-zealand/|/nz/tax/overseas-tax/tax-residency-new-zealand/,tax-residency|portfolio-investment-entity
+NZ,KiwiSaver,,,"Retirement saving linked to work, joined by choice and managed by independent providers. A member picks the provider and the contribution rate.","KiwiSaver savings are managed by independent providers, and members decide which one. Membership is voluntary and linked to work. Citizens and permanent residents who live (or usually live) in New Zealand are eligible, and members still qualify for New Zealand Superannuation at the qualifying age.
+
+## Joining
+
+Automatic enrolment happens when a person is eligible, starts work with a new employer and is within the enrolment age range. An eligible non-member has two ways in: through an employer, or straight with a provider. People enrolled automatically can stay in or opt out.
+
+## Contributions
+
+Contributions come from wage deductions, as a percentage of before-tax pay chosen from a small set of rates. The employer deducts the default rate where no choice is made. A government contribution is part of the scheme, and savings can be accessed early in some situations, such as buying a first home or serious financial hardship.",https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/how-kiwisaver-works,Inland Revenue,auto,published,/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-government-contribution/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-first-home-withdrawal/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-withdrawal-at-65/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-savings-suspension/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-hardship-withdrawal/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-moving-overseas/|/nz/savings-and-investments/investing/pie-tax-rates/|/nz/work-and-benefits/pay-and-leave/minimum-wage-new-zealand/,portfolio-investment-entity|new-zealand-superannuation
+NZ,Minimum wage,,,"The lowest hourly pay rate an employer can legally pay an employee. Adults, people starting out and trainees have different rates.","No employee can lawfully be paid less than the minimum wage, unless an exception applies. Three main rates exist:
+
+- the adult minimum wage, for employees who are old enough and neither starting out nor a trainee
+- the starting-out wage, for some younger employees in specific situations
+- the training wage, for some employees completing a set amount of industry training
+
+## Who it does not apply to
+
+Employees under a set age have no minimum wage. Others outside it are a member of a charitable institution working as a member, a prisoner in custody, and an employee whose disability limits their ability to do the work where the employer holds a minimum wage exemption permit. Travel between clients for home and community support employees is covered by a separate agreement.
+
+## Other pay
+
+Extra pay, for callouts for example, is negotiated by the employer in the employment agreement. The rates are on the Minimum Wage page here.",https://www.employment.govt.nz/pay-and-hours/pay-and-wages/minimum-wage/minimum-wage-rates-and-types,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/minimum-wage-new-zealand/|/nz/work-and-benefits/pay-and-leave/trial-periods-new-zealand/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/,employment-agreement|trial-period
+NZ,Annual holidays,,annual holiday|annual leave,Paid time off that employees become entitled to after working for an employer for a set period. An employer cannot give less than the legal minimum.,"Annual holidays, or annual leave, are a paid entitlement. Every year, employees must get at least the legal minimum of paid annual holidays. Employers also have to keep accurate records of entitlements and of holidays taken.
+
+## What employers must do
+
+An employer's duties are:
+
+- giving all employees at least the minimum paid holidays each year
+- being reasonable when considering requests to take holidays
+- keeping accurate records to track entitlements and payments
+
+Giving less than the minimum is not allowed, even if the employment agreement says so.
+
+## How entitlement works
+
+A full year of continuous work for the employer is what makes an employee entitled to the minimum. An employer can choose to give more, and writes this into the employment agreement. The length of the entitlement is on the Annual Holidays page here.",https://www.employment.govt.nz/leave-and-holidays/annual-holidays/managing-annual-holidays,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/annual-holidays-new-zealand/|/nz/work-and-benefits/pay-and-leave/public-holidays-and-anniversary-days/|/nz/work-and-benefits/pay-and-leave/redundancy-and-notice-periods/|/nz/work-and-benefits/pay-and-leave/family-violence-leave-new-zealand/,employment-agreement|redundancy
+NZ,Trial period,,trial periods|90-day trial,A set period at the start of a new employee's job in which the employer can see whether they are suitable. It is agreed in writing and has limits.,"A trial period gives the employer a fixed stretch of time to judge whether a new hire suits the job. Employer and employee can agree on one if three things hold: it does not run longer than the legal maximum, the employee has not worked for the employer before, and it comes at the start of the employment.
+
+## Compared with a probationary period
+
+A probationary period can be chosen instead. There is no length limit. Staff starting a new role can be put on one even if they already work for the employer, or have done before. The dismissal rules differ. Migrant workers who hold an Accredited Employer Work Visa cannot be put on a trial period, under Immigration New Zealand's rules.
+
+## Before it starts
+
+Several steps come first, ahead of the start of work and of the trial period. The maximum length is on the Trial Periods page here.",https://www.employment.govt.nz/starting-employment/hiring/trial-periods,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/trial-periods-new-zealand/|/nz/work-and-benefits/pay-and-leave/redundancy-and-notice-periods/,employment-agreement|redundancy
+NZ,Redundancy,,,Loss of a job because the position is no longer required. A set process governs how the employer goes about it.,"Redundancy happens when the role itself is no longer needed, which is described as the role being disestablished. A workplace change or restructure, in which the employer cuts or reshapes its workforce, is one way it arises. Either way, a redundancy process must be followed.
+
+## Related cases
+
+Redeployment, or technical redundancy, means the employee goes into another suitable role instead, and the redundancy process still applies in full. Voluntary redundancy is also possible, with the employer inviting employees to say whether they would like to leave during a workplace change.
+
+## When a business changes hands
+
+Selling a business, wholly or in part, may leave an employee doing the same job for the buyer. The law treats that as a technical redundancy, with its own rules. Liquidation or bankruptcy of the employer can cost an employee their job. The Redundancy and Notice Periods page here covers notice periods and payments.",https://www.employment.govt.nz/ending-employment/redundancy,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/redundancy-and-notice-periods/|/nz/work-and-benefits/pay-and-leave/annual-holidays-new-zealand/,employment-agreement|annual-holidays
+NZ,Employment agreement,,employment agreements,A written document setting out the terms and conditions of someone's employment. Every employee must have one.,"An employment agreement records the terms and conditions of the job, and it has to be in writing for every employee. Each employee must be handed a written agreement by the employer, spelling out what the job expects of them and what they are owed in return.
+
+## Collective and individual agreements
+
+Employment agreements can be collective or individual, and Employment New Zealand sets out what an individual agreement must include. Employees can negotiate additional terms and conditions with the employer, and the minimum employment rights are theirs even if the agreement does not mention them.
+
+## Other terms
+
+Other contractual documents can form part of an agreement. An employer may give more than the legal minimum, extra annual holidays for example, provided it is written into the agreement. A restraint of trade clause can also be included.",https://www.employment.govt.nz/starting-employment/employment-agreements,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/trial-periods-new-zealand/|/nz/work-and-benefits/pay-and-leave/rest-and-meal-breaks-new-zealand/|/nz/work-and-benefits/pay-and-leave/minimum-wage-new-zealand/|/nz/work-and-benefits/pay-and-leave/annual-holidays-new-zealand/|/nz/work-and-benefits/pay-and-leave/sick-and-bereavement-leave/|/nz/work-and-benefits/pay-and-leave/redundancy-and-notice-periods/|/nz/work-and-benefits/pay-and-leave/public-holidays-and-anniversary-days/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-savings-suspension/,annual-holidays|minimum-wage|trial-period
+NZ,Working for Families tax credits,,Working for Families,"Payments for people who care for a dependent child. There are several types, including Best Start, paid by Inland Revenue.","Working for Families is a group of payments for people caring for a dependent child. Several kinds exist, Best Start among them, and which ones can be received depends on circumstances and on how other government payments affect entitlement.
+
+## Who can get it
+
+Qualifying means being old enough, caring for a dependent child, being the principal caregiver and meeting residency requirements. An overview explains the payment options, what family income means, and whether Inland Revenue (IRD) or the Ministry of Social Development manages the payments.
+
+## Keeping it up to date
+
+Payments can be taken in instalments through the year, weekly or fortnightly. Details have to be updated when family situation, income or working hours change, and yearly review and assessment processes apply. Inland Revenue also has a calculator and chart for estimating entitlement.",https://www.ird.govt.nz/working-for-families,Inland Revenue,auto,published,/nz/work-and-benefits/benefits/working-for-families-tax-credits/|/nz/work-and-benefits/benefits/best-start-tax-credit/|/nz/tax/income-tax/independent-earner-tax-credit/|/nz/tax/overseas-tax/tax-residency-new-zealand/|/nz/work-and-benefits/benefits/child-support/|/nz/savings-and-investments/investing/pie-tax-rates/,accommodation-supplement|jobseeker-support
+NZ,Accommodation Supplement,,,"Weekly money for housing: rent, board, or the costs that come with owning your home. Income, assets and housing costs all affect it.","Money for rent, board or home ownership costs is paid weekly through Accommodation Supplement. No tax is deducted from it.
+
+## Who can get it
+
+Several things bear on eligibility:
+
+- accommodation costs above a minimum amount
+- being old enough
+- citizenship or permanent residence, with New Zealand as the usual home and an intention to stay
+- not renting public (social) housing from Kāinga Ora or an approved community housing provider
+
+Income received by the person and their partner counts, as do their money and assets and any payments from boarders or renters.
+
+## Limits
+
+Minimum accommodation costs are set by the Accommodation Supplement entry threshold, and asset limits depend on whether the person is single or in a couple. The amounts are on the Accommodation Supplement page here.",https://www.workandincome.govt.nz/products/a-z-benefits/accommodation-supplement,Work and Income,auto,published,/nz/work-and-benefits/benefits/accommodation-supplement/|/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/|/nz/work-and-benefits/benefits/temporary-additional-support/,jobseeker-support|tenancy-bond
+NZ,Jobseeker Support,,,"A weekly payment from Work and Income for people looking for work, working part time and wanting more, or unable to work fully because of health or disability.","Work and Income pays Jobseeker Support weekly. Age, residency status, the person's ability to work and the income of the person and any partner all feed into eligibility.
+
+## Who can get it
+
+The person must be one of:
+
+- unemployed and looking for full-time work
+- working part time and seeking more work
+- reducing hours, or stopping work for a time, because of a disability, injury or health condition
+
+Full-time students are excluded, though help may come from StudyLink. Age rules depend on whether there are dependent children, and for the youngest applicants may depend on how much income their parents have.
+
+## While you get it
+
+Qualifying residents are citizens and people on a residence class visa, once they have lived here without a break for a set time. Obligations, things to be done while receiving it, apply, and re-applying is needed at regular intervals for as long as support is still needed. The amounts are on the Jobseeker Support page here.",https://www.workandincome.govt.nz/products/a-z-benefits/jobseeker-support.html,Work and Income,auto,published,/nz/work-and-benefits/benefits/jobseeker-support/|/nz/work-and-benefits/benefits/temporary-additional-support/|/nz/work-and-benefits/benefits/accommodation-supplement/|/nz/work-and-benefits/benefits/sole-parent-support/|/nz/work-and-benefits/benefits/winter-energy-payment/|/nz/work-and-benefits/benefits/supported-living-payment/,accommodation-supplement|new-zealand-superannuation
+NZ,New Zealand Superannuation,,NZ Super|NZ Superannuation,"A payment for people at or above the qualifying age who meet residence rules. It can be received while working, and by KiwiSaver members.","New Zealand Superannuation (NZ Super) is paid by Work and Income to older New Zealanders. Applying requires meeting certain criteria, and Work and Income offers a step-by-step guide on whether a person may qualify for NZ Super or Veteran's Pension.
+
+## Who can get it
+
+The person must have reached the qualifying age and be either a New Zealand citizen or a New Zealand permanent resident or holder of a New Zealand residence class visa. They also need to be ordinarily resident, when they apply, in one of these places:
+
+- New Zealand
+- the Cook Islands
+- Niue
+- Tokelau
+
+A certain amount of time lived in New Zealand is needed too.
+
+## Working and other payments
+
+Working does not stop NZ Super, though payments may be smaller after tax if a tax code change is needed. KiwiSaver members are also still entitled to NZ Super at the qualifying age.",https://www.workandincome.govt.nz/eligibility/seniors/superannuation/who-can-get-it,Work and Income,auto,published,/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-withdrawal-at-65/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/|/nz/tax/income-tax/tax-codes-new-zealand/|/nz/work-and-benefits/benefits/accommodation-supplement/|/nz/work-and-benefits/benefits/winter-energy-payment/|/nz/tax/income-tax/independent-earner-tax-credit/|/nz/work-and-benefits/benefits/disability-allowance/|/nz/tax/income-tax/income-tax-rates-new-zealand/,kiwisaver|tax-code|accommodation-supplement
+NZ,Tenancy bond,,bond|tenancy bonds|rental bond|general bond,"A sum that a tenant can be asked to pay when a tenancy begins. The landlord lodges it with Tenancy Services, and it covers any amounts owing when the tenancy ends.","A landlord may charge a tenant a general bond when a tenancy starts. The tenant pays it, and the landlord lodges it with Tenancy Services, which holds it for the tenancy. At the end it covers any money owed, and if nothing is owed the tenant should get the bond back.
+
+## Pet bonds
+
+Where the landlord has agreed to a tenant keeping a pet, a pet bond can be charged. It goes to Tenancy Services in the same way and covers pet-related damage beyond fair wear and tear. When there is no pet-related damage, the tenant should get it back when the tenancy ends or when they stop keeping the pet, whichever is first.
+
+## The process
+
+Tenancy Services explains the rules for charging each type of bond, and the bond process. The limits on how much can be charged are on the Tenancy Bonds and Rent Increases page here.",https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/,Tenancy Services,auto,published,/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/|/nz/mortgages-and-property/renting/ending-a-tenancy-new-zealand/|/nz/mortgages-and-property/renting/boarding-houses/,periodic-tenancy|accommodation-supplement
+NZ,Periodic tenancy,,periodic tenancies,A tenancy that carries on until the landlord or tenant ends it by written notice. The notice period depends on who ends it and why.,"A periodic tenancy runs until the landlord or the tenant ends it, and either must give written notice. How long the notice has to be depends on who ends the tenancy and for what reason.
+
+## Notice from a tenant
+
+A tenant has to give a set number of days' written notice, unless the landlord agrees to less, in which case the agreement should be in writing. Where several tenants are on the agreement, notice from just one ends the tenancy for all of them.
+
+## Notice from a landlord
+
+A landlord can end a periodic tenancy without giving a reason by using a longer notice period, as long as the notice is not retaliation. Specific reasons allow a shorter period:
+
+- the property is wanted as the main home of the owner or one of their family
+- the landlord's employees or contractors will use the property
+- the property has been sold on terms requiring vacant possession
+
+Overdue rent can lead to a notice as well.
+
+## Giving notice
+
+A notice has to be in writing, state the date the tenancy ends and be signed by the person giving it. Tenancy Services has templates for each situation. The notice periods are on the Ending a Tenancy page here.",https://www.tenancy.govt.nz/ending-a-tenancy/giving-notice-to-end-tenancy/ending-a-periodic-tenancy/,Tenancy Services,auto,published,/nz/mortgages-and-property/renting/ending-a-tenancy-new-zealand/|/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/,tenancy-bond
+NZ,Supported Living Payment,,SLP,"Weekly help from Work and Income for anyone with a significant health condition, injury or disability, or caring for someone who has one.","Work and Income pays Supported Living Payment weekly. It is there for people with a significant health condition, injury or disability, or who care for someone with one.
+
+## Who can get it
+
+As a rule the person must be a New Zealand citizen, permanent resident or holder of a residence class visa, have lived continuously in New Zealand for a set time since then, and be ordinarily resident in New Zealand when applying. Their and their partner's income may also matter. Further criteria depend on the reason for applying. If the reason is the applicant's own health, an age requirement applies. They must also be totally blind, or permanently and severely limited in the work they can do. Someone caring full-time for another person must meet other criteria.
+
+## What you get
+
+The reason for applying, the person's situation and how much they and their partner earn decide the amount. Work and Income sometimes leaves part of the income out of account. The Winter Energy Payment, paid across the winter months, also reaches recipients automatically.",https://www.workandincome.govt.nz/products/a-z-benefits/supported-living-payment.html,Work and Income,auto,published,/nz/work-and-benefits/benefits/supported-living-payment/|/nz/work-and-benefits/benefits/disability-allowance/|/nz/work-and-benefits/benefits/accommodation-supplement/|/nz/work-and-benefits/benefits/winter-energy-payment/|/nz/work-and-benefits/pay-and-leave/minimum-wage-new-zealand/,disability-allowance|winter-energy-payment|temporary-additional-support
+NZ,Temporary Additional Support,,TAS,Weekly help for people whose money falls short of covering essential living costs. Benefit status makes no difference.,"People short of money for essential living costs can be paid Temporary Additional Support each week. Qualifying does not depend on being on a benefit.
+
+## Who can get it
+
+Several things bear on eligibility:
+
+- being old enough
+- citizenship or permanent residence, with New Zealand as the usual home and a plan to remain
+- having essential costs with no other way of paying them
+- not already getting Special Benefit
+
+Other factors matter too: how much the person and their partner earn, money or assets held by either, whether Work and Income can help in other ways, the kinds of essential costs being paid, and what the person is doing to cut costs or raise income.
+
+## Essential costs
+
+Costs count when they are ongoing, regular and essential to daily living. Three groups are named: accommodation (rent, board, home ownership), child support assessed by formula and paid through Inland Revenue, and costs of working such as public transport to work and childcare while the caregiver is in work.
+
+## Staying on it
+
+Payment is for a set period, and anyone who still needs it afterwards must re-apply. Work and Income has to be told if costs change, and changes to other payments, such as Jobseeker Support, Supported Living Payment, Accommodation Supplement or Disability Allowance, can alter the amount.",https://www.workandincome.govt.nz/products/a-z-benefits/temporary-additional-support.html,Work and Income,auto,published,/nz/work-and-benefits/benefits/temporary-additional-support/|/nz/work-and-benefits/benefits/accommodation-supplement/,accommodation-supplement|jobseeker-support|supported-living-payment|disability-allowance
+NZ,Sole Parent Support,,,"Work and Income pays this each week to give single parents a route into part-time work, or into preparing for work later on.","Work and Income pays Sole Parent Support every week to single parents, to help them into part-time work or toward being ready for work later. Help with education and training can come with it. One parent or caregiver only can receive it, and sharing the child's care may change what is paid.
+
+## Who can get it
+
+Applicants need to be old enough, to be raising one or more dependent children under a set age as a single parent or caregiver, and to be outside a relationship without adequate financial support. A Young Parent Payment may be available to younger people. The person must also be a New Zealand citizen, permanent resident or residence visa holder, have lived continuously in New Zealand for a set time, and be ordinarily resident in New Zealand when applying.
+
+## What it is for
+
+While the youngest child is very young, the payment is aimed at getting the parent ready for future work. Once the child is older it supports finding part-time work. Work and Income has a tool for checking what a person might get.",https://www.workandincome.govt.nz/products/a-z-benefits/sole-parent-support.html,Work and Income,auto,published,/nz/work-and-benefits/benefits/sole-parent-support/|/nz/work-and-benefits/benefits/working-for-families-tax-credits/|/nz/work-and-benefits/benefits/winter-energy-payment/,working-for-families-tax-credits|child-support|temporary-additional-support
+NZ,Disability Allowance,,,"Weekly help for people whose disability brings regular, ongoing costs. Receiving a benefit is not a condition.","Work and Income pays Disability Allowance weekly to people whose disability causes regular, ongoing costs. Examples are doctor or hospital visits, medicines, extra clothing and travel. No benefit is needed to qualify.
+
+## Who can get it
+
+Eligibility needs a disability likely to last for a set minimum time, regular ongoing costs because of it that no other agency fully covers, no Residential Care Subsidy, and being a New Zealand citizen or permanent resident who normally lives in New Zealand and intends to stay. How much the person and their partner earn also matters, but the income limits apply only to people on New Zealand Superannuation or without a main benefit.
+
+## Applying for someone else
+
+A child who is financially dependent on the applicant can be applied for, provided the child meets the criteria apart from the income limits. Someone who has been appointed another person's agent by form can apply for that person. The limits are on the Disability Allowance page here.",https://www.workandincome.govt.nz/products/a-z-benefits/disability-allowance.html,Work and Income,auto,published,/nz/work-and-benefits/benefits/disability-allowance/|/nz/work-and-benefits/benefits/supported-living-payment/|/nz/work-and-benefits/benefits/temporary-additional-support/,supported-living-payment|new-zealand-superannuation|temporary-additional-support
+NZ,Winter Energy Payment,,,"An extra payment towards heating the home over winter, paid automatically to people on a main benefit or pension.","Heating a home costs more in winter, and the Winter Energy Payment is extra money for that. Anyone on a main benefit or pension is covered, and so is Jobseeker Support Student Hardship. Nothing has to be applied for: someone who meets the criteria is paid automatically over a set period each winter.
+
+## Who gets it
+
+People on main benefits and pensions receive it, New Zealand Superannuation and Veteran's Pension included. Supported Living Payment recipients get it automatically too. The amounts are on the Winter Energy Payment page here.
+
+## When it ends
+
+The final payments, whether full or partial depending on the payment cycle, come when the payment period finishes, and the first payment without it follows. Where a benefit redirection pays for power costs, Work and Income suggests reviewing it if usage changes as winter eases. Anyone worried about managing afterwards can find other help listed by Work and Income.",https://www.workandincome.govt.nz/products/a-z-benefits/winter-energy-payment.html,Work and Income,auto,published,/nz/work-and-benefits/benefits/winter-energy-payment/|/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/|/nz/work-and-benefits/benefits/jobseeker-support/|/nz/work-and-benefits/benefits/supported-living-payment/|/nz/work-and-benefits/benefits/sole-parent-support/,new-zealand-superannuation|jobseeker-support|supported-living-payment|veterans-pension
+NZ,Veteran's Pension,veterans-pension,Veterans Pension,Paid every two weeks to veterans whose operational service in the New Zealand Armed Forces qualifies.,"Work and Income pays Veteran's Pension, fortnightly, to ex-service people whose operational service with the New Zealand Armed Forces qualifies.
+
+## How it relates to New Zealand Superannuation
+
+Work and Income provides a step-by-step guide to help people find out whether New Zealand Superannuation or Veteran's Pension may be available to them. There are other effects too. The independent earner tax credit cannot be received by someone on Veteran's Pension, and Veteran's Pension recipients are automatically among those paid the Winter Energy Payment.
+
+## More information
+
+Rates and conditions are published on Work and Income's Veteran's Pension page, and the page here sits alongside the New Zealand Superannuation page.",https://www.workandincome.govt.nz/products/a-z-benefits/veterans-pension.html,Work and Income,auto,published,/nz/kiwisaver-and-retirement/nz-super/veterans-pension/|/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/|/nz/tax/income-tax/independent-earner-tax-credit/|/nz/tax/income-tax/tax-codes-new-zealand/|/nz/work-and-benefits/benefits/accommodation-supplement/|/nz/work-and-benefits/benefits/winter-energy-payment/|/nz/tax/income-tax/income-tax-rates-new-zealand/,new-zealand-superannuation|winter-energy-payment|independent-earner-tax-credit
+NZ,Best Start tax credit,,Best Start,A Working for Families payment giving extra support to a family in the first years of a child's life.,"Families get extra help through Best Start payments in the early years of a child's life. They are one of four kinds of Working for Families payment.
+
+## How to get it
+
+Registration for Working for Families is needed first. Someone already receiving Working for Families who has a baby may qualify for Best Start, and only needs to tell Inland Revenue (IRD) about the new child. Anyone not registered can check whether they meet the requirements for Working for Families.
+
+## How it works
+
+Which rules apply depends on when the child was born. For children born from a set date, the weekly payment is reduced once family income is over a threshold. For children born before that date, the first year does not depend on family income, and in the second and third years the weekly payment reduces above the threshold. The amounts are on the Best Start Tax Credit page here.",https://www.ird.govt.nz/working-for-families/types/best-start,Inland Revenue,auto,published,/nz/work-and-benefits/benefits/best-start-tax-credit/|/nz/work-and-benefits/benefits/working-for-families-tax-credits/|/nz/work-and-benefits/pay-and-leave/paid-parental-leave/|/nz/tax/overseas-tax/tax-residency-new-zealand/,working-for-families-tax-credits|paid-parental-leave
+NZ,Child support,,,"Money paid towards the cost of raising a child by a parent who does not live with the child, or who shares care with someone else.","Child support helps with what a child costs to raise. It is paid by a parent who lives apart from the child, or who shares the child's care with another person.
+
+## Who is involved
+
+The liable parent, also called the paying parent, makes the payments. Whoever receives them is the receiving carer. Where the receiving carer is a grandparent, friend or other relative rather than a parent, the label non-parent carer is used as well.
+
+## Types
+
+Child support in New Zealand can be set up in several ways, including:
+
+- a private agreement, in which the parents settle the amount and manage payments themselves, with no involvement from Inland Revenue (IRD)
+- a voluntary agreement, in which the parents decide the amount and register it with IRD, which collects the money
+- a formula assessment
+
+## Not the same as Working for Families
+
+Working for Families is something else: government payments that support a family. After a separation, both it and child support may be received at once.",https://www.ird.govt.nz/child-support/overview,Inland Revenue,auto,published,/nz/work-and-benefits/benefits/child-support/|/nz/work-and-benefits/benefits/sole-parent-support/|/nz/work-and-benefits/benefits/temporary-additional-support/|/nz/work-and-benefits/benefits/supported-living-payment/|/nz/work-and-benefits/pay-and-leave/paid-parental-leave/,working-for-families-tax-credits|sole-parent-support|temporary-additional-support
+NZ,ACC earners' levy,,ACC earners levy|earners' levy|earners levy,A levy paid by all employees towards the cost of injuries that are not work-related. Inland Revenue collects it for ACC.,"Every employee pays an earners' levy to ACC. It helps cover injuries that did not happen at work, and Inland Revenue (IRD) collects it for the Accident Compensation Corporation (ACC).
+
+## How it is collected
+
+PAYE takes the levy out of pay along with tax. Nearly all employee earnings that attract PAYE are liable, and the amount is fixed.
+
+## How it is set
+
+A flat rate is charged each year on earnings up to a maximum prescribed annually, which caps how much levy can be payable in a year. The rate and the maximum are on the ACC Earners' Levy page here.",https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/about-tax-codes,Inland Revenue,auto,published,/nz/tax/income-tax/acc-earners-levy/|/nz/tax/income-tax/tax-codes-new-zealand/|/nz/tax/income-tax/income-tax-rates-new-zealand/,tax-code|secondary-tax-code
+NZ,Student loan interest,,student loan interest,"Interest charged on a student loan. Customers based in New Zealand have an interest-free loan, and customers based overseas are charged interest.","A student loan is interest-free for a customer based in New Zealand. Interest is added once a customer becomes overseas-based, although it is not charged in some situations.
+
+## How interest is added
+
+Inland Revenue (IRD) works out overseas-based interest every day, on the loan balance and at the interest rate in force. myIR may display it, yet it does not become part of the loan until 31 March has passed. Each tax year, from 1 April, has its own rate.
+
+## Late payment interest
+
+IRD may charge late payment interest when payments are not made on time. It is charged only on the overdue amount, and only when that amount is above a minimum, and it continues until the person has caught up. On the rest of the loan, the standard interest rate carries on. In some situations reduced late payment interest rates apply. The rates are on the Student Loan Interest and Fees page here.",https://www.ird.govt.nz/student-loans/tracking-my-student-loan-balance/student-loan-interest-and-fees,Inland Revenue,auto,published,/nz/tax/study-loans/student-loan-interest-and-fees-new-zealand/|/nz/tax/income-tax/income-tax-rates-new-zealand/,tax-code
+NZ,Independent earner tax credit,,IETC,"A tax credit for New Zealand tax residents whose income in a tax year is within a set band, if they do not receive certain other payments.","New Zealand tax residents who earn within a set income band in a tax year can get the independent earner tax credit (IETC).
+
+## Which income counts
+
+The credit can be earned on income from:
+
+- salary or wages
+- Student Allowance
+- veterans' weekly compensation payments
+- ACC compensation payments
+- paid parental leave
+- investments
+- self-employment
+- a business run through a trust
+- other types of business income
+
+## Who cannot get it
+
+It is not available to anyone who, or whose partner, is entitled to and receives Working for Families, who receives an income-tested benefit, who receives New Zealand Superannuation or a Veteran's Pension, or who receives an overseas equivalent of any of these. Entitlement is worked out in whole months, so receiving one of those payments at any time in a month rules out the whole month.
+
+## How much
+
+A set weekly amount is the entitlement within the band, and it reduces for each dollar earned above the top of the band. The amounts are on the Independent Earner Tax Credit page here.",https://www.ird.govt.nz/income-tax/income-tax-for-individuals/individual-tax-credits/independent-earner-tax-credit-ietc,Inland Revenue,auto,published,/nz/tax/income-tax/independent-earner-tax-credit/|/nz/tax/income-tax/tax-codes-new-zealand/,tax-code|working-for-families-tax-credits|new-zealand-superannuation
+NZ,Donation tax credit,,donation tax credits,"A tax credit individuals can claim on eligible donations to approved donee organisations, provided they kept the right receipts.","A donation of at least a minimum amount to an approved donee organisation can earn a tax credit, as long as correct receipts have been kept to back up the claim. The credit is a fraction of what eligible donations are worth, and it cannot go beyond taxable income.
+
+## What counts
+
+Giving counts as a donation only if it is voluntary, in money, and brings the donor no direct benefit. Charities, religious organisations, schools and kindergartens are among the donee organisations, and a list of approved ones exists. Not claimable:
+
+- childcare or housekeeper payments
+- donations made through payroll giving at work
+- non-monetary gifts such as food or artworks
+- donations that give a direct benefit to the donor or their family
+- gifts made by writing off a debt, or through a will
+
+## Who can claim
+
+Three conditions apply. Claiming has to be personal: a trust, partnership or company cannot claim this way. Taxable income was earned in the tax year. And the person was a New Zealand tax resident at some point during that year. Giving through payroll giving means the credits were already received during the year.",https://www.ird.govt.nz/income-tax/income-tax-for-individuals/individual-tax-credits/donation-tax-credits/about-donation-tax-credits,Inland Revenue,auto,published,/nz/tax/income-tax/donation-tax-credits-new-zealand/|/nz/tax/income-tax/income-tax-rates-new-zealand/,tax-residency|tax-code
+NZ,KiwiSaver government contribution,,government contribution,A yearly contribution the government pays into the KiwiSaver accounts of eligible members who contribute themselves.,"Anyone contributing to their KiwiSaver account, within a set age range and with annual taxable income at or below a limit, can receive the KiwiSaver government contribution each year. Conditions apply.
+
+## How it is paid
+
+The KiwiSaver provider applies for it once the tax year ends on 30 June. Looking at the account after July ends will show whether it is there yet, and arrival can be delayed until the end of August. A member who believes they are owed some or all of it, and cannot see it, should contact their provider, which can answer questions about the contribution or balance.
+
+## Getting the maximum
+
+Each eligible member has an annual maximum entitlement. Getting all of it means saving enough over the year to contribute at least a set amount. The maximum and that amount are on the KiwiSaver Government Contribution page here.",https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/growing-my-kiwisaver-account/getting-the-kiwisaver-government-contribution,Inland Revenue,auto,published,/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-government-contribution/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-first-home-withdrawal/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-savings-suspension/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-withdrawal-at-65/,kiwisaver|savings-suspension
+NZ,Savings suspension,,savings break|savings suspensions,"A temporary stop to KiwiSaver contributions, available after a change in circumstances or after being a member for a set time.","A savings suspension pauses KiwiSaver contributions for a while. Inland Revenue (IRD) calls it a savings break, and it can help when financial circumstances change.
+
+## When you can take one
+
+A savings suspension for a set period is open to employees who have paid contributions and have been members for a set time. No reason is needed, there is no limit on how many, and they can follow one another straight away. Members whose circumstances have changed drastically may be able to take one too.
+
+## While you are on one
+
+Employer contributions stop unless the employment agreement says otherwise. Voluntary payments may be needed to get the government contribution. Talking to the employer allows contributions to start or stop at any time during the suspension.",https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/making-changes-to-my-kiwisaver/taking-a-savings--break,Inland Revenue,auto,published,/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-savings-suspension/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-hardship-withdrawal/,kiwisaver|kiwisaver-government-contribution|employment-agreement
+NZ,First home withdrawal,,KiwiSaver first home withdrawal,A withdrawal of KiwiSaver savings that first-time home buyers may be able to make when buying their first home.,"People buying their first home may be allowed to take their KiwiSaver savings out for it. The route runs through two bodies: the KiwiSaver provider, and Kāinga Ora - Homes and Communities.
+
+## What you can withdraw
+
+Membership of KiwiSaver for a minimum period comes first. After that, what can be withdrawn is the member's contributions, the employer's contributions, the government contribution, the interest earned, and any fee subsidies received. A minimum balance has to stay in the account. Money that came across from an Australian complying superannuation scheme stays in.
+
+## Evidence
+
+To support the application through Kāinga Ora, a PDF showing income and KiwiSaver deductions can be generated in myIR, then printed or saved.",https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-funds-early/getting-my-kiwisaver-for-my-first-home,Inland Revenue,auto,published,/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-first-home-withdrawal/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/,kiwisaver|significant-financial-hardship
+NZ,Significant financial hardship,,,"A situation in which KiwiSaver savings can be withdrawn early, such as being unable to meet minimum living expenses.","Significant financial hardship can make a person eligible to withdraw KiwiSaver savings early. The correct form comes from the scheme provider. Applying to Inland Revenue (IRD) is only needed in the first months of KiwiSaver membership.
+
+## What counts
+
+Evidence of significant financial hardship has to be provided to withdraw savings. Situations that count include:
+
+- not being able to meet minimum living expenses
+- a mortgage on the family home that cannot be paid, where the lender is moving to enforce it
+- adapting the home for special needs, the person's own or a dependent family member's
+- medical bills for the person or a dependent family member
+- having a serious illness
+- funeral costs for a dependent family member that have to be met
+
+## What you can take
+
+Only the member's own contributions and the employer's contributions can be withdrawn, if the application is accepted.",https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-funds-early/getting-my-kiwisaver-funds-for-significant-financial-hardship,Inland Revenue,auto,published,/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-hardship-withdrawal/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/,kiwisaver|first-home-withdrawal
+NZ,Public holiday,,public holidays,"A day marked for its national, religious or cultural importance. Employees get a paid day off when it lands on a day they would have worked.","Public holidays are observed days of national, religious or cultural significance, and special pay rates and entitlements go with them.
+
+## Paid day off
+
+Employees are paid for the day off when a public holiday lands on an otherwise working day. That is a day the employee would have worked, if not for the holiday or for one of these:
+
+- sick leave
+- bereavement leave
+- family violence leave
+- an annual holiday
+- an alternative holiday
+
+## Related rules
+
+Further rules deal with working on a public holiday, moving one to another day, alternative holidays, and holidays landing on a weekend. Easter Sunday is among the restricted trading days for shops. The dates are on the Public Holidays and Anniversary Days page here.",https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-rights-for-employees,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/public-holidays-and-anniversary-days/|/nz/work-and-benefits/pay-and-leave/annual-holidays-new-zealand/,annual-holidays|sick-leave
+NZ,Sick leave,,,"Time off on pay for eligible employees who need to look after themselves, a partner, children or other dependants.","Eligible employees can take paid sick leave when they, their partner, their children or other dependants need care.
+
+## Who is entitled
+
+Full-time, part-time and casual employees alike are entitled each year to a set number of paid sick leave days, once eligible. Eligibility comes from working for the same employer continuously for a set time, or from working for the same employer over a set period at a minimum average number of hours, with a minimum amount of work in each week or month.
+
+## Carrying it over
+
+Sick leave can accumulate: some unused leave is carried into the next year, up to a limit. An employer cannot give less than the minimum, though it can offer more. The entitlement is on the Sick and Bereavement Leave page here.",https://www.employment.govt.nz/leave-and-holidays/sick-leave/taking-sick-leave,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/sick-and-bereavement-leave/|/nz/work-and-benefits/pay-and-leave/annual-holidays-new-zealand/|/nz/work-and-benefits/pay-and-leave/family-violence-leave-new-zealand/,bereavement-leave|family-violence-leave|annual-holidays
+NZ,Bereavement leave,,,"Time off, with pay, so that an eligible employee can grieve after a death or other loss.","Eligible employees can take bereavement leave on pay. The same continuous-work criteria as for sick leave must be met, and an employee who stops meeting them can re-qualify when they meet them again.
+
+## Minimum entitlement
+
+A minimum number of days is given for each bereavement in set circumstances. Circumstances include a miscarriage or stillbirth, and the death of an immediate family member, meaning:
+
+- a parent or child
+- a partner or spouse
+- a grandparent or grandchild
+- a brother or sister
+- a parent-in-law
+
+An employer can agree to more than the minimum, depending on the circumstances, for example when a funeral is a long way off.
+
+## Telling the employer
+
+An employee who wants leave after a bereavement should say so to the employer without delay. The entitlement is on the Sick and Bereavement Leave page here.",https://www.employment.govt.nz/leave-and-holidays/bereavement-leave/managing-bereavement-leave,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/sick-and-bereavement-leave/|/nz/work-and-benefits/pay-and-leave/family-violence-leave-new-zealand/,sick-leave|family-violence-leave
+NZ,Paid parental leave,,parental leave payments,"Payments that help while a person is off work and not earning their regular income because of a new baby, a child coming into their care, or recovery from a pregnancy.","Time off work after a new baby, a child under a set age coming into someone's care, or recovery from a pregnancy can mean paid parental leave payments, which help while the person is not earning their regular income.
+
+## How it works
+
+Stopping work is a condition, though special rules apply when a child comes into care at short notice and work cannot stop straightaway. Payments that match regular income, up to a maximum, are available for a set period while the person is off work caring for the child. They end if the person goes back to work before the period is over, or stops being the primary carer. Inland Revenue (IRD) pays them into a bank account every fortnight.
+
+## Tax
+
+As taxable salary and wages, the same as employee or self-employed income, the payments have tax taken out, and IRD pays what is left. The right tax code has to be chosen while on paid parental leave. IRD has separate information on how KiwiSaver and Working for Families interact with it.",https://www.ird.govt.nz/paid-parental-leave/overview,Inland Revenue,auto,published,/nz/work-and-benefits/pay-and-leave/paid-parental-leave/|/nz/tax/income-tax/tax-codes-new-zealand/|/nz/work-and-benefits/benefits/best-start-tax-credit/|/nz/work-and-benefits/benefits/working-for-families-tax-credits/|/nz/tax/income-tax/independent-earner-tax-credit/|/nz/tax/income-tax/income-tax-rates-new-zealand/,best-start-tax-credit|working-for-families-tax-credits|tax-code
+NZ,Family violence leave,,,"Paid leave for employees affected by family violence. Annual holidays, sick leave and bereavement leave are all separate from it.","Family violence leave is paid, and it is for employees affected by family violence, even where the person responsible lives with them. Taking it does not use up annual holidays, sick leave or bereavement leave.
+
+## Using it
+
+An employee who qualifies and needs the leave while on annual holidays may take family violence leave in place of the holiday days, and should tell the employer as soon as possible. Leave not used in the year cannot be carried over to the next. If the employee stops working for the employer, they cannot be paid out for leave not taken.
+
+## Pay
+
+The employer must pay an employee on family violence leave: their relevant daily pay, or average daily pay if it applies, for each leave day taken on an otherwise working day. The entitlement is on the Family Violence Leave page here.",https://www.employment.govt.nz/leave-and-holidays/family-violence-leave/managing-family-violence-leave,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/family-violence-leave-new-zealand/|/nz/work-and-benefits/pay-and-leave/sick-and-bereavement-leave/,sick-leave|bereavement-leave|annual-holidays
+NZ,Rest and meal breaks,,rest breaks|meal breaks|rest and meal break,"Time off during the working day. Rest breaks are paid, meal breaks are not.","Rest breaks are paid and meal breaks are not, and employees have a right to both. Rest breaks keep people working safely and productively. Breaks have to be long and frequent enough in a work period to let people rest, refresh and look after personal matters, and they should fit the length of the day.
+
+## Pay
+
+Minimum rest breaks are paid for by the employer. Minimum meal breaks are not. Both have a minimum length, shown on the Rest and Meal Breaks page here.
+
+## Compensation
+
+The set rest and meal breaks are an entitlement. Compensation in place of them is permitted only where an exemption applies. Extra breaks and facilities can be provided where practical.",https://www.employment.govt.nz/pay-and-hours/hours-and-breaks/rest-and-breaks,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/rest-and-meal-breaks-new-zealand/|/nz/work-and-benefits/pay-and-leave/trial-periods-new-zealand/,employment-agreement|minimum-wage
+NZ,Healthy homes standards,,healthy homes standard,"Rules setting a floor for rental homes in five areas: heating, insulation, ventilation, damp and drainage, and draughts.","The healthy homes standards apply to rental homes, with information for landlords from Tenancy Services. They set minimums in these areas:
+
+- heating
+- insulation
+- ventilation
+- moisture ingress and drainage
+- draught stopping
+
+The first four are described below.
+
+## The standards
+
+- **Heating:** one or more fixed heaters must be able to heat the main living room directly, and they must be a permitted type with enough capacity.
+- **Insulation:** all rental homes have needed ceiling and underfloor insulation since 1 July 2019, and the standard goes further.
+- **Ventilation:** a window or door to outdoors that can stay open is needed in every liveable space, and an extractor fan in kitchens and bathrooms.
+- **Moisture ingress and drainage:** drains, gutters and downpipes must work well.
+
+## Compliance
+
+The standards have exemptions, and there is a process for healthy homes compliance, including a compliance statement.",https://www.tenancy.govt.nz/healthy-homes/healthy-homes-standards-what-a-landlord-needs-to-know/,Tenancy Services,auto,published,/nz/mortgages-and-property/renting/healthy-homes-standards-new-zealand/|/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/|/nz/mortgages-and-property/renting/boarding-houses/,tenancy-bond|periodic-tenancy
+NZ,Boarding house tenancy,,boarding house|boarding houses,"A tenancy in a boarding house: a room or sleeping area rented under a separate agreement, with shared kitchen, bathroom and similar facilities.","'Rooms to rent' and shared accommodation are common ways boarding houses are advertised. Each tenant's agreement with the landlord is separate, and covers either a whole room or one sleeping area. The kitchen, bathroom and similar facilities are shared.
+
+## How it differs
+
+In a standard tenancy, by contrast, the tenants sign for the entire property. Two further tests apply to a boarding house: it has, or intends to have, at least a minimum number of tenants at one time, and its tenancies run, or are meant to run, for a minimum period.
+
+## Rules
+
+Tenancy Services has separate information on starting, living in and ending a boarding house tenancy, along with a checklist for landlords and tenants.",https://www.tenancy.govt.nz/starting-a-tenancy/boarding-houses/,Tenancy Services,auto,published,/nz/mortgages-and-property/renting/boarding-houses/|/nz/mortgages-and-property/renting/ending-a-tenancy-new-zealand/|/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/,tenancy-bond|periodic-tenancy
+NZ,Fixed-term tenancy,,fixed-term tenancies|fixed term tenancy,"A tenancy that runs for an agreed period. When the term ends it expires, is renewed or becomes a periodic tenancy.","A fixed-term tenancy lasts for an agreed period. Landlord and tenant have options once the term ends.
+
+## At the end of the term
+
+Either can give proper notice, within the effective period, not to continue the tenancy. Without proper notice it becomes a periodic tenancy, and correct written notice for a periodic tenancy is then needed. Renewing or extending the fixed term is also possible by agreement. If neither side acts, the tenancy rolls into a periodic tenancy automatically after the term expires, provided no correct notice has been given and nothing has been agreed to renew or extend.
+
+## Ending early
+
+As a rule, an early end to a fixed term depends on landlord and tenant both agreeing. Before signing, each should be sure that a fixed term is what they want. Tenancy Services has notice templates for the end of a fixed term.",https://www.tenancy.govt.nz/ending-a-tenancy/expiry-of-a-fixed-term/,Tenancy Services,auto,published,/nz/mortgages-and-property/renting/ending-a-tenancy-new-zealand/|/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/,periodic-tenancy|tenancy-bond

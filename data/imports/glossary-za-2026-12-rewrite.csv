@@ -1,0 +1,354 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+ZA,South African Revenue Service (SARS),south-african-revenue-service,SARS,"The national tax authority. It administers the national government's tax measures, including income tax, VAT and customs duties.","SARS says it administers every national government tax measure. Its website covers:
+
+- personal income tax
+- Value-Added Tax
+- provisional tax
+- Dividends Tax
+- Capital Gains Tax
+- Transfer Duty
+- Securities Transfer Tax
+- customs matters, such as duty-free allowances for travellers
+
+## Services
+
+Taxpayers use eFiling and the SARS Online Query System to register for tax, ask for a tax reference number, file returns and use calculators. SARS also publishes the rates and monetary amounts that this site's tax pages cover.",https://www.sars.gov.za/tax-rates/value-added-tax/,South African Revenue Service,exact,published,/za/tax/income-tax/income-tax-rates-south-africa/|/za/tax/consumption-taxes/vat-south-africa/|/za/tax/income-tax/provisional-tax-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/mortgages-and-property/buying-a-home/transfer-duty-south-africa/|/za/pensions-and-retirement/retirement-savings/two-pot-retirement-system-south-africa/|/za/pensions-and-retirement/retirement-savings/retirement-fund-deduction-south-africa/|/za/pensions-and-retirement/retirement-savings/retirement-lump-sum-tax-south-africa/|/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/|/za/tax/business-taxes/turnover-tax-south-africa/|/za/tax/business-taxes/company-and-small-business-tax-south-africa/|/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/|/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/|/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/|/za/tax/employment-tax/bursary-tax-exemption-south-africa/|/za/tax/income-tax/tax-rebates-and-thresholds-south-africa/|/za/tax/income-tax/medical-tax-credits-south-africa/|/za/tax/income-tax/interest-exemption-south-africa/|/za/tax/income-tax/income-from-two-sources-south-africa/|/za/tax/income-tax/tax-and-disability-south-africa/|/za/tax/international-tax/withholding-taxes-non-residents-south-africa/|/za/tax/investment-taxes/securities-transfer-tax-south-africa/|/za/tax/investment-taxes/dividends-tax-south-africa/|/za/tax/travel-taxes/international-air-travel-tax-south-africa/|/za/tax/travel-taxes/duty-free-allowances-travellers-south-africa/|/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/,sars-online-query-system|tax-year|income-tax-return-itr12
+ZA,Provisional tax,provisional-tax,,"A way of paying income tax in advance during the tax year, based on estimated taxable income, for people with income other than a salary.","It is not a separate tax, as SARS makes clear. It is income tax, paid early. The aim is to avoid a large tax debt when the assessment arrives, by spreading the liability over the year. It needs at least two advance payments, each based on estimated taxable income.
+
+## Payments
+
+- A third payment is optional. It is made once the tax year has closed, ahead of SARS issuing the assessment.
+- Once assessed, what was paid provisionally reduces the normal tax owed for that year.
+
+## Who pays
+
+Income that is not remuneration is what makes a person a provisional taxpayer. That leaves out most salary earners. Exempt interest below a set level does not make a person one.",https://www.sars.gov.za/types-of-tax/provisional-tax/,South African Revenue Service,auto,published,/za/tax/income-tax/interest-exemption-south-africa/|/za/tax/income-tax/provisional-tax-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/business-taxes/turnover-tax-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/,provisional-taxpayer|irp6-return|underestimation-penalty
+ZA,Provisional taxpayer,provisional-taxpayer,provisional taxpayers,"Someone who earns income other than a salary, such as business, rental or investment income, and so pays provisional tax during the year.","SARS treats a person as a provisional taxpayer when they receive income that is not remuneration, or when such income accrues to them. Salary earners with no other sources of income are usually outside the category.
+
+## Exceptions
+
+Earning income that is exempt from tax does not put a person in this category. SARS gives interest below a set level as its example, and the level is different for people under 65 and those 65 or older.
+
+## Trusts
+
+A trust is another example SARS offers. It is a provisional taxpayer when it has taxable income that does not vest fully in beneficiaries in the same year.",https://www.sars.gov.za/types-of-tax/provisional-tax/,South African Revenue Service,auto,published,/za/tax/income-tax/provisional-tax-south-africa/|/za/tax/income-tax/interest-exemption-south-africa/|/za/tax/income-tax/income-from-two-sources-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/|/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/,provisional-tax|irp6-return
+ZA,IRP6 return,irp6-return,IRP6,The return a provisional taxpayer submits on eFiling to declare estimated taxable income and pay each provisional tax instalment.,"Provisional taxpayers handle provisional tax through eFiling. SARS says they register there and request and submit the IRP6 return. The tax due is calculated from estimated taxable income for the year.
+
+## Periods
+
+There are two compulsory periods:
+
+- First period: take half the full-year estimate, then subtract employees' tax for the period and other allowable amounts.
+- The second period brings the total up to the full year's estimate.
+
+A third payment is optional.",https://www.sars.gov.za/types-of-tax/provisional-tax/,South African Revenue Service,exact,published,/za/tax/income-tax/provisional-tax-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/,provisional-tax|provisional-taxpayer
+ZA,Tax-Free Savings Account (TFSA),tax-free-savings-account,TFSA|tax-free investment|tax free investment|Tax-Free Investment,"An approved savings or investment account whose returns are exempt from income tax, Dividends Tax and Capital Gains Tax. Yearly contributions are limited.","Tax Free Investments were created to encourage household saving, and SARS says they have existed since 1 March 2015. They are approved account types and investment vehicles. Authorised financial service providers offer them, and SARS recognises them.
+
+## What is not taxed
+
+Three taxes do not apply to what these accounts earn:
+
+- income tax
+- Dividends Tax
+- Capital Gains Tax
+
+## Who can provide one
+
+SARS names several kinds of provider:
+
+- licensed banks
+- long-term insurers
+- managers of registered collective schemes
+- the National Government
+- mutual and co-operative banks
+- the South African Postbank
+
+## Limit
+
+The Budget fixes a cap on yearly contributions. The cap is on this site's Tax-Free Savings Account page.",https://www.sars.gov.za/types-of-tax/personal-income-tax/tax-free-investments/,South African Revenue Service,exact,published,/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/|/za/tax/income-tax/interest-exemption-south-africa/|/za/tax/investment-taxes/dividends-tax-south-africa/|/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,dividends-tax|capital-gains-tax
+ZA,Capital Gains Tax (CGT),capital-gains-tax,CGT,"A tax on the profit made when you sell an asset. Only part of a net gain, fixed by the inclusion rate, is added to taxable income.","For Capital Gains Tax, SARS starts with the net capital gain for the year of assessment. The inclusion rate for that type of person is applied to it, and the result is the taxable capital gain.
+
+## Exclusions
+
+- Gains and losses on most personal-use assets are left out of the system.
+- An annual exclusion keeps smaller gains and losses out.
+- A primary residence has its own exclusion, among others.
+
+## Tax payable
+
+The taxable capital gain joins your taxable income. It is taxed at your usual rates.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/proceeds/calculation-of-taxable-capital-gains-and-assessed-capital-losses/inclusion-rate/,South African Revenue Service,exact,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/|/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/|/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/,inclusion-rate|annual-exclusion|taxable-capital-gain
+ZA,Inclusion rate,inclusion-rate,,"The share of a net capital gain that is added to taxable income. It depends on the type of person, such as an individual, a company or a trust.","To find the taxable capital gain, SARS multiplies the year's net capital gain by the inclusion rate for the person concerned. It publishes a rate for each type of person.
+
+## Types of person
+
+- Natural persons share one rate. SARS counts insolvent estates and deceased estates as natural persons.
+- Companies, special trusts and others each have their own rates.
+
+The rates are on this site's Capital Gains Tax page, which explains the inclusion rate before it gives any rate.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/proceeds/calculation-of-taxable-capital-gains-and-assessed-capital-losses/inclusion-rate/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,capital-gains-tax|taxable-capital-gain
+ZA,Taxable capital gain,taxable-capital-gain,,The part of a net capital gain that is added to your taxable income. It is the net gain multiplied by the inclusion rate.,"Multiply the year's net capital gain by the inclusion rate. The result is the taxable capital gain.
+
+## Rates
+
+Inclusion rates vary with the type of person. So an individual, a company and a trust with the same net gain can end up with different taxable capital gains.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/proceeds/calculation-of-taxable-capital-gains-and-assessed-capital-losses/inclusion-rate/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,capital-gains-tax|inclusion-rate|annual-exclusion
+ZA,Annual exclusion,annual-exclusion,CGT annual exclusion,"An amount of capital gains each year that is left out of Capital Gains Tax, so small gains and losses need not be reported.","Most personal-use assets fall outside the CGT system altogether. For the rest, SARS provides a threshold known as the annual exclusion. Small gains and losses, added together, stay out of CGT up to that amount. Cutting compliance costs is its stated purpose.
+
+## Amount
+
+The amount is on this site's Capital Gains Tax page.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/proceeds/calculation-of-taxable-capital-gains-and-assessed-capital-losses/annual-exclusion/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,capital-gains-tax|taxable-capital-gain|inclusion-rate
+ZA,Dividends Tax,dividends-tax,,A tax on shareholders when a company pays them dividends. A withholding agent normally holds it back from the dividend.,"Dividends Tax falls on shareholders, the beneficial owners, at the point where a dividend is paid to them. Normally the tax is taken out before the shareholder is paid, by a withholding agent. That agent is either:
+
+- the company paying the dividend, or
+- a regulated intermediary, where one is involved
+
+## Declarations
+
+Beneficial owners give withholding agents declarations and undertakings, and SARS describes these. Money earned in a Tax-Free Savings Account is free of Dividends Tax.",https://www.sars.gov.za/types-of-tax/dividends-tax/,South African Revenue Service,auto,published,/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/|/za/tax/business-taxes/company-and-small-business-tax-south-africa/|/za/tax/investment-taxes/dividends-tax-south-africa/|/za/tax/business-taxes/turnover-tax-south-africa/,withholding-agent|tax-free-savings-account
+ZA,Withholding agent,withholding-agent,withholding agents,"The person who takes tax off a payment and pays it over to SARS. Under Dividends Tax, that is usually the paying company or an intermediary.","A withholding agent deducts tax before the money reaches the recipient. For Dividends Tax, SARS names the agent as the company that pays the dividend. If a regulated intermediary is involved, the intermediary is the agent instead.
+
+## Why it matters
+
+Shareholders usually receive their dividend with the tax already taken out. Beneficial owners also give withholding agents declarations and undertakings, which SARS describes.",https://www.sars.gov.za/types-of-tax/dividends-tax/,South African Revenue Service,auto,published,/za/tax/investment-taxes/dividends-tax-south-africa/,dividends-tax|tax-free-savings-account
+ZA,Securities Transfer Tax (STT),securities-transfer-tax,STT|securities transfer tax,"A tax on transfers of listed and unlisted securities, such as shares. For a listed transfer, the member or participant who handles it is liable.","Securities transfer tax (STT) is charged when securities are bought or transferred, whether listed or unlisted. SARS applies it to every transfer of a security issued by:
+
+- a company or close corporation incorporated in South Africa
+- a foreign company that is listed on an exchange
+
+## Who is liable
+
+If the sale or transfer of listed securities goes through a member or participant, the tax is owed by that member or participant. The rate is on this site's Securities Transfer Tax page.",https://www.sars.gov.za/types-of-tax/securities-transfer-tax/,South African Revenue Service,exact,published,/za/tax/investment-taxes/securities-transfer-tax-south-africa/|/za/tax/investment-taxes/dividends-tax-south-africa/|/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/,dividends-tax|capital-gains-tax
+ZA,Skills Development Levy,skills-development-levy,SDL,A levy paid by employers on the total pay they give to employees. Employers with a small enough annual payroll are exempt.,"Employers pay the skills development levy at a set rate on all the remuneration they pay their staff. SARS exempts employers whose yearly remuneration is under a set amount.
+
+## Not a tax on employees
+
+Only employers pay it. It is separate from income tax and from the UIF contribution, and this site names each charge on its own.",https://www.sars.gov.za/tax-rates/other-taxes/,South African Revenue Service,auto,published,/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/|/za/tax/income-tax/income-tax-rates-south-africa/,unemployment-insurance-fund|uif-contribution
+ZA,Unemployment Insurance Fund (UIF),unemployment-insurance-fund,UIF,A fund giving temporary support to workers who lose their jobs or cannot work because of illness or family leave. Dependants of a contributor who dies are supported too.,"The Unemployment Insurance Fund (UIF) is South Africa's unemployment insurance system. SARS says it offers temporary support in these situations:
+
+- a worker becomes unemployed
+- illness, or maternity, adoption or parental leave, keeps a worker off the job
+- a contributor dies, in which case relief goes to dependants
+
+## The law
+
+Two Acts govern it: the Unemployment Insurance Act, which provides for the benefits, and the Unemployment Insurance Contributions Act, which provides for the contributions. Both came into operation on 1 April 2002.
+
+## Who contributes
+
+Contributions are the responsibility of every employee and every employer, subject to certain exclusions.",https://www.sars.gov.za/types-of-tax/unemployment-insurance-fund/,South African Revenue Service,exact,published,/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/|/za/work-and-benefits/government-payments/uif-unemployment-benefits-south-africa/|/za/work-and-benefits/government-payments/uif-maternity-benefits-south-africa/|/za/work-and-benefits/government-payments/uif-illness-adoption-dependants-benefits-south-africa/|/za/work-and-benefits/pay-and-leave/maternity-leave-south-africa/|/za/work-and-benefits/pay-and-leave/deductions-from-pay-south-africa/,uif-contribution|unemployment-benefits|dependants-benefits
+ZA,UIF contribution,uif-contribution,UIF contributions,The amount paid from an employee's pay into the Unemployment Insurance Fund. Employee and employer are both responsible for it.,"Contributions to the UIF are the responsibility of employees and employers alike, says SARS. In certain situations an employee does not have to contribute. SARS lists them.
+
+## Separate from tax
+
+The contribution is not income tax. In SARS's list of other taxes it appears next to the skills development levy, which only employers pay. The rate is on this site's UIF Contributions page.",https://www.sars.gov.za/types-of-tax/unemployment-insurance-fund/,South African Revenue Service,auto,published,/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/|/za/work-and-benefits/government-payments/uif-unemployment-benefits-south-africa/|/za/work-and-benefits/government-payments/uif-maternity-benefits-south-africa/|/za/work-and-benefits/pay-and-leave/deductions-from-pay-south-africa/,unemployment-insurance-fund|skills-development-levy
+ZA,Donations Tax,donations-tax,,"A tax on gifts of property. It is charged on the cumulative value donated, and individuals have a yearly exemption.","Donations Tax is charged on the running total of property a person has given away. SARS applies a flat rate up to a set cumulative amount, and a higher rate beyond it. Each tax year, an individual can donate a set amount of property without paying.
+
+## Exempt donations
+
+Some donations are exempt:
+
+- gifts from one spouse to the other, if the recipient is a tax resident
+- donations between companies that belong to the same South African group
+- donations to certain public benefit organisations
+
+Taxpayers who are not individuals have a lower exempt limit, and it covers casual gifts only.",https://www.sars.gov.za/tax-rates/other-taxes/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/|/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,estate-duty|capital-gains-tax
+ZA,Estate Duty,estate-duty,estate duty,A tax on the estate of a person who has died. Residents are taxed on their property. Non-residents are taxed only on property in South Africa.,"Estate duty is charged on the property a person leaves behind. SARS applies it to:
+
+- all the property of residents
+- the South African property of non-residents
+
+Allowable deductions come off first. The duty is then charged on the estate's dutiable value, and the rate goes up above a set value.
+
+## Deductions
+
+A basic deduction is allowed. Debts and gifts left to public benefit organisations can also be deducted. The rates and amounts are on this site's Estate Duty and Donations Tax page.",https://www.sars.gov.za/tax-rates/other-taxes/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/|/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,donations-tax|capital-gains-tax
+ZA,Value-Added Tax (VAT),value-added-tax,VAT,A tax on goods and services supplied by registered vendors. Some supplies are zero-rated or exempt.,"Registered vendors charge VAT on the goods and services they supply. SARS says the standard rate applies unless a supply is zero-rated or exempt from VAT.
+
+## Registration
+
+Registration is compulsory for a vendor whose taxable supplies in a year go above a set level. A vendor above a lower level, but not above that one, can apply to register voluntarily.
+
+## Changes
+
+SARS has published consultation papers on VAT administration. It has also published information about schools leaving the VAT system. The rate and the levels are on this site's VAT page.",https://www.sars.gov.za/tax-rates/other-taxes/,South African Revenue Service,exact,published,/za/tax/consumption-taxes/vat-south-africa/|/za/tax/business-taxes/turnover-tax-south-africa/|/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/|/za/tax/travel-taxes/duty-free-allowances-travellers-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/|/za/tax/income-tax/tax-on-rental-income-south-africa/,vendor|zero-rated-supplies|voluntary-vat-registration
+ZA,Vendor,vendor,VAT vendor|VAT vendors|registered vendor,A person or business registered for VAT. A vendor charges VAT on taxable supplies and accounts for it to SARS.,"In SARS's wording, a vendor is someone who is registered for VAT. VAT is charged on goods and services supplied by registered vendors, and SARS's VAT pages speak to vendors about what they must do.
+
+## Becoming a vendor
+
+- A person whose taxable supplies pass the compulsory registration level has to register.
+- A person with lower supplies can apply to register voluntarily.",https://www.sars.gov.za/tax-rates/other-taxes/,South African Revenue Service,off,published,/za/tax/consumption-taxes/vat-south-africa/,value-added-tax|voluntary-vat-registration
+ZA,Zero-rated supplies,zero-rated-supplies,zero-rated|zero rate,"Goods and services on which VAT is charged at a rate of zero. They still count as taxable supplies, unlike exempt supplies.","SARS puts certain supplies at a zero rate. Others it exempts from VAT altogether.
+
+## What it means
+
+A zero-rated supply is taxable, but the rate is zero, so no VAT is added to the price. An exempt supply is outside the VAT charge. The VAT Act lists the zero-rated supplies, and so does this site's VAT page.",https://www.sars.gov.za/tax-rates/other-taxes/,South African Revenue Service,auto,published,/za/tax/consumption-taxes/vat-south-africa/,value-added-tax|vendor
+ZA,Air Passenger Tax (APT),air-passenger-tax,APT|air passenger tax,A tax on passengers flying out of a South African airport to a destination abroad. Airlines collect it and pay it to SARS.,"The Air Passenger Tax (APT) is paid by travellers when they leave South Africa by air. SARS says it helps pay for air travel infrastructure. Airlines collect it from passengers and pay it over to SARS.
+
+## Scope
+
+APT applies to:
+
+- liable passengers on aircraft leaving a South African airport for a foreign destination
+- charter companies
+
+It comes from the Customs and Excise Act, in section 47(B). The amounts are on this site's page on tax on international air travel.",https://www.sars.gov.za/types-of-tax/air-passenger-tax/,South African Revenue Service,auto,published,/za/tax/travel-taxes/international-air-travel-tax-south-africa/|/za/tax/travel-taxes/duty-free-allowances-travellers-south-africa/,duty-free-allowance
+ZA,Duty-free allowance,duty-free-allowance,duty-free allowances|flat rate allowance,A limit on the value of goods a traveller can bring into South Africa without paying customs duty and VAT. Some consumables have their own limits.,"The SARS guide is for anyone crossing the South African border: residents, visitors and crew. It deals with accompanied baggage, in or out, and covers:
+
+- new or used goods
+- personal effects
+- consumable goods
+- handmade articles within prescribed limits
+
+## Allowances
+
+The guide covers a duty-free allowance, a flat rate allowance and allowances for consumables, and for each it gives the qualifying criteria, thresholds and limits. The amounts are on this site's page on duty-free allowances for travellers.",https://www.sars.gov.za/guide-to-duty-free-allowances-for-travellers/,South African Revenue Service,auto,published,/za/tax/travel-taxes/duty-free-allowances-travellers-south-africa/|/za/tax/travel-taxes/international-air-travel-tax-south-africa/,air-passenger-tax|value-added-tax
+ZA,Tax directive,tax-directive,tax directives,"A direction from SARS that you must request to make a two-pot savings withdrawal. Without a valid tax reference number, SARS will not issue one.","SARS's two-pot pages state that a valid tax reference number is a precondition. No tax directive is granted without one. Anyone planning a two-pot savings withdrawal therefore has to be registered for tax first, and then ask for a directive.
+
+## Checking registration
+
+SARS offers several ways to find out whether you are registered:
+
+- the SARS Online Query System
+- the MobiApp
+- WhatsApp
+- USSD
+- SMS
+- eFiling",https://www.sars.gov.za/two-pot-retirement-system/,South African Revenue Service,auto,published,/za/pensions-and-retirement/retirement-savings/two-pot-retirement-system-south-africa/|/za/pensions-and-retirement/retirement-savings/retirement-lump-sum-tax-south-africa/|/za/pensions-and-retirement/retirement-savings/retirement-fund-deduction-south-africa/,tax-reference-number|two-pot-retirement-system
+ZA,Two-pot retirement system,two-pot-retirement-system,Two-Pot|two-pot,"The retirement fund system in which members can take a savings withdrawal. SARS offers a calculator, and a tax directive is needed for a withdrawal.","SARS provides a two-pot calculator, which gives pension fund members an illustrative idea of what a payout might be. You can use it on SARS's online query system, on eFiling or in the MobiApp.
+
+## Tax
+
+Anyone making a two-pot withdrawal must already be registered for tax. SARS will not grant a tax directive unless you hold a valid tax reference number. On its page SARS answers common questions about savings withdrawals and how they are taxed. The detail is on this site's Two-Pot Retirement System page.",https://www.sars.gov.za/two-pot-retirement-system/,South African Revenue Service,auto,published,/za/pensions-and-retirement/retirement-savings/two-pot-retirement-system-south-africa/|/za/pensions-and-retirement/retirement-savings/retirement-lump-sum-tax-south-africa/|/za/pensions-and-retirement/retirement-savings/retirement-fund-deduction-south-africa/,tax-directive|tax-reference-number
+ZA,Income Tax Return (ITR12),income-tax-return-itr12,ITR12|income tax return,The yearly return an individual files with SARS to declare income and have tax assessed. SARS has a short questionnaire to tell you whether you must file one.,"Many individuals have to submit an Income Tax Return (ITR12). To help people decide, SARS provides a short questionnaire for each tax year.
+
+## Questions SARS asks
+
+They include whether you:
+
+- ran any trade in South Africa
+- were paid an allowance (travel, subsistence or office bearer, for instance)
+- held foreign funds or assets above a set value
+
+Other situations are covered too. If you are unsure, SARS tells you to check your IRP5 or IT3(a). The detail is on this site's page on who must submit a return.",https://www.sars.gov.za/types-of-tax/personal-income-tax/do-you-need-to-submit-a-return/,South African Revenue Service,exact,published,/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/income-tax/income-from-two-sources-south-africa/|/za/tax/income-tax/tax-and-disability-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/|/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/|/za/tax/filing-and-returns/auto-assessment-south-africa/|/za/tax/income-tax/home-office-expenses-south-africa/|/za/tax/income-tax/tax-on-rental-income-south-africa/,sars-online-query-system|tax-year
+ZA,South African Social Security Agency (SASSA),south-african-social-security-agency,SASSA,"The agency that pays social grants. Each year it publishes the payment schedule for older persons, disability grants and children's grants.","The National Treasury approved SASSA's grant payment schedule for the 2026/2027 financial year, and SASSA then released it. It gives beneficiaries a payment date for each month.
+
+## Payment dates
+
+Dates depend on the type of grant. In a given month, older persons are paid first. Disability grant beneficiaries follow, and children's grant recipients come last. The schedule is on SASSA's site and on this site's Social Grants page.",https://www.sanews.gov.za/south-africa/sassa-announces-202627-social-grant-payment-dates,South African Government News Agency,exact,published,/za/pensions-and-retirement/state-grants/older-persons-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/|/za/work-and-benefits/families-and-children/child-support-grant-south-africa/|/za/work-and-benefits/government-payments/disability-grant-south-africa/|/za/pensions-and-retirement/state-grants/war-veterans-grant-south-africa/|/za/work-and-benefits/families-and-children/foster-child-grant-south-africa/|/za/work-and-benefits/families-and-children/care-dependency-grant-south-africa/|/za/work-and-benefits/government-payments/grant-in-aid-south-africa/|/za/work-and-benefits/government-payments/social-relief-of-distress-south-africa/,primary-caregiver|temporary-disability-grant
+ZA,Primary caregiver,primary-caregiver,primary caregivers,"The person who looks after a child and is not paid to do so. The Child Support Grant goes to the primary caregiver, who need not be a parent.","The Child Support Grant is paid to the child's primary caregiver. The government's service page gives three examples of who that can be:
+
+- a parent
+- a grandparent
+- a young person over 16 who is the head of a household
+
+## Proof
+
+A caregiver who is not the child's parent has to prove it. Accepted evidence includes:
+
+- an affidavit from a police official
+- a social worker's report
+- an affidavit from the biological parent
+- a letter from the head of the child's school
+
+## Not paid
+
+The child must live with a caregiver who receives no pay for looking after them.",https://www.gov.za/services/child-care-social-benefits/child-support-grant,South African Government,auto,published,/za/work-and-benefits/families-and-children/child-support-grant-south-africa/|/za/work-and-benefits/families-and-children/care-dependency-grant-south-africa/|/za/work-and-benefits/families-and-children/foster-child-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/,south-african-social-security-agency|foster-child
+ZA,Temporary disability grant,temporary-disability-grant,,"The disability grant for a condition that stops you working for a spell: at least six months, but no more than 12.","The government's service page offers a disability grant to people whose health, physical or mental, stops them working for a long spell. It comes in two types. The temporary grant suits a disability that runs for a continuous stretch of six to 12 months.
+
+## Compared with a permanent grant
+
+The permanent grant suits a disability expected to last beyond a year. Despite the name, the page says it need not be paid for life. It continues past 12 months, and that is all.",https://www.gov.za/services/social-benefits/disability-grant,South African Government,auto,published,/za/work-and-benefits/government-payments/disability-grant-south-africa/|/za/work-and-benefits/government-payments/grant-in-aid-south-africa/|/za/tax/income-tax/tax-and-disability-south-africa/,permanent-disability-grant|south-african-social-security-agency
+ZA,Permanent disability grant,permanent-disability-grant,,The disability grant for a long-term condition. Permanent does not mean for life: payment simply runs beyond 12 months.,"The government's service page links this grant to how long the disability is expected to last. If it is expected to run past a year, the permanent grant applies. The word permanent can mislead. It is not necessarily paid for life, only for more than 12 months.
+
+## Compared with a temporary grant
+
+A temporary disability grant is for a disability that lasts continuously for at least six months and no more than 12 months.",https://www.gov.za/services/social-benefits/disability-grant,South African Government,auto,published,/za/work-and-benefits/government-payments/disability-grant-south-africa/|/za/work-and-benefits/government-payments/grant-in-aid-south-africa/|/za/tax/income-tax/tax-and-disability-south-africa/,temporary-disability-grant|south-african-social-security-agency
+ZA,Foster child,foster-child,foster child grant,"A child whom a court places in your custody after they were orphaned, abandoned, put at risk, abused or neglected. A foster parent can get the Foster Child Grant.","The government's service page says a foster child is a child whom a court has placed in someone's custody. The reasons it lists are that the child was:
+
+- orphaned
+- abandoned
+- at risk
+- abused
+- neglected
+
+## Who can get the grant
+
+A foster parent qualifies if four things are true:
+
+- they hold South African citizenship, permanent residence or refugee status
+- they and the child live in South Africa
+- the child has been legally placed in their care
+- the child stays in that care
+
+The amount is on this site's Foster Child Grant page.",https://www.gov.za/services/child-care-social-benefits/foster-child-grant,South African Government,auto,published,/za/work-and-benefits/families-and-children/child-support-grant-south-africa/|/za/work-and-benefits/families-and-children/foster-child-grant-south-africa/|/za/work-and-benefits/families-and-children/care-dependency-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/,primary-caregiver|south-african-social-security-agency
+ZA,Social relief of distress,social-relief-of-distress,SRD,"Temporary help for people in such desperate need that they cannot cover their families' most basic needs, for example while a grant is being processed.","The government's service page describes social relief of distress as short-term help. It is for people whose need is so serious that they cannot provide even the most basic things for their families.
+
+## Examples it gives
+
+- waiting for children's grants to be processed
+- a crisis or disaster, such as a house fire
+- being in a desperate situation without a grant to turn to, because you do not qualify for one
+- being unable to work for a short time
+
+The details are on this site's Social Relief of Distress page.",https://www.gov.za/services/services-residents/social-benefits/social-relief-distress,South African Government,auto,published,/za/work-and-benefits/government-payments/social-relief-of-distress-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/|/za/work-and-benefits/families-and-children/child-support-grant-south-africa/|/za/work-and-benefits/government-payments/disability-grant-south-africa/,south-african-social-security-agency|primary-caregiver
+ZA,Basic Conditions of Employment Act (BCEA),basic-conditions-of-employment-act,BCEA|Conditions of Employment,"The law that sets minimum employment conditions for most workers, covering leave, working hours, deductions and pay.","The Department of Employment and Labour's basic guides apply the Basic Conditions of Employment Act to leave, deductions from pay and other working conditions.
+
+## Who is outside it
+
+It covers all employers and workers. The exceptions are:
+
+- the armed forces and the two state intelligence services (the National Intelligence Agency and the South African Secret Service)
+- unpaid volunteers working for charity
+
+## Working hours
+
+Some workers fall outside the working-hours rules: senior managers, travelling sales staff who control their own hours, and people working very few hours a month.
+
+## Pages
+
+This site's pages on annual, sick, family responsibility and maternity leave, and on deductions from pay, follow it.",https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Annual-Leave.aspx,Department of Employment and Labour,exact,published,/za/work-and-benefits/pay-and-leave/annual-leave-south-africa/|/za/work-and-benefits/pay-and-leave/sick-leave-south-africa/|/za/work-and-benefits/pay-and-leave/family-responsibility-leave-south-africa/|/za/work-and-benefits/pay-and-leave/deductions-from-pay-south-africa/|/za/work-and-benefits/pay-and-leave/maternity-leave-south-africa/,department-of-employment-and-labour|sick-leave-cycle
+ZA,Sick leave cycle,sick-leave-cycle,,"The three-year period over which sick leave is counted. Within it, a worker can take the days they would normally work in six weeks, on full pay.","The Department of Employment and Labour's guide sets the entitlement. Over a three-year period, a worker can take as many sick days on full pay as they would normally work in six weeks. Before paying, an employer may insist on proof of illness.
+
+## Other rules
+
+The first period of employment has different rules, which the guide covers. This site's Sick Leave page gives the details.",https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Sick-Leave.aspx,Department of Employment and Labour,off,published,/za/work-and-benefits/pay-and-leave/sick-leave-south-africa/|/za/work-and-benefits/pay-and-leave/annual-leave-south-africa/|/za/work-and-benefits/pay-and-leave/deductions-from-pay-south-africa/,basic-conditions-of-employment-act|department-of-employment-and-labour
+ZA,Family responsibility leave,family-responsibility-leave,,"Paid leave a worker can take to deal with certain family matters, such as a child's illness or a death in the family.","Each year, workers may take paid leave for particular family responsibilities. The Department of Employment and Labour's guide says so, and the Basic Conditions of Employment Act decides which responsibilities count.
+
+## Who is covered
+
+The Act covers all employers and workers, apart from groups the guide lists. Examples are the defence and intelligence services and unpaid charity volunteers. The number of days is on this site's Family Responsibility Leave page.",https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Family-Responsibility-Leave.aspx,Department of Employment and Labour,auto,published,/za/work-and-benefits/pay-and-leave/family-responsibility-leave-south-africa/|/za/work-and-benefits/pay-and-leave/sick-leave-south-africa/|/za/work-and-benefits/pay-and-leave/annual-leave-south-africa/,basic-conditions-of-employment-act|sick-leave-cycle
+ZA,Deductions from pay,deductions-from-pay,deduction from pay|deductions,Amounts an employer takes off a worker's pay. This is allowed only with the worker's agreement or where the law requires it.,"The Department of Employment and Labour's guide sets a simple rule. An employer may take money from a worker's pay only in two cases: the worker agrees, or a requirement such as a law applies.
+
+## Exceptions
+
+The Basic Conditions of Employment Act covers all employers and workers apart from the exclusions listed in the guide. This site's Deductions from Pay page gives the detail.",https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Deductions.aspx,Department of Employment and Labour,off,published,/za/work-and-benefits/pay-and-leave/minimum-wage-south-africa/|/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/|/za/work-and-benefits/pay-and-leave/deductions-from-pay-south-africa/|/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/|/za/tax/income-tax/provisional-tax-south-africa/|/za/tax/income-tax/income-from-two-sources-south-africa/,basic-conditions-of-employment-act|uif-contribution
+ZA,Public holiday,public-holiday,public holidays|Public Holidays Act,A day set by the Public Holidays Act. A Sunday holiday carries over: the Monday after it is a public holiday too.,"The South African Government says the Public Holidays Act of 1994 fixes the country's public holidays, 12 in all. Sundays have a special rule: a holiday that lands on one is also observed on the next Monday.
+
+## The list
+
+The government's page names each holiday and its date for the year. Pay for working on a public holiday is covered on this site's Public Holidays page.",https://www.gov.za/about-sa/public-holidays,South African Government,auto,published,/za/work-and-benefits/pay-and-leave/annual-leave-south-africa/|/za/work-and-benefits/pay-and-leave/public-holidays-south-africa/|/za/tax/income-tax/provisional-tax-south-africa/,basic-conditions-of-employment-act
+ZA,UIF unemployment benefits,unemployment-benefits,unemployment benefits|UIF unemployment benefit,Benefits the UIF pays when an employer ends your job. You can claim them if you paid into the fund while working.,"Losing your job because the employer ended your service opens the door to UIF benefits. The government's service page adds a condition: you must have been paying into the fund during your working life.
+
+## Who cannot claim
+
+Three groups are excluded: people who have resigned, been suspended or absconded. An exception exists when the CCMA treats a resignation as constructive dismissal. Then a claim may be made.
+
+## Applying
+
+First register as a work seeker. Then put in your application quickly. The deadline is six months from the day the employment ended.",https://www.gov.za/services/services-residents/world-work/uif/uif-unemployment-benefits,South African Government,auto,published,/za/work-and-benefits/government-payments/uif-unemployment-benefits-south-africa/|/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/|/za/work-and-benefits/government-payments/uif-illness-adoption-dependants-benefits-south-africa/,unemployment-insurance-fund|uif-contribution
+ZA,UIF adoption benefits,adoption-benefits,adoption benefits,"Benefits a UIF contributor can claim after legally adopting a young child, when they take leave and are paid less than their normal wages.","A UIF contributor who has legally adopted a child below a set age can claim adoption benefits, the government's service page says.
+
+## Conditions
+
+To qualify you must:
+
+- go on leave, or give up work, to care for the child
+- earn less than normal pay during the adoption leave",https://www.gov.za/services/services-residents/world-work/uif/adoption-benefits-uif,South African Government,auto,published,/za/work-and-benefits/government-payments/uif-illness-adoption-dependants-benefits-south-africa/|/za/work-and-benefits/government-payments/uif-maternity-benefits-south-africa/|/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/,unemployment-insurance-fund|dependants-benefits
+ZA,UIF dependants benefits,dependants-benefits,dependants benefits|dependant's benefits,"What the family of a UIF contributor who has died can claim. Claims have a six-month deadline, counted from the death.","When someone who contributed to the UIF dies, certain people can claim dependants' benefits. According to the government's service page, these are the contributor's spouse, life partner, guardian or child. Apply within six months of the death.
+
+## Children
+
+Where no spouse or life partner survives, dependent children below a set age are entitled to benefits.",https://www.gov.za/services/uif/dependants-benefits-uif,South African Government,auto,published,/za/work-and-benefits/government-payments/uif-illness-adoption-dependants-benefits-south-africa/|/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/,unemployment-insurance-fund|adoption-benefits
+ZA,Care dependency grant,care-dependency-grant,,A grant for looking after a child with a severe disability who needs full-time and special care. It is available from birth until the child turns 18.,"The government's service page describes this grant as support for caring for a severely disabled child. The child must need full-time and special care. Coverage runs from birth up to the age of 18.
+
+## Who can apply
+
+Applicants can be parents. They can also be primary caregivers, or foster parents whom a court has appointed. The details are on this site's Care Dependency Grant page.",https://www.gov.za/services/services-residents/parenting/child-care/care-dependency-grant,South African Government,auto,published,/za/work-and-benefits/families-and-children/child-support-grant-south-africa/|/za/work-and-benefits/families-and-children/foster-child-grant-south-africa/|/za/work-and-benefits/families-and-children/care-dependency-grant-south-africa/|/za/work-and-benefits/government-payments/disability-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/,primary-caregiver|foster-child

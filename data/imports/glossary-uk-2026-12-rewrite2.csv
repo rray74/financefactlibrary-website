@@ -1,0 +1,52 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+GB,Basic State Pension,,basic State Pension,"The older kind of State Pension, for men born before 6 April 1951 and women born before 6 April 1953. Anyone born after those dates claims the new State Pension.","The basic State Pension is the pension for people who reached State Pension age before the new State Pension began. All those who qualify are already past State Pension age.
+
+## Who gets it
+
+Two things are needed:
+
+- enough National Insurance qualifying years
+- a birth date before the cut-off: 6 April 1951 for men, 6 April 1953 for women
+
+People born on or after those dates are paid the new State Pension.
+
+## Qualifying years
+
+A qualifying year is a year in which the person did at least one of these:
+
+- worked and paid National Insurance
+- were credited with National Insurance, say during a spell of unemployment or sickness, or while bringing up a child or caring for someone
+- paid voluntary National Insurance contributions
+
+## Deferring
+
+Someone who put off claiming has deferred their State Pension, and can claim a delayed State Pension later.",https://www.gov.uk/state-pension,GOV.UK,auto,published,/uk/pensions/state-pension/state-pension-amount/|/uk/pensions/state-pension/state-pension-age/,new-state-pension|qualifying-years|national-insurance-credits
+GB,Voluntary National Insurance contributions,,voluntary contributions|voluntary Class 2|voluntary Class 3,"National Insurance a person chooses to pay, usually to fill gaps in their record so that a year counts towards their State Pension.","Voluntary National Insurance contributions are paid by choice, not because of work. They exist to fill gaps in a National Insurance record.
+
+## How gaps arise
+
+A gap can appear when someone was:
+
+- employed but earned little
+- unemployed and not claiming benefits
+- credited with National Insurance for only part of a tax year
+- self-employed with small profits, so no contributions were paid
+- living or working outside the UK
+
+## Why they matter
+
+Too many gaps can leave a person short of the qualifying years needed for a State Pension, or for certain benefits. A voluntary payment can plug the gap and add to the State Pension that will be paid. A year in which they were paid counts as a qualifying year.
+
+## Who cannot pay them
+
+- people whose record has no gaps (the exception is someone on Class 3 credits who can pay Class 2)
+- married women and widows who pay the reduced rate
+- anyone past the deadline for paying for the period with the gap
+
+## Before paying
+
+The person should check their record for gaps, and check first whether they are eligible for credits. Paying does not always increase the State Pension. A person who was contracted out is one example.
+
+## Self-employed people
+
+Self-employed people with low profits can choose to pay voluntary Class 2 contributions.",https://www.gov.uk/voluntary-national-insurance-contributions,GOV.UK,auto,published,/uk/tax/national-insurance/self-employed-national-insurance/|/uk/pensions/state-pension/state-pension-amount/|/uk/tax/self-employment-and-property/trading-and-property-allowances/,qualifying-years|national-insurance-credits|class-2-national-insurance

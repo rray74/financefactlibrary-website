@@ -27,6 +27,10 @@
  * includes/glossary.php). The importer says which terms qualify; the rest stay entries on the A-Z page.
  *
  * WHAT IT CHECKS (an error stops that row; the others still import)
+ *   - NEAR-COPY (added 16 Dec 2026): the source page is read live and every sentence of the definition and body is
+ *     scored against it (findCloseCopies(), threshold 0.6, the check pages and articles use). A sentence at or over the
+ *     threshold is an ERROR: write it in your own words. A page that cannot be read is a warning (check by hand).
+ *     --skip-copy-check turns this off, ONLY for a re-import that changes links or related pages and not the text.
  *   - no figure in a definition or body (an amount or a percentage); no {placeholder}; no word that dates the text
  *   - the source domain is on FACT_SOURCE_ALLOWLIST
  *   - every related page exists, and every related term exists (in the file or already in the database)
@@ -49,10 +53,12 @@ require_once __DIR__ . '/../config/database.php';
 // fact-writer.php carries the source allowlist.
 require_once __DIR__ . '/../includes/functions.php';
 require_once __DIR__ . '/../includes/fact-writer.php';
+require_once __DIR__ . '/../includes/text-checks.php';   // findCloseCopies(), the near-copy scorer (also loads fetchPageText())
 
 $args = array_slice($argv, 1);
 $dryRun = in_array('--dry-run', $args, true);
 $stampReviewed = in_array('--reviewed', $args, true);
+$skipCopyCheck = in_array('--skip-copy-check', $args, true);
 $files = array_values(array_filter($args, fn($a) => !str_starts_with($a, '--')));
 if (count($files) !== 1 || !is_file($files[0])) {
     fwrite(STDERR, "Usage: php scripts/import-glossary.php [--dry-run] [--reviewed] <file.csv>\n");
@@ -153,6 +159,22 @@ foreach ($rows as $row) {
         $check = checkGlossaryText($label, $text);
         $problems = array_merge($problems, $check['errors']);
         $warnings = array_merge($warnings, $check['warnings']);
+    }
+
+    // Near-copy check: sentences that follow the cited source page too closely. Each page is read once per run.
+    // Only runs when the row has no other problem, so a bad row does not cost a fetch.
+    if (!$skipCopyCheck && !$problems) {
+        static $sourcePages = [];
+        if (!array_key_exists($sourceUrl, $sourcePages)) {
+            try { $sourcePages[$sourceUrl] = fetchPageText($sourceUrl); } catch (Throwable $e) { $sourcePages[$sourceUrl] = ''; }
+        }
+        if ($sourcePages[$sourceUrl] === '') {
+            $warnings[] = "the source page could not be read, so the near-copy check did not run: $sourceUrl";
+        } else {
+            foreach (findCloseCopies(trim($short . "\n" . $body), [$sourceUrl => $sourcePages[$sourceUrl]], [$sourceUrl => $sourceUrl]) as $copy) {
+                $problems[] = sprintf('too close to the source (score %.2f): "%s"  <-  source: "%s"', $copy['score'], $copy['quote'], mb_substr($copy['matched'], 0, 200));
+            }
+        }
     }
 
     // Related pages: site paths, each must be an existing page.
