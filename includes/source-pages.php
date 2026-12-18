@@ -41,6 +41,17 @@ const SOURCE_BROWSER_HEADERS = [
 /** Sites that get a 2-second pause between requests instead of 1 (their firewall treats a faster run as a burst). */
 const SOURCE_SLOW_HOSTS = ['www.tenancy.govt.nz', 'tenancy.govt.nz'];
 
+/**
+ * Sites with their own pause, in seconds, between requests (checked before SOURCE_SLOW_HOSTS).
+ * gov.ie (18 Dec 2026): its firewall answers HTTP 405 once a run has asked for about 15 pages at one a second. A hand
+ * test from the server read the 25 gov.ie sources at one a second: pages 1 to 15 answered 200 and pages 16 to 25 all
+ * answered 405; the same 25 at six seconds apart answered 200 each time (the first one was still refused, because the
+ * server had only just been throttled). The 07:30 source check was hitting that limit every night, giving up on the
+ * site after three refusals (HOST_STRIKES_LIMIT in scripts/check-sources.php) and leaving six pages, 40 figures, under
+ * "Couldn't be checked". About 25 pages at six seconds add roughly two minutes to the run.
+ */
+const SOURCE_HOST_GAPS = ['www.gov.ie' => 6.0, 'gov.ie' => 6.0];
+
 class SourceBlockedException extends RuntimeException
 {
 }
@@ -105,7 +116,7 @@ function fetchPageText(string $url, bool $isRetry = false): string
         // of a run in which 678 of 899 sources follow another page of the same site: it reached the 30-minute cron
         // limit (killed 12 Dec, stopped at the 25-minute budget 13 Dec). So only the sites that need it get two seconds.
         static $lastRequestAt = [];
-        $minGap = in_array($host, SOURCE_SLOW_HOSTS, true) ? 2.0 : 1.0;
+        $minGap = SOURCE_HOST_GAPS[$host] ?? (in_array($host, SOURCE_SLOW_HOSTS, true) ? 2.0 : 1.0);
         if (isset($lastRequestAt[$host])) {
             $wait = $minGap - (microtime(true) - $lastRequestAt[$host]);
             if ($wait > 0) {
