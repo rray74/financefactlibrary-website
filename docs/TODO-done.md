@@ -15,6 +15,7 @@
   - Style findings (HMRC spelled out, section length, Scottish LBTT, SVR repeat on Bank Rate) were not rewritten; recorded as covered by the handled record.
 - **Server steps:** pushed, deployed (`b16245a`), imported, `mark-check-handled.php --outcome=fixed` for all three, live checks 200 with no `{fact:` placeholders and the new wording present. Richard read and approved all three, each stamped with `mark-page-reviewed.php` after he confirmed replacing the old date (Age Pension was 11 Nov, Bank Rate 21 Oct, Carer's Allowance 28 Nov).
 - **Cost:** Richard gave a Console reading of $4.78 (19 Dec 17:53 UTC), recorded with `report-api-costs.php --record-balance=4.78`; about seven nights, top up by 23 to 24 Dec.
+- **Alert emails kept in the database (19 Dec, built on MAMP):** migration 059 `alert_emails`, copy written inside `sendAdminAlertEmail()` (`includes/alerts.php`), 90-day prune, and `/new-day` step 6 reads it. Tested on MAMP: rows written, the 100-day-old test row pruned, a send still returns true. Not live until pushed and migrated.
 - **`/new-day` change (`b16245a`):** new step 0 makes me ask for the Console balance and the pasted 08:00 email at the very start if either is missing, never substituting the server estimate or the log rebuild; any still missing is repeated in the final report. (Richard tested this on 19 Dec by leaving both out; I asked for the email but not the balance.)
 
 ### Done in Claude Code, 18 Dec 2026: four pages fixed from the nightly check, gov.ie request limit found and paced

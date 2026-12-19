@@ -101,7 +101,27 @@ function sendAdminAlertEmail(string $subject, string $body): bool
     ]);
 
     // Plain ASCII subject, so no mbstring or header encoding is needed.
-    return (bool) @mail(implode(', ', $recipients), alertHeaderValue($subject), str_replace("\n", "\r\n", $body), $headers);
+    $accepted = (bool) @mail(implode(', ', $recipients), alertHeaderValue($subject), str_replace("\n", "\r\n", $body), $headers);
+    recordAlertEmail(implode(', ', $recipients), $subject, $body, $accepted);
+    return $accepted;
+}
+
+/**
+ * Keep a copy of an email just sent (table alert_emails, migration 059), so the /new-day routine can read the
+ * real alert text from the database instead of Richard pasting it from his inbox. It records what mail() was
+ * given, not that the message arrived. It must never stop the email or the cron job, so every failure
+ * (no database, table not yet migrated) is swallowed. Also deletes copies older than 90 days.
+ */
+function recordAlertEmail(string $recipients, string $subject, string $body, bool $accepted): void
+{
+    try {
+        $pdo = getDbConnection();
+        $pdo->prepare('INSERT INTO alert_emails (recipients, subject, body, accepted) VALUES (:r, :s, :b, :a)')
+            ->execute(['r' => mb_substr($recipients, 0, 500), 's' => mb_substr($subject, 0, 500), 'b' => $body, 'a' => $accepted ? 1 : 0]);
+        $pdo->exec('DELETE FROM alert_emails WHERE sent_at < (NOW() - INTERVAL 90 DAY)');
+    } catch (Throwable $e) {
+        // Deliberately silent: the copy is a convenience, the email is what matters.
+    }
 }
 
 /** A fact's value or a proposed value, written like the figure cards write it. */
