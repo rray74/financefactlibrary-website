@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,nz-super-and-veterans-pension-who-qualifies-and-how-they-are-paid,NZ Super and Veteran's Pension: who qualifies and how they are paid,"Who can get New Zealand Superannuation and Veteran's Pension, how living arrangements and a partner change the payment, how other income affects it, and the Winter Energy Payment.",NZ Super and Veteran's Pension Explained,NZ Super is paid to citizens and residents aged {fact:nz_super_age} who have lived in New Zealand long enough. See how Veteran's Pension differs and what each pays.,"New Zealand Superannuation (NZ Super) is paid to people who are {fact:nz_super_age} old or over and have lived in New Zealand for long enough. Veteran's Pension has the same age and residence conditions, and also requires service in the New Zealand Armed Forces on Qualifying Operational Service. Both are paid fortnightly by Work and Income, both are taxable, and both come with a Winter Energy Payment.
+
+## Who can get NZ Super?
+
+You may qualify if you are {fact:nz_super_age} old or over, and you are a New Zealand citizen, a permanent resident or hold a New Zealand residence class visa. At the time of applying you also need to be ordinarily resident in New Zealand, the Cook Islands, Niue or Tokelau. Work and Income also looks at how long you have lived in New Zealand. The years needed are counted from age 20 and must include 5 years from age 50. The total depends on your date of birth, from 10 years for people born on or before 30 June 1959 up to 20 years for people born on or after 1 July 1977. The years can be spread across separate periods. Working does not stop NZ Super.
+
+Time spent in a country that has a Social Security Agreement with New Zealand, or in the Cook Islands, Niue or Tokelau, can be used to meet the residence years in some cases. If you do not meet the years when you reach {fact:nz_super_age}, you can apply later, once you have lived in New Zealand for the required number of years or can use another country to meet them. An overseas pension that you or your partner qualify for has to be applied for, and it could change what you receive. The [New Zealand Superannuation](/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/) page has the details.
+
+## How is Veteran's Pension different?
+
+Veteran's Pension is for people who have served in the New Zealand Armed Forces on Qualifying Operational Service, and who are {fact:nz_vp_age} old or over and meet the same residence conditions as for NZ Super. How other income affects it depends on age and circumstances. Income of up to {fact:nz_vp_free} a week before tax in total for you and your partner leaves the payment untouched. After that, a person who is {fact:nz_vp_age} old or over and has included their partner in their payments loses {fact:nz_vp_cut_top} of each further dollar of income. A person under {fact:nz_vp_age} who was already getting the pension on 7 December 2014 and chose it over weekly income compensation from Veterans' Affairs loses {fact:nz_vp_cut_mid} of each dollar of income between {fact:nz_vp_free} and {fact:nz_vp_mid} a week, and {fact:nz_vp_cut_top} of each dollar above {fact:nz_vp_mid}. The [Veteran's Pension](/nz/kiwisaver-and-retirement/nz-super/veterans-pension/) page covers the payment.
+
+## What does the payment depend on?
+
+The payment is fortnightly and is set by your living situation, not by your earnings. Before tax, a single person living alone or with a dependent child gets {fact:nz_super_alone}, and a single person living with someone who is 18 or older (unless that person is a dependent child) or visiting for more than 13 weeks in any 26-week period gets {fact:nz_super_shared}. Where you have a partner, you each get {fact:nz_super_couple} if you both qualify, and the same amount if only one of you does. Veteran's Pension is paid at the same rates: {fact:nz_vp_alone} for a single person living alone, {fact:nz_vp_shared} for a single person sharing a home, and {fact:nz_vp_couple} where there is a partner.
+
+## How is tax taken from it?
+
+Tax is taken from both payments, at a rate set by the tax code in use. If you get only NZ Super or Veteran's Pension, your tax code is likely to be M. If you also have other income, a different code, such as a secondary code, may apply. You need to tell Work and Income when you change your tax code. See the [Tax codes](/nz/tax/income-tax/tax-codes-new-zealand/) page.
+
+## What is the Winter Energy Payment?
+
+People who get NZ Super or Veteran's Pension (and some people on other main benefits) also get the Winter Energy Payment, which is paid with the regular payment from 1 May to 1 October. It is {fact:nz_wep_single} a week for a single person with no dependent children, and {fact:nz_wep_couple} a week for couples and people with dependent children. It does not affect other payments and is not taxed. A couple receives one payment, paid to one person, whether they live together or apart. If you leave New Zealand over the winter months, it can keep being paid for up to {fact:nz_wep_travel}, and Work and Income needs to be told about longer trips. The [Winter Energy Payment](/nz/work-and-benefits/benefits/winter-energy-payment/) page has the details.
+
+## What this guide doesn't cover
+
+This guide leaves out the rules for refugees and protected persons, non-standard rates, and what happens to payments when you live overseas. See the NZ Super and Veteran's Pension pages for the rates.
+","Work and Income: Who can get NZ Super | https://www.workandincome.govt.nz/eligibility/seniors/superannuation/who-can-get-it
+Work and Income: How much NZ Super you can get | https://www.workandincome.govt.nz/eligibility/seniors/superannuation/how-much-you-can-get
+Work and Income: Who can get Veteran's Pension | https://www.workandincome.govt.nz/eligibility/seniors/veterans-pension/who-can-get-it
+Work and Income: How much Veteran's Pension you can get | https://www.workandincome.govt.nz/eligibility/seniors/veterans-pension/how-much-you-can-get
+Work and Income: Winter Energy Payment | https://www.workandincome.govt.nz/products/a-z-benefits/winter-energy-payment.html",/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/|/nz/kiwisaver-and-retirement/nz-super/veterans-pension/|/nz/work-and-benefits/benefits/winter-energy-payment/,published
