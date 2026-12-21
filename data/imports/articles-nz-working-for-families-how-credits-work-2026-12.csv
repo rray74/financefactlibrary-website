@@ -1,0 +1,30 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,how-working-for-families-tax-credits-are-worked-out-and-reduced,How Working for Families tax credits are worked out and reduced,"The four Working for Families credits in New Zealand, how family income reduces them, who cannot get the in-work and minimum family tax credits, and how payments are made.",How Working for Families Is Worked Out,"Working for Families credits are paid in full up to a family income limit, then reduced by a share of each extra dollar. See how the credits differ.","Working for Families is a group of tax credits for families with dependent children, paid by Inland Revenue (IRD). Most of them are paid in full up to a family income threshold and then reduced by an amount called the abatement, so the amount you get depends on your family income, the number of children, and in some cases your work. Each credit has its own conditions, set out below.
+
+## How does the family tax credit work?
+
+How much family tax credit you receive turns on your income and how many children there are, with each additional child adding to the entitlement. If your family income is {fact:nz_wff_thresh} or less, you get the full amount: {fact:nz_wff_eldest} a year for the eldest child and {fact:nz_wff_other} a year for each other child. Above that income, the credit is reduced by the abatement. To work it out, take your family income, subtract {fact:nz_wff_thresh}, and multiply the difference by {fact:nz_wff_abate}. What is paid for the year is the full credit minus that abatement. If the abatement is as large as the full credit, there is no family tax credit, and any abatement left over is taken from the in-work tax credit. If your family situation changes during the year, or you have a shared care arrangement, IRD adjusts the entitlement.
+
+## What is different about the in-work tax credit?
+
+Families need income from paid work to get the in-work tax credit. It is {fact:nz_wff_iwtc} a year for 1 to 3 children, with an extra amount for each child after the third. It is reduced by the same abatement as the family tax credit, and by any abatement left over from it. Someone with only passive income, such as interest, dividends, rent or royalties, does not qualify, but can if they also earn income from paid work. The credit continues through an unpaid break from work of 2 weeks or less, and IRD needs to be told when the break starts. The [Working for Families tax credits](/nz/work-and-benefits/benefits/working-for-families-tax-credits/) page has the figures for the credits.
+
+## Who can get the minimum family tax credit?
+
+The minimum family tax credit tops a family's income up to {fact:nz_wff_mftc} a week after tax, if the family's net income after tax for the year is under {fact:nz_wff_mftc_limit}. It is paid only for weeks in which you work a minimum number of hours for a salary or wage: 20 hours a week for a single parent, or 30 hours between them in a family with two parents. It does not depend on the number of children. Income from self-employment or a partnership does not count toward qualifying, and nor does a shareholder salary paid without PAYE or, where PAYE is deducted, one paid to a major shareholder (10% or more of the shares). A person with that kind of income can still get the credit if they also earn a salary or wage, work the minimum hours for it every week, and their total income is under the limit.
+
+## How does Best Start work?
+
+Best Start is paid for the first {fact:nz_bs_yrs} of a child's life, at up to {fact:nz_wff_bs} a week. Any type of income counts toward the family income for it, including a main benefit, NZ Super and a student allowance. For a child born on or after 1 April 2026, the payment is reduced in every year once family income is above {fact:nz_wff_bs_thresh}, at a rate of {fact:nz_wff_bs_abate}. For a child born before that date, the first year is paid in full whatever the family income, and the reduction applies in the second and third years. Best Start waits until paid parental leave ends, since the two are not paid together. See [Best Start tax credit](/nz/work-and-benefits/benefits/best-start-tax-credit/).
+
+## How are payments made, and what if circumstances change?
+
+You can have your entitlement paid by instalments, weekly or fortnightly, each equal to the full-year entitlement divided by 52 or 26 and rounded down to the nearest dollar. If your family income or circumstances change at any time, there is a risk of an overpayment that you would have to repay, so IRD needs to be told straight away, and the best way is a message in myIR. Other payments from the government can also affect what you are entitled to.
+
+## What this guide doesn't cover
+
+This guide leaves out the rules on shared care, on foster care allowances and orphan's benefits, and on how family income is worked out for each credit. See the pages linked above and IRD's Working for Families pages for those.
+","Inland Revenue: Family tax credit | https://www.ird.govt.nz/working-for-families/types/family-tax-credit
+Inland Revenue: In-work tax credit | https://www.ird.govt.nz/working-for-families/types/in-work-tax-credit
+Inland Revenue: Minimum family tax credit | https://www.ird.govt.nz/working-for-families/types/minimum-family-tax-credit
+Inland Revenue: Best Start | https://www.ird.govt.nz/working-for-families/types/best-start",/nz/work-and-benefits/benefits/working-for-families-tax-credits/|/nz/work-and-benefits/benefits/best-start-tax-credit/,published
