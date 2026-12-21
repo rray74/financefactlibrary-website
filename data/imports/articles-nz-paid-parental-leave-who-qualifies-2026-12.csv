@@ -1,0 +1,32 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,paid-parental-leave-in-new-zealand-who-qualifies-and-how-much-is-paid,"Paid parental leave in New Zealand: who qualifies, how much is paid and for how long","Who can get paid parental leave in New Zealand, the work record needed, how the weekly payment is worked out for employees and the self-employed, and how it fits with unpaid leave.",Paid Parental Leave in New Zealand,Paid parental leave is paid by IRD for up to {fact:nz_ppl_weeks} to a primary carer who has worked enough. See who qualifies and how the payment is worked out.,"Paid parental leave is a taxable payment from Inland Revenue (IRD) to the primary carer of a baby or a child under 6 who has come into their care, while they are off work. It is paid for up to {fact:nz_ppl_weeks}, and the amount is based on your regular income, up to a maximum. Both employees and self-employed people can get it, but you have to stop work to qualify. Time off work itself is a separate matter, covered by Employment New Zealand's parental leave rules.
+
+## Who counts as the primary carer?
+
+The primary carer can be the person who gave birth, which includes a surrogate and a person who miscarries or has a stillborn baby. A spouse or partner of the person who gave birth does not normally qualify, with exceptions, such as where they have permanently taken over primary responsibility for the child or where the entitlement has been transferred to them. A third group is anyone else who permanently takes primary responsibility for a child under 6, for example an adoptive parent, a parent whose child was born through a surrogate, a whāngai carer, a grandparent with permanent full-time care, or a permanent guardian. Part-time or temporary care, such as foster care, does not count.
+
+## What work record do you need?
+
+IRD looks at the 52 weeks before the baby's due date, or before the date you became the primary carer if you did not give birth. Within that window, any 26 weeks must show an average of 10 or more hours of work a week. For an employee, hours from several jobs can be added together, and for a self-employed person, hours from several business activities can be added. Hours as an employee and hours as a self-employed person cannot be added to each other, so someone who worked 5 hours of each does not qualify. There must also be a 'sufficient connection' between the work and New Zealand. You can apply before you have met the work record, as long as you will have met it by the due date or the date the child comes into your care. Resigning does not end payments as long as the other requirements are still met.
+
+## How is the weekly payment worked out?
+
+For an employee, IRD works out the payment from information from the employer. It is the higher of your ordinary weekly pay and your average weekly income, up to a maximum of {fact:nz_ppl_max} a week before tax. Average weekly income means taking the 26 weeks of the previous 52 in which you earned the most and averaging them. For a self-employed person, the payment is your average weekly income, which you can work out over the 12 months or the 6 months before the due date or the date the child comes into your care, using whichever is higher, up to the same maximum. There is a minimum payment for a self-employed person of {fact:nz_ppl_min} a week before tax. The amount does not change if there is more than one child, such as twins. The [Paid parental leave](/nz/work-and-benefits/pay-and-leave/paid-parental-leave/) page shows the maximum and minimum.
+
+## When do payments stop, and what else is affected?
+
+Payment is fortnightly, net of tax and of any child support or student loan repayments. It ends early if you go back to work before the {fact:nz_ppl_weeks} have run or stop being the child's primary carer. An employee can do 'keeping in touch hours' with their workplace without giving up their full entitlement, within limits on when and how many. A payment period for a further child can start after a gap of at least 6 months from the last one. Best Start cannot be paid at the same time: if you register for both, Best Start starts after the paid parental leave payments stop. See [Best Start tax credit](/nz/work-and-benefits/benefits/best-start-tax-credit/) and [Working for Families tax credits](/nz/work-and-benefits/benefits/working-for-families-tax-credits/).
+
+## How does parental leave from work fit in?
+
+Negotiated carer leave, extended leave, partner's leave and primary carer leave are the four types of parental leave from work. Employees who are a child's primary carer can take primary carer leave, and may also qualify for the payments during it. A partner can take up to 2 weeks of unpaid leave under partner's leave when their spouse or partner is pregnant or has become the primary carer of a child under 6. Extended leave adds unpaid time, normally after primary carer leave, so that an employee can take up to a year off with their child. Negotiated carer leave is agreed with the employer by an employee who does not qualify for primary carer leave.
+
+## What this guide doesn't cover
+
+This guide leaves out preterm baby payments, transfers of the entitlement to a partner, and the special rules for a child who comes into your care at short notice. See the IRD pages on paid parental leave for those.
+","Inland Revenue: Paid parental leave overview | https://www.ird.govt.nz/paid-parental-leave/overview
+Inland Revenue: Who can apply for paid parental leave | https://www.ird.govt.nz/paid-parental-leave/qualifying-for-paid-parental-leave/who-can-apply-for-paid-parental-leave
+Inland Revenue: Work requirements for paid parental leave | https://www.ird.govt.nz/paid-parental-leave/qualifying-for-paid-parental-leave/work-requirements-for-paid-parental-leave
+Inland Revenue: Employees, how we work out your paid parental leave entitlement | https://www.ird.govt.nz/paid-parental-leave/working-out-your-entitlement/employees
+Inland Revenue: Self-employed people, how to work out your paid parental leave entitlement | https://www.ird.govt.nz/paid-parental-leave/working-out-your-entitlement/self-employed
+Employment New Zealand: Types of parental leave | https://www.employment.govt.nz/leave-and-holidays/parental-leave/types-of-parental-leave",/nz/work-and-benefits/pay-and-leave/paid-parental-leave/|/nz/work-and-benefits/benefits/best-start-tax-credit/|/nz/work-and-benefits/benefits/working-for-families-tax-credits/,published
