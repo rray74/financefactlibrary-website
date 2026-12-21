@@ -231,7 +231,7 @@ Things to know:
 
 ## Second batch: New Zealand (10), written 21 Dec 2026
 
-Asked for by Richard as "10 NZ articles". Topics chosen from the NZ fact pages the first batch did not use (tax on pay, pensions, family payments, benefits, leave, contractors, investments). All sources read live from the Mac (ird.govt.nz, workandincome.govt.nz, employment.govt.nz). Imported on MAMP only (ids 61 to 70), not reviewed, not committed, awaiting Richard's read in `/admin/preview-guide.php?id=`. No new facts were needed. CSVs are `data/imports/articles-nz-<name>-2026-12.csv`. Near-copy check run on all ten after rewriting: nothing at 70% or above.
+Asked for by Richard as "10 NZ articles". Topics chosen from the NZ fact pages the first batch did not use (tax on pay, pensions, family payments, benefits, leave, contractors, investments). All sources read live from the Mac (ird.govt.nz, workandincome.govt.nz, employment.govt.nz). Imported on MAMP (ids 61 to 70). Richard approved them on 21 Dec 2026; one commit each, pushed, and imported on the server with `--reviewed` the same day (all 10 new, 0 errors). They release through the existing `drip_articles` job, one a day, behind any articles already queued. No new facts were needed. CSVs are `data/imports/articles-nz-<name>-2026-12.csv`. Near-copy check run on all ten after rewriting: nothing at 70% or above.
 
 | MAMP id | Article (slug) | CSV name | Links to |
 |---|---|---|---|
