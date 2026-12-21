@@ -1,0 +1,40 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,how-paye-works-in-new-zealand-rates-tax-codes-and-acc-levy,"How PAYE works in New Zealand: income tax rates, tax codes and the ACC levy","How tax is taken from pay and benefits in New Zealand: how the income tax rates apply in layers, what a tax code does, secondary codes, and the ACC earners' levy.",How PAYE Works in New Zealand,"PAYE takes tax from pay before you receive it, at rates that apply in layers and a tax code that sets the amount. See how codes and the ACC levy fit in.","Tax on wages, salaries, benefits and pensions in New Zealand is taken out by the payer before the money reaches you. This is called PAYE (pay as you earn). The rates rise in layers as income rises, the amount deducted depends on the tax code you give your payer, and the Accident Compensation Corporation (ACC) earners' levy is collected through the same deductions. Income with no tax taken out first, such as self-employment or rent, is taxed at the end of the tax year instead.
+
+## How do the income tax rates apply?
+
+Each layer of your income is taxed at its own rate, so only the part of your income inside a layer is taxed at that layer's rate. Income up to {fact:nz_it_b1_top} is taxed at {fact:nz_it_b1_rate}. Income above that, up to {fact:nz_it_b2_top}, is taxed at {fact:nz_it_b2_rate}, then up to {fact:nz_it_b3_top} at {fact:nz_it_b3_rate}, and up to {fact:nz_it_b4_top} at {fact:nz_it_b4_rate}. Income above {fact:nz_it_b4_top} is taxed at {fact:nz_it_b5_rate}. The rates are worked out on your total income for the tax year, which runs from 1 April to 31 March, from all sources. The [Income tax rates](/nz/tax/income-tax/income-tax-rates-new-zealand/) page has the figures for {tax_year}.
+
+## What does a tax code do?
+
+The tax code is what your payer uses to decide how much tax to take from your pay, benefit or pension. One code covers your main or highest source of income, and which one fits depends on what type of income it is and how much there is. You give your payer a tax code declaration (the IR330 form), which has a flowchart to help you choose. If you do not give your payer one, tax is deducted at the non-declaration rate of {fact:nz_tc_nondecl}. When your circumstances change, you give your payer a new IR330. For example, a person who pays off a student loan moves from 'M SL' to 'M'.
+
+A code that does not fit can mean a bill at the end of the tax year, or a refund. If Inland Revenue (IRD) sees a code that does not suit your income, such as the M code on two sources of income at once, it may ask your payer to change it and will tell you when it does. You can talk to IRD if you disagree with the change. A tailored tax code is available to people whose circumstances regularly leave them with a large bill or refund. The [Tax codes](/nz/tax/income-tax/tax-codes-new-zealand/) page covers the codes in more detail.
+
+## What are secondary tax codes?
+
+If you get taxable income from more than one source at the same time, for example a job and a pension, ACC payments or a Work and Income benefit, the extra income can push you into a higher layer. A secondary tax code is used for the second source, and it depends on your estimated total income from all sources:
+
+- {fact:nz_tc_sb} (code SB) if the total is within the first layer
+- {fact:nz_tc_s} (code S) if it is within the second
+- {fact:nz_tc_sh} (code SH) if it is within the third
+- {fact:nz_tc_st} (code ST) if it is within the fourth
+- {fact:nz_tc_sa} (code SA) if it is above the fourth.
+
+These rates are before ACC levies. Each source of income is taxed on the layer that applies to it, so a higher layer of your income is taxed at a higher rate than the lower layers.
+
+## How does the ACC earners' levy fit in?
+
+Employees also pay the ACC earners' levy, which funds the cost of injuries that happen outside work. IRD collects it for ACC and deducts it along with PAYE. It is a flat rate of {fact:nz_acc_rate} on earnings up to {fact:nz_acc_max_earn}, so the most the levy can come to in a year is {fact:nz_acc_max_levy}. Almost all earnings that are subject to PAYE are liable for it. The [ACC Earners' Levy](/nz/tax/income-tax/acc-earners-levy/) page has the rate and the maximum.
+
+## What is the independent earner tax credit?
+
+The independent earner tax credit (IETC) is for New Zealand tax residents whose income for the tax year is between {fact:nz_ietc_low} and {fact:nz_ietc_cut}. The full credit is {fact:nz_ietc_week} a week, up to {fact:nz_ietc_max} a year, when income is up to {fact:nz_ietc_full}. Above that, the credit falls by {fact:nz_ietc_abate} of each dollar of income over {fact:nz_ietc_full}. It cannot be claimed by someone who, or whose partner, is entitled to and receives Working for Families, or by someone who receives an income-tested benefit, New Zealand Superannuation or a Veteran's Pension. It is worked out on whole months. The [Independent earner tax credit](/nz/tax/income-tax/independent-earner-tax-credit/) page covers it.
+
+## What this guide doesn't cover
+
+This guide leaves out student loan repayments and KiwiSaver deductions, tax on income that has no tax deducted, and how to apply for a tailored tax code. See the pages linked above for each of the figures.
+","Inland Revenue: Tax rates for individuals | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals
+Inland Revenue: About tax codes | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/about-tax-codes
+Inland Revenue: ACC earners' levy rates | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/acc-clients-and-carers/acc-earners-levy-rates
+Inland Revenue: Independent earner tax credit (IETC) | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/individual-tax-credits/independent-earner-tax-credit-ietc",/nz/tax/income-tax/income-tax-rates-new-zealand/|/nz/tax/income-tax/tax-codes-new-zealand/|/nz/tax/income-tax/acc-earners-levy/|/nz/tax/income-tax/independent-earner-tax-credit/,published
