@@ -6,6 +6,15 @@
 
 ## 3. What has been completed
 
+### Done in Claude Code, 21 Dec 2026: three pages fixed from the nightly check
+- **Morning state (read only):** all overnight jobs OK. The 07:30 source check ran 07:30 to 07:45 with no "STOPPED" and 0 sources unavailable. `send-alerts` reported "Nothing new (0 waiting in all)" and `alert_emails` had no rows, so no email was due. The balance was asked for first (step 0); Richard gave $3.57, recorded with `report-api-costs.php --record-balance=3.57` (matched the server estimate exactly), about five nights.
+- **The 05:30 run checked 5 pages (4 with findings; Premium Bonds had none).** Accuracy findings, each read against the source first, all real:
+  - **Age Pension** (`b7735f9`, `page-text-AU-age-pension-2026-12-21.csv`): my 19 Dec wording "fails one of its tests" narrowed the Commonwealth Seniors Health Card condition; Services Australia says Age Pension age but "don't meet all the rules", which includes the residence rules. Now "does not meet all of its rules". Near-copy check clean on the server (the Mac cannot read servicesaustralia.gov.au).
+  - **CPF Matching Grants, Singapore (draft)** (`61eb15d`): added that cash top-ups that qualify for the MMSS grant get no tax relief (as with the MRSS); the Retirement Account savings definition (cash set aside, without interest, plus retirement withdrawals and CPF LIFE premiums) and the 31 December assessment date, also for the MediSave balance; and that the Special and Ordinary Account fallback applies only to members below 55 or turning 55 that year. Two sentences needed rewording to clear the near-copy check.
+  - **CPF Top-Ups and Tax Relief, Singapore (draft)** (`e6a3bdf`): the heading "The matching grant removes the relief" overstated it; CPF says cash top-ups that attract the grant get no relief and those that do not keep theirs. Heading and text changed to say that.
+  - Style findings (the duplicated transitional-rate section on Age Pension, CPF heading labels) were not rewritten.
+- **Server steps:** pushed, deployed first time, imported, triage clean (CPF pages show only the typed 55 and 31, the age the Retirement Account is created and the assessment date), `mark-check-handled.php --outcome=fixed` for all three (dry run first), Age Pension live-checked 200 with no `{fact:` placeholders and the new wording present. The two CPF pages are drafts so were not live-checked. Nothing was stamped; the review dates are 19 Dec (Age Pension) and 10 Dec (both CPF pages) and wait on Richard's read.
+
 ### Done in Claude Code, 20 Dec 2026: four pages fixed from the nightly check
 - **Morning state (read only):** all overnight jobs OK. The 07:30 source check ran 07:30 to 07:45 with no "STOPPED" and 0 sources unavailable (gov.ie and labour.gov.za clean). `send-alerts` reported "Nothing new (0 waiting in all)" and `alert_emails` had no rows, so no email was due. The Console balance was not given in the command, so it was asked for first; Richard gave $4.07, recorded with `report-api-costs.php --record-balance=4.07`, about six nights.
 - **The 05:30 run checked 5 pages; four had accuracy findings,** each read against the source first:
