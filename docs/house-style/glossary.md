@@ -99,4 +99,6 @@ possible terms from the pages already written, free.
 
 - `--reviewed` also stamps a term whose text is unchanged but that has never been reviewed, even though the importer prints SAME for the row. Check the result in the database, not from the output.
 - On MAMP and on the server every fact page of a country that has not launched is a draft, so `glossary-links.php` counts 0 published pages for each term. A term still qualifies for its own page through related terms; re-run the report once pages are published.
+- The local database is under MAMP PRO. If `import-glossary.php` says "Unknown database" or "No such file or directory" on the Mac, start MAMP PRO (plain MAMP's MySQL has no site database).
+- NZ batch 3 (21 Dec 2026, 50 terms) and the 50 earlier NZ terms are all stamped reviewed. Employment New Zealand notes changes to leave coming in 2028; the NZ glossary deliberately has no Holidays Act pay-calculation terms (ordinary weekly pay, relevant daily pay) until those settle.
 - Government pages carry long cookie and menu text before the content. Use `read-source.php --find=` for the phrase you need, or trim to the text after the breadcrumb, rather than reading the first few thousand characters. For IRAS, MOM and CPF Board pages, fetch with `--chars=80000` and start at the `Share:` or `Jump To Select` marker.
