@@ -1,0 +1,32 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,tax-for-contractors-and-the-self-employed-in-new-zealand-provisional-tax-schedular-payments-and-gst,"Tax for contractors and the self-employed in New Zealand: provisional tax, schedular payments and GST","How tax works when nobody deducts it from your pay in New Zealand: who pays provisional tax and how instalments are set, what schedular payments are, and when GST registration is needed.",Tax for Contractors in New Zealand,Self-employed people pay provisional tax in instalments once last year's tax passes a set amount. See how schedular payments and GST registration fit in.,"Some income has no tax deducted before you receive it, and the tax is paid later. This guide covers three parts of the system that apply to people earning that way. Provisional tax is a way of paying income tax in instalments during the year instead of in one lump sum at the end. Schedular payments are payments to a contractor from which the payer deducts tax. GST is a tax on most goods and services that a business must charge once its turnover reaches a set level, or if it adds GST to its prices.
+
+## Who pays provisional tax?
+
+The test is your last return: if the tax still owing at the end of that year was over {fact:nz_pt_thresh}, provisional tax applies in the following year, paid in instalments instead of as a lump sum at the end. Provisional taxpayers often earn self-employed income, rental income, income as a contractor, partnership income or overseas income, and it can also apply to some income where not enough tax was deducted, such as lump sums or property sales covered by the bright-line rule. If you expect to owe more than {fact:nz_pt_thresh} but are not yet a provisional taxpayer, you can choose to become one. Income from a business's first year is taxed like any other year's. See [Provisional tax](/nz/tax/income-tax/provisional-tax-new-zealand/).
+
+## How are instalments worked out?
+
+Provisional tax can be worked out in four ways. The standard option is used unless you choose another. Under it you pay in three instalments, reduced to two for anyone registered for GST who files returns every six months. Each instalment is based on your residual income tax (RIT) from your previous year's return plus {fact:nz_pt_up1}, or on your RIT from two years ago plus {fact:nz_pt_up2}. The choice between the two bases turns on when your previous return was filed and on any extension of time to file it. A final instalment can instead be based on the expected RIT for the current year when that expectation is {fact:nz_pt_rit60} or more. Moving from the standard option to the estimation option is possible at any point, while a switch to the ratio option cannot be made in that same year.
+
+## Is interest charged?
+
+Inland Revenue (IRD) treats interest as a charge for using money, not as a penalty, and it can work both ways. Late or short payments of provisional or end-of-year tax can attract interest, and an overpayment can earn it. It works the amounts out once your return is filed. No interest is charged or paid if you under or overpay by {fact:nz_pt_int} or less.
+
+## What are schedular payments?
+
+Schedular payments are payments to a contractor from which the payer deducts tax. A contractor works out their tax rate in one of three ways: use the standard rate by following the flowchart on the form, apply to IRD for a tailored rate, or choose their own rate. The floor for a rate of your own choosing is {fact:nz_sch_min}, rising to {fact:nz_sch_min_visa} for a non-resident here on a temporary work or entry visa. The contractor completes a tax rate notification (IR330C), or takes one from the payer, and gives it to the person paying them. A contractor needs to tell the payer if their tax code changes. See [Schedular payments](/nz/tax/income-tax/schedular-payments-new-zealand/).
+
+## When do you have to register for GST?
+
+Starting a business does not by itself require GST registration. You must register if you carry out a taxable activity and your turnover was at least {fact:nz_gst_thresh} in the last 12 months, or you expect it to be at least that in the next 12 months. You must also register if you carry out a taxable activity and add GST to your prices. Once registered, you charge GST at {fact:nz_gst_rate} on most taxable supplies, file GST returns, keep records and pay the difference between the GST you collected and the GST you paid on costs. Where the GST paid on costs is higher than the GST collected, IRD refunds the difference. You can register voluntarily if your turnover is below {fact:nz_gst_thresh}, and in exceptional circumstances IRD can backdate a registration. Some supplies are not charged at {fact:nz_gst_rate}, including land sales, zero-rated supplies and exempt supplies. See [GST](/nz/tax/gst-and-property-tax/gst-new-zealand/).
+
+## What this guide doesn't cover
+
+This guide leaves out the due dates for provisional tax, the options other than the standard option, the choice of GST accounting basis and filing frequency, and the ACC levy for the self-employed. See the pages linked above and IRD's pages on each.
+","Inland Revenue: Provisional tax | https://www.ird.govt.nz/income-tax/provisional-tax
+Inland Revenue: Standard option for provisional tax | https://www.ird.govt.nz/income-tax/provisional-tax/provisional-tax-options/standard-option
+Inland Revenue: Interest on provisional tax | https://www.ird.govt.nz/income-tax/provisional-tax/interest-on-provisional-tax
+Inland Revenue: Work out and declare my tax rate for schedular payments | https://www.ird.govt.nz/income-tax/withholding-taxes/schedular-payments/getting-schedular-payments/work-out-and-declare-my-tax-rate-for-schedular-payments
+Inland Revenue: Charging GST | https://www.ird.govt.nz/gst/charging-gst
+Inland Revenue: Registering for GST | https://www.ird.govt.nz/gst/registering-for-gst",/nz/tax/income-tax/provisional-tax-new-zealand/|/nz/tax/income-tax/schedular-payments-new-zealand/|/nz/tax/gst-and-property-tax/gst-new-zealand/,published
