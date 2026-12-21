@@ -1,0 +1,56 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+NZ,GST,,Goods and Services Tax,"A tax charged on most goods and services. Businesses above a turnover level, or that add GST to their prices, register for it, charge it and file returns.","Registered businesses charge goods and services tax (GST) on what they sell. Registration is not automatic when a business starts. An entity must register if it carries out a taxable activity and either its turnover reaches a set level, or it adds GST to what it sells.
+
+## What registered businesses do
+
+At registration the business chooses how often to file GST returns (its filing frequency) and how GST is recorded (its accounting basis). A registered business then:
+
+- charges GST to customers
+- files GST returns
+- pays any GST owing to Inland Revenue (IRD)
+- keeps GST records
+
+## How it works
+
+GST is collected from customers on sales, and paid to suppliers on purchases made for the taxable activity. In every return the two totals are set against each other: GST collected on sales, GST paid on purchases. A surplus collected goes to IRD, while paying out more than was collected earns a refund. The registration threshold is on the GST page here.",https://www.ird.govt.nz/gst/registering-for-gst,Inland Revenue,exact,published,/nz/tax/gst-and-property-tax/gst-new-zealand/|/nz/tax/employer-tax/fringe-benefit-tax/|/nz/tax/gst-and-property-tax/rental-income-tax-new-zealand/|/nz/tax/income-tax/provisional-tax-new-zealand/|/nz/tax/income-tax/schedular-payments-new-zealand/|/nz/tax/income-tax/acc-earners-levy/,fringe-benefit-tax|schedular-payments
+NZ,Employment agreement,,employment agreements,A written document setting out the terms and conditions of someone's employment. Every employee must have one.,"An employment agreement records the terms and conditions of the job, and it has to be in writing for every employee. Each employee must be handed a written agreement by the employer, spelling out what the job expects of them and what they are owed in return.
+
+## Collective and individual agreements
+
+Employment agreements can be collective or individual, and Employment New Zealand sets out what an individual agreement must include. Employees can negotiate additional terms and conditions with the employer, and the minimum employment rights are theirs even if the agreement does not mention them.
+
+## Other terms
+
+Other contractual documents can form part of an agreement. An employer may give more than the legal minimum, extra annual holidays for example, provided it is written into the agreement. A restraint of trade clause can also be included.",https://www.employment.govt.nz/starting-employment/employment-agreements,Employment New Zealand,auto,published,/nz/work-and-benefits/pay-and-leave/trial-periods-new-zealand/|/nz/work-and-benefits/pay-and-leave/rest-and-meal-breaks-new-zealand/|/nz/work-and-benefits/pay-and-leave/minimum-wage-new-zealand/|/nz/work-and-benefits/pay-and-leave/annual-holidays-new-zealand/|/nz/work-and-benefits/pay-and-leave/sick-and-bereavement-leave/|/nz/work-and-benefits/pay-and-leave/redundancy-and-notice-periods/|/nz/work-and-benefits/pay-and-leave/public-holidays-and-anniversary-days/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-savings-suspension/|/nz/work-and-benefits/pay-and-leave/paid-parental-leave/,annual-holidays|minimum-wage|trial-period
+NZ,Accommodation Supplement,,,"Weekly money for housing: rent, board, or the costs that come with owning your home. Income, assets and housing costs all affect it.","Money for rent, board or home ownership costs is paid weekly through Accommodation Supplement. No tax is deducted from it.
+
+## Who can get it
+
+Several things bear on eligibility:
+
+- accommodation costs above a minimum amount
+- being old enough
+- citizenship or permanent residence, with New Zealand as the usual home and an intention to stay
+- not renting public (social) housing from Kāinga Ora or an approved community housing provider
+
+Income received by the person and their partner counts, as do their money and assets and any payments from boarders or renters.
+
+## Limits
+
+Minimum accommodation costs are set by the Accommodation Supplement entry threshold, and asset limits depend on whether the person is single or in a couple. The amounts are on the Accommodation Supplement page here.",https://www.workandincome.govt.nz/products/a-z-benefits/accommodation-supplement,Work and Income,auto,published,/nz/work-and-benefits/benefits/accommodation-supplement/|/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/|/nz/work-and-benefits/benefits/temporary-additional-support/|/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/,jobseeker-support|tenancy-bond
+NZ,New Zealand Superannuation,,NZ Super|NZ Superannuation,"A payment for people at or above the qualifying age who meet residence rules. It can be received while working, and by KiwiSaver members.","New Zealand Superannuation (NZ Super) is paid by Work and Income to older New Zealanders. Applying requires meeting certain criteria, and Work and Income offers a step-by-step guide on whether a person may qualify for NZ Super or Veteran's Pension.
+
+## Who can get it
+
+The person must have reached the qualifying age and be either a New Zealand citizen or a New Zealand permanent resident or holder of a New Zealand residence class visa. They also need to be ordinarily resident, when they apply, in one of these places:
+
+- New Zealand
+- the Cook Islands
+- Niue
+- Tokelau
+
+A certain amount of time lived in New Zealand is needed too.
+
+## Working and other payments
+
+Working does not stop NZ Super, though payments may be smaller after tax if a tax code change is needed. KiwiSaver members are also still entitled to NZ Super at the qualifying age.",https://www.workandincome.govt.nz/eligibility/seniors/superannuation/who-can-get-it,Work and Income,auto,published,/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-withdrawal-at-65/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-contributions/|/nz/tax/income-tax/tax-codes-new-zealand/|/nz/work-and-benefits/benefits/accommodation-supplement/|/nz/work-and-benefits/benefits/winter-energy-payment/|/nz/tax/income-tax/independent-earner-tax-credit/|/nz/work-and-benefits/benefits/disability-allowance/|/nz/tax/income-tax/income-tax-rates-new-zealand/|/nz/work-and-benefits/benefits/best-start-tax-credit/,kiwisaver|tax-code|accommodation-supplement
