@@ -229,6 +229,29 @@ Things to know:
 - Typed legal figures with no card: 6 of the first 12 months and 20% FHSS tax (FHSS article), 12 months and 8 May 2012 (CGT), the $20 and $10 minimums (top-ups), the ages 16 and 17 (student payments).
 - Unsourced points left out: whether FHSS and the 5% Deposit Scheme can be combined, FHSS price limits, how a student payment interacts with Rent Assistance.
 
+## Second batch: New Zealand (10), written 21 Dec 2026
+
+Asked for by Richard as "10 NZ articles". Topics chosen from the NZ fact pages the first batch did not use (tax on pay, pensions, family payments, benefits, leave, contractors, investments). All sources read live from the Mac (ird.govt.nz, workandincome.govt.nz, employment.govt.nz). Imported on MAMP only (ids 61 to 70), not reviewed, not committed, awaiting Richard's read in `/admin/preview-guide.php?id=`. No new facts were needed. CSVs are `data/imports/articles-nz-<name>-2026-12.csv`. Near-copy check run on all ten after rewriting: nothing at 70% or above.
+
+| MAMP id | Article (slug) | CSV name | Links to |
+|---|---|---|---|
+| 61 | How PAYE works: rates, tax codes and the ACC levy (`how-paye-works-in-new-zealand-rates-tax-codes-and-acc-levy`) | `how-paye-works` | Income tax rates, Tax codes, ACC Earners' Levy, Independent earner tax credit |
+| 62 | NZ Super and Veteran's Pension (`nz-super-and-veterans-pension-who-qualifies-and-how-they-are-paid`) | `nz-super-and-veterans-pension` | New Zealand Superannuation, Veteran's Pension, Winter Energy Payment |
+| 63 | Paid parental leave: who qualifies and how much (`paid-parental-leave-in-new-zealand-who-qualifies-and-how-much-is-paid`) | `paid-parental-leave-who-qualifies` | Paid parental leave, Best Start, Working for Families |
+| 64 | How Working for Families credits are worked out (`how-working-for-families-tax-credits-are-worked-out-and-reduced`) | `working-for-families-how-credits-work` | Working for Families, Best Start |
+| 65 | Jobseeker Support, Sole Parent Support or Supported Living Payment (`jobseeker-support-sole-parent-support-or-supported-living-payment-which-applies`) | `which-main-benefit` | Jobseeker Support, Sole Parent Support, Supported Living Payment |
+| 66 | Extra help: Accommodation Supplement, TAS, Disability Allowance (`extra-help-from-work-and-income-accommodation-supplement-tas-and-disability-allowance`) | `extra-help-with-costs` | Accommodation Supplement, Temporary Additional Support, Disability Allowance, Winter Energy Payment |
+| 67 | How much leave employees get (`how-much-leave-employees-get-in-new-zealand-annual-sick-bereavement-and-family-violence`) | `how-much-leave` | Annual holidays, Sick and bereavement leave, Family violence leave, Public holidays |
+| 68 | Minimum wage, rest breaks and public holiday pay (`minimum-wage-rest-breaks-and-public-holiday-pay-in-new-zealand`) | `wage-breaks-public-holidays` | Minimum Wage, Rest and meal breaks, Public holidays |
+| 69 | Tax for contractors and the self-employed (`tax-for-contractors-and-the-self-employed-in-new-zealand-provisional-tax-schedular-payments-and-gst`) | `contractor-self-employed-tax` | Provisional tax, Schedular payments, GST |
+| 70 | How investment income is taxed (`how-investment-income-is-taxed-in-new-zealand-interest-dividends-pies-and-overseas-shares`) | `investment-income-tax` | RWT on interest, Dividends and imputation credits, PIE tax rates, Foreign investment funds |
+
+Things to know:
+- Dated wording to re-read: the Working for Families article says Best Start works differently for a child born on or after 1 April 2026 and before it (the source still says so; it lapses as those children pass their first birthday). The in-work tax credit amount is a card; the IRD page says the higher amount returns to a lower one after 31 March 2027, so check the card then. The Accommodation Supplement homeowner changes and the 2028 Employment Leave Act (replaces the Holidays Act in August 2028) are deliberately left out as not in force.
+- Typed legal figures with no card: the NZ Super residence years by birth date (10 to 20), 5 years from age 50, the 26-week and 10-hour work record for paid parental leave, the 20 and 30 weekly hours for the minimum family tax credit, the 26-week Jobseeker re-apply, the Jobseeker ages 18 and 20, the 12 public holidays and 4 over Christmas, minimum wage credits (40 and 60) and ages (16, 19, 20), the 6-month and 10-hour qualifying tests for sick, bereavement and family violence leave.
+- Unsourced points left out: the exact provisional tax due dates and AIM wording (no page read gives them), the Accommodation Supplement entry thresholds, how the ACC levy is collected from the self-employed, a "no capital gains" statement.
+- A cents fact renders "28 c", a years fact "65 years" and a days or weeks fact "10 days": the text is written around that, as in the first NZ batch.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
