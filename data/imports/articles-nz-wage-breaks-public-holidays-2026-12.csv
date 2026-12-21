@@ -1,0 +1,26 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,minimum-wage-rest-breaks-and-public-holiday-pay-in-new-zealand,"Minimum wage, rest breaks and public holiday pay in New Zealand","What an employee in New Zealand must be paid per hour, which breaks must be given and which of them are paid, and how pay works when a public holiday falls on a working day.","NZ Minimum Wage, Breaks and Holiday Pay","Adult, starting-out and training minimum wage rates apply by age and training. See which breaks are paid and how pay works on a public holiday.","This guide covers three sets of rules for employees in New Zealand: the minimum wage for each hour worked, the breaks an employee must get during the day, and the pay and time off when a public holiday falls on a day they would normally work.
+
+## What is the minimum wage?
+
+Employees aged 16 or over are covered by the minimum wage, and those under 16 are not. There are three types, each paid per hour before tax. The adult minimum wage is {fact:nz_mw_adult}, or {fact:nz_mw_adult_week} for a 40-hour week. The starting-out and training minimum wages are each {fact:nz_mw_start}. Employees aged 16 to 19 who are entering the workforce, or doing 40 credits of industry training, can be paid the starting-out rate. The training rate may be paid to an employee aged 20 or over who is completing 60 credits of industry training, including apprentices. An employee who does not fit either of those categories is paid at least the adult rate. If an employment agreement sets a higher rate, the higher rate applies. A temporary migrant worker has the same right to the minimum wage as a New Zealand worker. Anyone who thinks they are paid less can report it to Employment New Zealand. See the [Minimum Wage](/nz/work-and-benefits/pay-and-leave/minimum-wage-new-zealand/) page.
+
+## Which breaks must an employer give?
+
+Employees are entitled to paid rest breaks of at least {fact:nz_rb_rest} and unpaid meal breaks of at least {fact:nz_rb_meal}, and the number depends on how long the work period is. One paid rest break is due for a work period from {fact:nz_rb_start} up to 4 hours. More than 4 hours and up to 6 hours adds an unpaid meal break to that, and longer periods add further rest breaks and, from more than 12 hours, a second meal break. Rest breaks are paid by the employer, whereas meal breaks are unpaid. The timing and length of breaks beyond the minimum is negotiated in good faith, with the employee able to bring a representative to the discussion. An employer can be exempt from the set breaks only in an essential service or in the protection of national security, where certain conditions are met, and in those cases the employee can be compensated instead. See [Rest and meal breaks](/nz/work-and-benefits/pay-and-leave/rest-and-meal-breaks-new-zealand/).
+
+## How do public holidays work?
+
+If a public holiday falls on a day the employee would have worked anyway (an 'otherwise working day'), they get the day off with pay. There are {fact:nz_ph_count} of national public holidays, and each region has its own anniversary day, whose observed date can differ from the actual date. An employee can claim only one anniversary day a year, and can claim a maximum of 12 public holidays a year, no more than 4 of them over the Christmas and New Year period. When a public holiday is moved to a Monday, the employee cannot claim both the actual date and the Monday. The [Public holidays and anniversary days](/nz/work-and-benefits/pay-and-leave/public-holidays-and-anniversary-days/) page lists the dates.
+
+## What is paid for working on a public holiday?
+
+An employee who works on a public holiday must be paid at least the higher of two amounts: their relevant daily pay for the time worked, plus half that amount again, or their relevant daily pay for the time worked plus any penal rate in their employment agreement. A penal rate is an additional amount, such as a weekend or public holiday rate. A public holiday worked on a day that would otherwise have been a working day also earns an alternative holiday, a paid day off to take at a later date, except for an employee hired only to work on public holidays.
+
+## What this guide doesn't cover
+
+This guide leaves out how relevant daily pay is calculated, the rules on transferring a public holiday and restricted trading days for shops, and the rules for rostering and overtime. See Employment New Zealand's pages for those.
+","Employment New Zealand: Minimum wage rates and types | https://www.employment.govt.nz/pay-and-hours/pay-and-wages/minimum-wage/minimum-wage-rates-and-types
+Employment New Zealand: Rest and breaks | https://www.employment.govt.nz/pay-and-hours/hours-and-breaks/rest-and-breaks
+Employment New Zealand: Public holidays and anniversary dates | https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-and-anniversary-dates
+Employment New Zealand: Public holidays rights for employees | https://www.employment.govt.nz/leave-and-holidays/public-holidays/public-holidays-rights-for-employees",/nz/work-and-benefits/pay-and-leave/minimum-wage-new-zealand/|/nz/work-and-benefits/pay-and-leave/rest-and-meal-breaks-new-zealand/|/nz/work-and-benefits/pay-and-leave/public-holidays-and-anniversary-days/,published
