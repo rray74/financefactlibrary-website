@@ -1,0 +1,20 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+GB,mortgages,fixed-rate-mortgages,2-year-fixed-mortgage-rates,"2-Year Fixed Mortgage Rates","Bank of England averages for 2-year fixed mortgage rates by deposit size, what moves them, and how they relate to Bank Rate and the average paid on newly-drawn mortgages.","## The averages show advertised rates, not the rate you would get
+
+The 2-year fixed figures on this page are Bank of England averages of the rates UK lenders advertise. The page shows three of the Bank's loan-to-value bands: 75%, 90% and 95%. For each lender, the Bank takes the qualifying product that is both the most competitive and the least conditional, and leaves out products restricted to first-time buyers. Lenders are weighted by the volume they lend, so larger lenders count for more, and a series whose sample holds only one or two lenders gets no published average. Deposit size matters because lenders price by **loan-to-value**, which compares what you borrow with what the property is worth. A 5% deposit means borrowing 95% of the value, and a 25% deposit means borrowing 75%.
+
+An average of advertised rates is a market benchmark. The rate a lender offers you depends on its own range, the loan-to-value band you fall into, your circumstances and any product fees. The averages use each lender's advertised headline rate, not a figure that includes fees. Fees and cash-back only help decide which of a lender's products counts as its most competitive. The averages cover the whole UK.
+
+## Bank Rate influences lenders' rates, but it is not a mortgage rate
+
+Bank Rate is the rate the Bank of England sets, and it influences what banks charge on loans in general. It is not itself a mortgage rate. An advertised 2-year fixed rate is set by each lender, and for its 75% and 90% series the Bank of England tracks it against a market swap rate rather than against Bank Rate itself. The average paid on newly-drawn mortgages covers every mortgage type and term, so it is not a 2-year fixed figure.
+
+## A fixed rate stays the same for the deal, but leaving early or reaching the end has consequences
+
+A 2-year fixed rate stays the same for the whole fixed period, whatever happens to Bank Rate in that time. Paying the mortgage off early is likely to bring an early repayment charge, although some lenders do not charge one. The charge is usually a share of the balance still owed, tends to fall as the deal nears its end, and follows the terms of your own mortgage. When the period ends, a mortgage that has not been moved to another deal goes onto the lender's reversion rate, which is often its standard variable rate and is normally above your initial rate.
+
+A mortgage offer generally stays valid for 3 to 6 months, depending on the lender, so a replacement deal can be arranged before the current one ends and set to start the day it does. If your payments are up to date, staying with the same lender usually needs no affordability check unless you borrow more, though there are some other exceptions. Most other lenders do require one. Because a 2-year fix lasts less than 5 years, the lender must also test whether the payments would stay affordable if rates went up, and that can lower the amount it will lend.
+
+## The Bank tracks its 75% and 90% series against the two-year swap rate
+
+For its 75% and 90% loan-to-value series, the Bank of England tracks quoted 2-year fixed mortgage rates against the two-year overnight index swap (OIS) rate, a market rate that reflects what is expected for Bank Rate over that time, along with a premium for risk.","2 Year Fixed Mortgage Rates: UK Averages","What the Bank of England's average 2 year fixed mortgage rates show for different deposit sizes, what moves them, and how they compare with 5 year fixes.","2026-12-20 14:55:52","2026-12-22 14:37:47"
