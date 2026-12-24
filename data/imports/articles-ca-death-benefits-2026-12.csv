@@ -1,0 +1,50 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,benefits-after-a-death-in-canada-cpp-death-benefit-survivors-pension-and-leave,Benefits after a death in Canada: CPP death benefit and survivor's pension,"When a person who paid into the Canada Pension Plan dies, a one-time payment and a monthly pension may follow, along with a pension supplement and time off work. Here is who gets what.",Benefits After a Death: CPP and Survivors,"See who gets the CPP death benefit, survivor's pension and Allowance for the Survivor after a death, and how much bereavement leave federal staff get.","After the death of someone who paid into the Canada Pension Plan (CPP), up to three federal payments can follow. The CPP death benefit is a lump sum worth up to {fact:ca_cppdb_max}, paid to the estate or, when there is none, to other eligible people. The CPP survivor's pension is a monthly income for the husband, wife or common-law partner a contributor leaves behind. The Allowance for the Survivor is a monthly payment for a surviving spouse or partner aged 60 to 64 with a low income. Employees of federally regulated employers may also have paid bereavement leave.
+
+| Payment | Who gets it | Type |
+|---|---|---|
+| CPP death benefit | The estate, or others if there is no estate | One-time |
+| CPP survivor's pension | The husband, wife or partner of the contributor | Monthly |
+| Allowance for the Survivor | A surviving spouse or partner aged 60 to 64 | Monthly |
+
+## What is the CPP death benefit?
+
+The death benefit is paid on behalf of a deceased CPP contributor. For a death on or after January 1, 2025, it is {fact:ca_cppdb_basic} plus a possible top-up of {fact:ca_cppdb_topup}, so the most is {fact:ca_cppdb_max}. To qualify, the person must have contributed for at least one third of the calendar years in their contributory period, and no fewer than 3 years, or for at least 10 years. The top-up has two further conditions: the person never drew a CPP or Quebec Pension Plan disability benefit, post-retirement disability benefit or retirement pension, and no surviving spouse or common-law partner is eligible for a survivor's pension.
+
+Where an estate exists, its executor or court-appointed administrator makes the claim, ideally within 60 days of the death. If there is no estate, or the executor has not applied, payment can go to others who apply in this order: the person or institution that paid for or is responsible for paying for the funeral, the surviving spouse or common-law partner, then the next of kin.
+
+## What is the CPP survivor's pension?
+
+The pension is for the husband, wife or common-law partner of the contributor who has died. You qualify if you were legally married to the contributor, or were their common-law partner, at the time of death. For the CPP, a common-law partner has lived with the contributor in a conjugal relationship for a year or more. A legally married spouse who was living apart can also qualify, provided the contributor had no common-law partner. Your pension continues if you remarry.
+
+The amount starts from the retirement pension the contributor was receiving, or would have received if they had been 65 at death. At 65 or over, the survivor's share is {fact:ca_cpps_pct_65} of that pension. If you are under 65, you receive a flat-rate portion plus {fact:ca_cpps_pct_u65} of it. The monthly maximums are {fact:ca_cpps_max_65} at 65 and older and {fact:ca_cpps_max_u65} under 65.
+
+If you also receive your own CPP retirement or disability pension, the amounts are combined into one monthly payment, and the total is capped. The most for a survivor's pension combined with a retirement pension at 65 is {fact:ca_cpps_comb_ret}, and combined with a disability benefit it is {fact:ca_cpps_comb_dis}. If you wait to apply, back payments reach back only 12 months, counted as 11 months plus the month you apply.
+
+## What is the Allowance for the Survivor?
+
+This is a separate monthly payment under the Old Age Security program for a surviving spouse or common-law partner who is between 60 and 64. To qualify:
+
+- you are widowed and have not since remarried or started another common-law relationship
+- you live in Canada and have spent at least 10 years here since turning 18
+- your annual income is less than {fact:ca_afs_inc}
+- you are not under a sponsorship agreement
+
+The most it pays is {fact:ca_afs_max} a month, and your actual payment depends on your income from the previous year. When income is tested, payments of Old Age Security, the Guaranteed Income Supplement, the Allowance and the Allowance for the Survivor are left out.
+
+## How much bereavement leave do employees get?
+
+Employees of federally regulated employers can take up to {fact:ca_bl_days} of bereavement leave when a member of their immediate family dies. It can be taken in one or two periods, starting the day of the death and ending 6 weeks after the funeral, burial or memorial service. If a child dies, the leave is up to {fact:ca_bl_child}, taken within 12 weeks after the funeral, burial or memorial service. With 3 consecutive months of continuous employment, the first {fact:ca_bl_paid} are paid. You give the employer written notice, and no other documents are required.
+
+## What is different in Quebec?
+
+Someone may have paid into both the CPP and the Quebec Pension Plan, and the two sets of contributions are added together when the death benefit is worked out. Retraite Québec is the contact if the person contributed only to the Quebec plan, lived in Quebec at death, or lived outside Canada with Quebec as the last province of residence.
+
+## What this guide doesn't cover
+
+This guide leaves out benefits for children under 25, the Quebec plan's own rules, tax on the estate and provincial leave for other workers. See the [CPP Death Benefit](/ca/retirement-and-pensions/canada-pension-plan/cpp-death-benefit/), [CPP Survivor's Pension](/ca/retirement-and-pensions/canada-pension-plan/cpp-survivors-pension/), [Allowance for the Survivor](/ca/retirement-and-pensions/old-age-security/allowance-for-the-survivor/) and [Federal Bereavement Leave](/ca/work-and-benefits/pay-and-leave/federal-bereavement-leave/) pages.
+","Service Canada: CPP death benefit | https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html
+Service Canada: CPP survivor's pension | https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html
+Service Canada: Allowance for the Survivor, do you qualify | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor/eligibility.html
+Service Canada: Allowance for the Survivor, how much you could receive | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance-survivor/benefit-amount.html
+Government of Canada: Types of leaves for employees in federally regulated workplaces | https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html",/ca/retirement-and-pensions/canada-pension-plan/cpp-death-benefit/|/ca/retirement-and-pensions/canada-pension-plan/cpp-survivors-pension/|/ca/retirement-and-pensions/old-age-security/allowance-for-the-survivor/|/ca/work-and-benefits/pay-and-leave/federal-bereavement-leave/,published
