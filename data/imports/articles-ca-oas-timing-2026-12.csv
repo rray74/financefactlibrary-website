@@ -1,0 +1,41 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,when-to-start-old-age-security-delaying-the-75-increase-and-the-recovery-tax,"When Old Age Security can start, what delaying does and the recovery tax","Old Age Security can start at 65 or be delayed to 70, which raises the monthly payment. Here is how the amount is built, how residence and income change it, and what the recovery tax is.","Old Age Security: Start, Delay and Clawback","See how delaying Old Age Security from 65 to 70 raises the pension, how years in Canada and income change it, and what the OAS recovery tax is.","The Old Age Security (OAS) pension can start at age 65 and be delayed as late as 70. Every month of delay after 65 adds {fact:ca_oas_defer} to the monthly payment, up to age 70, and nothing is added past 70. The maximum is {fact:ca_oas_max_65} a month at 65 to 74, and {fact:ca_oas_max_75} from 75, when the pension rises automatically. Your actual payment depends on your years in Canada, your income and when you start. The earliest you can start OAS is 65, even though the Canada Pension Plan (CPP) can begin at 60.
+
+## Who qualifies for OAS?
+
+You must be 65 or older. Residents of Canada need citizenship or legal residence at the time of approval, plus 10 years lived in Canada after age 18. Living abroad brings two tests: citizenship or legal residence on the day before you left, and 20 years of residence in Canada after age 18. Working does not affect eligibility, but income does: your net income must be below {fact:ca_oas_limit_65} between 65 and 74, or below {fact:ca_oas_limit_75} from 75, for any OAS to be paid. The pension is paid only to people who file an income tax return each year.
+
+## How does delaying change the amount?
+
+If you start after 65, payments rise by {fact:ca_oas_defer} for each month of delay, which is 7.2% for each full year and 36% by age 70. As a sum in words, the monthly amount at 65 is increased by {fact:ca_oas_defer} of itself for each month of delay. Service Canada lists situations where delaying brings no gain.
+
+- There is no gain in waiting once you turn 70, because the maximum is reached then.
+- There is no gain in waiting if you are eligible for the Guaranteed Income Supplement (GIS), and GIS and Allowance amounts do not rise when OAS is delayed.
+- Delay adds nothing for someone living abroad with under 20 years of residence in Canada, in a country that has no social security agreement with Canada.
+- No increase is earned for any month spent in a federal prison serving 2 years or more, other than the first month of the sentence.
+
+Without an OAS pension in payment, there is no GIS, and a spouse or common-law partner cannot apply for the Allowance.
+
+## What if you have lived in Canada for less than 40 years?
+
+The full pension needs 40 years of residence after the age of 18. With fewer years, you receive a partial pension equal to your years of residence divided by 40, as long as you meet the 10-year minimum, or the 20-year minimum if you live outside Canada. For 20 years of residence, the pension is 20 divided by 40, which is 50% of the full amount. Extra years lived in Canada after your pension has started do not increase it.
+
+## What is the increase at 75?
+
+The pension rises by 10% in the month after you turn 75. This is automatic. The increase does not reduce your GIS payment.
+
+## What is the OAS recovery tax?
+
+OAS is taxable income. If your net income is above {fact:ca_oas_recovery}, you may have to repay part or all of your pension through a recovery tax, even if you are still working. Amounts and income limits are indexed four times a year, in January, April, July and October, and indexing never lowers them.
+
+## What if you apply late?
+
+A person who is already past 65 when applying may be paid retroactively, for a maximum of 11 months back from the day the application arrives.
+
+## What this guide doesn't cover
+
+This guide leaves out the recovery tax rate and worked repayment, how pensions work for people who have lived or worked abroad, the Allowance rules and how to apply. See the [Old Age Security (OAS)](/ca/retirement-and-pensions/old-age-security/old-age-security/), [Guaranteed Income Supplement (GIS)](/ca/retirement-and-pensions/old-age-security/guaranteed-income-supplement/) and [Allowance (Old Age Security)](/ca/retirement-and-pensions/old-age-security/oas-allowance/) pages.
+","Service Canada: Old Age Security, when to start your retirement pension | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html
+Service Canada: Old Age Security, how much you could receive | https://www.canada.ca/en/services/benefits/publicpensions/cpp/old-age-security/benefit-amount.html
+Service Canada: Old Age Security, do you qualify | https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/eligibility.html
+Service Canada: Old Age Security payment amounts | https://www.canada.ca/en/services/benefits/publicpensions/cpp/old-age-security/payments.html",/ca/retirement-and-pensions/old-age-security/old-age-security/|/ca/retirement-and-pensions/old-age-security/guaranteed-income-supplement/|/ca/retirement-and-pensions/old-age-security/oas-allowance/,published
