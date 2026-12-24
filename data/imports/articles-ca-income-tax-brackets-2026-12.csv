@@ -1,0 +1,44 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,how-canadian-income-tax-brackets-and-credits-work,How Canadian income tax brackets and credits work,"Canada taxes each slice of income at its own federal rate, and credits such as the basic personal amount sit alongside the brackets. Here is how the pieces fit, and where provinces add their own tax.",How Canadian Income Tax Brackets Work,"Canada taxes each slice of income at its own federal rate. See the brackets, how the basic personal amount works and which credits workers use.","Canada taxes income in slices. A federal rate is charged only on the slice of taxable income that sits within its own bracket, never on the whole amount. For {tax_year}, the federal rates run from {fact:ca_it_b1_rate} to {fact:ca_it_b5_rate}, and credits such as the basic personal amount sit alongside them. Your province or territory adds its own income tax on top of the federal tax, based on where you lived on December 31, so the federal figures are only part of the picture.
+
+## What are the federal tax brackets?
+
+| Bracket | Taxable income | Federal rate |
+|---|---|---|
+| First | Up to {fact:ca_it_b1_top} | {fact:ca_it_b1_rate} |
+| Second | Over {fact:ca_it_b1_top} and up to {fact:ca_it_b2_top} | {fact:ca_it_b2_rate} |
+| Third | Over {fact:ca_it_b2_top} and up to {fact:ca_it_b3_top} | {fact:ca_it_b3_rate} |
+| Fourth | Over {fact:ca_it_b3_top} and up to {fact:ca_it_b4_top} | {fact:ca_it_b4_rate} |
+| Fifth | Over {fact:ca_it_b4_top} | {fact:ca_it_b5_rate} |
+
+## How does a bracket system work in practice?
+
+Moving into a higher bracket does not raise the rate on income you already earned lower down. Only the portion above each threshold is taxed at the higher rate. For taxable income that lands in the second bracket, the federal tax is {fact:ca_it_b1_rate} of the first {fact:ca_it_b1_top}, plus {fact:ca_it_b2_rate} of the amount above {fact:ca_it_b1_top}. The same pattern carries on up the table, one slice at a time.
+
+## What is the basic personal amount?
+
+The **basic personal amount** is a non-refundable tax credit. It shelters a basic slice of your income from federal income tax. Generally, it is open to people who lived in Canada for the year, including deemed residents. Bankruptcy, or moving into or out of Canada partway through the year, brings special rules.
+
+The amount depends on your net income. It is at its maximum, {fact:ca_bpa_max}, when your net income is at or below the point where the {fact:ca_it_b4_rate} bracket begins. It falls to {fact:ca_bpa_min} once your net income reaches the point where the {fact:ca_it_b5_rate} bracket begins. Between those two points, the CRA's Federal Worksheet works out what you can claim.
+
+Provinces and territories set their own basic personal amounts. You claim yours on the provincial or territorial Form 428 that goes with your return. Quebec residents refer to Revenu Québec for the provincial amount.
+
+## Which other credits do employees and pensioners use?
+
+Two amounts come up often for people who work or draw a pension.
+
+- **Canada employment amount.** If you reported employment income and you are not self-employed, you can claim the lesser of {fact:ca_cea_max} and the employment income you reported.
+- **Pension income amount.** You can claim the lesser of {fact:ca_pia_max} and the eligible pension or annuity income you reported, as the CRA's worksheet works it out. At 65 or older, the list of eligible income is wider and includes income from a RRIF. Before 65, it is limited to lifetime payments from a registered pension plan and certain amounts received after a spouse or common-law partner has died.
+
+## When do the figures change?
+
+The CRA indexes bracket thresholds and the amounts for non-refundable credits to inflation, using Consumer Price Index data from Statistics Canada. Each indexed amount starts to apply on January 1. Benefits such as the Canada Child Benefit are indexed on a July 1 cycle instead.
+
+## What this guide doesn't cover
+
+This guide covers federal tax only. It leaves out provincial and territorial rates, each of which has its own brackets, the rules for Quebec's separate return, other credits and deductions, and how tax is taken from pay. The [Federal Income Tax Rates](/ca/tax/income-tax/income-tax-rates-canada/) page has the brackets, and the [Basic Personal Amount](/ca/tax/income-tax/basic-personal-amount-canada/), [Canada Employment Amount](/ca/tax/income-tax/canada-employment-amount/) and [Pension Income Amount](/ca/tax/income-tax/pension-income-amount/) pages cover each credit.
+","Canada Revenue Agency: Tax rates and income brackets | https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html
+Canada Revenue Agency: Indexation adjustment for personal income tax and benefit amounts | https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html
+Canada Revenue Agency: Line 30000, Basic personal amount | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html
+Canada Revenue Agency: Line 31260, Canada employment amount | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31260-canada-employment-amount.html
+Canada Revenue Agency: Line 31400, Pension income amount | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",/ca/tax/income-tax/income-tax-rates-canada/|/ca/tax/income-tax/basic-personal-amount-canada/|/ca/tax/income-tax/canada-employment-amount/|/ca/tax/income-tax/pension-income-amount/,published
