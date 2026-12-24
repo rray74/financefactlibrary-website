@@ -1,0 +1,43 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,how-the-canada-child-benefit-cgeb-and-cwb-are-worked-out,"How the Canada Child Benefit, CGEB and CWB are worked out","Three federal payments are set by the income on your tax return: the Canada Child Benefit, the Canada Groceries and Essentials Benefit and the Canada Workers Benefit. Here is how each one works.",How the Canada Child Benefit Is Calculated,"See how the Canada Child Benefit falls as family income rises, and how the Groceries and Essentials Benefit and Canada Workers Benefit are worked out.","The Canada Child Benefit (CCB), the Canada Groceries and Essentials Benefit (CGEB) and the Canada Workers Benefit (CWB) all rest on the income you report on your tax return, so filing every year is how each one is worked out. The CCB goes to the person who cares for a child under 18, and it falls as family income rises. The CGEB is a smaller payment for people on low and modest incomes, paid even with no income. The CWB tops up the earnings of people on low incomes who work.
+
+| Payment | Who it is for | How income affects it |
+|---|---|---|
+| Canada Child Benefit | The person primarily responsible for a child under 18 | Falls as adjusted family net income rises above {fact:ca_ccb_phase1} |
+| Canada Groceries and Essentials Benefit | Adults aged 19 or older, and some younger people with a partner or child | Stops at an income that depends on family type |
+| Canada Workers Benefit | People with working income and a low net income | Reduced as income grows and ends at a limit set for each province or territory |
+
+## How is the Canada Child Benefit calculated?
+
+Entitlement is reviewed by the CRA every year, once your return is filed. Three things set the amount: how many children you look after, how old they are, and your adjusted family net income (AFNI) as shown on the previous year's return. AFNI is your family net income, which includes your spouse's or common-law partner's, with certain Universal Child Care Benefit and registered disability savings plan amounts taken out or added back. The amounts are recalculated every July. The CCB is not taxable.
+
+The maximum for each child is {fact:ca_ccb_max_u6} a year under 6 and {fact:ca_ccb_max_6_17} a year from 6 to 17. If your AFNI is below {fact:ca_ccb_phase1}, you get the maximum for every eligible child. Above that, the benefit is reduced in two steps.
+
+1. **Between {fact:ca_ccb_phase1} and {fact:ca_ccb_phase2}:** the reduction is a percentage of the income above {fact:ca_ccb_phase1}, and the percentage rises with the number of children.
+2. **Above {fact:ca_ccb_phase2}:** the reduction is a fixed amount plus a percentage of the income above {fact:ca_ccb_phase2}. The fixed amount is {fact:ca_ccb_base_1} for one child, {fact:ca_ccb_base_2} for two, {fact:ca_ccb_base_3} for three and {fact:ca_ccb_base_4} for four or more.
+
+Your annual payment is the maximum for your children minus the total reduction. As a sum in words, for a family with one child under 6 and AFNI between the two thresholds, the payment is {fact:ca_ccb_max_u6} minus the one-child percentage of the income above {fact:ca_ccb_phase1}.
+
+Eligibility starts with living with a child under 18 and being the person mainly responsible for looking after and raising them. You also need to be a Canadian resident for tax purposes. You or your spouse or common-law partner must be a Canadian citizen, a permanent resident, a protected person or a temporary resident who meets the CRA's conditions. Only one payment goes to a household, and the amount is the same whichever parent receives it. If a child spends between 40% and 60% of their time with each of two people, both have shared custody and both apply. A child who lives with you more than 60% of the time makes you the applicant, and under 40% of the time you cannot claim for that child.
+
+## How is the Canada Groceries and Essentials Benefit worked out?
+
+The CGEB is the benefit that was called the GST/HST credit. The payments are tax-free and left off your return. The amount depends on your AFNI, your marital status and the number of children under 19 who are eligible for the CCB, the CGEB or both. A child you receive the CCB for is counted automatically.
+
+Annual maximums are {fact:ca_cgeb_single_max} for one adult on their own and {fact:ca_cgeb_couple_max} for a couple, with {fact:ca_cgeb_child} added for every eligible child under 19. The benefit ends at an income that depends on your family: {fact:ca_cgeb_cut_single} for a single person without children and {fact:ca_cgeb_cut_couple} for a couple without children, with higher limits when there are children. The CRA recalculates your amount every July from your previous year's tax return, and it sends a notice with your yearly amount and your quarterly payment schedule. Payments can include amounts for related provincial and territorial programs. You can be eligible even with no income in the year.
+
+## How is the Canada Workers Benefit worked out?
+
+The CWB is a refundable tax credit for people who earn working income while their net income is below a limit set for their province or territory. Residence in Canada throughout the year is required, along with being at least 19 on December 31 or sharing a home with a spouse, common-law partner or child. You are not eligible if you were a full-time student at a designated educational institution for more than 13 weeks, unless you have an eligible dependant on December 31, or if you were in prison for at least 90 days.
+
+The basic amount has a maximum of {fact:ca_cwb_single_max} for a single person and {fact:ca_cwb_family_max} for a family. It starts to fall when net income passes {fact:ca_cwb_single_start} for a single person or {fact:ca_cwb_family_start} for a family, and nothing is paid above {fact:ca_cwb_single_end} or {fact:ca_cwb_family_end}. A disability supplement of up to {fact:ca_cwb_dis_max} is also available. These limits differ for residents of Quebec, Nunavut and Alberta. If you are entitled, up to {fact:ca_cwb_advance} of it can be paid in advance during the year.
+
+## What this guide doesn't cover
+
+This guide leaves out provincial and territorial child benefits, the Child Disability Benefit, how benefits are paid in each custody situation and how to apply for each. See the [Canada Child Benefit (CCB)](/ca/work-and-benefits/benefits/canada-child-benefit/), [Canada Groceries and Essentials Benefit (CGEB)](/ca/work-and-benefits/benefits/canada-groceries-and-essentials-benefit/) and [Canada Workers Benefit (CWB)](/ca/work-and-benefits/benefits/canada-workers-benefit/) pages.
+","Canada Revenue Agency: Canada child benefit, before you apply | https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-before-you-apply.html
+Canada Revenue Agency: Canada child benefit, how we calculate your CCB | https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html
+Canada Revenue Agency: Canada Groceries and Essentials Benefit, who is eligible | https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/who-eligible.html
+Canada Revenue Agency: Canada Groceries and Essentials Benefit, how much you can get | https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much.html
+Canada Revenue Agency: Canada workers benefit, who is eligible | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb/who-is-eligible.html
+Canada Revenue Agency: Canada workers benefit, how much you can get | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb/how-much-you-can-get.html",/ca/work-and-benefits/benefits/canada-child-benefit/|/ca/work-and-benefits/benefits/canada-groceries-and-essentials-benefit/|/ca/work-and-benefits/benefits/canada-workers-benefit/,published
