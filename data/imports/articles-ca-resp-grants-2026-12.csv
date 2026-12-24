@@ -1,0 +1,46 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,resp-grants-in-canada-cesg-and-the-canada-learning-bond,RESP grants in Canada: the CESG and the Canada Learning Bond,"A Registered Education Savings Plan can receive two federal top-ups, the Canada Education Savings Grant and the Canada Learning Bond. Here is how each is earned and how the money comes out.",RESP Grants: CESG and Canada Learning Bond,"See how the CESG matches RESP contributions, who gets the Canada Learning Bond with no contributions, and how the money comes out and is taxed.","A Registered Education Savings Plan (RESP) can receive two federal top-ups. The Canada Education Savings Grant (CESG) matches contributions, so it is earned by paying into the plan. The Canada Learning Bond (CLB) is for children from families on low incomes and needs no contributions at all. Both are paid into the RESP, and both are meant for education after high school.
+
+| | CESG | CLB |
+|---|---|---|
+| Needs contributions | Yes | No |
+| Depends on family income | Only for the additional amount | Yes, it is for low-income families |
+| Lifetime limit for each child | {fact:ca_cesg_lifetime} | {fact:ca_clb_max} |
+
+## How does the CESG match contributions?
+
+The basic CESG is {fact:ca_cesg_rate} of the contributions made to a child's RESPs each year, on up to {fact:ca_cesg_cap} of contributions, regardless of family income. That makes the most a child can earn in a year {fact:ca_cesg_annual}.
+
+Families on lower and middle incomes can earn more. The additional CESG is paid on the first {fact:ca_cesg_add_base} contributed in a year, and it depends on adjusted family net income.
+
+- **Below {fact:ca_cesg_inc_low}:** an additional {fact:ca_cesg_add_low} on the first {fact:ca_cesg_add_base}.
+- **Above {fact:ca_cesg_inc_low} and up to {fact:ca_cesg_inc_high}:** an additional {fact:ca_cesg_add_mid} on the first {fact:ca_cesg_add_base}.
+- **Above {fact:ca_cesg_inc_high}:** no additional CESG, though the basic grant is still paid.
+
+If less than the full amount is earned in a year, the unused room carries forward. With carried-forward room, a child can receive up to {fact:ca_cesg_carry} of basic CESG in a year, and the lifetime limit is {fact:ca_cesg_lifetime}. Grant room stops building on December 31 of the year the child turns 17. For a child who is 16 or 17, extra rules apply: a minimum amount had to be contributed, and not withdrawn, before the end of the year the child turned 15, or smaller yearly contributions had to be made in at least four years before then. If the child never studies after high school, the grant has to be paid back to the government.
+
+## How does the Canada Learning Bond work?
+
+The CLB is money the government adds to an RESP. The first eligible year brings {fact:ca_clb_initial}, and every further eligible year through age 15 adds {fact:ca_clb_annual}, until the total reaches {fact:ca_clb_max}. No contributions are needed, but an RESP must exist to receive it.
+
+A child qualifies by living in Canada, holding a Social Insurance Number, being named as a beneficiary of an RESP and being born on or after January 1, 2004. The family's adjusted income must also be within a limit that depends on the number of children: {fact:ca_clb_inc_3} or less for one to three children, under {fact:ca_clb_inc_4} for four and under {fact:ca_clb_inc_5} for five. The child's primary caregiver must have filed tax returns for the years being claimed and be eligible for the Canada Child Benefit. A child in care, with a Children's Special Allowance being paid, qualifies as well.
+
+The CLB can be claimed for earlier years in which the child was eligible, even if no RESP was open. A primary caregiver can request it until the day before the child turns 18. From 18, the young person asks for it themselves, up to the day before they turn 21. Other federal benefits are not reduced by the CLB.
+
+## How does money come out of an RESP?
+
+An RESP holds three kinds of money: contributions, the government grants and bonds, and the growth on both. Each leaves the plan differently.
+
+- **Educational assistance payments (EAPs)** carry the grants, the bond and the growth. They count as the student's income and are taxed when paid out, though a student with little other income may pay little or no tax. An EAP is paid when the student is enrolled in an eligible program at an eligible school, and it can cover costs such as tuition, books, tools, transportation and rent.
+- **Withdrawals of contributions** are tax-free and go back to the subscriber, who may pass them to the student.
+- **Accumulated income payments** pay out growth that was not used for education. They normally go to the subscriber and are taxed at the subscriber's regular rate plus an additional tax.
+
+## What this guide doesn't cover
+
+This guide leaves out the provincial top-ups in British Columbia and Quebec, how to open an RESP, the rules for transfers between plans and what happens to the CLB when a child's family income changes. For other help with the cost of study, see the [Canada Student Loans and Grants](/ca/work-and-benefits/benefits/canada-student-loans-and-grants/) page, and for the two grants see [Canada Education Savings Grant (CESG)](/ca/savings-and-investments/registered-accounts/canada-education-savings-grant/) and [Canada Learning Bond (CLB)](/ca/savings-and-investments/registered-accounts/canada-learning-bond/).
+","Service Canada: How much money benefits could add to the RESP | https://www.canada.ca/en/services/benefits/education/education-savings/savings-grant.html
+Canada Revenue Agency: Canada Education Savings Grant | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html
+Employment and Social Development Canada: Canada Learning Bond brochure for those under 18 | https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/reports/learning-bond-under-18-brochure.html
+Employment and Social Development Canada: Canada Learning Bond brochure for 18 to 20 year olds | https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/reports/learning-bond-18-20-brochure.html
+Service Canada: Pay for education using the RESP | https://www.canada.ca/en/services/benefits/education/education-savings/paying-education.html
+Service Canada: Canada Student Grants and Loans | https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans.html",/ca/savings-and-investments/registered-accounts/canada-education-savings-grant/|/ca/savings-and-investments/registered-accounts/canada-learning-bond/|/ca/work-and-benefits/benefits/canada-student-loans-and-grants/,published
