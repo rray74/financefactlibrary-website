@@ -1,0 +1,34 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,what-happens-to-your-rrsp-at-71-rrif-annuity-or-withdrawals,"What happens to your RRSP at 71: RRIF, annuity or withdrawals","Up to the end of the year you turn 71, an RRSP can become a RRIF or an annuity, or be withdrawn. Here are the options, how a RRIF's yearly minimum is worked out and how the income is taxed.",What Happens to Your RRSP at 71,"See your options for an RRSP up to the year you turn 71, how a RRIF's yearly minimum is worked out from your age, and how the income is taxed.","Until the end of the year you turn 71, the money in a Registered Retirement Savings Plan (RRSP) can go three ways. It can be moved into a Registered Retirement Income Fund (RRIF), which pays out at least a set minimum every year for life, it can buy an annuity, or it can be withdrawn. Payments from each are reported as income on your tax return. This guide explains the RRIF route because it has the most rules.
+
+| Option | What it does | Tax withheld up front |
+|---|---|---|
+| Transfer to a RRIF | Pays at least a yearly minimum, for your lifetime | No tax withheld on a direct transfer |
+| Buy an annuity | Pays a guaranteed income for life or for a set period | No tax withheld on the purchase |
+| Withdraw the funds | Pays out the cash | The RRSP issuer may withhold tax |
+
+## How does a RRIF work?
+
+You are paid a minimum amount every year, starting in the year after you set up the RRIF. The payments last your whole life. In the year you set up the RRIF, the minimum is zero, so any payment made that year is above the minimum and has tax withheld.
+
+Each later year, the minimum comes from what the RRIF's holdings were worth at the start of the year, multiplied by a factor set in the regulations for the holder's age. The RRIF carrier works it out from your age at the beginning of the year. When you set up the RRIF, you can instead choose to use your spouse's or common-law partner's age, and that election cannot be changed later. A younger partner's age gives a lower factor.
+
+The factors rise with age. Age 72 has a factor of {fact:ca_rrif_72}, age 80 has {fact:ca_rrif_80}, age 90 has {fact:ca_rrif_90} and age 95 or older has {fact:ca_rrif_95}. For someone aged 70 or younger, subtract the age from 90 and take one over the answer. A sum in words: at age 80, the minimum is the RRIF's value on the first day of the year times {fact:ca_rrif_80}. You may take more than the minimum, and the amount above it can be moved to another plan, fund or annuity.
+
+## How is the income taxed?
+
+RRIF payments are income. You report them on the return for the year you receive them, and you may have to pay tax on them. An annuity bought with RRSP funds works the same way, with the payments reported as income. A commutation payment, which is a lump sum equal to the value of all or part of the future payments from an RRSP annuity, is also reported as income, unless it is transferred to another registered plan or used to buy an eligible annuity.
+
+If you are 65 or older, income from a RRIF and annuity payments from an RRSP can count towards the pension income amount, which is the lesser of {fact:ca_pia_max} and the eligible income you reported. Before 65, RRIF and RRSP annuity income counts only when it is received because a spouse or common-law partner died.
+
+## What happens if you take money out of the RRSP instead?
+
+A withdrawal is also income, and the RRSP issuer may withhold tax when you take it. That treatment is different from a direct transfer to a RRIF or annuity, where no tax is withheld on the transfer itself. The [RRSP Contribution Limit](/ca/savings-and-investments/registered-accounts/rrsp-contribution-limit/) page covers the plan itself.
+
+## What this guide doesn't cover
+
+This guide leaves out annuity types, what happens to a RRIF when the holder dies, spousal RRSP withdrawals, the older RRIF categories with their own factors and the tax withheld at each rate. See the [RRIF Minimum Withdrawal](/ca/retirement-and-pensions/canada-pension-plan/rrif-minimum-withdrawal/) and [Pension Income Amount](/ca/tax/income-tax/pension-income-amount/) pages.
+","Canada Revenue Agency: Receiving income from an RRSP | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/receiving-income-rrsp.html
+Canada Revenue Agency: Information Circular IC78-18, Registered Retirement Income Funds | https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-18/registered-retirement-income-funds.html
+Canada Revenue Agency: Chart, prescribed factors | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html
+Canada Revenue Agency: Line 31400, Pension income amount | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",/ca/savings-and-investments/registered-accounts/rrsp-contribution-limit/|/ca/retirement-and-pensions/canada-pension-plan/rrif-minimum-withdrawal/|/ca/tax/income-tax/pension-income-amount/,published
