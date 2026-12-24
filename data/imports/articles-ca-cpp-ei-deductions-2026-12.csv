@@ -1,0 +1,40 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,cpp-and-ei-deductions-from-your-pay-in-canada,CPP and EI deductions from your pay in Canada,Two payroll deductions come off most Canadian paycheques before income tax: Canada Pension Plan contributions and Employment Insurance premiums. Here is how each is worked out and who pays.,CPP and EI Deductions From Your Pay,"See how much CPP and EI come off a Canadian paycheque, how the yearly maximums work, what employers add, and what changes with two jobs or in Quebec.","Employees in Canada have two payroll deductions set by federal rules: Canada Pension Plan (CPP) contributions and Employment Insurance (EI) premiums. CPP is charged at {fact:ca_cpp_rate} on pensionable earnings above {fact:ca_cpp_exempt} and up to {fact:ca_cpp_ympe}, so an employee pays at most {fact:ca_cpp_max} in the year. EI is charged at {fact:ca_ei_rate} on insurable earnings up to {fact:ca_ei_max_earn}, which makes the most an employee pays {fact:ca_ei_emp_max}. Employers pay in as well. Income tax withheld from pay is a separate deduction that this guide leaves out.
+
+## How much CPP comes off your pay?
+
+Your employer deducts CPP from your pensionable earnings, which cover salary, wages, commissions, bonuses, most taxable benefits and certain tips. The first {fact:ca_cpp_exempt} of the year is the basic exemption and attracts no contribution. Contributions are worked out on earnings above it, up to the maximum pensionable earnings of {fact:ca_cpp_ympe}, at {fact:ca_cpp_rate}.
+
+A second contribution, called CPP2, has applied since January 1, 2024. It is charged at {fact:ca_cpp2_rate} on earnings between {fact:ca_cpp_ympe} and a second ceiling of {fact:ca_cpp2_ceiling}, and the most an employee pays on it is {fact:ca_cpp2_max}.
+
+Your employer must deduct CPP when you are in pensionable employment, you are between 18 and 69 years old and you are not considered disabled under the CPP or the Quebec Pension Plan (QPP). That holds even if you are already receiving a CPP retirement pension. People aged 65 to 69 can choose to stop: a completed Form CPT30 ends their contributions, and a later one can restart them. Deductions begin with the first pay dated in the month after you turn 18, and they stop once you reach the maximum contribution for the year with that employer.
+
+## How much EI comes off your pay?
+
+EI premiums are deducted from the first dollar you earn, with no age limit, until your insurable earnings reach {fact:ca_ei_max_earn} or your premiums reach {fact:ca_ei_emp_max}. Insurable earnings cover most cash pay from insurable employment, including wages, commissions, bonuses and certain tips.
+
+## What do employers pay?
+
+Employers match CPP, paying an amount equal to what they deduct from each employee. For EI they pay 1.4 times the employee's premium, up to {fact:ca_ei_er_max} for each employee in the year.
+
+## What happens if you have more than one job?
+
+The yearly maximums apply to each employer, which means each business number. If you leave one employer and start with another, the next employer deducts from your first pay without counting what the previous one took, even if you had already reached the maximum. The same is true if you work for two employers at once. Any overpayment is refunded when you file your income tax and benefit return. Employers do not get a refund of their own share.
+
+## What if you are self-employed?
+
+For CPP, a self-employed person pays both the employee and employer halves, up to {fact:ca_cpp_selfmax} plus up to {fact:ca_cpp2_selfmax} for CPP2. It is worked out on the income tax return when net self-employment income is more than {fact:ca_cpp_exempt}. EI is voluntary for self-employed people, who join by agreement with the Canada Employment Insurance Commission, and certain occupations, such as fishers, barbers, hairdressers and taxi drivers, apply for benefits as employees instead.
+
+## What is different in Quebec?
+
+For EI, employees whose province of employment is Quebec pay a reduced premium of {fact:ca_ei_qc_rate} on the same maximum insurable earnings, up to {fact:ca_ei_qc_emp_max} for the year, and they also pay premiums to the Québec Parental Insurance Plan (QPIP). Quebec has its own pension plan, the QPP, and the CRA points to Revenu Québec for its requirements.
+
+## What this guide doesn't cover
+
+This guide leaves out income tax deductions, provincial payroll taxes, the rules for First Nations employees and the full detail of the self-employed EI program. The [CPP Contributions](/ca/tax/payroll-deductions/cpp-contributions/) and [EI Premiums](/ca/tax/payroll-deductions/ei-premiums/) pages show the figures, and the [Federal Income Tax Rates](/ca/tax/income-tax/income-tax-rates-canada/) page covers the tax taken from pay.
+","Canada Revenue Agency: About the deduction of CPP contributions | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp.html
+Canada Revenue Agency: CPP contribution rates, maximums and exemptions | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html
+Canada Revenue Agency: Second additional CPP contribution (CPP2) rates and maximums | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html
+Canada Revenue Agency: Starting and stopping CPP deductions | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/starting-stopping-cpp-deductions.html
+Canada Revenue Agency: About the deduction of EI premiums | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei.html
+Canada Revenue Agency: EI premium rates and maximums | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",/ca/tax/payroll-deductions/cpp-contributions/|/ca/tax/payroll-deductions/ei-premiums/|/ca/tax/income-tax/income-tax-rates-canada/,published
