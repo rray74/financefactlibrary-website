@@ -6,6 +6,18 @@
 
 ## 3. What has been completed
 
+### Done in Claude Code, 24 Dec 2026: two pages fixed (notes only), revenue.scot timeouts cleared
+- **Morning state (read only):** the 05:30 run checked 5 pages (4 with findings, 407 still to check). The 07:30 `check-sources` ended `ok` with 0 sources unavailable, so the three revenue.scot timeouts of 23 Dec cleared by themselves. `send-alerts` said "Nothing new (0 waiting in all)", so no email and no new `alert_emails` row (the only row is the 23 Dec one). Console balance not given at the time of the report; last reading $2.31 on 23 Dec.
+- **Findings, each read against the source first (both were notes, not wrong text):**
+  - **Inheritance Tax Thresholds** (`533a5f5`): `missing_exception`. GOV.UK says gifts given in the seven years before death can be taxed, gifts from three to seven years before are taxed on a sliding scale (taper relief), and people who received gifts may pay if the gifts exceed the nil-rate band. One sentence added, using the `{fact:iht_rate}` placeholder, not a typed 40%.
+  - **Scottish LBTT** (`c937aa1`): `heading_mismatch`. The Additional Dwelling Supplement heading now reads "...charged on the whole price, with set exceptions and a repayment route". The near-copy check could not read the revenue.scot sources from the Mac (timeouts), which does not matter for a heading-only change.
+  - Skipped as style kinds: Scottish LBTT `unneeded_section`, Capital Gains Tax Rates `house_style`, Inheritance Tax `duplicated` and `house_style`. Premium Bonds had no findings.
+- **Server steps:** pushed, deployed first time, imported on the server, `mark-check-handled.php` (dry run first, both `fixed`), both pages live-checked 200, no `{fact:` placeholders, new wording present. Neither page is stamped reviewed yet; both wait on Richard's read.
+- **The two lists, against yesterday (23 Dec):**
+  - **Waiting for new figures: 75, unchanged.** None clearable. Re-read live today: the 17 CA CRA pages (read from the server; the Mac cannot read canada.ca) show no 2026 figure, the IRAS property tax rates page was last updated 4 Nov 2026, the IRS Topic 653 page still shows $525 for returns filed in 2026; the NZ tenancy and Bank of Canada sources stay blocked. Next look 8 Jan 2027.
+  - **Needs reviewing: 2** (yesterday 4, down to 0 after the stamps): Scottish LBTT and Inheritance Tax Thresholds, both from today's notes; neither is a never-reviewed page.
+  - **Needs a look 0; Couldn't be checked 0.**
+
 ### Done in Claude Code, 23 Dec 2026: three pages fixed, ECB cards updated, first real alert email read from the database
 - **Morning state (read only):** the 05:30 run checked 5 pages (all with findings); all jobs OK except `check-sources` at 07:30, which ran to 07:48 and ended with status "error": three revenue.scot pages (the LBTT main page, residential property and ADS) timed out after 30 seconds. Read by hand from the Mac and the server they were fine, so a short slowdown on their side, not a fault. The Scottish LBTT page was checked at 05:33 with two of its sources unreadable for the same reason. The balance was asked for first (step 0); Richard gave $2.31 (down from $2.79 the day before), recorded with `report-api-costs.php --record-balance=2.31`, about three to four nights.
 - **Alert email (step 6, read from `alert_emails`):** the first real row. Sent 08:00:05 to the site's alert address, `accepted` 1, subject "[Finance Fact Library] 1 new thing needs attention", reporting the `check-sources` problem above; nothing else, nothing missed. This confirms the logging added on 19 Dec works end to end.
