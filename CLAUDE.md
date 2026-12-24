@@ -98,7 +98,9 @@ The old `ff-website` key is retired.
   `php scripts/mark-page-reviewed.php` on the server, without asking again. Dry run first, and only for a page
   whose dry run says "was: never" (a time means he saved it in the editor; never overwrite it).
 - Ask before anything hard to reverse: deploys, git pushes, server-side scripts,
-  or live database changes.
+  or live database changes. Exception (Richard, 24 Dec 2026): a commit that changes only files under `docs/`
+  is pushed straight after committing, without asking. Then poll the server until it shows the commit and
+  check the deploy run. If the deploy fails with the SSH timeout, still ask before re-running it.
 - Give terminal commands one at a time and say which terminal (Mac or server).
 
 ## Docs (read on demand)
