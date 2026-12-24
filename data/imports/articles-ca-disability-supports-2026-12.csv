@@ -1,0 +1,48 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,disability-tax-credit-canada-disability-benefit-and-rdsp-how-they-connect,"Disability Tax Credit, Canada Disability Benefit and RDSP: how they connect",Approval for the Disability Tax Credit opens the door to the Canada Disability Benefit and the Registered Disability Savings Plan. Here is what each one does and how the three link together.,"DTC, Canada Disability Benefit and RDSP","See how the Disability Tax Credit opens the door to the Canada Disability Benefit and the RDSP, what each one pays, and how CPP disability differs.","The Disability Tax Credit (DTC) is the gateway. Once the Canada Revenue Agency (CRA) approves your DTC application, you can claim the credit on your tax return, and you may also qualify for the Canada Disability Benefit (CDB) and for a Registered Disability Savings Plan (RDSP), which both require DTC approval. The Canada Pension Plan (CPP) disability benefit is separate: it depends on your work history, not on the DTC.
+
+| | What it is | DTC approval needed |
+|---|---|---|
+| Disability Tax Credit | A credit that lowers income tax | It is the approval itself |
+| Canada Disability Benefit | A monthly payment for ages 18 to 64 | Yes |
+| RDSP | A long-term savings plan with government grants and bonds | Yes |
+| CPP disability benefit | A monthly payment based on contributions | No |
+
+## How does the Disability Tax Credit work?
+
+A medical practitioner has to certify an impairment that is both severe and prolonged. You qualify in one of three ways: a marked restriction in one category, such as walking, mental functions, dressing, feeding, hearing, speaking or vision; significant limitations in two or more categories together; or life-sustaining therapy. Marked means that, even with therapy, medication and devices, you cannot do the activity, or it takes you three times as long as it would take someone of your age without the impairment. The restriction has to be there nearly all the time, generally at least {fact:ca_dtc_pct}, and has to have lasted, or be expected to last, for a continuous {fact:ca_dtc_months}.
+
+After approval, the disability amount is {fact:ca_dtc_amount}, and a supplement of {fact:ca_dtc_child} is added for people under 18. If you do not need the whole amount to reduce your tax, you can transfer the rest to a supporting family member, meaning someone you depend on for at least one of the basic necessities of life: food, shelter or clothing. This includes a spouse, common-law partner, child, grandchild, parent or certain other relatives. An unused amount is not refunded.
+
+## What does the Canada Disability Benefit pay?
+
+The CDB is a monthly payment for people with disabilities who are 18 to 64. To qualify you need a DTC approval, tax residence in Canada and a filed federal return, and a spouse or common-law partner must have filed theirs as well. Status matters too: citizens, permanent residents, protected persons, people registered or entitled to be registered under the Indian Act, and temporary residents who have lived in Canada for the whole of the previous 18 months can all qualify.
+
+The maximum is {fact:ca_disb_max} a month. The amount is based on your adjusted family net income and is reduced as it rises. Part of your working income is not counted: up to {fact:ca_cdb_wi_single} for a single person, or {fact:ca_cdb_wi_couple} of combined working income for a couple. A lump-sum supplement of {fact:ca_cdb_supp} helps offset the cost of getting the DTC, and it can be paid for each approved DTC certificate that qualifies you for a monthly CDB payment.
+
+## What does an RDSP add?
+
+An RDSP is a long-term savings plan for a person with a disability who is approved for the DTC. Contributions go in at a financial organization, and the government can add two things.
+
+- **Canada Disability Savings Grant.** A matching grant, with a rate that turns on the beneficiary's family income and on how much is contributed. Up to {fact:ca_rdsp_grant_annual} a year and {fact:ca_rdsp_grant_life} over a lifetime.
+- **Canada Disability Savings Bond.** Paid with no contributions at all, up to {fact:ca_rdsp_bond_annual} a year and {fact:ca_rdsp_bond_life} over a lifetime. The full bond goes to a beneficiary whose income is at or below {fact:ca_rdsp_inc_bond_full}, and none is paid at or above {fact:ca_rdsp_inc_bond_none}.
+
+Contributions are limited to {fact:ca_rdsp_contrib_life} over the beneficiary's lifetime. Unused grant and bond entitlements carry forward for up to {fact:ca_rdsp_carry_years}.
+
+Money taken out can trigger repayments. If the plan is closed, stops being registered or the beneficiary dies, grants and bonds paid in the preceding {fact:ca_rdsp_repay_years} must be repaid. A withdrawal also leads to repayment: for each $1 withdrawn, $3 of recent grants and bonds is repaid, up to a set holdback amount.
+
+## How is the CPP disability benefit different?
+
+It depends on contributions. You must be 18 to 65, have a mental or physical disability that stops you from working at any job regularly and is long-term or likely to cause death, and have contributed to the CPP in four of the six years before the disability stopped you from working, or in three of the six with 25 or more years of contributions overall. The payment is a basic monthly amount of {fact:ca_cppd_basic} plus an amount based on contributions, and the maximum is {fact:ca_cppd_max} a month. It does not cover medications, medical devices or other health costs.
+
+## What this guide doesn't cover
+
+This guide leaves out the application steps, the Child Disability Benefit and provincial disability programs. See the [Disability Tax Credit (DTC)](/ca/tax/income-tax/disability-tax-credit/), [Canada Disability Benefit (CDB)](/ca/work-and-benefits/benefits/canada-disability-benefit/), [Registered Disability Savings Plan (RDSP)](/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/) and [CPP Disability Benefit](/ca/retirement-and-pensions/canada-pension-plan/cpp-disability-benefit/) pages.
+","Canada Revenue Agency: Disability tax credit, who is eligible | https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/eligible-dtc.html
+Canada Revenue Agency: Disability tax credit, claiming the credit | https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/claiming-dtc.html
+Service Canada: Canada Disability Benefit, do you qualify | https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/eligibility.html
+Service Canada: Canada Disability Benefit, how much you could receive | https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html
+Canada Revenue Agency: Guide RC4460, Registered Disability Savings Plan | https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html
+Employment and Social Development Canada: Registered Disability Savings Plan | https://www.canada.ca/en/employment-social-development/programs/disability/savings.html
+Service Canada: Canada Pension Plan disability benefits, do you qualify | https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html
+Service Canada: Canada Pension Plan disability benefits, how much you could receive | https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",/ca/tax/income-tax/disability-tax-credit/|/ca/work-and-benefits/benefits/canada-disability-benefit/|/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/|/ca/retirement-and-pensions/canada-pension-plan/cpp-disability-benefit/,published
