@@ -83,6 +83,7 @@ The record of completed work is in `docs/TODO-done.md` (moved out on 11 Dec 2026
 
 ### Glossary copy check (17 Dec 2026)
 - [x] **Done 17 Dec 2026:** the audit of 16 Dec found copied wording in about 330 of roughly 500 terms. All seven non-US countries were rewritten, fact-read against the old text and sources, imported on MAMP and the server, and stamped reviewed. The importer now blocks near-copies. Details in `docs/TODO-done.md` and `docs/house-style/glossary.md` ("Copy check").
+- [ ] **Canada batch 4 (24 Dec 2026, 50 terms, live):** run `php scripts/audit-glossary-copies.php --country=CA` and `php scripts/glossary-links.php --country=CA`, then the live `check-site.php`. See `docs/TODO-done.md`.
 - [ ] After each new glossary batch, run `php scripts/audit-glossary-copies.php --country=XX` (the importer already blocks near-copies on rows it can read; run the audit for the rest) and look at `data/glossary-audit/XX.csv`.
 - [ ] When GOV.UK pages change, re-check terms that rest on them. A GOV.UK page can lag behind policy: the Residence nil-rate band page still said the threshold "increases every year in line with inflation" while the thresholds are held fixed (the glossary now says so and points to this site's Inheritance Tax thresholds page, which carries the date).
 
