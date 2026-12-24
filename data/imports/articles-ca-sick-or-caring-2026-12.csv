@@ -1,0 +1,50 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,time-off-work-when-you-are-sick-or-caring-for-someone-in-canada,Time off work when you are sick or caring for someone in Canada,"Job-protected leave and income support are separate things in Canada. Here is how federal medical leave, EI sickness benefits and EI caregiving benefits each work, and how they fit together.",Time Off Work When Sick or Caring in Canada,Medical leave protects your job and EI pays part of your income. See how federal medical leave and EI sickness and caregiving benefits work and differ.,"Two different things cover time away from work for health reasons, and they come from different places. Leave protects your job and, in some cases, pays you for a few days. It comes from the rules that apply to your employer. Employment Insurance (EI) benefits replace part of your income through Service Canada.
+
+This guide covers the federal rules for employees of federally regulated employers. Everyone else follows the leave rules of their province or territory, which this guide does not describe.
+
+| | What it gives you | Where it comes from |
+|---|---|---|
+| Medical leave | Job protection, and some paid days | Your employer, under the Canada Labour Code |
+| EI sickness benefits | Part of your income for up to {fact:ca_eis_weeks} | Service Canada |
+| EI caregiving benefits | Part of your income for a set number of weeks, which depends on the type | Service Canada |
+
+## What does federal medical leave cover?
+
+Job protection for medical absences lasts up to {fact:ca_ml_unpaid}. The reasons that count are illness or injury, donating an organ or tissue, going to medical appointments and quarantine. While you are on it, the employer cannot dismiss, suspend, lay off, demote or discipline you for taking it. Back at work, you might be placed in a different job if none of your earlier duties are possible for you.
+
+Part of that leave is paid. Up to {fact:ca_ml_paid} a year can be paid, for those same reasons. You earn it after a qualifying period of {fact:ca_ml_wait} of continuous employment with your employer: the first 3 days arrive then, and one more day is earned at the start of each later month, to a maximum of {fact:ca_ml_paid}. Unused days carry over, up to that same maximum. Your employer pays each day at your regular rate of wages for your normal hours. Paid medical leave applies to a day you were scheduled to work or expected to be available for work, and it cannot be used on other days.
+
+## Who can get EI sickness benefits?
+
+EI sickness benefits are paid for time away because of illness, injury or quarantine. You must show that:
+
+- you cannot work for medical reasons
+- your normal weekly earnings fell by over 40% for a week or longer
+- your insured work totals {fact:ca_eis_hours} over the shorter of the 52 weeks before the claim and the time since your last claim
+
+You also need a medical certificate signed by the treating professional, such as a doctor, nurse practitioner, midwife, psychologist or dentist. Keep it for 6 years in case Service Canada asks for it later.
+
+The benefit is {fact:ca_eis_rate} of your average insurable weekly earnings, up to {fact:ca_eis_max} a week, for as many as {fact:ca_eis_weeks}. Service Canada takes your highest-paid weeks, between 14 and 22 depending on the unemployment rate where you live, adds them up, divides by that number of weeks and applies the rate. If your family's net income is {fact:ca_eis_family} or less, a family supplement can apply. Some employers add a top-up on top of EI.
+
+## Who can get EI caregiving benefits?
+
+These benefits support someone who takes time off to look after, or give emotional support to, a relative or a person treated as family who is critically ill, critically injured or near the end of life. Certification of the condition has to come from a medical doctor or nurse practitioner. The caregiver does not have to live with them. There are three types.
+
+| Benefit | When it applies | Most weeks |
+|---|---|---|
+| Family caregiver benefit for children | Looking after a child under 18 who is critically ill or injured | {fact:ca_eic_child} |
+| Family caregiver benefit for adults | Looking after someone 18 or older who is critically ill or injured | {fact:ca_eic_adult} |
+| Compassionate care benefits | Care of a person needing end-of-life care, child or adult | {fact:ca_eic_comp} |
+
+Eligible caregivers can divide the weeks between them, taking them together or in turn. Employees must have {fact:ca_eic_hours} of insured work over the shorter of the 52 weeks before the claim and the time since the last claim, and see their normal weekly pay fall by over 40% for at least a week. The benefit is {fact:ca_eic_rate} of your earnings, up to {fact:ca_eic_max} a week. Self-employed people can qualify through an agreement with the Canada Employment Insurance Commission that has been active for at least 12 months, and with net self-employed earnings of at least {fact:ca_eic_self} in the previous year.
+
+## What this guide doesn't cover
+
+This guide leaves out other federal leaves, provincial and territorial leave, maternity and parental benefits, workers' compensation, and how to apply. See the [Federal Medical Leave](/ca/work-and-benefits/pay-and-leave/federal-medical-leave/), [EI Sickness Benefits](/ca/work-and-benefits/benefits/ei-sickness-benefits/) and [EI Caregiving Benefits](/ca/work-and-benefits/benefits/ei-caregiving-benefits/) pages.
+","Government of Canada: Types of leaves for employees in federally regulated workplaces | https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/leaves.html
+Service Canada: EI sickness benefits, do you qualify | https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html
+Service Canada: EI sickness benefits, how much you could receive | https://www.canada.ca/en/services/benefits/ei/ei-sickness/benefit-amount.html
+Service Canada: EI caregiving benefits | https://www.canada.ca/en/services/benefits/ei/caregiving.html
+Service Canada: EI caregiving benefits, who can qualify | https://www.canada.ca/en/services/benefits/ei/caregiving/eligibility.html
+Service Canada: EI caregiving benefits, how much you could get | https://www.canada.ca/en/services/benefits/ei/caregiving/benefits-amounts.html",/ca/work-and-benefits/pay-and-leave/federal-medical-leave/|/ca/work-and-benefits/benefits/ei-sickness-benefits/|/ca/work-and-benefits/benefits/ei-caregiving-benefits/,published
