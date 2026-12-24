@@ -252,6 +252,30 @@ Things to know:
 - Unsourced points left out: the exact provisional tax due dates and AIM wording (no page read gives them), the Accommodation Supplement entry thresholds, how the ACC levy is collected from the self-employed, a "no capital gains" statement.
 - A cents fact renders "28 c", a years fact "65 years" and a days or weeks fact "10 days": the text is written around that, as in the first NZ batch.
 
+## Second batch: Canada (10), written 24 Dec 2026
+
+Asked for by Richard as "10 articles for canada". Topics chosen from the Canadian fact pages the first batch did not use (income tax, payroll deductions, family and low-income payments, RESPs, disability, leave, federal work rules, death benefits, RRSP/RRIF, OAS timing). Federal rules only; Quebec is named only where a source says so. All sources read live from the Mac on canada.ca. Imported on MAMP only (ids 71 to 80), awaiting Richard's review, not committed. No new facts were needed. CSVs are `data/imports/articles-ca-<name>-2026-12.csv`. Near-copy check (free, reads the sources) run on all ten after rewriting: nothing at 70% or above except one short defined term ("non-refundable tax credit").
+
+| MAMP id | Article (slug) | CSV name | Links to |
+|---|---|---|---|
+| 71 | CPP and EI deductions from your pay (`cpp-and-ei-deductions-from-your-pay-in-canada`) | `cpp-ei-deductions` | CPP Contributions, EI Premiums, Federal Income Tax Rates |
+| 72 | Benefits after a death (`benefits-after-a-death-in-canada-cpp-death-benefit-survivors-pension-and-leave`) | `death-benefits` | CPP Death Benefit, CPP Survivor's Pension, Allowance for the Survivor, Federal Bereavement Leave |
+| 73 | DTC, Canada Disability Benefit and RDSP (`disability-tax-credit-canada-disability-benefit-and-rdsp-how-they-connect`) | `disability-supports` | DTC, CDB, RDSP, CPP Disability Benefit |
+| 74 | How the CCB, CGEB and CWB are worked out (`how-the-canada-child-benefit-cgeb-and-cwb-are-worked-out`) | `family-benefits` | CCB, CGEB, CWB |
+| 75 | Overtime, vacation and holiday pay, federal (`overtime-vacation-and-holiday-pay-for-federally-regulated-employees`) | `federal-work-rules` | Federal Hours of Work and Overtime, Federal Annual Vacation, Federal General Holidays, Federal Minimum Wage |
+| 76 | Income tax brackets and credits (`how-canadian-income-tax-brackets-and-credits-work`) | `income-tax-brackets` | Federal Income Tax Rates, Basic Personal Amount, Canada Employment Amount, Pension Income Amount |
+| 77 | OAS start, delay and recovery tax (`when-to-start-old-age-security-delaying-the-75-increase-and-the-recovery-tax`) | `oas-timing` | OAS, GIS, Allowance (OAS) |
+| 78 | RESP grants: CESG and CLB (`resp-grants-in-canada-cesg-and-the-canada-learning-bond`) | `resp-grants` | CESG, CLB, Canada Student Loans and Grants |
+| 79 | RRSP at 71: RRIF, annuity or withdrawals (`what-happens-to-your-rrsp-at-71-rrif-annuity-or-withdrawals`) | `rrsp-at-71` | RRSP Contribution Limit, RRIF Minimum Withdrawal, Pension Income Amount |
+| 80 | Time off when sick or caring (`time-off-work-when-you-are-sick-or-caring-for-someone-in-canada`) | `sick-or-caring` | Federal Medical Leave, EI Sickness Benefits, EI Caregiving Benefits |
+
+Things to know:
+- Typed legal figures with no card (they show as one notice per article): the CPP and EI age limits (18 to 69, 65 to 69 election), the EI employer multiple (1.4), the 40% earnings drop and 52-week window for EI sickness and caregiving, the first 3 paid medical-leave days, the OAS 7.2% a year, 36% by 70, 10% at 75, 40-year residence and 11-month retroactive limits, the RDSP $3 repaid for each $1 withdrawn, the CPP survivor and disability contribution tests (4 of 6 years, 3 of 6 with 25 years), the CPP death benefit's 60-day executor window, the RRIF factor formula for age 70 and under (1 over 90 minus age), the CESG 16 and 17 contribution tests, shared-custody 40% and 60% for the CCB, the vacation and holiday rules (3-month, 12-month, 10-month, 30-day, one-twentieth, 4-week).
+- Dated wording to re-read: the CPP death benefit text says "for a death on or after January 1, 2025" (the top-up start); the CPP2 line says it has applied since January 1, 2024. CWB, DTC, CEA and pension-income cards are for the 2025 tax year, the CCB and CDB for July 2026 to June 2027.
+- Left out as unsourced: the OAS recovery tax rate (the pages read give only the threshold), the CPP early and late percentages, how income tax is withheld from pay, the QPP rules.
+- Cards that render a unit (a years, weeks or days fact) are written around so the unit is not repeated.
+- The CCB reduction percentages by number of children are not cards and are not typed: the text says the percentage rises with the number of children.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
