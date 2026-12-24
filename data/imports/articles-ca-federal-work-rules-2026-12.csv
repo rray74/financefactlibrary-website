@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,overtime-vacation-and-holiday-pay-for-federally-regulated-employees,"Overtime, vacation and holiday pay for federally regulated employees","Federally regulated employees follow the Canada Labour Code for hours, overtime, vacation and general holidays. Here is how each is worked out, and where a higher provincial wage applies.","Federal Overtime, Vacation and Holiday Pay","See how overtime, vacation pay and general holiday pay work for federally regulated employees under the Canada Labour Code, plus the minimum wage.","Employees who work for a federally regulated employer get their overtime, vacation and holiday pay from the Canada Labour Code. Standard hours are {fact:ca_fo_day} a day and {fact:ca_fo_week} a week, and anything beyond that is overtime, paid at {fact:ca_fo_rate} the regular hourly wage. Vacation grows from {fact:ca_fv_w2} to {fact:ca_fv_w4} with years of service, and the Code names {fact:ca_fh_days} of paid general holidays a year. These rules cover federally regulated employers only. Workplaces under provincial or territorial jurisdiction follow their own standards, which differ.
+
+## How does overtime work?
+
+A standard day is {fact:ca_fo_day} and a standard week is {fact:ca_fo_week}. One whole day off each week is also due, typically a Sunday. In a week with a general holiday, the standard hours drop by 8 hours for each holiday. Managers and certain professions, such as legal, medical, dental, engineering and architectural, are excluded, and some industries, such as trucking, rail and shipping, have their own regulations.
+
+Any hours beyond the standard hours are overtime. Those hours earn pay of no less than {fact:ca_fo_rate} the regular hourly wage, or paid time off equal to {fact:ca_fo_rate} the hours worked. To take time off instead of pay, you ask your employer and you agree on the dates in writing. The time off has to be taken within 3 months of the end of the pay period when the overtime was worked, or a longer period if a collective agreement allows or, without one, if you agree in writing, up to 12 months. If your employment ends before then, the employer pays the overtime within 30 days.
+
+When daily overtime and weekly overtime come out differently, the employer uses the larger amount. The usual cap is {fact:ca_fo_max} a week. Exceptions allow more: an excess hours permit, an averaging plan or a modified work schedule. You can refuse overtime to meet family responsibilities for the health or care of a family member, or the education of a family member under 18, after you first take reasonable steps to cover them another way. You cannot refuse overtime that is needed because of an unforeseen situation that threatens life, health or safety, risks damage to or loss of property, or seriously interferes with the normal operation of the workplace.
+
+## How is annual vacation pay worked out?
+
+The vacation you are entitled to depends on how long you have worked for the same employer.
+
+| Years with the same employer | Vacation | Vacation pay |
+|---|---|---|
+| 1 year completed | {fact:ca_fv_w2} | {fact:ca_fv_p2} of earnings |
+| 5 consecutive years | {fact:ca_fv_w3} | {fact:ca_fv_p3} of earnings |
+| 10 consecutive years | {fact:ca_fv_w4} | {fact:ca_fv_p4} of earnings |
+
+Your gross wages for the year of employment are the base, and the percentage in the table is applied to them. Wages for this purpose cover every form of payment for work, but not tips. You must complete the year of employment before you take its vacation, and the vacation has to start within 10 months of finishing that year. You and your employer can agree the dates, or the employer can set them as long as you get two weeks' warning. When employment ends, the employer must pay out any vacation pay owed within 30 days, including pay for the part of the year already worked.
+
+## How does general holiday pay work?
+
+The Code counts {fact:ca_fh_days} as paid general holidays. They are Remembrance Day and Thanksgiving Day in the autumn, Christmas Day and Boxing Day in December, New Year's Day and Good Friday at the start of the year, and Victoria Day, Canada Day, Labour Day and the National Day for Truth and Reconciliation in between. Take the wages you earned in the 4 weeks before the holiday's week, leave out overtime pay and divide by 20: for most employees, that is the minimum holiday pay. Part-time employees get the same holidays, with pay adjusted to their hours.
+
+If a holiday lands on a day you do not normally work, the rules depend on the holiday. Six holidays can shift to a nearby workday: Christmas Day, Boxing Day, New Year's Day, Remembrance Day, Canada Day and the National Day for Truth and Reconciliation. When one of these falls on a Saturday or Sunday that is not a scheduled workday, the paid day off is the scheduled workday just before or just after it. Working on a general holiday at your employer's request pays no less than {fact:ca_fh_premium} your basic rate for those hours.
+
+## What about the minimum wage?
+
+Federally regulated employees are entitled to at least the federal minimum wage, {fact:ca_mw_federal} an hour. If the province or territory where you work sets a higher minimum wage, that rate applies instead. The same protection extends to interns and to employees under 18.
+
+## What this guide doesn't cover
+
+This guide leaves out averaging plans in detail, the industries with special regulations, substitution of holidays, leave for sickness and bereavement, and provincial and territorial rules. See the [Federal Hours of Work and Overtime](/ca/work-and-benefits/pay-and-leave/federal-hours-of-work-and-overtime/), [Federal Annual Vacation](/ca/work-and-benefits/pay-and-leave/federal-annual-vacation/), [Federal General Holidays](/ca/work-and-benefits/pay-and-leave/federal-general-holidays/) and [Federal Minimum Wage](/ca/work-and-benefits/pay-and-leave/minimum-wage-canada/) pages.
+","Government of Canada: Hours of work for federally regulated workplaces | https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/work-hours.html
+Government of Canada: Annual vacations and general holidays for federally regulated employers | https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/vacations-holidays.html
+Government of Canada: Pay and minimum wage, deductions, and wage recovery | https://www.canada.ca/en/services/jobs/workplace/federal-labour-standards/pay-deductions.html",/ca/work-and-benefits/pay-and-leave/federal-hours-of-work-and-overtime/|/ca/work-and-benefits/pay-and-leave/federal-annual-vacation/|/ca/work-and-benefits/pay-and-leave/federal-general-holidays/|/ca/work-and-benefits/pay-and-leave/minimum-wage-canada/,published
