@@ -1,0 +1,488 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+CA,Capital gain,,capital gains,The profit when an asset is sold for more than it cost to buy plus what it cost to sell. A deemed sale counts the same as a real one.,"A capital gain is the profit made on a capital property. It exists when the price obtained exceeds what the owner paid, as measured by the adjusted cost base, with the expenses of selling added to that cost.
+
+## Deemed sales
+
+The tax rules also treat some events as a sale even when the owner has not sold anything, and these can produce a gain too.
+
+## Reporting
+
+Only part of a gain is counted as income. That portion is the taxable capital gain, which depends on the inclusion rate. Sales of capital property are reported on Schedule 3 of the return.
+
+## The reverse
+
+If the price falls short of the adjusted cost base plus selling costs, the result is a capital loss.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/,capital-loss|taxable-capital-gain|adjusted-cost-base|inclusion-rate
+CA,Capital loss,,capital losses,The shortfall when an asset is sold for less than it cost to buy plus what it cost to sell. A deemed sale counts the same as a real one.,"A capital loss is the shortfall made on a capital property. It exists when the price obtained is lower than the adjusted cost base once the expenses of selling are added to that base.
+
+## Only part is usable
+
+The loss is scaled by the inclusion rate, which gives the allowable capital loss. That amount is applied to taxable capital gains of the same year first. Whatever remains can form a net capital loss.
+
+## Special categories
+
+Losses on personal-use property and listed personal property are governed by separate rules, so they may not reduce gains on other kinds of assets.",https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/,capital-gain|allowable-capital-loss|net-capital-loss|inclusion-rate
+CA,Capital property,,,"Assets held as investments or to earn income, whose sale gives rise to a capital gain or loss. A business's stock in trade is excluded.","Capital property is the name for assets that, when sold, lead to a capital gain or a capital loss. Depreciable property belongs to the group. People usually hold such assets to invest or to earn income.
+
+## Examples
+
+- A cottage
+- Stocks, bonds and mutual fund trust units
+- Real estate and machinery that a company or landlord operates with
+
+## Outside the definition
+
+Items that a business holds for resale, such as inventory, are not capital property. Property kept for a household's own enjoyment falls under personal-use property.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/,capital-gain|capital-loss|personal-use-property|depreciable-property
+CA,Adjusted cost base,,ACB,The figure a sale is measured against to find a capital gain or loss. In the usual case it is the purchase cost plus the costs of acquiring the property.,"The adjusted cost base (ACB) acts as the benchmark when working out whether a sale produced a gain or a loss. As a rule it combines what the property cost with the costs of acquiring it, such as commissions and legal fees.
+
+## Actual or deemed cost
+
+Which cost applies depends on the kind of property and how the owner came to hold it. Inherited property, gifts, identical properties and part sales each have their own rules.
+
+## Use in the calculation
+
+When proceeds exceed the ACB plus the costs of selling, there is a gain. When they are lower, there is a loss.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,exact,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/,capital-gain|capital-loss|proceeds-of-disposition|outlays-and-expenses
+CA,Proceeds of disposition,,,"What an owner gets, or is due to get, from parting with a property. Normally that is the selling price; compensation for lost, seized or stolen property can count too.","Proceeds of disposition is the money side of a gain or loss calculation. For the great majority of sales it is simply the selling price.
+
+## Broader cases
+
+The amount can also take in compensation paid when property is destroyed, expropriated or stolen.
+
+## In the calculation
+
+Selling costs are subtracted from the proceeds, and the result is compared with the adjusted cost base to see whether there is a gain or loss.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/,disposition|adjusted-cost-base|outlays-and-expenses|capital-gain
+CA,Outlays and expenses,,,"The costs of selling a capital property, such as brokerage commissions, legal fees and surveyors' fees. They are subtracted from the proceeds and give no separate deduction from other income.","Outlays and expenses are the costs that a seller incurs to complete the sale of a capital property. Brokers' fees, commissions, legal fees, finders' fees, surveyors' fees and fixing-up costs are examples.
+
+## Treatment
+
+In the gain or loss calculation they are taken off the sale proceeds. A seller cannot claim them as a deduction from other income.
+
+## Buying costs are different
+
+Costs paid to acquire the property are not outlays and expenses in this sense. They go into the adjusted cost base.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/,proceeds-of-disposition|adjusted-cost-base|capital-gain|capital-loss
+CA,Taxable capital gain,,taxable capital gains,"The share of a capital gain that is counted as income on the tax return, found using the inclusion rate.","A taxable capital gain is the slice of a capital gain that ends up in a person's income for the year. The inclusion rate sets how big that slice is.
+
+## Why it matters
+
+Allowable capital losses are first used against the taxable capital gains of the same year. Net capital losses carried over from other years can reduce them as well.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/lifetime-capital-gains-exemption/,capital-gain|inclusion-rate|allowable-capital-loss|net-capital-loss
+CA,Allowable capital loss,,allowable capital losses,"The usable share of a capital loss, found by applying the year's inclusion rate to it. It is used against taxable capital gains of the same year.","An allowable capital loss comes from taking a year's capital loss and applying that year's inclusion rate to it.
+
+## Using it
+
+It must go first against taxable capital gains for the same year. If some of it is unused, that remainder feeds into the net capital loss.
+
+## Inclusion rate over time
+
+The inclusion rate in force when a loss arose affects how much of an older loss can later be set against a gain.",https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/,capital-loss|taxable-capital-gain|net-capital-loss|inclusion-rate
+CA,Net capital loss,,net capital losses,The balance left when a year's allowable capital losses outweigh its taxable capital gains. It can reduce taxable capital gains of earlier or later years.,"A net capital loss arises in a year where allowable capital losses are larger than taxable capital gains. The excess forms the net capital loss.
+
+## What can be done with it
+
+- It cannot reduce other kinds of income in the year it arises.
+- It may be applied to the taxable capital gains of any of the three preceding years (a carryback), or saved for use in any future year (a carryforward).
+- A carryback is requested on Form T1A. A carryforward is claimed on the return for the later year.
+
+## Effect on benefits
+
+Applying it lowers taxable income but leaves net income unchanged. Net income is the figure behind some credits and benefits.",https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/,allowable-capital-loss|taxable-capital-gain|net-income|taxable-income
+CA,Disposition,,dispose of,"Giving up ownership of a property, whether through a sale or another event or deal. A person can also be treated as having made one.","In tax rules, a disposition is any event or deal through which an owner stops holding a property in the full sense: possession, control and the rest of ownership pass away.
+
+## Importance
+
+Disposing of capital property is the event that can create a gain or a loss. The rules also contain deemed dispositions, where the owner is regarded as having parted with a property even though nothing was sold.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,off,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/,capital-gain|capital-loss|proceeds-of-disposition|capital-property
+CA,Fair market value,,FMV,The top price a property could reasonably bring when sold in an open market by a willing seller to a willing buyer who are independent of each other.,"Fair market value (FMV) is the stand-in for price when a property has to be valued without an actual sale. It is generally the top price that an open, unrestricted market would produce, with a buyer and a seller who are both willing and who act separately.
+
+## Where it appears
+
+It features in capital gains rules and in registered plan rules, for instance when the value of an RDSP's property is compared with its assistance holdback amount.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,exact,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/,capital-gain|adjusted-cost-base|disposition|capital-property
+CA,Personal-use property,,PUP,"Assets a person and their family own mainly for enjoyment rather than investment, such as furniture, vehicles, boats and a cottage.","Personal-use property covers things owned chiefly so the owner and family can use and enjoy them. Furniture, household goods, cars, boats and a cottage are typical examples.
+
+## Tax treatment
+
+Selling it can still produce a capital gain or loss, but losses are subject to special rules. Listed personal property is a sub-group with tighter rules on how losses can be used.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/,capital-property|listed-personal-property|capital-loss|capital-gain
+CA,Listed personal property,,LPP,"A sub-group of personal-use property that tends to gain value, such as art, jewellery, rare books, stamps and coins.","Listed personal property (LPP) falls within the wider personal-use category. Unlike most personal-use items, it tends to appreciate over time.
+
+## Items included
+
+- Works of art such as paintings, drawings, prints and sculptures
+- Jewellery
+- Rare books, manuscripts and folios
+- Stamps
+- Coins
+
+## Loss rules
+
+A loss on LPP can only be set against gains on other LPP, never against gains on other kinds of property. An LPP loss that is not used can be carried to earlier or later years, again only against LPP gains.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,exact,published,/ca/tax/capital-gains/capital-gains-tax-canada/,personal-use-property|capital-loss|capital-gain|net-capital-loss
+CA,Allowable business investment loss,,ABIL,"The deductible part of a loss on shares of, or loans to, a small business corporation when the seller deals with the buyer at arm's length.","A business investment loss is a special kind of capital loss. It arises when someone disposes of shares in a small business corporation, or of a debt the corporation owes them, to a party at arm's length. It can also arise from deemed disposals, for instance where a debt owed by a small business corporation is written off as bad.
+
+## The deduction
+
+The portion that may be taken off income is the allowable business investment loss (ABIL). It is entered on its own line of the return.
+
+## Compared with other losses
+
+The CRA's summary of loss application rules shows how an ABIL differs from other types of capital loss.",https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/lifetime-capital-gains-exemption/,capital-loss|allowable-capital-loss|net-capital-loss|inclusion-rate
+CA,Depreciable property,,,"Capital property that is used to earn business or property income, whose cost is deducted gradually through capital cost allowance.","Depreciable property is the capital property that a business or investor uses to generate income.
+
+## Deducting the cost
+
+Its cost is not deducted all at once. It is claimed over several years through capital cost allowance.
+
+## In capital gains
+
+Depreciable property counts as capital property, and selling it brings special rules.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/,capital-property|capital-gain|capital-loss|disposition
+CA,Common-law partner,,common-law partners,"For income tax, a person who lives with the taxpayer as a couple without being married to them and who also meets at least one further test, such as being the parent of the taxpayer's child.","For income tax, a common-law partner is someone other than a spouse who lives with the taxpayer in a conjugal relationship. One more test must also be met.
+
+## The tests
+
+- The couple's relationship has run without a break for a year or more. Separations of under three months caused by a breakdown do not count as a break.
+- The person is the birth or adoptive parent of a child of the taxpayer.
+- The person looks after a child of the taxpayer, holding custody and control (or having held it until the child turned nineteen), and the child depends entirely on that person for support.
+
+## Other programs
+
+The Canada Pension Plan phrases the idea differently for its survivor's pension.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/work-and-benefits/benefits/canada-child-benefit/,adjusted-family-net-income|cpp-survivors-pension|net-income
+CA,TFSA contribution room,,contribution room|TFSA room,"The amount a person may still put into their TFSAs. It counts the annual limit, earlier unused room and the previous year's withdrawals, minus contributions made.","TFSA contribution room is the sum that can still go into a Tax-Free Savings Account. It is a single figure across all of a person's TFSAs.
+
+## Building the figure
+
+- Start with the annual TFSA dollar limit for the calendar year in question.
+- Add room left unused in earlier years.
+- Add whatever was withdrawn during the previous year.
+- Subtract contributions already made in the same year.
+
+## Timing
+
+Contributions use room immediately. Withdrawals give room back only from January 1 of the following year, at which point the next annual limit is added too. Room is not affected by qualifying transfers, exempt contributions or specified distributions.
+
+## Verifying it
+
+The figures in a CRA account are brought up to date just once annually, in spring, after the issuers have filed their reports. The CRA recommends relying on a person's own records and financial institution statements. Tax is charged on any amount contributed beyond the available room.",https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html,Canada Revenue Agency,auto,published,/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/,tax-free-savings-account|my-account|earned-income
+CA,Canada Disability Savings Grant,,CDSG|disability savings grant,"Government money paid into an RDSP to match contributions. How generous the match is depends on two things: the beneficiary's adjusted family net income, and how much is paid in.","The Canada Disability Savings Grant is a payment from the federal government into a Registered Disability Savings Plan (RDSP). It matches money contributed to the plan. Matching is more generous at lower family incomes, and it also depends on how much is paid in.
+
+## Which income is used
+
+- For a beneficiary up to the end of the year they turn eighteen, it is the household income data used for their Canada Child Benefit.
+- From the year they turn nineteen, it is their own income combined with that of a spouse or common-law partner.
+- If a department, agency or institution has the beneficiary in care for at least a month of the year, the allowance it is paid under the Children's Special Allowances Act is used.
+
+## Limits
+
+Grants are capped per year and over a lifetime. They are paid only on contributions made up to an age cutoff, and unused entitlements can be carried forward.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html,Canada Revenue Agency,auto,published,/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/,registered-disability-savings-plan|canada-disability-savings-bond|adjusted-family-net-income|canada-child-benefit
+CA,Canada Disability Savings Bond,,CDSB|disability savings bond,"Government money paid straight into an RDSP for lower-income Canadians with disabilities, with no contribution required.","The Canada Disability Savings Bond is a payment that the federal government makes directly into a Registered Disability Savings Plan (RDSP) for lower-income Canadians with a disability.
+
+## Main features
+
+- Receiving it does not depend on contributing anything.
+- The size of the payment follows the beneficiary's adjusted family net income, and higher-income beneficiaries get nothing.
+- The income cutoffs rise with inflation every year.
+- There are annual and lifetime caps, and the bond can only be paid up to an age cutoff.
+
+## Children
+
+For a beneficiary under eighteen the calculation uses parents' or guardians' combined income from tax returns they have filed. Filing those returns is therefore needed for the correct bond to be paid.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html,Canada Revenue Agency,auto,published,/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/,registered-disability-savings-plan|canada-disability-savings-grant|adjusted-family-net-income|disability-tax-credit
+CA,RDSP holder,,plan holder,"Whoever opens an RDSP and puts money in, or authorizes deposits, for the beneficiary. A plan may have several holders.","An RDSP holder is the party that sets up a Registered Disability Savings Plan and arranges contributions for the beneficiary. A successor or assignee can take over the role, and the beneficiary can be the holder only in limited cases.
+
+## Who may open a plan
+
+The answer depends on the beneficiary's age and on whether they can enter into a contract. A parent or other legally authorized person may act where the beneficiary is a minor or unable to contract.
+
+## Several holders
+
+When the conditions are met, one plan may have more than one holder at the same time.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html,Canada Revenue Agency,off,published,/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/,registered-disability-savings-plan|qualifying-family-member|canada-disability-savings-grant
+CA,Qualifying family member,,QFM,"In RDSP rules, a beneficiary's parent, sibling (by blood or adoption), spouse or common-law partner. A partner living apart because the relationship broke down is left out.","Qualifying family member (QFM) is an RDSP category. It takes in the beneficiary's parent, a sister or brother by blood or adoption, and a spouse or common-law partner. A partner who lives separately because the relationship has broken down does not count.
+
+## Role
+
+In some situations a QFM may open a plan for an adult beneficiary whose ability to contract is in doubt, and may later become a successor holder. A separate term, qualifying person, describes anyone with legal authority to act for the beneficiary.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html,Canada Revenue Agency,auto,published,/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/,registered-disability-savings-plan|rdsp-holder|common-law-partner
+CA,Qualified investment,,qualified investments,"Property a registered plan may hold. For an RDSP that means non-real-estate property such as cash, GICs, bonds, mutual funds and listed securities.","A qualified investment is property that a registered plan is permitted to hold. The CRA's RDSP guide describes it as property other than real property.
+
+## Examples
+
+- Cash
+- Guaranteed investment certificates
+- Government and corporate bonds
+- Mutual funds
+- Securities traded on a designated stock exchange
+
+## Nearby terms
+
+Property outside the permitted list is a non-qualified investment. Some holdings are prohibited investments. The CRA's income tax folios on the subject span RRSPs, RESPs, RRIFs, RDSPs, FHSAs and TFSAs.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html,Canada Revenue Agency,auto,published,/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/|/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/,prohibited-investment|registered-disability-savings-plan|tax-free-savings-account
+CA,Prohibited investment,,prohibited investments,"An asset in which a registered plan's holder has a close personal connection, such as the holder's own debt or a stake in a company the holder is tied to.","A prohibited investment is an asset with a close tie to the person who holds the registered plan. Under the CRA's RDSP guide, the list covers:
+
+- Anything the holder owes
+- A holding in an entity such as a company, trust or partnership where the holder has a substantial stake
+- A holding in any company, trust or partnership that is not at arm's length from the holder
+
+## Carve-outs
+
+Mortgages insured by CMHC or an approved private insurer are not prohibited. The same goes for some investment funds and broadly held investments judged to carry little risk of self-dealing.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html,Canada Revenue Agency,auto,published,/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/|/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/,qualified-investment|registered-disability-savings-plan|tax-free-savings-account
+CA,Maternity benefits,,EI maternity benefits,EI payments for a person who is pregnant or has given birth. They are distinct from parental benefits and cannot be split with another parent.,"Maternity benefits are the part of Employment Insurance (EI) designed for a person who is pregnant or has given birth.
+
+## Features
+
+- They belong to the birth parent alone and cannot be shared, whereas adoption and parental benefits can.
+- They can be claimed together with parental benefits.
+- Weekly pay is a share of earnings up to a ceiling that depends on the year the claim starts.
+
+## Residents of Quebec
+
+Quebec runs its own scheme, the Quebec Parental Insurance Plan, for maternity, paternity, parental and adoption benefits.",https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/,employment-insurance|standard-parental-benefits|extended-parental-benefits|family-supplement
+CA,Adoption benefits,,EI adoption benefits,"EI payments for parents about to welcome, or who have welcomed, a child through adoption or surrogacy. They can be divided between parents.","Adoption benefits are Employment Insurance (EI) payments for parents who are getting ready for a child's arrival, or who already have the child, whether placed for adoption or born through surrogacy.
+
+## Dividing the weeks
+
+Parents may split the weeks, using them together or in turn. Every parent files a separate application and must qualify independently. The combined weeks are capped at the maximum for one child.
+
+## With parental benefits
+
+Adoption benefits can be followed by parental benefits.",https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/,employment-insurance|standard-parental-benefits|extended-parental-benefits|maternity-benefits
+CA,Standard parental benefits,,standard parental,The EI parental choice that pays more per week for a shorter stretch. The choice is locked in once payments start.,"Standard parental benefits are the shorter of the two Employment Insurance (EI) parental options. They pay a higher weekly amount than the extended option for fewer weeks.
+
+## Locking in
+
+Applicants pick one option when they apply. Once the first parental payment has gone out for that birth or adoption, switching to the other option is not possible.
+
+## Shared weeks
+
+When parents share, extra weeks open up above the single-parent maximum, though no one parent can claim past that individual cap.",https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/,employment-insurance|extended-parental-benefits|maternity-benefits|adoption-benefits
+CA,Extended parental benefits,,extended parental,The EI parental choice that pays less per week but over a longer stretch. The choice is locked in once payments start.,"Extended parental benefits are the longer of the two Employment Insurance (EI) parental options. Each weekly payment is smaller than under the standard option, but there are more of them.
+
+## Locking in
+
+The option is picked on the application. After a parental payment has been issued for that birth or adoption it stays as chosen.
+
+## Shared weeks
+
+Sharing between parents opens additional weeks. A single parent still cannot go beyond the single-parent maximum.",https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/,employment-insurance|standard-parental-benefits|maternity-benefits|adoption-benefits
+CA,Family supplement,,EI family supplement,A boost to weekly EI payments for lower-income families that have a child under eighteen and receive the Canada Child Benefit. It is applied without a separate request.,"The family supplement raises weekly Employment Insurance (EI) payments for some families on lower incomes.
+
+## Who qualifies
+
+- Annual net family income stays at or beneath a set limit.
+- At least one child is under eighteen.
+- The claimant or their spouse gets the Canada Child Benefit.
+
+## Payment
+
+No application is made. Service Canada adds it to the weekly payments by itself, and the total remains within the maximum weekly benefit.",https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/|/ca/work-and-benefits/benefits/ei-regular-benefits/|/ca/work-and-benefits/benefits/canada-child-benefit/,employment-insurance|canada-child-benefit
+CA,Compassionate care benefits,,EI compassionate care benefits,EI payments for time off work to look after a child or an adult who is nearing the end of life.,"Compassionate care benefits are one of three EI caregiving benefits. They help someone who leaves work to look after a person, child or adult, who needs care near the end of life.
+
+## Caregivers
+
+A caregiver need not share a home with the person or be a relative. Being treated as family is enough. Qualifying caregivers can divide the weeks between them, whether at once or one after another.
+
+## Medical proof
+
+A doctor or nurse practitioner has to certify the person's condition.",https://www.canada.ca/en/services/benefits/ei/caregiving.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-caregiving-benefits/,employment-insurance|end-of-life-care|family-caregiver-benefits
+CA,Family caregiver benefits,,EI family caregiver benefits,"Two EI benefits for people who stop working to look after a family member who is critically ill or injured: one covers children under eighteen, the other covers adults.","The family caregiver benefits are a pair of Employment Insurance (EI) benefits for people who leave work to look after a critically ill or injured relative.
+
+## Two versions
+
+- **Children:** for care of someone under eighteen.
+- **Adults:** for care of someone aged eighteen or over.
+
+Compassionate care benefits, the third caregiving benefit, cover end-of-life situations instead.
+
+## What counts as help
+
+Taking part in the person's care qualifies, and so does offering emotional or psychological support. Eligible caregivers may divide the weeks between them.",https://www.canada.ca/en/services/benefits/ei/caregiving.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-caregiving-benefits/,employment-insurance|compassionate-care-benefits|critically-ill-or-injured-person
+CA,End-of-life care,,,Care or support for someone whose serious medical condition makes death within about six months a significant risk.,"In the EI caregiving rules, end-of-life care means looking after, or supporting, a person whose serious illness carries a significant chance of death inside six months. That person must need at least one caregiver.
+
+## Medical proof
+
+Certification comes from a doctor or nurse practitioner.
+
+## Link to benefits
+
+This is the situation that compassionate care benefits are built around, for children and adults alike.",https://www.canada.ca/en/services/benefits/ei/caregiving.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-caregiving-benefits/,compassionate-care-benefits|employment-insurance|critically-ill-or-injured-person
+CA,Critically ill or injured person,,,"A person whose health has shifted sharply because of an illness or injury, who is at risk of dying from it and who needs a caregiver.","Under EI family caregiver rules, a critically ill or injured person has experienced a major change from their usual health because of illness or injury. Their life is in danger, directly or indirectly, and they need care or support from one caregiver at least.
+
+## Proof
+
+A doctor or nurse practitioner provides the certification.
+
+## Existing conditions
+
+Where someone already has a chronic condition, caregivers qualify only if a fresh, acute and life-threatening event brings about a significant change.",https://www.canada.ca/en/services/benefits/ei/caregiving.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-caregiving-benefits/,family-caregiver-benefits|employment-insurance|end-of-life-care
+CA,Sickness benefits,,EI sickness benefits,"EI payments for people who cannot work for health reasons, whose weekly earnings have dropped and who have enough insured hours.","EI sickness benefits provide temporary income to people who are off work for medical reasons.
+
+## Requirements
+
+- A medical reason prevents the person from working.
+- Regular weekly earnings have dropped by more than a set share for a minimum of one week.
+- The person built up enough insured hours over the qualifying period before the claim, which can be shorter if there was an earlier claim.
+
+The person has to remain available for work apart from the illness while claiming.
+
+## Medical certificate
+
+The claimant gets a certificate signed by the professional treating them. They keep it in case Service Canada requests it afterwards.",https://www.canada.ca/en/services/benefits/ei/ei-sickness/qualify.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-sickness-benefits/,employment-insurance|record-of-employment
+CA,Mortgage,,mortgages,"A loan taken to buy a home, secured against the property. It is a contract that sets the lending conditions, and the lender can seize the property if they are broken.","A mortgage is borrowing for a home that is backed by the home itself. The contract between borrower and lender lays out the loan conditions and registers the property as security. A house or a condo are typical examples.
+
+## Security
+
+Because the property secures the loan, the lender may take it when the borrower breaks the conditions, which include paying on schedule and keeping the home in good repair.
+
+## Compared with ordinary loans
+
+- A balance often remains when a contract ends, so renewals follow.
+- A down payment is expected.
+- Ending a contract early can cost a penalty.
+- Borrowers may have to pass a stress test to qualify.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,off,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/,mortgage-term|amortization-period|mortgage-principal|down-payment
+CA,Mortgage principal,,,"The sum actually borrowed to buy a home: the purchase price less the down payment, plus any mortgage loan insurance premium added on.","The mortgage principal is what the borrower owes before interest. It typically equals the home's price minus the down payment, with the cost of mortgage loan insurance included where it applies.
+
+## Where payments go
+
+Each payment is divided between principal and interest, and can also cover optional mortgage insurance or property taxes that the lender collects.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,off,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,mortgage|down-payment|mortgage-loan-insurance|amortization-period
+CA,Down payment,,down payments,The portion of a home's price that the buyer pays from their own money at the outset. The mortgage covers what is left.,"A down payment is the buyer's own up-front contribution towards a home. It reduces the price the lender has to finance, and the mortgage pays the remainder.
+
+## Minimums
+
+The lowest permitted down payment varies with the home's price. Paying under a fifth of the price usually brings a requirement for mortgage loan insurance. Lenders may ask for more from self-employed buyers or those with a poor credit history.
+
+## Funding
+
+The minimum is normally expected to come from the buyer's savings.
+
+## Cost over time
+
+A bigger down payment means a smaller loan, which can mean less interest paid in total.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/|/ca/savings-and-investments/registered-accounts/first-home-savings-account/,mortgage|mortgage-loan-insurance|mortgage-loan-insurance-premium
+CA,Mortgage loan insurance premium,,mortgage default insurance premium,"The charge for mortgage loan insurance. A smaller down payment means a larger premium, and it can be financed in the mortgage or paid at the start.","The premium is what a borrower pays for mortgage loan insurance, a policy that covers the lender, not the borrower, if payments stop.
+
+## Driver of cost
+
+Premiums fall as the down payment grows.
+
+## How it is paid
+
+A borrower can roll the premium into the mortgage, in which case it earns interest at the mortgage's rate, or pay it in one amount at the start.
+
+## Provincial sales tax
+
+In some provinces the premium attracts provincial sales tax. The lender cannot add that tax to the mortgage, so the borrower pays it when the mortgage is arranged.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html,Financial Consumer Agency of Canada,off,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,mortgage-loan-insurance|down-payment|mortgage|mortgage-principal
+CA,Mortgage term,,,The stretch of time a mortgage contract covers before it has to be renewed or repaid. It is shorter than the amortization period.,"The mortgage term is the span covered by a single mortgage contract. If a balance is still owing when it finishes, the borrower renews, and paying off a home usually takes several terms in a row.
+
+## What depends on it
+
+- The rate offered, and whether it is fixed or variable
+- The penalty for ending the contract early
+- The date renewal falls due
+
+## Renewal
+
+The rate is renegotiated each time, so payments after renewal may differ.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,off,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,amortization-period|mortgage|fixed-interest-rate|variable-interest-rate
+CA,Amortization period,,amortization|amortisation period,How long a borrower would take to clear the whole mortgage at the agreed payments. Stretching it lowers payments but raises total interest.,"The amortization period is the full time needed to repay a mortgage. It is longer than the mortgage term, which covers only part of the journey.
+
+## Trade-off
+
+Longer periods usually shrink each payment, but they add to the total interest paid.
+
+## Maximums
+
+Where the down payment is under a fifth of the price, ceilings apply, and they differ for first-time buyers and for buyers of newly built homes. Above that level, lenders choose their own ceiling.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/,mortgage-term|mortgage|mortgage-loan-insurance
+CA,Fixed interest rate,,fixed rate|fixed-rate mortgage|fixed interest,"A mortgage rate that does not change through the term, so payments stay steady. Compared with a variable rate over a comparable term, it usually costs more.","With a fixed interest rate, the rate on the mortgage is set for the full term, and payments do not move.
+
+## Against variable
+
+For a comparable term, lenders usually price fixed rates above variable ones.
+
+## After the term
+
+The guarantee ends with the term. At renewal the rate is negotiated again, so payments could change. Taking over a mortgage from a seller is generally possible on fixed-rate mortgages.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/savings-and-investments/interest-rates/bank-of-canada-policy-rate/|/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,variable-interest-rate|mortgage-term|hybrid-mortgage|prime-rate
+CA,Variable interest rate,,variable rate|variable-rate mortgage,A mortgage rate that can move up or down during the term. Over a comparable term it is generally lower than a fixed rate.,"A variable interest rate can change while the mortgage term is running. Over a comparable period it generally starts below a fixed rate.
+
+## Payment styles
+
+Some borrowers keep payments constant for the whole term, which lenders describe as a fixed payment on a variable rate. Others choose adjustable payments, which change whenever the rate does.
+
+## Risk with constant payments
+
+When rates climb, a larger part of a constant payment is absorbed by interest. If nothing is left to reduce the principal, the balance can grow, and that can create difficulty at renewal.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/savings-and-investments/interest-rates/bank-of-canada-policy-rate/|/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,fixed-interest-rate|prime-rate|policy-interest-rate|mortgage-term
+CA,Hybrid mortgage,,combination mortgage|hybrid or combination mortgage,"A mortgage divided into a part at a fixed rate and a part at a variable rate, which may run for different terms.","A hybrid mortgage, sometimes called a combination mortgage, divides the loan between a fixed rate and a variable rate.
+
+## Appeal
+
+The fixed piece partly shields the borrower if rates climb. The variable piece gives some benefit if they drop.
+
+## Drawback
+
+The two pieces can have different terms, and that may make the mortgage harder to move to another lender.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/savings-and-investments/interest-rates/bank-of-canada-policy-rate/|/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,fixed-interest-rate|variable-interest-rate|mortgage-term
+CA,Open mortgage,,open mortgages,A mortgage with room to make extra payments or repay in full with little restriction. It tends to cost more in interest than a closed mortgage over a comparable term.,"An open mortgage is the flexible kind: the borrower can add extra money or clear the balance freely.
+
+## Price of flexibility
+
+Lenders generally charge a higher rate on open mortgages than on closed ones of similar length.
+
+## Fit
+
+Borrowers who expect to repay soon, to sell soon or to have occasional spare cash may find it suits them.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,closed-mortgage|prepayment-privilege|mortgage-term
+CA,Closed mortgage,,closed mortgages,A mortgage that normally caps extra yearly payments. It generally carries a lower rate than an open mortgage of comparable length.,"A closed mortgage normally limits how much extra can be paid in a year. The contract spells the limit out as a prepayment privilege.
+
+## Pricing
+
+Rates on closed mortgages tend to be lower than on open ones of similar length.
+
+## Fit
+
+It can suit borrowers who plan to hold the home through the whole term and whose planned extra payments fit within the privileges. Some lenders offer no privileges of that kind at all.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,open-mortgage|prepayment-privilege|mortgage-term
+CA,Prepayment privilege,,prepayment privileges,"A mortgage clause allowing a set amount of extra payment each year, mainly on closed mortgages. What is allowed differs by lender.","A prepayment privilege is a clause in the mortgage contract. It sets the extra amount a borrower may put towards the loan in a year, and it mostly applies to closed mortgages.
+
+## Differences
+
+Some lenders do not offer such privileges on closed mortgages at all. Where they do, the terms vary.
+
+## Penalties
+
+Breaking a contract, for example by selling or by clearing the debt early, can trigger a lender's penalty.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,closed-mortgage|open-mortgage|mortgage-term
+CA,Portable mortgage,,portable mortgages|porting,"A mortgage the borrower can carry over to a new home when they move, keeping its balance, rate and conditions.","A portable mortgage lets a borrower take the loan along when they sell and buy elsewhere. Balance, rate and conditions go with it.
+
+## Why consider it
+
+It can help when the current mortgage has features worth keeping, or when breaking it would bring a prepayment penalty.
+
+## Check with the lender
+
+Porting is subject to the lender's agreement and restrictions. A new home priced below the balance can trigger a penalty, and borrowing extra for the new home is something to discuss with the lender.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/,mortgage|prepayment-privilege|mortgage-term
+CA,Assumable mortgage,,assumable mortgages,"A mortgage that a buyer can step into, with the property, on the seller's existing conditions. The lender must approve the buyer.","With an assumable mortgage, the buyer steps into the seller's mortgage along with the home, and the original conditions stay in force.
+
+## Where offered
+
+It is typically offered with fixed-rate mortgages. It cannot be used with a variable rate or with a home equity line of credit.
+
+## Points to note
+
+- The lender decides whether the buyer is acceptable.
+- The buyer picks up the remaining payments and the contract's conditions.
+- In some provinces, the seller can stay liable after the sale unless the lender releases them.
+- A fee for the transfer may apply.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/,mortgage|fixed-interest-rate|portable-mortgage
+CA,Collateral charge,,collateral charge mortgage,"A way of registering a mortgage so that the lender's security covers several loans, such as a mortgage plus a line of credit, and may exceed the mortgage amount.","With a collateral charge, the lender registers security on the property that can back more than one loan, such as a mortgage and a line of credit. The registered figure may be larger than the mortgage itself.
+
+## Consequences
+
+- Extra borrowing later is possible without paying to discharge and re-register.
+- Interest and payments apply only to money actually borrowed.
+
+## Versus a standard charge
+
+A standard charge backs the mortgage alone.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,standard-charge|mortgage
+CA,Standard charge,,standard charge mortgage,"A way of registering a mortgage so that the security backs the mortgage loan alone, not other credit such as a line of credit.","Under a standard charge, the security covers the mortgage loan only. Other credit that the borrower holds with the lender, like a line of credit, sits outside it.
+
+## Registration
+
+The amount registered matches the mortgage.
+
+## Versus a collateral charge
+
+A collateral charge can back several loans and may be registered for more than the mortgage.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,collateral-charge|mortgage
+CA,Payment frequency,,accelerated payments|accelerated biweekly|accelerated weekly,How often mortgage payments are made. Accelerated schedules effectively add one extra monthly payment across a year.,"Payment frequency describes the rhythm of mortgage payments. Borrowers can often pick between regular and accelerated schedules.
+
+## Regular choices
+
+- Monthly: once a month
+- Semi-monthly: twice a month
+- Biweekly: every second week
+- Weekly: every week
+
+## Accelerated choices
+
+Accelerated biweekly and accelerated weekly payments are sized from the monthly payment, divided by two or four. Over a year they add up to one extra monthly payment, which can cut interest over the life of the mortgage.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,auto,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/,mortgage|amortization-period|mortgage-principal
