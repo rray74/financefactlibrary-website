@@ -1,0 +1,103 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+CA,GST/HST,gst-hst,GST|HST|goods and services tax|harmonized sales tax,"A sales tax charged on most things bought in Canada. The federal part is the goods and services tax (GST); in provinces that merge it with their own sales tax, the combined tax is the harmonized sales tax (HST).","Canada has three kinds of sales tax: the federal goods and services tax (GST), the provincial sales tax (PST) and the harmonized sales tax (HST).
+
+## GST
+
+The GST is collected on most goods and services purchased in Canada. It is a federal tax, and the same rate applies in every part of the country.
+
+## PST and QST
+
+Some provinces charge a PST of their own, with rates and taxable items that vary from province to province. Quebec calls its version the Quebec sales tax (QST).
+
+## HST
+
+Some provinces merge the GST and the PST into a single tax, the HST.
+
+The rates for each province and territory are on this site's GST and HST page, so they are not repeated here.",https://www.canada.ca/en/revenue-agency/services/tax/individuals/educational-programs/purpose-taxes.html,Canada Revenue Agency,auto,published,/ca/tax/gst-hst/gst-hst-canada/|/ca/work-and-benefits/benefits/canada-groceries-and-essentials-benefit/|/ca/retirement-and-pensions/old-age-security/old-age-security/|/ca/retirement-and-pensions/old-age-security/guaranteed-income-supplement/|/ca/retirement-and-pensions/old-age-security/oas-allowance/|/ca/retirement-and-pensions/old-age-security/allowance-for-the-survivor/,
+CA,Common-law partner,,common-law partners,"For income tax, a person who lives with the taxpayer as a couple without being married to them and who also meets at least one further test, such as being the parent of the taxpayer's child.","For income tax, a common-law partner is someone other than a spouse who lives with the taxpayer in a conjugal relationship. One more test must also be met.
+
+## The tests
+
+- The couple's relationship has run without a break for a year or more. Separations of under three months caused by a breakdown do not count as a break.
+- The person is the birth or adoptive parent of a child of the taxpayer.
+- The person looks after a child of the taxpayer, holding custody and control (or having held it until the child turned nineteen), and the child depends entirely on that person for support.
+
+## Other programs
+
+The Canada Pension Plan phrases the idea differently for its survivor's pension.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/work-and-benefits/benefits/canada-child-benefit/|/ca/retirement-and-pensions/canada-pension-plan/cpp-survivors-pension/|/ca/savings-and-investments/registered-accounts/first-home-savings-account/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/,adjusted-family-net-income|cpp-survivors-pension|net-income
+CA,Capital gain,,capital gains,The profit when an asset is sold for more than it cost to buy plus what it cost to sell. A deemed sale counts the same as a real one.,"A capital gain is the profit made on a capital property. It exists when the price obtained exceeds what the owner paid, as measured by the adjusted cost base, with the expenses of selling added to that cost.
+
+## Deemed sales
+
+The tax rules also treat some events as a sale even when the owner has not sold anything, and these can produce a gain too.
+
+## Reporting
+
+Only part of a gain is counted as income. That portion is the taxable capital gain, which depends on the inclusion rate. Sales of capital property are reported on Schedule 3 of the return.
+
+## The reverse
+
+If the price falls short of the adjusted cost base plus selling costs, the result is a capital loss.",https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/tax/capital-gains/principal-residence-exemption-canada/|/ca/tax/capital-gains/lifetime-capital-gains-exemption/|/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/,capital-loss|taxable-capital-gain|adjusted-cost-base|inclusion-rate
+CA,Adoption benefits,,EI adoption benefits,"EI payments for parents about to welcome, or who have welcomed, a child through adoption or surrogacy. They can be divided between parents.","Adoption benefits are Employment Insurance (EI) payments for parents who are getting ready for a child's arrival, or who already have the child, whether placed for adoption or born through surrogacy.
+
+## Dividing the weeks
+
+Parents may split the weeks, using them together or in turn. Every parent files a separate application and must qualify independently. The combined weeks are capped at the maximum for one child.
+
+## With parental benefits
+
+Adoption benefits can be followed by parental benefits.",https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/|/ca/tax/payroll-deductions/ei-premiums/,employment-insurance|standard-parental-benefits|extended-parental-benefits|maternity-benefits
+CA,Maternity benefits,,EI maternity benefits,EI payments for a person who is pregnant or has given birth. They are distinct from parental benefits and cannot be split with another parent.,"Maternity benefits are the part of Employment Insurance (EI) designed for a person who is pregnant or has given birth.
+
+## Features
+
+- They belong to the birth parent alone and cannot be shared, whereas adoption and parental benefits can.
+- They can be claimed together with parental benefits.
+- Weekly pay is a share of earnings up to a ceiling that depends on the year the claim starts.
+
+## Residents of Quebec
+
+Quebec runs its own scheme, the Quebec Parental Insurance Plan, for maternity, paternity, parental and adoption benefits.",https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html,Service Canada,auto,published,/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/|/ca/work-and-benefits/benefits/ei-sickness-benefits/,employment-insurance|standard-parental-benefits|extended-parental-benefits|family-supplement
+CA,Mortgage,,mortgages,"A loan taken to buy a home, secured against the property. It is a contract that sets the lending conditions, and the lender can seize the property if they are broken.","A mortgage is borrowing for a home that is backed by the home itself. The contract between borrower and lender lays out the loan conditions and registers the property as security. A house or a condo are typical examples.
+
+## Security
+
+Because the property secures the loan, the lender may take it when the borrower breaks the conditions, which include paying on schedule and keeping the home in good repair.
+
+## Compared with ordinary loans
+
+- A balance often remains when a contract ends, so renewals follow.
+- A down payment is expected.
+- Ending a contract early can cost a penalty.
+- Borrowers may have to pass a stress test to qualify.",https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html,Financial Consumer Agency of Canada,off,published,/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/|/ca/savings-and-investments/interest-rates/bank-of-canada-policy-rate/,mortgage-term|amortization-period|mortgage-principal|down-payment
+CA,Earned income,,,"The CRA's earned income figure for RRSP purposes: job and self-employment earnings and certain other income, reduced by business or rental losses and specific employment expenses.","What the CRA counts as earned income comes from a calculation. Pay from a job, pay from self-employment and certain other types of income are added together. Business or rental losses, and specific employment expenses, are then deducted. Step 2 of Chart 3 in Guide T4040, RRSPs and Other Registered Plans for Retirement, sets the calculation out.
+
+## Use in the RRSP deduction limit
+
+Earned income feeds into the RRSP deduction limit. Amateur athlete trusts are a special case: qualifying performance income (usually endorsements, prizes or fees for public appearances) paid into the trust counts as earned income when the limit is worked out for the trust's beneficiary.",https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/definitions-rrsps.html,Canada Revenue Agency,auto,published,/ca/savings-and-investments/registered-accounts/rrsp-contribution-limit/|/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/,rrsp-deduction-limit|registered-retirement-savings-plan
+CA,Principal residence exemption,,principal residence,"Tax relief on the profit from selling a home, available where it was the owner's only principal residence throughout the time they owned it.","The principal residence exemption applies when a home is sold, or treated as sold, at a gain. It removes the tax if the property was solely the owner's principal residence in each year of ownership. A year in which it was not, or not solely, a principal residence can mean the exemption does not cover all or part of the gain.
+
+## What can be a principal residence
+
+Qualifying housing is broad. Besides houses, it takes in condominiums, cottages and apartments in apartment buildings or duplexes, as well as trailers, mobile homes and houseboats. Whichever kind it is, the property has to meet the qualifying conditions for each year.
+
+## Designating and reporting
+
+The designation is made when all or part of the home is sold or treated as sold. Since 1982, a family can designate only one home as its principal residence for any given year. A sale of property that was ever a principal residence has to be reported on Schedule 3 and on Form T2091(IND), the designation form.",https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html,Canada Revenue Agency,auto,published,/ca/tax/capital-gains/principal-residence-exemption-canada/|/ca/tax/capital-gains/capital-gains-tax-canada/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/|/ca/savings-and-investments/registered-accounts/first-home-savings-account/,inclusion-rate
+CA,Registered Disability Savings Plan,,RDSP|RDSPs|registered disability savings plans,"A registered account for saving over many years, open to people who have been approved for the Disability Tax Credit, with federal grants and bonds on offer.","A Registered Disability Savings Plan (RDSP) is where a person with a disability, once approved for the Disability Tax Credit, can build up savings for the long term. Opening a plan can bring the Government of Canada's grants and bonds on top of the holder's own savings.
+
+## Grants and bonds
+
+How large the matching grants and bonds are depends on family income and on the size of the contributions. Grants and bonds are applied for at the time the plan is opened, which can be done at a financial organization on behalf of an eligible beneficiary.
+
+## Withdrawals
+
+When money can be taken out depends on how long it is since a grant or bond was last received.
+
+## If the Disability Tax Credit approval is lost
+
+A beneficiary who loses Disability Tax Credit approval faces limits on what can be done in the plan.
+
+## Transfers, closing a plan and death
+
+Moving a plan to another financial organization is allowed. Closing it can involve repayments. If the beneficiary dies, a repayment of grant and bond may be due, and any money left afterwards goes to their estate.",https://www.canada.ca/en/employment-social-development/programs/disability/savings.html,Employment and Social Development Canada,auto,published,/ca/savings-and-investments/registered-accounts/registered-disability-savings-plan/|/ca/tax/income-tax/disability-tax-credit/|/ca/work-and-benefits/benefits/canada-disability-benefit/|/ca/work-and-benefits/benefits/canada-child-benefit/,disability-tax-credit|registered-education-savings-plan
