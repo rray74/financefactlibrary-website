@@ -95,8 +95,12 @@ The old `ff-website` key is retired.
   scoring, length checks) before paying for an AI pass.
 - Commit messages are plain: no `Co-Authored-By` line (Richard's instruction, 21 Nov 2026).
 - After Richard approves a page's text and it is deployed and imported on the server, stamp it reviewed with
-  `php scripts/mark-page-reviewed.php` on the server, without asking again. Dry run first, and only for a page
-  whose dry run says "was: never" (a time means he saved it in the editor; never overwrite it).
+  `php scripts/mark-page-reviewed.php` on the server, without asking again. Always do the dry run first, and never
+  stamp a page he has not approved. What the dry run says decides the rest:
+  - "was: never": stamp without asking.
+  - "was: <a date>" and his approval message already asks for the stamp ("read and approved, pls stamp"): stamp
+    straight away and show the date it replaced. Do not ask again (Richard, 26 Dec 2026).
+  - "was: <a date>" and he only said "read and approved": show the date and ask before overwriting.
 - Ask before anything hard to reverse: deploys, git pushes, server-side scripts,
   or live database changes. Exception (Richard, 24 Dec 2026): a commit that changes only files under `docs/`
   is pushed straight after committing, without asking. Then poll the server until it shows the commit and
