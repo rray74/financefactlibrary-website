@@ -1,0 +1,22 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+SG,tax,tax-filing,income-tax-filing-singapore,"Filing an Income Tax Return","Who has to file an income tax return in Singapore, how the No-Filing Service and the Auto-Inclusion Scheme work, the filing deadline and how to change a tax bill.","## You file when IRAS tells you to, and generally when your income passes its thresholds
+
+For the Year of Assessment 2026, which covers income earned in 2025, if the Inland Revenue Authority of Singapore (IRAS) contacts you by letter, form or SMS and asks you to file, you have to. That holds no matter how little you earned last year and even if your employer is in the Auto-Inclusion Scheme. Without a notification you generally still have to file if your total income in the year before was above IRAS's threshold, if your self-employment net profit was above its own lower threshold, or if you are a non-resident with Singapore income that was not subject to withholding tax, in which case the amount does not matter. The Filing Checker on IRAS's site lets you test whether you need to file when you have not had a notification. Returns are filed on the myTax Portal with a Singpass or Singpass Foreign user Account, or on paper.
+
+## You can ask for more time online and you can re-file once
+
+Filing runs from {fact:sg_file_start} to {fact:sg_file_due}. Applying on the myTax Portal can win you up to {fact:sg_file_ext} more, though not if you are on the No-Filing Service. If you change your mind after filing, you can re-file once, by the same deadline.
+
+## Some people are told they do not need to file
+
+Some people are told they are on the No-Filing Service (NFS). They do not need to file. IRAS fills in their return from the income information it holds and from the reliefs claimed in the previous Year of Assessment, and they can preview and verify it by the deadline. If something is wrong or missing, such as rental income, they can file a return instead.
+
+Self-employed people can also be pre-filled: those with commission income of {fact:sg_file_sep} or less, and those who earn driving income as a private hire car or taxi driver. A self-employed person who also has employment income can be selected only if their employer is in the Auto-Inclusion Scheme. Partnership income, other income IRAS does not pre-fill, or employment expenses claimed the year before all rule a person out.
+
+## If your employer is in the Auto-Inclusion Scheme, your pay is pre-filled
+
+Employers in the Auto-Inclusion Scheme (AIS) send their employees' income information to IRAS by {fact:sg_file_aisdate} each year, and it is pre-filled in the return. You can check whether your employer takes part with the AIS Organisation Search. An employee with other income to declare or reliefs to claim still has to file. When the pre-filled details are missing from the return, tick the option saying your employer will send them when e-filing, or put 0 for employment income and deductions made through salary on a paper return.
+
+## After your tax bill arrives
+
+The Notice of Assessment is the tax bill. If you were not told to file, it is based on the income your employer reported, the reliefs approved in the previous assessment year and other information IRAS holds. If anything in it is wrong, use the Amend Tax Bill service within {fact:sg_file_amend} of the date on the bill. The service can be used once. The law requires you to report any wrong income or relief details to IRAS, so checking the bill is your job.","Singapore Income Tax Filing: {fact:sg_file_due}","The Singapore individual income tax filing deadline is {fact:sg_file_due}, with filing open from {fact:sg_file_start}. See who must file, the No-Filing Service and extensions.","2026-12-22 14:53:08","2026-12-26 17:02:59"
