@@ -29,7 +29,7 @@
   - **Filing an Income Tax Return, Singapore (draft)** (`11cd323`): the extension heading no longer names the No-Filing Service exception; the exception moved into the section and the repeat in the No-Filing Service section was removed.
   - Skipped as style kinds: `duplicated`, `unneeded_section` and `house_style` findings on Income Tax Rates (AU), Medicare Levy, Premium Bonds, NS&I, Corporate Income Tax and Filing an Income Tax Return. Age Pension and Premium Bonds' accuracy kinds: none.
 - **Server steps:** pushed, deployed first time, imported, the Australian near-copy check run on the server (the Mac cannot read ato.gov.au; clean), `mark-check-handled.php` for all five (dry run first, all `fixed`), the three published pages live-checked 200 with no `{fact:` placeholders and the new wording present. None of the five is stamped reviewed yet.
-- **Console balance:** not given at the time of this entry (last reading $6.75 on 24 Dec, about ten nights to about 3 Jan 2027).
+- **Console balance:** $5.57 given by Richard and recorded on 26 Dec with `report-api-costs.php --record-balance=` (was $6.75 on 24 Dec): about eight nights at roughly $0.65 a night, to about 3 Jan 2027. Next top-up around 31 Dec.
 - **The two lists, against yesterday (24 Dec):**
   - **Waiting for new figures: 75, unchanged.** None clearable. Re-read live: CRA pages (from the server) show no 2026 figure, IRAS property tax rates last updated 4 Nov 2026, IRS Topic 653 still $525 for returns filed in 2026. Next look 8 Jan 2027.
   - **Needs reviewing: 5** (yesterday ended at 0): Income Tax Rates (AU), Approved Mileage Rates, NS&I Savings Rates and the two Singapore drafts, all from the findings; none is a never-reviewed page.
