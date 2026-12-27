@@ -19,6 +19,20 @@
   - **Live check:** `check-site.php --base=https://financefactlibrary.com` after the imports: 512 pages, 0 failures, 0 warnings. It takes longer than the 120 second tool timeout, so it runs in the background.
 - **Gotcha:** `read-source.php` on the Mac failed on every canada.ca page with an HTTP/2 INTERNAL_ERROR (and `curl` timed out) while a VPN was on; it worked once the VPN was off. Do not run `check-source-access.php` for one country's reading: it tests every source and can trigger throttling.
 
+### Done in Claude Code, 27 Dec 2026: three pages fixed, revenue.scot 429 for the third night
+- **Morning state (read only):** `check-page-text` checked 5 pages (410 still to check). `check-sources` ended `error` on 26 and 27 Dec: the six gov.za timeouts of 26 Dec cleared, but revenue.scot still answers HTTP 429 on its three LBTT sources (25, 26 and 27 Dec; the whole site refuses us, so a host gap probably will not help). `send-alerts` said "Nothing new (1 waiting)" both days; the last `alert_emails` row is 25 Dec. Decide on or about 31 Dec between a `SOURCE_HOST_GAPS` entry and a dated note.
+- **Findings, each read against the source first (all real; notes, not wrong text):**
+  - **2-Year Fixed Mortgage Rates** (`83ce342`): the stress-test sentence followed the same-lender line and read as if it applied to every switch; the FCA ties it to lenders that carry out an affordability check, and the sentence now says so.
+  - **GST Registration, Singapore (draft)** (`b7120bc`): the compulsory-registration heading now says two turnover tests and two other regimes; the turnover heading now names a person's own businesses and partnerships with the same partners; added that all of a sole proprietor's businesses register in their own name (including later ones), that registering one partnership brings in every business with the same partners, and that companies are tested separately.
+  - **Late or Non-Filing of Income Tax Returns, Singapore (draft)** (`51d1c73`): the Composition heading now covers the extension-of-time material under it.
+  - Skipped as style kinds: `duplicated`, `house_style` and `advice` findings (including Age Pension's `house_style` and the label headings on the two Singapore pages).
+- **Server steps:** pushed, deployed first time, imported, `mark-check-handled.php` for all three (dry run first, all `fixed`), 2-Year Fixed Mortgage Rates live-checked 200, no `{fact:` placeholders, new wording present (the two Singapore pages are hidden drafts). None of the three is stamped reviewed yet.
+- **Console balance:** $4.98 given by Richard and recorded 27 Dec 17:20 UTC (was $5.57 on 26 Dec): about seven nights, to about 3 Jan 2027. Top up around 31 Dec.
+- **The two lists, against yesterday (26 Dec):**
+  - **Waiting for new figures: 75, unchanged.** None clearable. Re-read live: CRA pages show no 2027 figure, IRAS property tax rates last updated 4 Nov 2026, IRS Topic 653 still $525 for returns filed in 2026. Next look 8 Jan 2027.
+  - **Needs reviewing: 3** (yesterday ended at 0): 2-Year Fixed Mortgage Rates, GST Registration (draft) and Late or Non-Filing (draft), all from the findings; none is a never-reviewed page.
+  - **Needs a look 0; Couldn't be checked 0.**
+
 ### Done in Claude Code, 26 Dec 2026: five pages fixed (25 and 26 Dec findings), revenue.scot now refusing with 429
 - **Morning state (read only):** no `/new-day` on 25 Dec, so both mornings were read today. `check-page-text` checked 5 pages each night (413 still to check). `check-sources` ended `error` on both days: revenue.scot answered HTTP 429 on the three LBTT pages (25 and 26 Dec), and six gov.za pages timed out on 26 Dec (they read fine from the Mac, so a short outage). The whole revenue.scot site returns 429 with "Retry-After: 60" from both the Mac and the server, and it had not cleared after waiting past 60 seconds: a site refusal, not a fault in our code. Left a few nights before adding a host gap or a dated note. The 25 Dec 08:00 email (accepted 1) reported it; 26 Dec had no email ("Nothing new, 1 waiting").
 - **Findings, each read against the source first (all real; all notes, not wrong text):**
