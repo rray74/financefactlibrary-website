@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,is-social-security-taxable,Is Social Security taxable?,"When Social Security benefits are taxed on a federal return, how the income test is worked out, how joint filers are treated, and ways to pay what is due.",Is Social Security Taxable?,Social Security can be taxable once other income plus half your benefits passes a base amount set by filing status. See how the test works and how to pay.,"Social Security benefits can be subject to federal income tax, but not for everyone. To check, take half of the year's benefits and add your modified adjusted gross income (MAGI). If the result is above the base amount for your filing status, part of the benefit is taxable. If benefits were your only income for the year, they may not be taxable at all.
+
+## What are the base amounts?
+
+The base amount is {fact:us_ssb_base_s} for single filers, heads of household, and qualifying surviving spouses, and {fact:us_ssb_base_j} for married couples filing jointly. A married person filing separately who lived apart from their spouse all year uses the single figure. One who lived with their spouse at any time during the year has a base amount of zero.
+
+## How much of the benefit is taxed?
+
+The ceiling on the taxable share is usually 50%. It rises to 85% when the total of half your benefits and your other income passes {fact:us_ssb_tier2_s}, or {fact:us_ssb_tier2_j} on a joint return, and also for married people filing separately who lived with their spouse during the year.
+
+These percentages are the share of the benefit that is added to taxable income. They are not tax rates. The [Taxation of Social Security Benefits](/us/social-security-and-retirement/retirement-benefits/taxation-of-social-security-benefits/) page has more.
+
+## How are couples and children treated?
+
+On a joint return, both spouses' incomes and benefits are combined, even if only one of them receives Social Security. Each benefit is tested against whoever is legally entitled to it. So if a child's benefit is paid in a parent's name, it is tested against the child's income, not the parent's.
+
+## Can a senior deduction lower the bill?
+
+People aged 65 and older may be able to claim an extra deduction of up to {fact:us_wftc_senior_max} each for tax years 2025 through 2028. It phases out once MAGI passes {fact:us_wftc_ph_sen_s}, or {fact:us_wftc_ph_sen_j} on a joint return, and can be taken whether or not you itemize. It is a general deduction for age rather than a rule about benefits. See [Tips, Overtime, Car Loan and Senior Deductions](/us/tax/income-tax/tips-overtime-senior-deductions/).
+
+## How do you pay the tax?
+
+Form SSA-1099 arrives early in the year and shows what was paid. To avoid a large bill, you can ask for tax to be withheld from your benefits using Form W-4V, raise the withholding on other income, or make estimated tax payments.
+
+A payment in one year that covers earlier years has a special lump-sum election, explained in IRS Publication 915, which may lower the taxable amount.
+
+## What this guide doesn't cover
+
+This guide leaves out nonresident aliens, railroad retirement benefits beyond the basic test, repayments of benefits, and state taxes on Social Security.
+","Internal Revenue Service: Topic no. 423, Social Security and equivalent railroad retirement benefits | https://www.irs.gov/taxtopics/tc423
+Internal Revenue Service: Publication 915, Social Security and Equivalent Railroad Retirement Benefits | https://www.irs.gov/publications/p915
+Internal Revenue Service: Working Families Tax Cuts: Tax deductions for working Americans and seniors | https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors",/us/social-security-and-retirement/retirement-benefits/taxation-of-social-security-benefits/|/us/tax/income-tax/tips-overtime-senior-deductions/,published
