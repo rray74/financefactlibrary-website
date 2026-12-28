@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,leave-rights-in-south-africa-annual-sick-family-responsibility-and-maternity,"Leave rights in South Africa: annual, sick, family responsibility and parental","What the Basic Conditions of Employment Act gives South African workers: how much annual, sick, family responsibility and parental leave, when it can be taken and what proof an employer can ask for.",Leave Rights in South Africa Compared,"Compare annual, sick, family responsibility and parental leave in South Africa: how much you get, the leave cycle and what proof an employer can ask for.","South African law puts a floor under time off work, through the Basic Conditions of Employment Act. A worker must get at least {fact:za_al_days} of annual leave taken consecutively, sick leave equal to the days they normally work in {fact:za_sl_weeks} over a cycle of {fact:za_sl_cycle}, paid family responsibility leave of {fact:za_frl_days} in each annual cycle, and parental leave when a child arrives. An employment contract can give more, but not less.
+
+| Leave | Minimum entitlement | Cycle | Proof an employer can ask for |
+|---|---|---|---|
+| Annual leave | {fact:za_al_days} in a row, or one day for every {fact:za_al_ratio} worked | A 12-month period from the date of employment | None set out |
+| Sick leave | The days normally worked in {fact:za_sl_weeks}, on full pay | {fact:za_sl_cycle} | A medical certificate if absent for more than {fact:za_sl_cert} in a row |
+| Family responsibility leave | {fact:za_frl_days} of paid leave for full-time workers | A 12-month period from the date of employment | Reasonable proof of the illness or death |
+| Parental leave | {fact:za_ml_months} for a single or only employed parent, or {fact:za_ml_shared} shared where both work | Each birth or adoption | None set out |
+
+## Who is covered?
+
+The Act leaves out two groups altogether: people serving in the Defence Force, the National Intelligence Agency or the Secret Service, and charity volunteers who are not paid. Workers on fewer than 24 hours a month are outside the leave rules. For family responsibility leave, there are two further tests. You need at least {fact:za_frl_months} of service, and at least {fact:za_frl_week} of work each week for the same employer.
+
+## How does annual leave work?
+
+Workers get {fact:za_al_days} of consecutive leave a year, or one day for every {fact:za_al_ratio} worked, or the same ratio counted in hours. Timing is settled by agreement between the two, and the employer has the final say if they disagree. The employer has up to {fact:za_al_months} after the annual leave cycle ends to grant it. An employer cannot pay instead of granting leave, except when employment ends, and a public holiday cannot count as annual leave. See the [Annual Leave](/za/work-and-benefits/pay-and-leave/annual-leave-south-africa/) page.
+
+## How does sick leave work?
+
+In a cycle of {fact:za_sl_cycle}, a worker can take paid sick leave equal to the days they would normally work in {fact:za_sl_weeks}. A starter builds it up more slowly: until six months have passed, each {fact:za_sl_first} on the job adds a single paid sick day. Pay can be made to depend on a medical certificate in two cases: an absence running beyond {fact:za_sl_cert}, or repeated absences (over two within eight weeks). Workers receiving compensation for an occupational injury or disease are outside the sick leave rules. See the [Sick Leave](/za/work-and-benefits/pay-and-leave/sick-leave-south-africa/) page.
+
+## How does family responsibility leave work?
+
+If you work full time, you have {fact:za_frl_days} of this paid leave to draw on per cycle. Whatever is left when the cycle closes is lost. It covers a sick child, or the loss of a close relative: your spouse or life partner, your parent (adoptive included), a grandparent, a grandchild, a brother or sister, or a son or daughter (adopted included). The birth of a child stopped being a reason on 1 January 2020 and falls under parental leave instead. Your employer can want reasonable evidence of the illness or death. See the [Family Responsibility Leave](/za/work-and-benefits/pay-and-leave/family-responsibility-leave-south-africa/) page.
+
+## How does parental leave work?
+
+A Constitutional Court ruling of 3 October 2025 changed the rules for what used to be maternity leave, until Parliament amends the Act. A single parent, or the only employed parent, gets at least {fact:za_ml_months} in a row. Where both parents have jobs they get {fact:za_ml_shared} between them, divided as they agree, or as near to equally as possible if they can't. A pregnant worker can start {fact:za_ml_start} before the expected birth, and cannot work for {fact:za_ml_after} after it unless a doctor or midwife certifies her fit. The Court did not rewrite the Unemployment Insurance Act, under which the fund pays benefits. See the [Maternity and Parental Leave](/za/work-and-benefits/pay-and-leave/maternity-leave-south-africa/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out public holidays, leave that a contract or collective agreement gives on top of the minimum, how pay for leave is calculated and the remedies when an employer does not grant leave.
+","Department of Employment and Labour: Basic guide to annual leave | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Annual-Leave.aspx
+Department of Employment and Labour: Basic guide to sick leave | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Sick-Leave.aspx
+Department of Employment and Labour: Basic guide to family responsibility leave | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Family-Responsibility-Leave.aspx
+Department of Employment and Labour: Basic guide to maternity leave | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Maternity-Leave.aspx
+Southern African Legal Information Institute: Van Wyk v Minister of Employment and Labour | https://www.saflii.org/za/cases/ZACC/2025/20.html
+Southern African Legal Information Institute: Basic Conditions of Employment Act | https://www.saflii.org/za/legis/consol_act/bcoea1997309/",/za/work-and-benefits/pay-and-leave/annual-leave-south-africa/|/za/work-and-benefits/pay-and-leave/sick-leave-south-africa/|/za/work-and-benefits/pay-and-leave/family-responsibility-leave-south-africa/|/za/work-and-benefits/pay-and-leave/maternity-leave-south-africa/,published
