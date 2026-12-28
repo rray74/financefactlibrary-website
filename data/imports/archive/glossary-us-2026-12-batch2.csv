@@ -1,0 +1,279 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+US,Individual Taxpayer Identification Number,individual-taxpayer-identification-number,ITIN|ITINs,A nine-digit tax number from the IRS for people who have a federal tax reason to need one but cannot get a Social Security number.,"An ITIN lets someone without a Social Security number deal with the federal tax system, for example by filing a return, claiming a refund or appearing as a spouse or dependent on another person's return.
+
+## What it does not do
+
+The number exists for tax purposes alone. Holding one gives no right to work in the United States, leaves immigration status unchanged, does not open the way to Social Security benefits or the Earned Income Tax Credit, and is not a general form of ID.",https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin,Internal Revenue Service,auto,published,/us/work-and-benefits/tax-credits/earned-income-tax-credit/|/us/work-and-benefits/tax-credits/child-tax-credit/|/us/tax/payroll-taxes/backup-withholding/,employer-identification-number|form-1040
+US,Employer Identification Number,employer-identification-number,EIN|EINs,"The federal tax ID number that the IRS gives to businesses, tax-exempt bodies and certain other entities.","An EIN identifies an organization to the IRS in the way a Social Security number identifies a person. Hiring employees is one of the main reasons a business needs one, and some employment and excise tax duties require it too.
+
+## Getting one
+
+The IRS issues the number free of charge, and it can be applied for online. An application names a responsible party for the entity. A change to how a business is set up can mean a new number is needed.",https://www.irs.gov/businesses/small-businesses-self-employed/employer-identification-number,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/backup-withholding/|/us/tax/payroll-taxes/fica-payroll-tax/|/us/tax/payroll-taxes/self-employment-tax-united-states/,individual-taxpayer-identification-number|federal-unemployment-tax
+US,Form 1040,form-1040,1040|Form 1040-SR,The annual federal income tax return for individuals. Form 1040-SR is an alternative version for people aged 65 or older.,"Individuals report a year's income, deductions and credits to the IRS on Form 1040. The senior version, 1040-SR, works from the same instructions and supporting schedules.
+
+## Schedules
+
+Extra forms called schedules are attached when the main return is not enough. They cover items such as:
+
+- other kinds of income and adjustments to income
+- certain additional deductions
+- extra taxes, for instance self-employment tax",https://www.irs.gov/forms-pubs/about-form-1040,Internal Revenue Service,auto,published,/us/tax/filing-and-paying/tax-filing-extensions/|/us/tax/income-tax/standard-deduction-united-states/|/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/tax/filing-and-paying/estimated-tax-payments/,amended-return|form-w-2|adjusted-gross-income
+US,Form 1099-NEC,form-1099-nec,1099-NEC,The information return a business uses to report pay for services to someone who is not its employee.,Nonemployee compensation is the usual name for this kind of pay. An independent contractor's fees are the common case: the business paying them enters the amount on Form 1099-NEC.,https://www.irs.gov/forms-pubs/about-form-1099-nec,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/tax/payroll-taxes/backup-withholding/|/us/tax/filing-and-paying/estimated-tax-payments/,independent-contractor|form-w-2|self-employment-tax
+US,Form 1099-K,form-1099-k,1099-K,"A yearly record of money received for goods or services through payment cards, payment apps or online marketplaces.","The job of preparing this form falls to whoever handled the money, such as a card processor or an online marketplace. A copy reaches the IRS as well as the seller.
+
+## Using the form
+
+The figures on it are read together with the seller's own records to work out what is taxable. Money passed between family members or friends as a gift or to share a cost is a different thing from payment for goods or services.",https://www.irs.gov/businesses/understanding-your-form-1099-k,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/tax/filing-and-paying/estimated-tax-payments/|/us/tax/payroll-taxes/backup-withholding/,form-1099-nec|backup-withholding|independent-contractor
+US,Tax Withholding,tax-withholding,withholding|federal income tax withholding,Income tax that an employer or other payer takes out of a payment and sends to the IRS in the recipient's name.,"Federal income tax is collected as income arrives rather than all at once after the year ends. For employees, that mostly happens through amounts held back from each paycheck.
+
+## Too much or too little
+
+Holding back too little can leave a bill, and possibly a penalty, at filing time. Holding back too much is returned as a refund. Changes such as marriage, a new child, a second job or buying a home can shift the right amount. Income with nothing held back from it may call for estimated tax payments.",https://www.irs.gov/individuals/employees/tax-withholding,Internal Revenue Service,auto,published,/us/tax/filing-and-paying/estimated-tax-payments/|/us/tax/income-tax/income-tax-rates-united-states/|/us/tax/payroll-taxes/fica-payroll-tax/|/us/tax/payroll-taxes/backup-withholding/|/us/social-security-and-retirement/retirement-benefits/taxation-of-social-security-benefits/,estimated-tax|form-w-4|backup-withholding
+US,Amended Return,amended-return,Form 1040-X|1040-X|amended returns,"A corrected federal income tax return, filed on Form 1040-X to change one that has already been sent in.","An amended return fixes things such as the wrong filing status, missed income, or deductions and credits that were claimed wrongly or left off.
+
+## When one is not needed
+
+The IRS may put some mistakes right itself, and it may accept a return that arrived without a particular form or schedule. In those cases there is nothing to amend.
+
+## Refund claims
+
+A refund sought this way has a time limit, counted from when the original return was filed or the tax was paid.",https://www.irs.gov/taxtopics/tc308,Internal Revenue Service,auto,published,/us/tax/filing-and-paying/tax-filing-extensions/|/us/tax/filing-and-paying/late-filing-and-payment-penalties/|/us/tax/income-tax/standard-deduction-united-states/,form-1040|tax-withholding
+US,Installment Agreement,installment-agreement,installment agreements|payment plan,A long-term plan with the IRS for paying a tax debt in monthly payments over time.,"A taxpayer who cannot clear a balance straight away may qualify to pay it off month by month. A shorter arrangement, which simply gives extra time to pay in full, is a separate option.
+
+## Costs while paying
+
+A plan does not stop interest or any penalties that apply: both go on building until the debt is cleared. Requests for a plan can be made online.",https://www.irs.gov/taxtopics/tc202,Internal Revenue Service,auto,published,/us/tax/filing-and-paying/late-filing-and-payment-penalties/|/us/tax/filing-and-paying/estimated-tax-payments/,offer-in-compromise|federal-tax-lien
+US,Offer in Compromise,offer-in-compromise,OIC|offers in compromise,A deal with the IRS that closes a tax debt for less than the whole amount owing.,"An offer in compromise is meant for cases where full payment is not realistic. Someone able to pay everything through an installment agreement or another route will generally not qualify.
+
+## What the IRS weighs
+
+The IRS looks at what it could reasonably expect to collect, taking in assets, such as property and bank balances, and future income, less an allowance for basic living costs. An offer below that figure is usually turned down.
+
+## Before applying
+
+Required returns have to be filed and required estimated payments made before an offer can be considered.",https://www.irs.gov/taxtopics/tc204,Internal Revenue Service,auto,published,/us/tax/filing-and-paying/late-filing-and-payment-penalties/|/us/tax/filing-and-paying/estimated-tax-payments/,installment-agreement|federal-tax-lien|irs-levy
+US,Federal Tax Lien,federal-tax-lien,tax lien|tax liens,The government's legal claim over a person's property when a tax debt is left unpaid.,"A lien comes into being once the IRS has assessed a debt and billed for it, and the bill is not paid in full. It reaches property of all kinds, including real estate, personal belongings and financial assets.
+
+The IRS can also file a public Notice of Federal Tax Lien, which tells other creditors about the government's claim.
+
+## Lien and levy
+
+A lien is a claim that secures the debt. A levy goes further and takes property. A lien is normally lifted once nothing more is owed.",https://www.irs.gov/businesses/small-businesses-self-employed/understanding-a-federal-tax-lien,Internal Revenue Service,auto,published,/us/tax/filing-and-paying/late-filing-and-payment-penalties/,irs-levy|installment-agreement|offer-in-compromise
+US,IRS Levy,irs-levy,,"The legal seizure of property by the IRS to pay a tax debt, such as taking wages or money held in a bank account.","A levy can reach pay, bank and other financial accounts, vehicles, real estate and other belongings. Before it acts, the IRS warns the taxpayer in writing and explains that a hearing can be requested.
+
+## Release
+
+A levy may be lifted in some circumstances, for example where it causes immediate economic hardship or was issued by mistake. Employers, banks and others who receive a levy notice about someone else have to comply with it.",https://www.irs.gov/businesses/small-businesses-self-employed/levy,Internal Revenue Service,auto,published,/us/tax/filing-and-paying/late-filing-and-payment-penalties/,federal-tax-lien|installment-agreement
+US,Independent Contractor,independent-contractor,independent contractors,"A self-employed worker whose client controls the result of the work, not what is done and how it is done.","Many people who offer services to the public in their own trade or profession are independent contractors, but the answer always turns on the facts of the working relationship. A worker whose employer can direct what is done and how is an employee, whatever the job is called.
+
+## Why the difference matters
+
+Contractors count as self-employed, so their earnings are subject to self-employment tax. Businesses that pay them generally report the payments on Form 1099-NEC.",https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-defined,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/tax/filing-and-paying/estimated-tax-payments/|/us/work-and-benefits/pay-and-leave/overtime-pay-united-states/|/us/tax/payroll-taxes/backup-withholding/,form-1099-nec|self-employment-tax
+US,Qualifying Child,qualifying-child,qualifying children,"A child who passes the tests a tax benefit sets, such as those for age, relationship and where the child lives.","The words have a technical meaning on a tax return: not every child in a household counts. For the Earned Income Tax Credit, a child needs a valid Social Security number and has to meet four tests, covering age, relationship, residency and whether the child files a joint return.
+
+## One claim per child
+
+Only a single taxpayer can count a given child for this purpose. Other credits set their own conditions, so meeting the tests for one does not settle another.",https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/qualifying-child-rules,Internal Revenue Service,auto,published,/us/work-and-benefits/tax-credits/earned-income-tax-credit/|/us/work-and-benefits/tax-credits/child-tax-credit/|/us/work-and-benefits/tax-credits/child-and-dependent-care-credit/,earned-income-tax-credit|child-tax-credit
+US,Qualified Dividends,qualified-dividends,qualified dividend,Dividends that get gentler tax treatment: capital gain rates instead of ordinary income tax rates.,"A dividend is a share of a company's earnings paid to its stockholders. Taxable dividends all count as ordinary income, and some of them also qualify for the lower capital gain rates.
+
+## Telling them apart
+
+The company or fund paying the dividend has the job of identifying which part is qualified, and it shows this on Form 1099-DIV.",https://www.irs.gov/taxtopics/tc404,Internal Revenue Service,auto,published,/us/tax/capital-gains/capital-gains-tax-united-states/|/us/tax/capital-gains/net-investment-income-tax/|/us/tax/income-tax/income-tax-rates-united-states/,capital-gain|net-investment-income-tax
+US,Depreciation,depreciation,,"The yearly write-off that lets a business or landlord recover what an asset cost, spread across its useful life.","Property that will serve a trade, business or rental activity for a long while usually cannot be written off in full in the year it is bought or improved. Depreciation spreads the deduction out until the cost has been recovered.
+
+## Section 179
+
+An election under Section 179 of the tax code lets a business deduct some or all of the cost of qualifying property in the year it starts using it, within set limits.",https://www.irs.gov/taxtopics/tc704,Internal Revenue Service,auto,published,/us/tax/income-tax/home-office-deduction/|/us/tax/income-tax/standard-mileage-rates/|/us/tax/income-tax/qualified-business-income-deduction/,basis|installment-sale|passive-activity
+US,Installment Sale,installment-sale,installment sales|installment method,"A deal where the buyer pays over time, with some of the money reaching the seller in a later tax year.","With an installment sale, the gain is generally reported bit by bit as the money comes in. This is called the installment method. A seller may instead choose to report the whole gain for the year of the sale.
+
+## Where the method is not allowed
+
+It cannot be used for a sale at a loss, for inventory, or for stocks and securities traded on an established market. Depreciation recapture cannot be spread out: it is taxed up front.",https://www.irs.gov/taxtopics/tc705,Internal Revenue Service,auto,published,/us/tax/capital-gains/capital-gains-tax-united-states/|/us/tax/capital-gains/net-investment-income-tax/,capital-gain|depreciation|basis
+US,Passive Activity,passive-activity,passive activities|passive activity loss|passive losses,"A business in which the taxpayer does not materially participate, and generally any rental activity, with limits on using its losses.","The test is material participation: whether the owner's involvement in the work is substantial and goes on regularly and continuously. Where that test is not met, the activity is passive. Rentals are generally passive regardless, although there are exceptions, including for people who qualify as real estate professionals.
+
+## The loss limit
+
+Passive losses can generally be set only against passive income. Any excess is carried forward to later years, and a similar rule applies to credits.",https://www.irs.gov/taxtopics/tc425,Internal Revenue Service,auto,published,/us/tax/capital-gains/net-investment-income-tax/|/us/tax/income-tax/qualified-business-income-deduction/,net-investment-income-tax|depreciation
+US,Kiddie Tax,kiddie-tax,,"Special treatment for money a child receives without working for it, such as interest and dividends, above a set level.","Unearned income means money such as interest and dividends, as opposed to pay for work. Once a child's total passes a set level, the extra may be taxed under these rules. They depend on the child's age and, for older children, on other conditions.
+
+## How it is reported
+
+The usual route is Form 8615, filed together with the child's own return. In some cases where the child has only interest and dividends, a parent may include them on the parent's own return instead.",https://www.irs.gov/taxtopics/tc553,Internal Revenue Service,auto,published,/us/tax/capital-gains/capital-gains-tax-united-states/|/us/tax/income-tax/income-tax-rates-united-states/,qualified-dividends|capital-gain
+US,Additional Medicare Tax,additional-medicare-tax,,"An extra Medicare tax on wages, self-employment income and railroad retirement pay above a threshold set by filing status.","This charge sits on top of the ordinary Medicare tax. It applies only to the part of a person's pay or self-employment earnings that goes over the threshold for their filing status.
+
+## Combining income
+
+Someone with both wages and self-employment income counts the wages against the threshold first, which lowers the room left for self-employment earnings. A loss from self-employment is left out of the sum.",https://www.irs.gov/taxtopics/tc560,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/fica-payroll-tax/|/us/tax/payroll-taxes/self-employment-tax-united-states/,federal-insurance-contributions-act-tax|self-employment-tax
+US,Federal Unemployment Tax,federal-unemployment-tax,FUTA|FUTA tax|Federal Unemployment Tax Act,"A federal payroll tax on employers that goes toward unemployment programs, reported on Form 940.","Named for the Federal Unemployment Tax Act, FUTA tax is owed by employers who meet tests based on the wages they pay or how many weeks they have staff. Household and farm employers have separate tests.
+
+## Federal and state
+
+Most employers pay a state unemployment tax as well as the federal one. The federal tax has its own return, Form 940.",https://www.irs.gov/taxtopics/tc759,Internal Revenue Service,auto,published,/us/tax/payroll-taxes/fica-payroll-tax/|/us/work-and-benefits/pay-and-leave/minimum-wage-united-states/,unemployment-insurance|employer-identification-number|federal-insurance-contributions-act-tax
+US,Premium Tax Credit,premium-tax-credit,PTC,Help through the tax return for households that pay for Marketplace health coverage.,"Eligible individuals and families use the Premium Tax Credit to cover part of their Marketplace premiums. Being refundable, it can be paid out even to someone who owes no tax.
+
+## Claiming it
+
+The credit comes with conditions, and getting it means filing a federal return with Form 8962.",https://www.irs.gov/affordable-care-act/individuals-and-families/the-premium-tax-credit-the-basics,Internal Revenue Service,auto,published,/us/tax/income-tax/medical-expense-deduction/|/us/tax/filing-and-paying/tax-filing-extensions/,cobra-continuation-coverage|modified-adjusted-gross-income
+US,Rollover,rollover,rollovers,"Moving money from one eligible retirement plan to another, which keeps it from being taxed if the rules are met.","In a rollover, cash or other assets taken out of a plan go into another one, with all or part of the sum moved. There is a time limit for completing the move. A rollover is reported on the federal return even when no tax is due, and moving money into a Roth account from a different kind of account can be taxable.
+
+## What cannot be rolled over
+
+Some payments are excluded, among them required minimum distributions and hardship distributions.",https://www.irs.gov/taxtopics/tc413,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/required-minimum-distributions/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/|/us/savings-and-investments/retirement-accounts/savers-credit/,traditional-ira|roth-ira|required-minimum-distribution|hardship-distribution
+US,Simplified Employee Pension,simplified-employee-pension,SEP|SEP IRA|SEP-IRA|SEP plan,"A retirement plan in which an employer, including a self-employed person, pays into traditional IRAs set up for each eligible worker.","A SEP is open to a business of any size and is simpler and cheaper to run than a conventional retirement plan. The accounts that receive the money are called SEP-IRAs.
+
+## Who pays in
+
+Only the employer contributes. Each worker fully owns the money in their account from the start. The share of pay contributed has to be the same for the eligible employees, though the employer can vary it from one year to another.",https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep,Internal Revenue Service,exact,published,/us/savings-and-investments/retirement-accounts/simple-ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/|/us/tax/payroll-taxes/self-employment-tax-united-states/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/,traditional-ira|simple-ira|vesting
+US,403(b) Plan,403b-plan,403(b)|403(b) plans|tax-sheltered annuity,"The salary-saving plan, sometimes called a tax-sheltered annuity, that public school and some charity staff can use.","A 403(b) works much like a 401(k) at a for-profit company. Staff put part of their salary into individual accounts, and employers may add money too.
+
+## Tax treatment
+
+With ordinary contributions, income tax is usually put off and charged when the money comes out. A plan may also offer designated Roth accounts, where the money is taxed going in and qualifying withdrawals, growth included, are tax-free.",https://www.irs.gov/retirement-plans/irc-403b-tax-sheltered-annuity-plans,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/|/us/savings-and-investments/retirement-accounts/savers-credit/,401-k-plan|457b-plan|roth-ira
+US,457(b) Plan,457b-plan,457(b)|457(b) plans|457 plan,"A deferred compensation plan that lets workers of state and local governments, and some tax-exempt bodies, save for retirement.","Under a 457(b), pay is set aside before income tax and the tax is put off to a later year. Only two kinds of employer can sponsor one: governments at state or local level, and bodies exempt from tax under section 501(c).
+
+## A related kind of plan
+
+Section 457 also covers what are called ineligible plans, under 457(f), which may be taxed differently.",https://www.irs.gov/retirement-plans/irc-457b-deferred-compensation-plans,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/|/us/savings-and-investments/retirement-accounts/savers-credit/,403b-plan|401-k-plan|catch-up-contribution
+US,Hardship Distribution,hardship-distribution,hardship distributions|hardship withdrawal,"A withdrawal that some retirement plans allow to meet a pressing and serious financial need, limited to the amount required.","Plans are not obliged to offer hardship distributions. Where one does, the employer judges the need from the plan's terms and the facts. Buying consumer goods such as a boat or a television generally does not count.
+
+## Limits
+
+The sum taken cannot exceed what the need calls for, although it may include the tax that the withdrawal itself creates. Money paid out this way cannot be rolled over into another plan.",https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/,401-k-plan|early-distribution|rollover
+US,Defined Benefit Plan,defined-benefit-plan,defined benefit plans|defined benefit,"A retirement plan that promises a benefit worked out by a fixed formula, rather than by how investments perform.","In a defined benefit plan, the amount due at retirement is set in advance. The employer carries the job of funding it, with an enrolled actuary working out how much has to be paid in.
+
+## Compared with account plans
+
+A defined contribution plan, such as a 401(k), sets what goes in and leaves the final sum to depend on the account. The trade-off for employers is more paperwork and expense in return for room to pay in larger sums.",https://www.irs.gov/retirement-plans/defined-benefit-plan,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/,vesting|employee-retirement-income-security-act|401-k-plan
+US,Vesting,vesting,vested|vesting schedule,The share of a retirement plan account or benefit that a worker owns outright and cannot lose by leaving.,"Money an employee puts into a plan from their own pay belongs to them at once. Employer contributions can follow different rules.
+
+## Schedules
+
+In plans such as a 401(k), the plan document may give ownership of employer money immediately or build it up over years of service. SEP and SIMPLE IRA contributions are always fully owned. Any part not yet vested can be forfeited when a worker leaves.",https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-vesting,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/simple-ira-contribution-limits/,401-k-plan|simple-ira|defined-benefit-plan
+US,Qualified Charitable Distribution,qualified-charitable-distribution,QCD|QCDs|qualified charitable distributions,"A gift sent straight from an IRA to an eligible charity, which the IRA owner leaves out of taxable income if the rules are met.","Money taken from a traditional IRA is normally taxable. A qualified charitable distribution is treated differently, provided the trustee pays the charity directly. There is a minimum age for the owner and a yearly ceiling on the amount.
+
+## Required withdrawals
+
+For owners old enough to have required minimum distributions, a qualified charitable distribution counts toward the amount they have to take.",https://www.irs.gov/newsroom/give-more-tax-free-eligible-ira-owners-can-donate-up-to-105000-to-charity-in-2024,Internal Revenue Service,auto,published,/us/savings-and-investments/retirement-accounts/required-minimum-distributions/|/us/tax/income-tax/charitable-contribution-deduction/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/,required-minimum-distribution|traditional-ira
+US,Qualified Tuition Program,qualified-tuition-program,529 plan|529 plans|section 529 plan|QTP,"A state or school program for prepaying or saving toward a student's education costs, widely called a 529 plan.","A 529 plan either prepays a named beneficiary's costs or holds money in an account to meet them. States and their agencies run both types, while colleges and other eligible institutions may run only the prepaid kind.
+
+## What the money can cover
+
+The main use is higher education at an eligible college, university or vocational school. Certain costs from kindergarten through high school also count.",https://www.irs.gov/taxtopics/tc313,Internal Revenue Service,auto,published,/us/work-and-benefits/tax-credits/education-tax-credits/|/us/tax/income-tax/student-loan-interest-deduction/,coverdell-education-savings-account|american-opportunity-tax-credit
+US,Coverdell Education Savings Account,coverdell-education-savings-account,Coverdell ESA|Coverdell|education savings account,A trust or custodial account set up only to pay a named student's qualified education costs.,"A Coverdell account can be used for school costs as well as college costs. It has to be labeled as a Coverdell ESA from the start, and the beneficiary must be a minor or have special needs when it is opened.
+
+## Contributions
+
+Money goes in as cash and gives no tax deduction. Individuals may contribute only if their income is under a limit, and there is a cap on the total paid in for each beneficiary.",https://www.irs.gov/taxtopics/tc310,Internal Revenue Service,auto,published,/us/work-and-benefits/tax-credits/education-tax-credits/|/us/tax/income-tax/student-loan-interest-deduction/,qualified-tuition-program|modified-adjusted-gross-income
+US,High Deductible Health Plan,high-deductible-health-plan,HDHP|HDHPs|high deductible health plans,"Health insurance with a larger annual deductible than usual and a ceiling on out-of-pocket costs, which opens the way to an HSA.","A plan counts as an HDHP when it meets the minimum deductible and the out-of-pocket limit that apply to it. Coverage under one is a condition of paying into a Health Savings Account.
+
+## Other coverage
+
+Having certain other health coverage, such as a general-purpose flexible spending arrangement, can stop a person contributing to an HSA even with an HDHP.",https://www.irs.gov/publications/p969,Internal Revenue Service,auto,published,/us/savings-and-investments/health-accounts/hsa-contribution-limits/|/us/tax/income-tax/medical-expense-deduction/,health-savings-account|flexible-spending-arrangement|health-reimbursement-arrangement
+US,Flexible Spending Arrangement,flexible-spending-arrangement,FSA|FSAs|health FSA|flexible spending account,"An employer's account that repays workers for medical costs, usually funded from salary set aside before tax.","Workers choose how much of their pay goes into a health FSA, and the employer may add to it. Money repaid for eligible medical bills is not taxed. Self-employed people cannot have one.
+
+## Unused money
+
+The general rule is use it or lose it: what is left when the plan year ends does not carry on. A plan may soften this with either a short grace period or a limited carryover, but not both.",https://www.irs.gov/publications/p969,Internal Revenue Service,exact,published,/us/savings-and-investments/health-accounts/hsa-contribution-limits/|/us/tax/income-tax/medical-expense-deduction/,health-savings-account|health-reimbursement-arrangement|high-deductible-health-plan
+US,Health Reimbursement Arrangement,health-reimbursement-arrangement,HRA|HRAs|health reimbursement arrangements,"An account funded only by an employer that pays workers back, tax-free, for qualified medical expenses.","Employees cannot put their own money into an HRA. The employer sets the terms of the arrangement and the range of benefits offered with it.
+
+## Carrying money forward
+
+A balance left over does not vanish at year end: it stays available for later claims. Self-employed people are not eligible.",https://www.irs.gov/publications/p969,Internal Revenue Service,exact,published,/us/savings-and-investments/health-accounts/hsa-contribution-limits/|/us/tax/income-tax/medical-expense-deduction/,flexible-spending-arrangement|health-savings-account|high-deductible-health-plan
+US,Employee Retirement Income Security Act,employee-retirement-income-security-act,ERISA,The national rulebook for workplace pension and health plans in the private sector.,"ERISA does not force an employer to have a plan. It sets rules for plans that exist: what members must be told, how benefits are earned and funded, the duties of those who manage the money, and how to appeal a refused claim.
+
+## Outside its reach
+
+Government plans and most church plans are generally not covered. For certain defined benefit plans that end, the Pension Benefit Guaranty Corporation guarantees some benefits.",https://www.dol.gov/general/topic/retirement/erisa,Department of Labor,auto,published,/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/simple-ira-contribution-limits/,defined-benefit-plan|vesting|401-k-plan
+US,Primary Insurance Amount,primary-insurance-amount,PIA,"The monthly Social Security retirement benefit a worker gets by starting at full retirement age, before rounding.","The PIA is the starting figure from which benefits are worked out. Claiming before full retirement age gives less than the PIA, and waiting past it gives more.
+
+## The formula
+
+It takes a worker's average indexed monthly earnings and applies a different share to each of three slices of that average. The amounts where one slice ends and the next begins are called bend points. They are set according to the year a worker reaches a given age, becomes disabled or dies.",https://www.ssa.gov/oact/cola/piaformula.html,Social Security Administration,auto,published,/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/|/us/social-security-and-retirement/benefit-adjustments/social-security-cola/,average-indexed-monthly-earnings|full-retirement-age|delayed-retirement-credit
+US,Average Indexed Monthly Earnings,average-indexed-monthly-earnings,AIME,"A worker's highest years of earnings, adjusted for wage growth and averaged by month, used to work out Social Security benefits.","Social Security does not use raw past pay. Earlier earnings are first scaled up to reflect how wages in general have risen since they were earned. The years with the highest adjusted figures, up to 35 of them, are then added together and divided by the number of months they contain.
+
+## What it feeds into
+
+The result, rounded down to a whole dollar, goes into the formula for the primary insurance amount.",https://www.ssa.gov/oact/cola/Benefits.html,Social Security Administration,auto,published,/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/|/us/social-security-and-retirement/benefit-adjustments/social-security-cola/,primary-insurance-amount|contribution-and-benefit-base
+US,Survivor Benefits,survivor-benefits,survivors benefits|survivor benefit,Monthly Social Security payments to eligible relatives of a worker who has died.,"The worker must have worked and paid Social Security taxes. Relatives who may qualify include:
+
+- a spouse or divorced spouse
+- a child
+- a parent who depended on the worker
+
+## Changes to report
+
+People receiving these payments have to tell Social Security about changes to their work, income and personal details. Funeral homes usually report a death to the agency.",https://www.ssa.gov/survivor,Social Security Administration,auto,published,/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/|/us/social-security-and-retirement/retirement-benefits/social-security-earnings-test/|/us/social-security-and-retirement/disability-benefits/supplemental-security-income/,primary-insurance-amount|quarter-of-coverage|social-security-disability-insurance
+US,Trial Work Period,trial-work-period,trial work months,A stretch in which someone on Social Security disability benefits can try working without the work ending their disability status.,"The trial work period lets a beneficiary test whether they can hold a job. A month counts toward it when earnings are over a set amount. Benefits are not judged to have ended on the strength of that work until nine such months, which need not be in a row, have built up within five years.
+
+## Who it covers
+
+It applies to disability benefits based on a person's own earnings record. Supplemental Security Income has no trial work period.",https://www.ssa.gov/oact/cola/twp.html,Social Security Administration,auto,published,/us/social-security-and-retirement/disability-benefits/social-security-disability-sga/|/us/social-security-and-retirement/benefit-adjustments/social-security-cola/,substantial-gainful-activity|social-security-disability-insurance
+US,my Social Security,my-social-security,my Social Security account,"The Social Security Administration's personal online account for checking earnings records, estimates and benefits.","A my Social Security account gives a person direct access to their own records without a phone call or office visit. It can be used to:
+
+- see the Social Security Statement and review earnings history
+- estimate benefits at different starting ages
+- print proof of benefits or tax forms
+- change an address or direct deposit details
+
+## Signing in
+
+Access is through a government or partner sign-in service that checks identity.",https://www.ssa.gov/myaccount/,Social Security Administration,off,published,/us/social-security-and-retirement/retirement-benefits/social-security-retirement-age/|/us/social-security-and-retirement/retirement-benefits/social-security-earnings-test/|/us/social-security-and-retirement/retirement-benefits/taxation-of-social-security-benefits/,quarter-of-coverage|primary-insurance-amount
+US,Income-Related Monthly Adjustment Amount,income-related-monthly-adjustment-amount,IRMAA,An extra charge added to Medicare Part B and drug coverage premiums for people with higher incomes.,"Social Security decides who pays this surcharge, using the income shown on a tax return filed with the IRS. The higher that income, the larger the share of the program's cost the person pays.
+
+## If circumstances change
+
+A person whose income has since fallen may ask for a new decision, and someone who disagrees with the ruling can challenge it.",https://www.ssa.gov/benefits/medicare/medicare-premiums.html,Social Security Administration,auto,published,/us/social-security-and-retirement/medicare/medicare-part-b-premium/|/us/social-security-and-retirement/medicare/medicare-part-d-costs/,medicare-part-b|medicare-part-d|modified-adjusted-gross-income
+US,Medicare Part A,medicare-part-a,Part A|Hospital Insurance,"The hospital insurance part of Medicare, covering inpatient and certain related care.","Part A helps pay for:
+
+- inpatient hospital care
+- care in a skilled nursing facility
+- hospice care
+- home health care
+
+## Original Medicare
+
+Part A and Part B together make up Original Medicare. A person with Original Medicare may see any doctor or hospital that accepts Medicare, and can add separate drug coverage and supplemental insurance.",https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare,Medicare.gov,auto,published,/us/social-security-and-retirement/medicare/medicare-enrollment-periods/|/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/|/us/social-security-and-retirement/medicare/medicare-part-b-premium/,medicare-part-b|medicare-advantage|medigap
+US,Medicare Advantage,medicare-advantage,Medicare Part C|Part C|Medicare Advantage Plan,A way of getting Medicare hospital and medical benefits through an approved private plan instead of Original Medicare.,"Medicare Advantage is also called Part C. Private companies approved by Medicare run the plans and follow its rules, and most plans include drug coverage.
+
+## Before joining
+
+Joining can affect health coverage from an employer or union, in some cases ending it for a spouse and dependents as well, so the benefits office is the place to ask about its rules first.",https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options,Medicare.gov,auto,published,/us/social-security-and-retirement/medicare/medicare-enrollment-periods/|/us/social-security-and-retirement/medicare/medicare-part-d-costs/|/us/social-security-and-retirement/medicare/medicare-part-b-premium/,medicare-part-a|medicare-part-b|medicare-part-d|medigap
+US,Medigap,medigap,Medicare Supplement Insurance|Medicare Supplement,Private insurance bought to help pay the costs that Original Medicare leaves to the patient.,"Also known as Medicare Supplement Insurance, a Medigap policy helps with out-of-pocket costs such as deductibles, coinsurance and copayments.
+
+## Who can buy one
+
+Buyers generally need both Part A and Part B of Original Medicare. Private insurance companies sell the policies.",https://www.medicare.gov/health-drug-plans/medigap,Medicare.gov,auto,published,/us/social-security-and-retirement/medicare/medicare-part-b-premium/|/us/social-security-and-retirement/medicare/medicare-enrollment-periods/,medicare-part-a|medicare-part-b|medicare-advantage
+US,Extra Help,extra-help,,Medicare's help with prescription plan bills for those who have little money coming in and few savings.,"Extra Help goes toward premiums, deductibles, coinsurance and other costs of Part D drug coverage. People receiving it do not pay the Part D late enrollment penalty.
+
+## How people get it
+
+Some qualify without applying, for instance those with full Medicaid coverage, Supplemental Security Income or state help with Part B premiums. Others need to apply. The program does not operate in the US territories.",https://www.medicare.gov/basics/costs/help/drug-costs,Medicare.gov,exact,published,/us/social-security-and-retirement/medicare/medicare-part-d-costs/|/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/,medicare-part-d|medicare-savings-programs|supplemental-security-income|late-enrollment-penalty
+US,Medicare Savings Programs,medicare-savings-programs,Medicare Savings Program,"State-run programs that pay Medicare premiums, and sometimes other costs, for people with limited income and resources.","There are four Medicare Savings Programs, and applications go through the state. Depending on the program, help can cover Part A or Part B premiums and may extend to deductibles, coinsurance and copayments.
+
+## Eligibility
+
+Income and resource limits apply. Some states are more generous than the federal figures, so people above them may still qualify.",https://www.medicare.gov/basics/costs/help/medicare-savings-programs,Medicare.gov,auto,published,/us/social-security-and-retirement/medicare/medicare-part-b-premium/|/us/social-security-and-retirement/medicare/medicare-part-d-costs/|/us/social-security-and-retirement/medicare/medicare-late-enrollment-penalties/,extra-help|medicare-part-a|medicare-part-b
+US,Discount Window,discount-window,primary credit,The Federal Reserve's lending facility through which banks and similar institutions can borrow from their regional Reserve Bank.,"Borrowing at the discount window requires legal agreements and collateral. It gives institutions a reliable source of cash, so that pressure on their funds is less likely to force them to cut lending to households and businesses.
+
+## Programs
+
+The window has more than one lending program. Primary credit is the principal one, open to banks whose finances are broadly healthy.",https://www.federalreserve.gov/monetarypolicy/discountrate.htm,Board of Governors of the Federal Reserve System,auto,published,/us/savings-and-investments/interest-rates/federal-funds-rate/,federal-funds-rate|interest-on-reserve-balances|federal-open-market-committee
+US,Interest on Reserve Balances,interest-on-reserve-balances,IORB|IORB rate,Interest that Federal Reserve Banks pay on money eligible institutions hold in accounts with them.,"Banks and other eligible institutions keep balances at the Federal Reserve, and those balances earn interest. The rate paid is known as the IORB rate.
+
+## Role in policy
+
+The Federal Reserve Board sets the rate and treats it as an important tool for carrying out monetary policy.",https://www.federalreserve.gov/monetarypolicy/reserve-balances.htm,Board of Governors of the Federal Reserve System,auto,published,/us/savings-and-investments/interest-rates/federal-funds-rate/,federal-funds-rate|discount-window|federal-open-market-committee
+US,COBRA Continuation Coverage,cobra-continuation-coverage,COBRA,"A temporary right to stay on an employer's group health plan after losing that coverage, generally at the person's own cost.","COBRA is short for the Consolidated Omnibus Budget Reconciliation Act, and it covers relatives as well as employees. Triggers include losing a job, a cut in hours, death, divorce and other life events.
+
+## Scope and cost
+
+Smaller employers, those with fewer than 20 staff, are generally outside the federal rules. The person continuing coverage may have to pay the whole premium, plus a small administrative charge.",https://www.dol.gov/general/topic/health-plans/cobra,Department of Labor,exact,published,/us/work-and-benefits/pay-and-leave/family-and-medical-leave-act/|/us/savings-and-investments/health-accounts/hsa-contribution-limits/,employee-retirement-income-security-act|premium-tax-credit
+US,Unemployment Insurance,unemployment-insurance,unemployment benefits|unemployment compensation,A joint state and federal program paying cash benefits to eligible people who lose work through no fault of their own.,"Each state runs its own unemployment insurance within federal guidelines, so eligibility rules and claim methods differ from place to place.
+
+## Common conditions
+
+- the job was lost through no fault of the worker
+- enough was earned or worked during a past reference stretch called the base period
+- any further rules the state sets are met
+
+A claim is generally filed in the state where the person worked.",https://www.dol.gov/general/topic/unemployment-insurance,Department of Labor,auto,published,/us/tax/payroll-taxes/fica-payroll-tax/|/us/social-security-and-retirement/retirement-benefits/taxation-of-social-security-benefits/,federal-unemployment-tax|fair-labor-standards-act
