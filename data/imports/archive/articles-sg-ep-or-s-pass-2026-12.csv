@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,employment-pass-or-s-pass-singapore,Employment Pass or S Pass: which work pass fits which job?,"How the two main work passes for foreign employees with skills differ in Singapore: who each is for, the salary needed, the points test and passes for family members.",Employment Pass vs S Pass Singapore,"The Employment Pass is for foreign professionals and the S Pass has a lower salary bar. Compare the qualifying salaries, COMPASS and family passes.","The Employment Pass is for foreign professionals and needs a higher salary, plus a points test unless the candidate is exempt. An S Pass asks for less pay, and is open to people of any nationality who have been offered work in Singapore. Both minimum salaries rise with age.
+
+| Minimum fixed monthly salary | Employment Pass | S Pass |
+|---|---|---|
+| Most sectors, youngest applicants | {fact:sg_ep_min} | {fact:sg_sp_min} |
+| Most sectors, age 45 and over | {fact:sg_ep_min_45} | {fact:sg_sp_min_45} |
+| Financial services, youngest applicants | {fact:sg_ep_fin} | {fact:sg_sp_fin} |
+| Financial services, age 45 and over | {fact:sg_ep_fin_45} | {fact:sg_sp_fin_45} |
+
+## How is the salary bar set?
+
+The Employment Pass figure is benchmarked to the top third of local professionals, managers, executives and technicians of the same age. For the S Pass the comparison group is different: local technicians and associate professionals, again at the upper end of their pay. The age scale starts at 23.
+
+## What is COMPASS?
+
+The Complementarity Assessment Framework is the second stage for an Employment Pass. An application needs 40 points. Salary is one of the things scored, separately from the minimum. A candidate who misses the minimum salary is refused however many points they would score. Candidates with a fixed monthly salary of at least {fact:sg_ep_exempt} are exempt. See [Employment Pass](/sg/work-and-benefits/work-passes/employment-pass-singapore/).
+
+## What should an employer check first?
+
+The Ministry of Manpower has a Self-Assessment Tool that tests a candidate before an application is made. Declaring qualifications for an S Pass is optional, but the employer is responsible for any that are declared being authentic.
+
+## Can family members come?
+
+An S Pass holder earning at least {fact:sg_sp_dep} a month can apply for a Dependant's Pass for a spouse and children. See [S Pass](/sg/work-and-benefits/work-passes/s-pass-singapore/).
+
+## What this guide doesn't cover
+
+It does not cover Work Permits, the S Pass quota and levy, processing times or permanent residence.
+","Ministry of Manpower: Eligibility for Employment Pass | https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility
+Ministry of Manpower: Eligibility for S Pass | https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility",/sg/work-and-benefits/work-passes/employment-pass-singapore/|/sg/work-and-benefits/work-passes/s-pass-singapore/,published
