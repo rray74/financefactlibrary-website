@@ -13,6 +13,10 @@
  *   php scripts/check-site.php --limit=10                       only the first 10 sitemap pages (a quick run)
  *   php scripts/check-site.php --verbose                        also list warnings page by page
  *
+ * Against any site but the local MAMP one it waits before each request. Hostinger refuses more than 20 new database
+ * connections a second, and an unpaced run from the server passed that: it reported HTTP 500 on 128 pages that were
+ * fine (28 Dec 2026), and a visitor arriving then could get the same error. The pause adds about 90 seconds to a full run.
+ *
  * Pages come from the site's own sitemap.xml plus the bare home page. Exit code 0 = no failures (warnings are
  * allowed), 1 = at least one failure, 2 = the sitemap could not be read.
  *
@@ -35,10 +39,14 @@ $options = getopt('', ['base:', 'limit:', 'verbose']);
 $base = rtrim($options['base'] ?? 'http://finance-fact-library:8888', '/');
 $limit = isset($options['limit']) ? max(1, (int) $options['limit']) : 0;
 $verbose = isset($options['verbose']);
+// Microseconds to wait before each page request (see the header comment). The local site has no connection limit.
+$pauseMicros = parse_url($base, PHP_URL_HOST) === 'finance-fact-library' ? 0 : 150000;
 
 /** GET a page. Returns [status, body]. Redirects are not followed: a page in the sitemap must answer 200 itself. */
 function fetchPage(string $url): array
 {
+    global $pauseMicros;
+    usleep($pauseMicros);
     $ch = curl_init($url);
     curl_setopt_array($ch, [
         CURLOPT_RETURNTRANSFER => true,
