@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,second-job-side-income-and-provisional-tax-in-south-africa,"Second job or side income: why you may owe tax, and provisional tax","Two salaries can leave tax unpaid at assessment, while income that is not a salary can bring you into provisional tax. Here is how each works.","Second Job, Side Income and Provisional Tax","With two employers, the PAYE taken can fall short of the tax due. Income that is not pay can make you a provisional taxpayer. See how both work.","Extra income can mean extra tax at the end of the year. With two salaries, the PAYE taken from each can add up to less than you owe. With income that is not a salary, such as rent or business takings, you may have to pay provisional tax.
+
+## Why can two employers leave tax to pay?
+
+Tax is worked out on all your income added together, using a table whose rates rise as income rises. Each employer deducts PAYE only on what it pays you, as if that were all you earned. Once the salaries are combined, part of the total falls into a higher band than either employer allowed for.
+
+## How can you have more PAYE deducted?
+
+SARS describes two ways, both started by a written request:
+
+- ask every employer to deduct at least one set percentage, taken from a SARS table according to your combined income
+- estimate how far short you will be, then have that sum added to the monthly PAYE at one job or pension fund, or several
+
+The first is simpler but only an estimate, so some tax may still be due, or too much may be taken. The [Income from Two Sources](/za/tax/income-tax/income-from-two-sources-south-africa/) page shows the table.
+
+## Who is a provisional taxpayer?
+
+Anyone with income other than remuneration is one, and so is a person paid by an employer that is not registered for employees' tax. Companies are included automatically. A salary earner with no other income is normally outside it.
+
+A person who runs no business is excused if their taxable income stays within the tax threshold for their age, or if their taxable interest, foreign dividends, rent and pay from an unregistered employer total no more than {fact:za_pt_other_limit}. Having only tax-free income on top of a salary, such as interest within the exemption or growth in a tax-free account, does not bring you in.
+
+## When is provisional tax paid?
+
+It is not a separate tax. It is income tax paid ahead, based on your own estimate.
+
+| Payment | When it is due | What it covers |
+|---|---|---|
+| First | Within {fact:za_pt_first_months} of the start of the tax year | Half the estimated tax for the year |
+| Second | By the last business day of the tax year | The rest of the full-year estimate |
+| Third (optional) | After the year ends | Any balance, before SARS assesses you |
+
+PAYE already deducted, along with rebates and credits, comes off the amounts. There is no registration step: you decide whether you are liable and file an IRP6 return on eFiling. Underestimating or paying too little can bring penalties and interest. The [Provisional Tax](/za/tax/income-tax/provisional-tax-south-africa/) page has the dates.
+
+## What this guide doesn't cover
+
+This guide leaves out the detail of penalty calculations, provisional tax for trusts and companies and the tax on particular kinds of side income, such as rent or trading.","South African Revenue Service: Income from two sources | https://www.sars.gov.za/types-of-tax/personal-income-tax/income-from-two-sources/
+South African Revenue Service: Provisional Tax | https://www.sars.gov.za/types-of-tax/provisional-tax/
+South African Revenue Service: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",/za/tax/income-tax/income-from-two-sources-south-africa/|/za/tax/income-tax/provisional-tax-south-africa/,published
