@@ -19,6 +19,20 @@
   - **Live check:** `check-site.php --base=https://financefactlibrary.com` after the imports: 512 pages, 0 failures, 0 warnings. It takes longer than the 120 second tool timeout, so it runs in the background.
 - **Gotcha:** `read-source.php` on the Mac failed on every canada.ca page with an HTTP/2 INTERNAL_ERROR (and `curl` timed out) while a VPN was on; it worked once the VPN was off. Do not run `check-source-access.php` for one country's reading: it tests every source and can trigger throttling.
 
+### Done in Claude Code, 28 Dec 2026: three pages fixed, revenue.scot 429 for the fourth night
+- **Morning state (read only):** `check-page-text` checked 5 pages (408 still to check). `check-sources` ended `error` on 27 and 28 Dec, and the only failures are the three revenue.scot LBTT sources (HTTP 429 on 25, 26, 27 and 28 Dec; the whole site refuses the Mac and the server). `send-alerts` said "Nothing new (1 waiting)"; the last `alert_emails` row is 25 Dec. Decide on or about 31 Dec between a `SOURCE_HOST_GAPS` entry and a dated note.
+- **Findings, each read against the source first (notes, not wrong text):**
+  - **Premium Bonds** (`25159f3`): NS&I says anyone 16 or over with a UK bank account can buy Bonds, and a child under 16 can hold them with a parent or guardian looking after them until the child's 16th birthday; added. The finding's claim that each child has their own £50,000 limit is not on the NS&I page, so it was left out.
+  - **Progressive Wage Model for Cleaners, Singapore (draft)** (`4e1015f`): the meta description now says citizen and Permanent Resident cleaners; the training sentence that near-copied MOM was reworded and the Workforce Skills Qualification (WSQ) abbreviation is given.
+  - **Retirement and Re-employment Age, Singapore (draft)** (`ac7d68f`): MOM states 64 as the minimum retirement age from 1 July 2026, but its table gives 62 (born 1 July 1958 to 30 June 1960) and 63 (born 1 July 1960 to 30 June 1963) for earlier cohorts; added, and the contract and discussion lines now say "reaches their retirement age".
+  - Skipped as style kinds: `duplicated`, `house_style` and `copied_from_source` findings on NS&I Savings Rates (fixed 26 Dec and stamped), the Progressive Wage Model page (label heading, repeat, abbreviation) and the Retirement Age 2029 sentence.
+- **Server steps:** pushed, deployed first time, imported, `mark-check-handled.php` for all three (dry run first, all `fixed`), Premium Bonds live-checked 200, no `{fact:` placeholders, new wording present (the two Singapore pages are hidden drafts). None of the three is stamped reviewed yet.
+- **Console balance:** $4.36 given by Richard and recorded 28 Dec 09:05 UTC (was $4.98 on 27 Dec): about six nights, to about 3 Jan 2027. Top up around 31 Dec.
+- **The two lists, against yesterday (27 Dec):**
+  - **Waiting for new figures: 75, unchanged.** None clearable. Re-read live: CRA pages show no 2027 figure, IRAS property tax rates last updated 4 Nov 2026, IRS Topic 653 still $525 for returns filed in 2026. Next look 8 Jan 2027.
+  - **Needs reviewing: 3** (yesterday ended at 0): Premium Bonds, Progressive Wage Model for Cleaners (draft) and Retirement and Re-employment Age (draft), all from the findings; none is a never-reviewed page.
+  - **Needs a look 0; Couldn't be checked 0.**
+
 ### Done in Claude Code, 27 Dec 2026: three pages fixed, revenue.scot 429 for the third night
 - **Morning state (read only):** `check-page-text` checked 5 pages (410 still to check). `check-sources` ended `error` on 26 and 27 Dec: the six gov.za timeouts of 26 Dec cleared, but revenue.scot still answers HTTP 429 on its three LBTT sources (25, 26 and 27 Dec; the whole site refuses us, so a host gap probably will not help). `send-alerts` said "Nothing new (1 waiting)" both days; the last `alert_emails` row is 25 Dec. Decide on or about 31 Dec between a `SOURCE_HOST_GAPS` entry and a dated note.
 - **Findings, each read against the source first (all real; notes, not wrong text):**
