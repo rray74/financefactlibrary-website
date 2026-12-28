@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,long-term-care-careshield-life-and-medisave-singapore,Paying for long-term care: CareShield Life and MediSave,"What helps pay for long-term care in Singapore after a severe disability: CareShield Life payouts, MediSave Care cash withdrawals and using MediSave for rehabilitation and hospice care.",CareShield Life and MediSave Care,"CareShield Life and MediSave Care both pay cash for severe disability in Singapore. See who is covered, the amounts and how a claim is assessed.","Two schemes pay cash when someone becomes severely disabled. CareShield Life is insurance that pays monthly for life. MediSave Care lets you draw on MediSave savings each month. Both rest on an assessment of everyday activities by an assessor accredited by the Ministry of Health.
+
+| | CareShield Life | MediSave Care |
+|---|---|---|
+| What it is | Long-term care insurance | Withdrawal from your own or a spouse's MediSave |
+| Monthly amount | Depends on your age at claim | Up to {fact:sg_msc_month} |
+| Ages | Automatic from age {fact:sg_csl_join} for people born in 1980 or after | {fact:sg_msc_age} old and over |
+
+## What counts as severe disability?
+
+Being unable to do at least 3 of 6 activities of daily living: washing, dressing, feeding, toileting, walking or moving around, and transferring between a bed and a chair. CareShield Life payouts continue for as long as that remains the case.
+
+## Who is covered by CareShield Life?
+
+Citizens and Permanent Residents born in 1980 or after join automatically, whatever their health at that point. Older people can decide whether to join, and some were enrolled for them. Premiums can be paid from MediSave, including a family member's, and are fully paid up by age {fact:sg_csl_end} or 10 years after joining, whichever is later. Cover then lasts for life. Means-tested subsidies can cut premiums by up to {fact:sg_csl_sub}.
+
+## How much does CareShield Life pay?
+
+The amount is higher the older you are when you claim. As an example, a successful claim in 2026 by someone born in 1980 pays {fact:sg_csl_payout} a month. Payouts rise each year until the policyholder reaches age {fact:sg_csl_end} or makes a successful claim. The first disability assessment for a claim is free. See [CareShield Life](/sg/pensions-and-retirement/long-term-care/careshield-life-singapore/).
+
+## What does MediSave Care add?
+
+The monthly withdrawal depends on the balance. The full amount needs at least {fact:sg_msc_200} in MediSave, smaller balances allow less, and nothing is available below S$5,000. A spouse's MediSave can make up a shortfall, within the same monthly limit. See [MediSave Care](/sg/pensions-and-retirement/cpf/medisave-care-singapore/).
+
+## Can MediSave pay for care directly?
+
+Yes, within limits, for some rehabilitation at community and convalescent hospitals and day centres, and for hospice palliative care. A terminally ill patient has no withdrawal limit on their own MediSave for palliative care. The daily amounts are on [using MediSave](/sg/pensions-and-retirement/cpf/using-medisave-singapore/).
+
+## What this guide doesn't cover
+
+It leaves out ElderShield, private supplements to CareShield Life, MediShield Life and the means-tested help available beyond these schemes.
+","CPF Board: CareShield Life | https://www.cpf.gov.sg/member/healthcare-financing/careshield-life
+CPF Board: MediSave Care | https://www.cpf.gov.sg/member/healthcare-financing/medisave-care-for-long-term-care-needs
+CPF Board: Using your MediSave savings | https://www.cpf.gov.sg/member/healthcare-financing/using-your-medisave-savings",/sg/pensions-and-retirement/long-term-care/careshield-life-singapore/|/sg/pensions-and-retirement/cpf/medisave-care-singapore/|/sg/pensions-and-retirement/cpf/using-medisave-singapore/,published
