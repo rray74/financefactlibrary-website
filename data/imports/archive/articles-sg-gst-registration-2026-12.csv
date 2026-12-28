@@ -1,0 +1,32 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,when-a-business-must-register-for-gst-singapore,When does a business have to register for GST in Singapore?,"The two tests that make GST registration compulsory in Singapore, what counts as taxable turnover, the deadlines to apply and what happens if a business is late.",GST Registration in Singapore: When,"A business must register for GST once taxable turnover passes the threshold. See the two tests, what counts as turnover and the deadlines to apply.","Registration is compulsory once your taxable turnover is more than {fact:sg_gstreg_threshold}. There are two ways of measuring it: looking back over a calendar year, and looking forward over the next 12 months. Meeting either one is enough. A business below the line can still choose to register.
+
+## What counts as taxable turnover?
+
+Add together everything your business sells here that falls within GST. That takes in ordinary local sales, which are standard-rated, and exports, which are zero-rated. Leave out exempt supplies, supplies that are outside the scope of GST and sales of capital assets such as machinery or furniture.
+
+## The backward-looking test
+
+Once December is over, a business adds up what it sold in the twelve months just ended. A total above the threshold means an application is due in the window of {fact:sg_gstreg_retro_apply} that follows. Registration takes effect on {fact:sg_gstreg_retro_effective} of that year.
+
+There is a middle case. If turnover passes the threshold before the year ends but you do not reasonably expect it to stay above it over the next 12 months, you can wait for the year to finish and then apply.
+
+## The forward-looking test
+
+The second test can bite on any day of the year. It is met once there are sound grounds to believe that sales over the coming 12 months will pass the threshold. You have {fact:sg_gstreg_pro_apply} from the date of your forecast to apply, and registration takes effect {fact:sg_gstreg_pro_effective} after that date.
+
+The forecast has to rest on evidence, such as a signed contract, an accepted quotation or a confirmed purchase order. A sales target or a business plan on its own does not create a duty to register.
+
+## What if you register late?
+
+IRAS can charge the GST due on past sales from the date registration should have taken effect, with a penalty of {fact:sg_gstreg_penalty} of it. A fine of up to {fact:sg_gstreg_fine} and prosecution are also possible. IRAS will generally waive the fine and penalty for a business that applies and owns up to being late, but the past GST is still payable.
+
+## What changes once you are registered?
+
+A registered business charges GST at {fact:sg_gst_rate} on its sales in Singapore, unless a sale is zero-rated or exempt. See [GST](/sg/tax/consumption-tax/gst-singapore/) and [GST registration](/sg/tax/consumption-tax/gst-registration-singapore/).
+
+## What this guide doesn't cover
+
+It does not cover the conditions for voluntary registration, the reverse charge, the rules for overseas vendors, cancelling a registration or filing returns.
+","IRAS: Do I need to register for GST | https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/gst-registration-deregistration/do-i-need-to-register-for-gst
+IRAS: Current GST rates | https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/current-gst-rates",/sg/tax/consumption-tax/gst-registration-singapore/|/sg/tax/consumption-tax/gst-singapore/,published
