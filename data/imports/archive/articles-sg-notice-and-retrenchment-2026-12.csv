@@ -1,0 +1,37 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,notice-periods-and-retrenchment-in-singapore,Notice periods and retrenchment pay in Singapore,"How much notice either side must give to end a job in Singapore, when salary can replace it, what retrenchment benefit is usual and when the final pay is due.",Notice Period and Retrenchment Pay,"Your contract sets the notice period in Singapore. See the fallback periods, pay in lieu, who can get retrenchment benefit and when final pay is due.","Look first at the employment contract: it fixes how much warning is needed, and whatever it asks of one side it asks of the other. If the contract says nothing, a minimum set by length of service applies. Retrenchment benefit is a separate question, and much of it depends on the contract or a collective agreement.
+
+| Length of service | Notice if the contract is silent |
+|---|---|
+| Under 26 weeks | {fact:sg_np_short} |
+| 26 weeks to under 2 years | {fact:sg_np_26w} |
+| 2 years to under 5 years | {fact:sg_np_2y} |
+| 5 years or more | {fact:sg_np_5y} |
+
+## How is notice given and counted?
+
+It must be written down, for instance in a letter or an email. Counting begins on the very day it is handed over and runs through weekends and holidays. Neither side has to give a reason. If employer and employee both want to skip the notice, they can, and it is best recorded on paper.
+
+## Can pay replace notice?
+
+Yes. Someone who wants to leave at once can pay the other side what the notice weeks would have been worth in wages. See [notice periods](/sg/work-and-benefits/ending-employment/notice-period-singapore/).
+
+## Who gets retrenchment benefit?
+
+Employees with {fact:sg_retr_service} or more of service are eligible. Those with less may be offered a goodwill payment. The amount comes from the contract or collective agreement, and otherwise has to be negotiated. In practice, each year worked tends to earn somewhere from {fact:sg_retr_norm_low} up to {fact:sg_retr_norm_high}. Where in that range depends on the sector and on how the firm is doing. CPF contributions are not payable on it.
+
+## What must the employer do?
+
+An employer with at least {fact:sg_mrn_staff} has to tell the Ministry of Manpower within {fact:sg_mrn_days} of telling an employee they are being retrenched. All salary owed, including pay for unused annual leave and notice pay, is due on the last day. See [retrenchment](/sg/work-and-benefits/ending-employment/retrenchment-singapore/).
+
+## When is final pay due?
+
+If you resign and serve your notice, on the last day. If you leave without serving it, within {fact:sg_pay_noserve}. Where the employer ends the job and cannot pay on the last day, payment is due within {fact:sg_pay_misconduct}. Foreign employees may have money held back for tax clearance for up to {fact:sg_pay_taxhold}. See [paying salary](/sg/work-and-benefits/pay/paying-salary-singapore/).
+
+## What this guide doesn't cover
+
+It leaves out dismissal without notice, disputes and claims, and the re-employment rules for older workers.
+","Ministry of Manpower: Termination with notice | https://www.mom.gov.sg/employment-practices/termination-of-employment/termination-with-notice
+Ministry of Manpower: Responsible retrenchment | https://www.mom.gov.sg/employment-practices/retrenchment/responsible-retrenchment
+Ministry of Manpower: Mandatory retrenchment notifications | https://www.mom.gov.sg/employment-practices/retrenchment/mandatory-retrenchment-notifications
+Ministry of Manpower: Paying salary | https://www.mom.gov.sg/employment-practices/salary/paying-salary",/sg/work-and-benefits/ending-employment/notice-period-singapore/|/sg/work-and-benefits/ending-employment/retrenchment-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/,published
