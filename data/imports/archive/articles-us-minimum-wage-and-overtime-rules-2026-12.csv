@@ -1,0 +1,42 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,minimum-wage-and-overtime-rules,Minimum wage and overtime: the federal rules,"The federal floor on hourly pay, when a higher state rate applies, how overtime is counted over a workweek, and which salaried workers are left out.",Federal Minimum Wage and Overtime Rules,"Federal law sets a minimum hourly rate and time and a half after a set number of weekly hours. See who is covered, who is exempt and how states differ.","The Fair Labor Standards Act (FLSA) sets two basic rights for covered workers who are not exempt: at least {fact:us_mw_federal} an hour, and at least time and a half for time worked beyond {fact:us_ot_hours} in a workweek. State law can give more, and where both apply the worker gets the higher minimum wage.
+
+## Which minimum wage applies?
+
+Many states set their own rate above the federal one, while some have none or a lower one. The federal figure works as the floor for covered jobs. A lower youth rate of {fact:us_mw_youth} may be paid to workers under 20 during their first 90 calendar days with an employer, provided they do not displace other workers. Employers of tipped workers who meet certain conditions can count part of the tips toward the minimum. See [Federal Minimum Wage](/us/work-and-benefits/pay-and-leave/minimum-wage-united-states/).
+
+## How is overtime counted?
+
+Overtime is measured by the **workweek**: any seven days in a row that repeat on the same cycle, starting on whichever day and hour the employer has set. Each week stands alone, so hours cannot be averaged across two weeks: a long week earns overtime even if the next one is short.
+
+Federal law does not require extra pay just because work falls on a weekend, holiday, or rest day, and does not require double time. It puts no ceiling on weekly hours for workers aged 16 and over. Some states go further. California, for example, also has a daily overtime rule. The [Overtime Pay](/us/work-and-benefits/pay-and-leave/overtime-pay-united-states/) page has more.
+
+## Who is exempt?
+
+Being paid a salary does not by itself remove the right to overtime. The main exemptions for executive, administrative, and professional staff generally require both:
+
+- a salary of at least {fact:us_ot_salary_week} a week, and
+- job duties that meet the tests for that category.
+
+Job titles do not decide it. Some computer employees can instead be exempt on an hourly rate of at least {fact:us_ot_computer_hourly}, and employees doing office or non-manual work with total yearly pay of {fact:us_ot_hce} or more have a shorter duties test. Outside sales employees have an exemption of their own.
+
+## Is overtime pay taxed differently?
+
+For tax years 2025 through 2028 there is a federal income tax deduction of up to {fact:us_wftc_ot_max}, or {fact:us_wftc_ot_max_joint} on a joint return, for the premium part of FLSA overtime, meaning the extra half in time and a half. It phases out at higher incomes.
+
+## What if the pay is wrong?
+
+Complaints under the federal law are a matter for the Wage and Hour Division, part of the Department of Labor. The FLSA does not collect promised wages above its own requirements, although some states have laws for that kind of claim.
+
+## What this guide doesn't cover
+
+This guide leaves out state-by-state rates, tip credit amounts, child labor rules, American Samoa and the Northern Mariana Islands, and rules for government contracts.
+","U.S. Department of Labor: Minimum wage | https://www.dol.gov/agencies/whd/minimum-wage
+U.S. Department of Labor: Minimum wage topic page | https://www.dol.gov/general/topic/wages/minimumwage
+U.S. Department of Labor: State minimum wage laws | https://www.dol.gov/agencies/whd/minimum-wage/state
+U.S. Department of Labor: Wages and the Fair Labor Standards Act | https://www.dol.gov/agencies/whd/flsa
+U.S. Department of Labor: Overtime pay | https://www.dol.gov/general/topic/wages/overtimepay
+U.S. Department of Labor: Overtime | https://www.dol.gov/agencies/whd/overtime
+U.S. Department of Labor: Fact Sheet #17A: Exemption for executive, administrative, professional, computer and outside sales employees | https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime
+U.S. Department of Labor: Technical amendment on the executive, administrative and professional exemptions | https://www.dol.gov/newsroom/releases/whd/whd20260514
+Internal Revenue Service: Working Families Tax Cuts: Tax deductions for working Americans and seniors | https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors",/us/work-and-benefits/pay-and-leave/minimum-wage-united-states/|/us/work-and-benefits/pay-and-leave/overtime-pay-united-states/,published
