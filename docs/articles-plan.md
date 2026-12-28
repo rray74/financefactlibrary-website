@@ -297,6 +297,29 @@ Things to know:
 - The Saver's Credit is left out: the IRS release of 12 Nov 2026 gives its 2027 income limits for contributions made to ABLE accounts after 31 Dec 2026, so the US Saver's Credit page needs checking.
 - Typed legal figures with no card: bracket rates 10% to 37%, age 59 and a half, 55, SIMPLE IRA 25% in the first two years, 6% excess IRA tax, 50% and 85% taxable shares, ages for the credits, youth wage age 20 and 90 days, 2025 to 2028 for the deductions.
 
+## Second batch: Ireland (10), written 28 Dec 2026
+
+Asked for by Richard as "10 articles for Ireland". Topics chosen from the Irish fact pages the first batch did not use; no Search Console or search-result check was made. Sources read live from the Mac (revenue.ie, gov.ie, workplacerelations.ie, centralbank.ie). Imported on MAMP (ids 91 to 100). Richard approved all ten on 28 Dec 2026; one commit each, pushed, then a server dry run (10 new, 0 errors) and the real import with `--reviewed` the same day (10 new, 0 errors; server ids also 91 to 100). They release through `drip_articles` (#7). No new facts were needed. About 400 to 580 words each.
+
+| MAMP id | Slug | CSV (`data/imports/archive/articles-ie-<name>-2026-12.csv`) | Links to |
+|---|---|---|---|
+| 91 | `claiming-tax-back-health-remote-working-and-donations` | `claiming-tax-back` | Health expenses, Remote working, Charitable donations |
+| 92 | `payments-for-families-with-children-in-ireland` | `family-payments` | Child Benefit, Working Family Payment, One-Parent Family Payment, Back to school allowance |
+| 93 | `gift-and-inheritance-tax-in-ireland` | `gift-and-inheritance-tax` | Capital Acquisitions Tax, Capital gains tax |
+| 94 | `sick-pay-illness-benefit-and-invalidity-pension` | `off-work-sick` | Statutory sick leave, Illness Benefit, Invalidity Pension |
+| 95 | `minimum-wage-holidays-and-public-holidays-in-ireland` | `pay-and-holiday-rights` | Minimum wage, Annual leave |
+| 96 | `carers-allowance-carers-benefit-and-domiciliary-care` | `payments-for-carers` | Carer's Allowance, Carer's Benefit, Domiciliary Care Allowance |
+| 97 | `redundancy-pay-notice-and-jobseekers-payments` | `redundancy-rights` | Redundancy payments, Jobseeker's Benefit |
+| 98 | `rent-tax-credit-and-rent-a-room-relief` | `renting-tax-relief` | Rent Tax Credit, Rent-a-Room Relief |
+| 99 | `tax-on-savings-interest-and-deposit-protection` | `savings-tax-and-protection` | DIRT, Deposit Guarantee Scheme |
+| 100 | `which-jobseekers-payment-applies-in-ireland` | `which-jobseekers-payment` | Jobseeker's Benefit, Jobseeker's Allowance |
+
+Things to know:
+- The minimum wage cards hold the 2026 rates; the WRC page already lists the rates from 1 January 2027, so update the cards then.
+- gov.ie refused (HTTP 405) or slowed requests after many reads close together. The last near-copy check ran against copies saved the same day (`FF_TEST_FETCH_DIR`).
+- The Carer's Benefit earnings limit is left out (no card), as are Budget 2027 measures not in force.
+- Typed legal dates and ages with no card: 5 December 1991 and the CAT filing dates, 28 March 2025, ages 18 to 30 in the family and jobseeker texts, 30 September, the minimum wage age shares, Forms 11, 12, DE1 and DE2.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
