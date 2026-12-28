@@ -1,0 +1,34 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,tax-on-savings-and-shares-in-south-africa,"Tax on savings and shares in South Africa: interest, dividends and gains","Interest, dividends and gains on shares are each taxed differently, and a tax-free savings account shelters all three within set limits.",Tax on Savings and Shares in South Africa,"Interest has a yearly exemption, dividends have tax withheld and share gains can bring capital gains tax. A tax-free account shelters all three.","Interest, dividends and share gains are each taxed in their own way. Some interest is exempt, tax is taken off dividends before they reach you and a profit on selling shares can be a capital gain. Returns inside a tax-free savings account are free of all three taxes.
+
+## How much interest is tax-free?
+
+The yearly exemption for South African interest depends on age: {fact:za_int_under65} for people under 65 and {fact:za_int_65} for those 65 or over. Only the excess is taxed, as part of your income. See [Interest Exemption](/za/tax/income-tax/interest-exemption-south-africa/).
+
+## How are dividends taxed?
+
+Dividends tax of {fact:za_dt_rate} falls on the shareholder. The company, or a regulated intermediary, takes it off and pays SARS, so you receive the balance. It covers dividends from South African resident companies and from foreign companies listed on a South African exchange.
+
+Some owners are exempt, and foreign residents may get a lower rate under a tax treaty. They need to give the paying agent a declaration before the dividend is paid. The [Dividends Tax](/za/tax/investment-taxes/dividends-tax-south-africa/) page explains it.
+
+## What happens when you sell shares?
+
+A gain on shares held as an investment falls under capital gains tax. The first {fact:za_cgt_aex} of your total gains and losses in a year is left out, and {fact:za_cgt_incl_ind} of what remains is added to an individual's taxable income.
+
+A transfer of shares also carries securities transfer tax of {fact:za_stt_rate}. For listed shares moved through an exchange member or participant, that firm owes it and may pass the cost on. See [Securities Transfer Tax](/za/tax/investment-taxes/securities-transfer-tax-south-africa/).
+
+## What does a tax-free savings account change?
+
+Inside an approved account there is no income tax, dividends tax or capital gains tax on the returns, and the interest does not use up your exemption. The limits are:
+
+- {fact:za_tfsa_annual} of contributions a year, across all your accounts
+- {fact:za_tfsa_lifetime} over your lifetime
+
+Unused yearly room is lost. Paying in over either limit brings tax of {fact:za_tfsa_penalty} on the excess. Money you take out and pay back in counts as a fresh contribution. The [Tax-Free Savings Account](/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/) page has more.
+
+## What this guide doesn't cover
+
+This guide leaves out foreign dividends and interest, crypto assets, unit trust payouts and the tax on retirement funds.","South African Revenue Service: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/
+South African Revenue Service: Dividends Tax | https://www.sars.gov.za/types-of-tax/dividends-tax/
+South African Revenue Service: Securities Transfer Tax | https://www.sars.gov.za/types-of-tax/securities-transfer-tax/
+South African Revenue Service: Tax Free Investments | https://www.sars.gov.za/types-of-tax/personal-income-tax/tax-free-investments/",/za/tax/income-tax/interest-exemption-south-africa/|/za/tax/investment-taxes/dividends-tax-south-africa/|/za/tax/investment-taxes/securities-transfer-tax-south-africa/|/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/,published
