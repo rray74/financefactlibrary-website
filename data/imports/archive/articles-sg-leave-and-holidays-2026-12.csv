@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,annual-leave-sick-leave-and-public-holidays-singapore,"Annual leave, sick leave and public holidays in Singapore","What paid time off an employee in Singapore is entitled to under the Employment Act: annual leave by years of service, outpatient and hospitalisation leave, and public holidays.",Annual and Sick Leave in Singapore,"Singapore employees covered by the Employment Act get paid annual and sick leave after a qualifying period. See the days, pro-rating and public holidays.","An employee covered by the Employment Act can take paid annual leave and paid sick leave after {fact:sg_lv_service} with an employer. Annual leave starts at {fact:sg_al_min} in the first year and rises to {fact:sg_al_max} from the eighth year.
+
+## How much annual leave is there?
+
+The minimum goes up by one day with each year of service until it reaches the top figure. If you work only part of a year, the entitlement is scaled by the number of completed months, and a fraction of half a day or more counts as a full day. Approved unpaid leave can be left out of the calculation. Time spent serving notice still counts. See [annual leave and sick leave](/sg/work-and-benefits/leave/annual-leave-and-sick-leave-singapore/).
+
+## How does paid sick leave work?
+
+There are two entitlements:
+
+- Outpatient sick leave of up to {fact:sg_sl_out} a year
+- Hospitalisation leave of up to {fact:sg_sl_hosp} a year, which includes the outpatient days
+
+The full amounts apply after {fact:sg_sl_full} of service, with a smaller entitlement before that. You need a medical certificate from a registered doctor or dentist, and the employer has to be told, or an attempt made, within two days of the absence. Hospitalisation leave covers admission, day surgery and rest a hospital doctor orders.
+
+## What about part-time employees?
+
+Paid annual, sick and hospitalisation leave start after {fact:sg_pt_service} too, but the amounts are worked out in proportion to hours and are counted in hours. The comparison is with a similar full-time employee. Some arrangements allow annual leave to be paid out in the hourly rate, if the contract says so. See [part-time employee leave](/sg/work-and-benefits/leave/part-time-employee-leave-singapore/).
+
+## How many public holidays are there?
+
+There are {fact:sg_ph_days} a year, counting Chinese New Year as two. Where a holiday falls on your rest day, the following day is a holiday instead. The dates for each year are on [public holidays](/sg/work-and-benefits/public-holidays/public-holidays-singapore/).
+
+## What this guide doesn't cover
+
+Leave for parents is covered in a separate guide. This one also leaves out pay for working on a public holiday and the terms of employees outside the Employment Act.
+","Ministry of Manpower: Annual leave eligibility and entitlement | https://www.mom.gov.sg/employment-practices/leave/annual-leave/eligibility-and-entitlement
+Ministry of Manpower: Sick leave eligibility and entitlement | https://www.mom.gov.sg/employment-practices/leave/sick-leave/eligibility-and-entitlement
+Ministry of Manpower: Public holidays | https://www.mom.gov.sg/employment-practices/public-holidays
+Ministry of Manpower: Leave for part-time employees | https://www.mom.gov.sg/employment-practices/part-time-employment/leave",/sg/work-and-benefits/leave/annual-leave-and-sick-leave-singapore/|/sg/work-and-benefits/leave/part-time-employee-leave-singapore/|/sg/work-and-benefits/public-holidays/public-holidays-singapore/,published
