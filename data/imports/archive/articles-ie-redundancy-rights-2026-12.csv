@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,redundancy-pay-notice-and-jobseekers-payments,"Made redundant in Ireland: your lump sum, notice and what to claim next","Who gets statutory redundancy in Ireland, how the lump sum is worked out, the notice owed, what to do if the employer cannot pay and what you can claim after.",Redundancy Pay in Ireland: What You Get,"Statutory redundancy is {fact:ie_red_per_year} of pay per year of service plus a bonus week, capped at {fact:ie_red_cap} a week. See who qualifies, notice, time limits and claims.","Statutory redundancy is a lump sum of {fact:ie_red_per_year} of pay for each year of service, plus {fact:ie_red_bonus} of pay. Weekly pay above {fact:ie_red_cap} is left out of the sum. You qualify when your job no longer exists and you have {fact:ie_red_service} of continuous employment. The [redundancy payments](/ie/work-and-benefits/ending-a-job/redundancy-payments-ireland/) page holds the figures.
+
+## Who qualifies?
+
+Alongside the service requirement, you need to be over {fact:ie_red_age} and in work that is fully insurable under the Social Welfare Acts. In general that means paying Class A PRSI. Only service after that age counts.
+
+## How is the lump sum worked out?
+
+Take your normal gross weekly pay, or the cap if your pay is higher. Multiply it by the weeks given for your years of service, then add the bonus week. If your weekly pay varies, an average is used. MyWelfare.ie has a calculator for an estimate.
+
+Some time away in the last three years still counts as service, including maternity leave, carer's leave within limits and career breaks. Strikes and temporary lay-off don't count.
+
+## What notice are you owed?
+
+Once you have {fact:ie_red_notice_weeks} of continuous service, your employer has to give a minimum period of notice. It rises in steps with your length of service. The employer can pay you instead of having you work it.
+
+## What if the employer doesn't pay?
+
+Ask the employer in writing. You have {fact:ie_red_claim_year} from the end of the job to apply.
+
+If the employer can't afford to pay, the Department of Social Protection can pay from the Social Insurance Fund, on an application the employer submits for you. If the employer refuses or disputes your right, you can complain to the Workplace Relations Commission, usually within a year. In exceptional cases it can allow up to {fact:ie_red_wrc_ext}.
+
+## What can you claim afterwards?
+
+Being paid a redundancy lump sum is no bar to Jobseeker's Pay-Related Benefit. That payment is linked to earlier earnings and rests on your PRSI record. The department asks for applications within six weeks of losing the job. Details are on the [Jobseeker's Benefit](/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/) page. People short of contributions may qualify for the means-tested Jobseeker's Allowance.
+
+## What if the company is in liquidation?
+
+The liquidator acts for the employer and answers questions about redundancy payments.
+
+## What this guide doesn't cover
+
+It doesn't cover collective redundancy consultation, unfair dismissal claims or enhanced packages that an employer offers above the statutory sum.","Department of Social Protection | https://www.gov.ie/en/service/78213a-redundancy-payments
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/jobseekers-pay-related-benefit/",/ie/work-and-benefits/ending-a-job/redundancy-payments-ireland/|/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/,published
