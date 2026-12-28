@@ -1,0 +1,267 @@
+country,term,slug,aliases,short_definition,body,source_url,source_publisher,link_mode,status,related_pages,related_terms
+ZA,Employees' tax (PAYE),employees-tax,PAYE|Pay As You Earn|employees’ tax,"Income tax that an employer takes out of pay each month and sends to SARS, so that the tax bill is met as the money is earned.","Each employer works out the deduction from the salary that employer pays, and nothing else.
+
+## More than one job
+
+Someone paid by two employers can have too little deducted in total. All the income is added together at assessment and taxed on a progressive scale, so a further amount may be payable then.",https://www.sars.gov.za/types-of-tax/personal-income-tax/income-from-two-sources/,South African Revenue Service,exact,published,/za/tax/income-tax/income-from-two-sources-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/income-tax/income-tax-rates-south-africa/|/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/,provisional-tax|tax-rebate|irp5-certificate
+ZA,IRP5 certificate,irp5-certificate,IRP5|IT3(a)|employee tax certificate,"The tax certificate an employer issues to an employee, showing pay and the tax taken from it for the year. A closely related form is the IT3(a).","Employers must give these certificates to their staff, correctly and on time. Employees need them to meet their own tax duties.
+
+## How they are checked
+
+The certificates are one of three records an employer has to match when reconciling with SARS. The others are the monthly declarations and the payments made.",https://www.sars.gov.za/types-of-tax/pay-as-you-earn/reconciliations/,South African Revenue Service,auto,published,/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/income-tax/income-from-two-sources-south-africa/,employer-reconciliation|employees-tax
+ZA,Monthly Employer Declaration (EMP201),monthly-employer-declaration,EMP201,"The return an employer files each month to declare payroll taxes and contributions owed to SARS, such as employees' tax, UIF and the Skills Development Levy.","One declaration shows the total being paid and how it splits between the different charges. Any Employment Tax Incentive claimed appears on it too.
+
+## Payment
+
+A reference number filled in on the form links the money to the declaration, so both need to carry the right details.",https://www.sars.gov.za/types-of-tax/skills-development-levy/,South African Revenue Service,auto,published,/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/,employer-reconciliation|employment-tax-incentive|skills-development-levy
+ZA,Employer Reconciliation (EMP501),employer-reconciliation,EMP501|Employer Reconciliation Declaration,"A check that an employer files with SARS to show that its monthly declarations, payments and employee tax certificates agree with one another.","It is submitted twice in a tax year: once for the first six months and once for the whole year.
+
+## What is compared
+
+- the monthly EMP201 declarations
+- the payments made, leaving out penalties and interest
+- the IRP5 and IT3(a) certificates",https://www.sars.gov.za/types-of-tax/pay-as-you-earn/reconciliations/,South African Revenue Service,auto,published,/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/,monthly-employer-declaration|irp5-certificate
+ZA,Employment Tax Incentive (ETI),employment-tax-incentive,ETI,"A relief for employers, meant to encourage them to take on younger people who are looking for work.","An employer claims it through the monthly payroll declaration, where it can reduce the employees' tax to be paid.
+
+## Conditions
+
+The employer and the employee each have to meet set tests. SARS also checks that the employer's tax affairs are in order before the incentive can be set off.",https://www.sars.gov.za/types-of-tax/pay-as-you-earn/completing-the-monthly-employer-declaration-emp201/,South African Revenue Service,auto,published,/za/work-and-benefits/pay-and-leave/minimum-wage-south-africa/|/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/,monthly-employer-declaration|employees-tax
+ZA,Travel allowance,travel-allowance,travelling allowance,Money an employer pays towards the cost of using a private vehicle for work. Business travel can then be claimed as a deduction when the tax year is assessed.,"Part of the allowance counts as pay when employees' tax is worked out during the year. How large a part depends on how much the vehicle is used for business.
+
+## Records
+
+A claim is worked out from the distance driven for work, so odometer readings and a logbook are needed. Actual costs can be used, or a set rate for each kilometre.",https://www.sars.gov.za/tax-rates/employers/rates-per-kilometer/,South African Revenue Service,auto,published,/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/,logbook|subsistence-allowance|employees-tax
+ZA,Logbook (business travel),logbook,travel logbook|eLogbook,"A record of business trips, kept through the tax year to support a claim against a travel allowance.","The odometer is read on the first day of the tax year and a log is then kept as the year goes on. Private journeys need not be written down, but business ones must be.
+
+## SARS template
+
+SARS offers an electronic logbook to download for each year of assessment.",https://www.sars.gov.za/types-of-tax/personal-income-tax/travel-e-log-book/,South African Revenue Service,off,published,/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/,travel-allowance|income-tax-return-itr12
+ZA,Subsistence allowance,subsistence-allowance,subsistence allowances,Money an employer pays or advances to cover meals and incidental costs while an employee is away from home on business.,"SARS publishes daily amounts for trips inside South Africa and, country by country, for trips abroad.
+
+## Nights away
+
+The main rules apply where the work requires at least one night away from the usual home. A separate limit covers costs repaid for part of a day spent away from the normal workplace.",https://www.sars.gov.za/tax-rates/employers/subsistence-allowances-and-advances/,South African Revenue Service,auto,published,/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/,travel-allowance|logbook
+ZA,Marginal rate of tax,marginal-rate,marginal tax rate|statutory rates,"A rate from the income tax table, which works on a sliding scale: the higher the taxable income, the higher the rate on the top part of it.","Parliament fixes the rates each year, and the Minister of Finance announces the tables in the Budget speech.
+
+## Why it matters
+
+Adding a second source of income can push some of it into a higher bracket, which is why a person with two employers may owe more on assessment.",https://www.sars.gov.za/types-of-tax/personal-income-tax/,South African Revenue Service,auto,published,/za/tax/income-tax/income-tax-rates-south-africa/|/za/tax/income-tax/income-from-two-sources-south-africa/|/za/tax/income-tax/tax-rebates-and-thresholds-south-africa/,tax-year|tax-rebate|employees-tax
+ZA,SARS eFiling,efiling,eFiling,"The online service run by SARS for filing returns, making payments and handling other tax business.","A registered taxpayer can sign up on the SARS eFiling site or through the SARS MobiApp. SARS checks the details before the account can be used.
+
+## Roles
+
+One login can be used for a person's own tax, on behalf of a company, or as an agent for someone else, such as a registered tax practitioner acting for a client.",https://www.sars.gov.za/individuals/how-do-i-register-for-tax/register-for-efiling/,South African Revenue Service,auto,published,/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/|/za/tax/filing-and-returns/auto-assessment-south-africa/|/za/tax/income-tax/provisional-tax-south-africa/,income-tax-return-itr12|sars-online-query-system|auto-assessment
+ZA,Auto-assessment,auto-assessment,auto assessment|auto-assessed,"An income tax assessment that SARS draws up itself, using information sent in by others such as employers, banks, medical schemes and retirement funds.","It is aimed at people whose tax affairs are fairly simple. Those selected are told by SMS or email.
+
+## Checking it
+
+The figures still need to be looked over. A person who agrees with them has nothing more to file, and any refund is paid into their bank account.",https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/how-does-auto-assessment-work/,South African Revenue Service,auto,published,/za/tax/filing-and-returns/auto-assessment-south-africa/|/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/,filing-season|notice-of-assessment|income-tax-return-itr12
+ZA,Filing season,filing-season,tax season,The period each year when SARS accepts income tax returns. Different groups of taxpayers have different closing dates.,"Auto-assessments are issued first. The window then opens for individuals who are not provisional taxpayers. Provisional taxpayers and trusts have longer.
+
+## Missing the date
+
+A late or missing return can lead to penalties.",https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/,South African Revenue Service,auto,published,/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/|/za/tax/filing-and-returns/auto-assessment-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/,auto-assessment|provisional-taxpayer|administrative-penalty
+ZA,Notice of Assessment (ITA34),notice-of-assessment,ITA34|Notice of Assessment,The document SARS issues to set out the result of an income tax assessment.,"It can be read on eFiling, where a link sits beside the return, and it can be requested through the SARS WhatsApp service.
+
+## If it looks wrong
+
+The time allowed to dispute an assessment is counted from its date, so it is worth reading when it arrives.",https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/,South African Revenue Service,auto,published,/za/tax/filing-and-returns/auto-assessment-south-africa/|/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/,objection|auto-assessment
+ZA,Objection (tax),objection,notice of objection,The formal first step in disputing a SARS assessment or decision that a taxpayer disagrees with.,"It is lodged on a set form through eFiling or at a SARS branch, within a time limit counted from the date of the assessment.
+
+## Before and after
+
+A taxpayer may first ask SARS for the reasons behind the assessment. If the objection fails in whole or in part, an appeal is the next step.
+
+## Penalties
+
+For an administrative penalty, remission has to be requested before an objection can be made.",https://www.sars.gov.za/individuals/what-if-i-do-not-agree/,South African Revenue Service,off,published,/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/filing-and-returns/auto-assessment-south-africa/,tax-appeal|request-for-remission|notice-of-assessment
+ZA,Tax appeal,tax-appeal,notice of appeal,"The step open to a taxpayer whose objection to a SARS assessment or decision has been refused, fully or partly.","It goes to SARS on a prescribed form, and there is a shorter time limit than for the objection, counted from the date of the refusal.
+
+## Order of steps
+
+An appeal cannot replace an objection: it only follows one.",https://www.sars.gov.za/individuals/what-if-i-do-not-agree/,South African Revenue Service,off,published,,objection|request-for-remission
+ZA,Request for Correction (RFC),request-for-correction,RFC|Request for Correction,A way to fix a mistake in a tax return or declaration that has already been sent to SARS.,"It applies to income tax, VAT and employees' tax. It is not available once a verification or audit has been carried out for that tax period.
+
+## Not a dispute
+
+Correcting your own figures is different from objecting to a decision SARS has made.",https://www.sars.gov.za/individuals/what-if-i-do-not-agree/,South African Revenue Service,auto,published,/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/|/za/tax/consumption-taxes/vat-south-africa/,objection|income-tax-return-itr12
+ZA,Administrative penalty,administrative-penalty,admin penalty|administrative non-compliance penalty,"A penalty SARS charges for failing to meet a duty under tax law, such as not sending in an income tax return.","The amount is fixed in bands linked to the person's taxable income. It can be charged again for each month that the failure goes on, up to a limit.
+
+## Who it reaches
+
+Individuals, companies and trusts can all be penalised for outstanding returns. Sending the missing return stops further charges building up.",https://www.sars.gov.za/individuals/what-if-i-do-not-agree/admin-penalty/,South African Revenue Service,auto,published,/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/,request-for-remission|objection|filing-season
+ZA,Request for Remission,request-for-remission,RFR|remission of penalties,"A request that SARS cancel or reduce a non-compliance penalty or interest, giving the reasons for what went wrong.","This comes first: a taxpayer cannot object to such a penalty until SARS has considered the request.
+
+## Outcome
+
+SARS may waive all of the charge, part of it or none. A refusal can then be objected to and, after that, appealed.",https://www.sars.gov.za/individuals/what-if-i-do-not-agree/admin-penalty/,South African Revenue Service,auto,published,,administrative-penalty|objection|tax-appeal
+ZA,Tax Ombud,tax-ombud,Office of the Tax Ombud,"An independent office that takes up taxpayers' complaints about service, procedure or administration by SARS, free of charge.","It is meant for people who have already tried the normal SARS complaints channels without success.
+
+## Independence
+
+Although SARS pays for the office, it stands apart from SARS: the Minister of Finance chooses the Ombud, who answers to the Minister.",https://www.taxombud.gov.za/about-us/,Office of the Tax Ombud,auto,published,,objection|tax-appeal|south-african-revenue-service
+ZA,Voluntary Disclosure Programme (VDP),voluntary-disclosure-programme,VDP|Voluntary Disclosure Programme,A SARS scheme that lets a taxpayer come forward about undeclared income or other defaults in return for relief from some penalties.,"The application has to be made before SARS starts an audit or investigation into the matter. Once notice of an audit has gone out, the route is closed for that period.
+
+## What still applies
+
+The tax itself and the interest on it are still payable.",https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/,South African Revenue Service,auto,published,/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/income-tax/tax-on-rental-income-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/,administrative-penalty|south-african-revenue-service
+ZA,Deceased estate,deceased-estate,,"Everything a person owned at the date of death, held together while debts are settled and before the remainder passes to beneficiaries.","An executor administers it. SARS must be told of the death even where no Estate Duty is due.
+
+## Tax before and after death
+
+Income up to the date of death is taxed as the deceased person's own. Income that arrives later, before the assets are handed out, is dealt with separately under the Income Tax Act.",https://www.sars.gov.za/types-of-tax/estate-duty/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/,executor|estate-duty
+ZA,Executor,executor,,"The person who administers a deceased estate: settling its affairs, paying what is owed and passing the rest to the beneficiaries.","The executor works out any Estate Duty when drawing up the liquidation and distribution account, and sends the return to SARS and to the Master of the High Court.
+
+## Personal liability
+
+An executor can be made to pay the duty personally, for example by disposing of the money it was due from while it remains unpaid.",https://www.sars.gov.za/types-of-tax/estate-duty/,South African Revenue Service,off,published,/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/,deceased-estate|estate-duty
+ZA,Base cost,base-cost,,"The amount set against the proceeds when an asset is disposed of, to find out whether there is a capital gain or a capital loss.","It is generally what was paid to get the asset and to improve it. Certain costs of buying and selling count too, such as transfer costs and agents' fees.
+
+## Older assets
+
+For something owned before Capital Gains Tax began, the starting point is its value on 1 October 2001, plus qualifying costs since then.
+
+## Running costs
+
+Repairs, insurance, rates and interest are usually left out.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/assets-subject-to-cgt/base-cost/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/|/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/,capital-gains-tax|capital-gains-proceeds|primary-residence
+ZA,Proceeds (Capital Gains Tax),capital-gains-proceeds,,"What the seller of an asset receives, or becomes entitled to, on disposing of it. It is one side of the capital gain calculation.","## Market value instead
+
+Where an asset is given away, sold for something that cannot be priced in money, or passed to a connected person on terms that are not at arm's length, the proceeds are taken to be its market value.
+
+## Left out
+
+Amounts already taxed as income are not counted again.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/proceeds/,South African Revenue Service,off,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/|/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/,base-cost|capital-gains-tax|assessed-capital-loss
+ZA,Assessed capital loss,assessed-capital-loss,,A net capital loss for a year of assessment. It cannot be set against ordinary income such as a salary.,"The loss is ring-fenced: it can only be used against capital gains in later years.
+
+## Effect on tax
+
+In the year it arises it lowers neither taxable income nor any ordinary assessed loss.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/proceeds/calculation-of-taxable-capital-gains-and-assessed-capital-losses/assessed-capital-loss/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,capital-gains-tax|base-cost|taxable-capital-gain
+ZA,Primary residence,primary-residence,,"For Capital Gains Tax, the home that an individual or special trust has an interest in and mainly lives in. It can be a house, a flat, a boat, a caravan or a mobile home.","The owner, or a spouse or trust beneficiary, has to live there as their ordinary home and use it mainly for domestic purposes.
+
+## Land
+
+The surrounding land can count up to a set size, where it is used privately and sold together with the house to the same buyer.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/transactions-between-connected-persons/primary-residence/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/|/za/mortgages-and-property/buying-a-home/transfer-duty-south-africa/|/za/tax/income-tax/home-office-expenses-south-africa/,primary-residence-exclusion|capital-gains-tax
+ZA,Primary residence exclusion,primary-residence-exclusion,,A limit up to which a capital gain or loss on a person's main home is ignored for Capital Gains Tax.,"A gain above the limit is taken into account in the usual way. The exclusion covers only one home at a time.
+
+## Mixed use
+
+Where part of the property or part of the period of ownership was not private or domestic use, the gain has to be apportioned.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/transactions-between-connected-persons/primary-residence/,South African Revenue Service,auto,published,/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/|/za/tax/income-tax/home-office-expenses-south-africa/,primary-residence|annual-exclusion|base-cost
+ZA,Withholding on property sold by non-residents,non-resident-property-withholding,,An amount that the buyer of South African immovable property holds back from the price and pays to SARS when the seller is not resident.,"It applies to sales above a set value, at a rate that depends on whether the seller is an individual, a company or a trust.
+
+## Not a final tax
+
+The sum counts in advance towards the seller's income tax. A seller can ask SARS for a directive to have less, or nothing, held back.",https://www.sars.gov.za/types-of-tax/capital-gains-tax/non-resident-sellers-of-immovable-property/,South African Revenue Service,auto,published,/za/tax/international-tax/withholding-taxes-non-residents-south-africa/|/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/|/za/mortgages-and-property/buying-a-home/transfer-duty-south-africa/,capital-gains-tax|tax-directive
+ZA,Transfer Duty,transfer-duty,,"The tax that falls on someone who acquires property, worked out on its value. Property here takes in land and fixtures, rights in land and shares in some property-holding bodies.","The person acquiring the property pays it, within a set time from the date of acquisition. Interest runs after that. A conveyancer usually files the declaration.
+
+## VAT instead
+
+Some sales by a VAT vendor in the course of a business are taxable supplies for VAT.",https://www.sars.gov.za/types-of-tax/transfer-duty/,South African Revenue Service,auto,published,/za/mortgages-and-property/buying-a-home/transfer-duty-south-africa/|/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/,value-added-tax|base-cost|vendor
+ZA,Turnover Tax,turnover-tax,,"A simplified tax for qualifying micro and small businesses, charged on what the business takes in from sales and not on its profit.","One system takes the place of several taxes:
+
+- income tax, including provisional payments
+- tax on capital gains and on dividends
+- VAT, although a registered business may choose to remain a VAT vendor
+
+## Eligibility
+
+A business must register and meet the qualifying tests, including a ceiling on yearly turnover.",https://www.sars.gov.za/types-of-tax/turnover-tax/,South African Revenue Service,auto,published,/za/tax/business-taxes/turnover-tax-south-africa/|/za/tax/business-taxes/company-and-small-business-tax-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/|/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/,value-added-tax|provisional-tax
+ZA,Sole proprietor,sole-proprietor,sole proprietorship,A person who runs a business in their own name. The law draws no line between the owner and the business.,"The business income goes on the owner's own income tax return together with any salary, rent or interest.
+
+## Other registrations
+
+Depending on turnover and whether there are staff, VAT and employees' tax registration can also be required. Provisional tax often applies.",https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/social-media-influencers-and-content-creators/,South African Revenue Service,auto,published,/za/tax/business-taxes/tax-for-content-creators-south-africa/|/za/tax/business-taxes/turnover-tax-south-africa/|/za/tax/income-tax/provisional-tax-south-africa/,provisional-taxpayer|turnover-tax
+ZA,Compulsory VAT registration,compulsory-vat-registration,,"The duty to register for VAT once the value of a person's taxable supplies passes, or is expected to pass, a set amount within twelve months.","The test looks at any run of twelve consecutive months, not only a tax year.
+
+## Below the level
+
+A business under the compulsory level may still be able to register by choice.",https://www.sars.gov.za/types-of-tax/value-added-tax/register-for-vat/,South African Revenue Service,auto,published,/za/tax/consumption-taxes/vat-south-africa/|/za/tax/business-taxes/tax-for-content-creators-south-africa/,voluntary-vat-registration|vendor
+ZA,Exempt supplies,exempt-supplies,exempt supply,"Goods or services on which no VAT is charged, such as financial services, residential accommodation and public transport. They differ from zero-rated supplies.","Making exempt supplies does not count as carrying on an enterprise for VAT, so it cannot by itself support a VAT registration.
+
+## Zero rating
+
+A zero-rated supply is still a taxable supply, only at a rate of nil. An exempt one is outside the taxable supplies altogether.",https://www.sars.gov.za/types-of-tax/value-added-tax/register-for-vat/,South African Revenue Service,auto,published,/za/tax/consumption-taxes/vat-south-africa/,zero-rated-supplies|value-added-tax
+ZA,VAT refund for qualifying purchasers,vat-refund-qualifying-purchaser,qualifying purchaser,"A refund of VAT on goods bought in South Africa and taken out of the country by a tourist, non-resident or other qualifying buyer.","It covers goods only, not services. The claim is made when leaving, with the goods and tax invoices shown to Customs at a listed port of departure.
+
+## Conditions
+
+There are limits on how soon the goods must leave the country and on the smallest total that will be refunded.",https://www.sars.gov.za/types-of-tax/value-added-tax/vat-refunds-for-tourists-and-foreign-enterprises/,South African Revenue Service,auto,published,/za/tax/consumption-taxes/vat-south-africa/|/za/tax/travel-taxes/duty-free-allowances-travellers-south-africa/,value-added-tax|duty-free-allowance
+ZA,Health Promotion Levy,health-promotion-levy,HPL|sugar tax,"A levy on sugary drinks, brought in to help reduce diabetes, obesity and related diseases. SARS collects it.","It covers drinks made in South Africa and imported ones. The charge is worked out on the sugar content above a tax-free level.
+
+## Other duties
+
+It is paid on top of any other customs or excise duty. Without an accepted test report, a standard sugar content is assumed.",https://www.sars.gov.za/customs-and-excise/excise/health-promotion-levy-on-sugary-beverages/,South African Revenue Service,auto,published,,excise-duty|value-added-tax
+ZA,Excise duty,excise-duty,excise duties,"A duty charged on certain goods made in South Africa, and on the same kinds of goods when they are imported.","SARS has a customs side, dealing with goods and people crossing the borders, and an excise side for these duties.
+
+## Imports
+
+Charging imported goods too puts them on the same footing as the local ones.",https://www.sars.gov.za/customs-and-excise/,South African Revenue Service,auto,published,/za/tax/travel-taxes/duty-free-allowances-travellers-south-africa/|/za/tax/consumption-taxes/vat-south-africa/,health-promotion-levy|duty-free-allowance
+ZA,Withholding Tax on Interest (WTI),withholding-tax-on-interest,WTI,A tax on interest from a South African source paid to a foreign person. Whoever pays the interest holds the tax back and sends it to SARS.,"The foreign recipient bears the tax, and it is a final charge. Exemptions or a lower treaty rate can apply.
+
+## Records
+
+The payer files a return for each month in which tax is withheld, and gives the recipient a certificate of the income.",https://www.sars.gov.za/types-of-tax/withholding-tax-on-interest/,South African Revenue Service,auto,published,/za/tax/international-tax/withholding-taxes-non-residents-south-africa/|/za/tax/income-tax/interest-exemption-south-africa/,withholding-agent|withholding-tax-on-royalties|double-taxation-agreement
+ZA,Withholding Tax on Royalties,withholding-tax-on-royalties,WTR,"A tax on royalties from a South African source paid to a foreign person, deducted by the payer before the money is sent.","A royalty here covers payment for using intellectual property, for passing on technical or commercial knowledge, and for help in applying that knowledge.
+
+## Reduced rates
+
+Before a lower rate or exemption can be used, the foreign person has to give the payer a declaration.",https://www.sars.gov.za/types-of-tax/withholding-tax-on-royalties/,South African Revenue Service,auto,published,/za/tax/international-tax/withholding-taxes-non-residents-south-africa/,withholding-agent|withholding-tax-on-interest|double-taxation-agreement
+ZA,Double taxation agreement (DTA),double-taxation-agreement,DTA|tax treaty,A treaty between South Africa and another country that stops the same income being fully taxed by both.,"It can lower the rate South Africa withholds on payments to a resident of the other country, or give that country the sole right to tax them.
+
+## Claiming it
+
+The recipient generally has to declare their position to the payer before the reduced treatment is applied.",https://www.sars.gov.za/types-of-tax/withholding-tax-on-royalties/,South African Revenue Service,auto,published,/za/tax/international-tax/withholding-taxes-non-residents-south-africa/,withholding-tax-on-royalties|withholding-tax-on-interest|dividends-tax
+ZA,Retirement fund lump sum withdrawal benefit,retirement-lump-sum-withdrawal-benefit,withdrawal benefit,"A lump sum taken out of a pension, provident, preservation or retirement annuity fund before retirement, including a transfer ordered on divorce.","It has its own tax table.
+
+## Adding up
+
+Earlier lump sums and severance benefits are counted as well, from set starting dates, so one withdrawal can raise the tax on a later payment.",https://www.sars.gov.za/tax-rates/income-tax/retirement-lump-sum-benefits/,South African Revenue Service,auto,published,/za/pensions-and-retirement/retirement-savings/retirement-lump-sum-tax-south-africa/|/za/pensions-and-retirement/retirement-savings/two-pot-retirement-system-south-africa/,retirement-lump-sum-benefit|severance-benefit|tax-directive
+ZA,Retirement fund lump sum benefit,retirement-lump-sum-benefit,retirement lump sum benefit,"A lump sum from a retirement fund paid on death or retirement, or when a job ends for reasons such as age, ill health or redundancy. It has a different tax table from withdrawals.","That table also applies to severance benefits.
+
+## Lifetime total
+
+Tax on a new lump sum takes account of earlier ones, so the lower bands are not given afresh each time.",https://www.sars.gov.za/tax-rates/income-tax/retirement-lump-sum-benefits/,South African Revenue Service,auto,published,/za/pensions-and-retirement/retirement-savings/retirement-lump-sum-tax-south-africa/,retirement-lump-sum-withdrawal-benefit|severance-benefit
+ZA,Severance benefit,severance-benefit,severance benefits,"A lump sum that comes from an employer, or through an arrangement with one, because a job or office is given up, lost, ended or changed.","Its tax table is the one used for lump sums that a retirement fund pays on retirement or death.
+
+## Why it matters later
+
+When a later lump sum is taxed, earlier severance benefits are counted along with it.",https://www.sars.gov.za/tax-rates/income-tax/retirement-lump-sum-benefits/,South African Revenue Service,auto,published,/za/pensions-and-retirement/retirement-savings/retirement-lump-sum-tax-south-africa/,retirement-lump-sum-benefit|retirement-lump-sum-withdrawal-benefit
+ZA,Additional Medical Expenses Tax Credit (AMTC),additional-medical-expenses-tax-credit,AMTC,"A credit for qualifying medical costs, given on top of the medical scheme fees credit and subject to limits.","It mostly rests on costs paid for yourself or a dependant and not recovered, such as doctors, hospitals, nursing and prescribed medicine.
+
+## No refund or carry-over
+
+It can only reduce normal tax. Any part larger than the tax due is lost: it does not move to the next year.",https://www.sars.gov.za/types-of-tax/personal-income-tax/additional-medical-expenses-tax-credit/,South African Revenue Service,auto,published,/za/tax/income-tax/medical-tax-credits-south-africa/|/za/tax/income-tax/tax-and-disability-south-africa/,medical-tax-credit|disability-for-tax-purposes
+ZA,Disability (for tax purposes),disability-for-tax-purposes,,"For tax, an impairment (physical, sensory, communication, intellectual or mental) that restricts everyday functioning to a degree rated moderate or severe.","The limit also has to meet tests about how long it lasts, and it is confirmed on a SARS form, the ITR-DD.
+
+## Why it matters
+
+Where you, a spouse or a dependant has a disability, qualifying costs can be claimed through the additional medical expenses credit. The tax meaning may not match the one used elsewhere.",https://www.sars.gov.za/types-of-tax/personal-income-tax/tax-and-disability/,South African Revenue Service,off,published,/za/tax/income-tax/tax-and-disability-south-africa/|/za/tax/income-tax/medical-tax-credits-south-africa/,additional-medical-expenses-tax-credit|medical-tax-credit
+ZA,Older person's grant,older-persons-grant,old age pension|older persons grant|Older Persons Grant,"A monthly social grant for older people with limited income and assets, once known as the old age pension.","The applicant must have reached the qualifying age, live in South Africa and be a citizen, permanent resident or refugee. Someone already receiving another grant for themselves, or looked after in a state institution, cannot get it.
+
+## Payment
+
+SASSA pays it in cash at a pay point, into a bank or Postbank account, or through an institution.",https://www.gov.za/services/services-residents/social-benefits/old-age-pension,South African Government,auto,published,/za/pensions-and-retirement/state-grants/older-persons-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/|/za/work-and-benefits/government-payments/grant-in-aid-south-africa/,means-test|grant-in-aid|south-african-social-security-agency
+ZA,Child Support Grant,child-support-grant,,"A monthly grant to help the primary caregiver of a child who is in need, subject to an income limit.","The caregiver may be a parent, a grandparent or a child over sixteen who heads a family. The child must be under eighteen and live with them.
+
+## Numbers of children
+
+There is a cap on how many children who are neither biological nor legally adopted a caregiver can claim for.",https://www.gov.za/services/child-care-social-benefits/child-support-grant,South African Government,auto,published,/za/work-and-benefits/families-and-children/child-support-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/,primary-caregiver|means-test|south-african-social-security-agency
+ZA,War veteran's grant,war-veterans-grant,war veterans grant,A social grant for former soldiers of the Second World War or the Korean War who cannot support themselves.,"Besides the service requirement, the applicant must be of the qualifying age or disabled, and must pass an income and asset test.
+
+## Home
+
+A house that the applicant or spouse owns and lives in is left out of the asset test.",https://www.gov.za/services/social-benefits-retirement-and-old-age/war-veterans-grant,South African Government,auto,published,/za/pensions-and-retirement/state-grants/war-veterans-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/|/za/work-and-benefits/government-payments/grant-in-aid-south-africa/,means-test|grant-in-aid|older-persons-grant
+ZA,Grant-in-aid,grant-in-aid,grant in aid,"An extra grant for someone already on a disability, war veteran's or older person's grant who needs another person to look after them full time.","It is meant for people who cannot manage for themselves because of a physical or mental disability.
+
+## Exclusion
+
+It is not paid where the person is cared for in an institution that gets a government subsidy for that care. It arrives together with the main grant.",https://www.gov.za/services/social-benefits/grant-aid,South African Government,auto,published,/za/work-and-benefits/government-payments/grant-in-aid-south-africa/|/za/pensions-and-retirement/state-grants/older-persons-grant-south-africa/|/za/work-and-benefits/government-payments/disability-grant-south-africa/|/za/pensions-and-retirement/state-grants/war-veterans-grant-south-africa/|/za/pensions-and-retirement/state-grants/social-grants-south-africa/,older-persons-grant|war-veterans-grant|permanent-disability-grant
+ZA,Means test (social grants),means-test,means test,The check on income and assets that decides whether a person is poor enough to qualify for certain social grants.,"Limits differ between single and married applicants. Some assets may be left out, such as the home the applicant or spouse owns and lives in.
+
+## Changes
+
+SASSA can review a grant, and the income declared at application is the starting point.",https://www.gov.za/services/social-benefits-retirement-and-old-age/war-veterans-grant,South African Government,off,published,/za/pensions-and-retirement/state-grants/older-persons-grant-south-africa/|/za/pensions-and-retirement/state-grants/war-veterans-grant-south-africa/|/za/work-and-benefits/families-and-children/child-support-grant-south-africa/|/za/work-and-benefits/government-payments/disability-grant-south-africa/,older-persons-grant|war-veterans-grant|child-support-grant
+ZA,UIF maternity benefits,uif-maternity-benefits,UIF maternity benefit,Payments from the Unemployment Insurance Fund to a worker who is on maternity leave.,"They are claimed from the fund, not paid as wages by the employer. No tax is payable on the money.
+
+## Not covered
+
+A person drawing benefits for a work injury or disease from the Compensation Fund, or from another unemployment fund, cannot claim at the same time.",https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-UIF-Maternity-Benefits.aspx,Department of Employment and Labour,auto,published,/za/work-and-benefits/government-payments/uif-maternity-benefits-south-africa/|/za/work-and-benefits/pay-and-leave/maternity-leave-south-africa/|/za/work-and-benefits/payroll-contributions/uif-contributions-south-africa/,maternity-leave|unemployment-insurance-fund|adoption-benefits
