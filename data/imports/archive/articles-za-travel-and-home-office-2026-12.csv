@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,travel-allowance-and-home-office-claims-in-south-africa,Travel allowance and home office expenses: what you can claim,"Business travel and working from home are treated differently for tax, and each depends on records and on how you use the car or the room.",Travel Allowance and Home Office Claims,"How business travel reimbursements, fixed travel allowances and company cars are taxed, and the tests to pass before claiming a home office.","What you can claim for travel or home working depends on how you are paid and what records you keep. Reimbursed business kilometres can be free of PAYE, a fixed allowance is largely taxed as pay and a home office is deductible only if strict tests are met.
+
+## How are business kilometres taxed?
+
+If your employer repays the kilometres you drive for work, no PAYE applies up to {fact:za_tr_km} a kilometre. Keep a logbook to support it.
+
+## How is a fixed travel allowance taxed?
+
+With a set allowance, {fact:za_tr_fixed} counts as pay for PAYE. The share is only {fact:za_tr_fixed_biz} for someone whose driving is four fifths or more work.
+
+If the employer provides a car that you also use privately, the monthly taxable benefit is {fact:za_fb_vehicle} of its cash cost including VAT, or {fact:za_fb_vehicle_mp} if it came with a maintenance plan. A logbook showing business use can reduce it when your return is assessed.
+
+## What can be paid for nights away?
+
+For overnight work trips inside the country, SARS accepts {fact:za_ss_meals} a day for meals and incidental costs, or {fact:za_ss_inc} a day for incidentals alone. See [Travel and Subsistence Allowances](/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/).
+
+## Who can claim home office expenses?
+
+An employee needs a room used regularly and only for work, fitted out for it. If you are paid mainly a salary, more than {fact:za_ho_duties} of your duties must be done there. If commission or variable pay is more than {fact:za_ho_commission} of your earnings, more than {fact:za_ho_duties} of your duties must be done away from an office your employer provides.
+
+## How is the home office amount worked out?
+
+Costs of the premises, such as rent, rates, repairs, cleaning and electricity, are shared by floor area: the office's area over the area of the whole home. Wear and tear on your desk and equipment is not shared this way. An employee cannot claim bond interest. The amount goes against source code 4028 on the return.
+
+Claiming has a later cost. The office share of the home does not get the main home exclusion from capital gains tax when you sell. The [Home Office Expenses](/za/tax/income-tax/home-office-expenses-south-africa/) page explains the tests.
+
+## What this guide doesn't cover
+
+This guide leaves out claims by sole traders, the vehicle cost tables, foreign subsistence rates and the records SARS may ask for in a verification.","South African Revenue Service: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/
+South African Revenue Service: Home Office Expenses | https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/home-office-expenses/",/za/tax/employment-tax/travel-and-subsistence-allowances-south-africa/|/za/tax/income-tax/home-office-expenses-south-africa/,published
