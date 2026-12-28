@@ -1,0 +1,43 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,minimum-wage-holidays-and-public-holidays-in-ireland,Your basic rights at work in Ireland: minimum wage and paid holidays,"The floor on pay and time off for employees in Ireland: minimum wage by age, how annual leave is earned, public holiday benefits and where to complain.",Minimum Wage and Holiday Rights Ireland,"The adult minimum wage is {fact:ie_mw_adult} an hour, and most employees get {fact:ie_al_weeks} of paid leave. See the age rates, public holidays and part-time rules.","Most employees in Ireland are entitled to at least the national minimum wage, which is {fact:ie_mw_adult} an hour from age 20, to {fact:ie_al_weeks} of paid annual leave in a full year and to a benefit for each public holiday. These rights apply to part-time, temporary and casual staff too.
+
+## What is the minimum wage at your age?
+
+| Age | Hourly rate | Share of the adult rate |
+|---|---|---|
+| 20 or over | {fact:ie_mw_adult} | 100% |
+| 19 | {fact:ie_mw_19} | 90% |
+| 18 | {fact:ie_mw_18} | 80% |
+| Under 18 | {fact:ie_mw_u18} | 70% |
+
+The [minimum wage](/ie/work-and-benefits/pay-and-leave/minimum-wage-ireland/) page has more. Close relatives of an employer who is a sole trader and statutory craft apprentices are excluded. Some sectors set higher minimums of their own.
+
+Not all money counts towards the minimum. Basic pay, shift allowances, commission and bonuses count. Overtime premiums, weekend premiums and expenses don't.
+
+## How much annual leave do you earn?
+
+Leave builds up from your first day. It is worked out in whichever of these ways gives the most:
+
+- {fact:ie_al_weeks} if you work at least {fact:ie_al_hours_year} in the leave year and don't change employer
+- a third of a working week for each month with at least {fact:ie_al_hours_month}
+- {fact:ie_al_pct} of the hours you work, up to four working weeks
+
+Your employer decides when leave is taken, after consulting you, and pays it in advance. Money cannot replace statutory leave while you are still employed. When you leave, untaken leave is paid. More detail is on the [annual leave](/ie/work-and-benefits/pay-and-leave/annual-leave-ireland/) page.
+
+## What happens on a public holiday?
+
+There are {fact:ie_ph_count} public holidays a year. For each one, the choice of benefit is the employer's: the day itself off with pay, a different paid day off inside a month of it, one more day of annual leave or an additional day's wages.
+
+Full-time staff qualify straight away. Part-time staff qualify after working {fact:ie_ph_parttime_hours} in the previous 5 weeks. Good Friday is not a public holiday.
+
+If you work on the holiday, you get your agreed pay for the day and the benefit as well. A holiday falling on a weekend gives no automatic right to the next working day off.
+
+## What if you are not getting these?
+
+Raise it with your employer first. If the problem is the minimum wage, a written request gets you a record of what you were paid and the hours you worked. A complaint can then go to the Workplace Relations Commission.
+
+## What this guide doesn't cover
+
+It doesn't cover sick leave, parental types of leave, working time limits or the higher rates set for particular sectors.","Workplace Relations Commission | https://www.workplacerelations.ie/what_you_should_know/hours-and-wages/national-minimum-wage/
+Workplace Relations Commission | https://www.workplacerelations.ie/en/what_you_should_know/leave/annual-leave/
+Workplace Relations Commission | https://www.workplacerelations.ie/en/what_you_should_know/public-holidays",/ie/work-and-benefits/pay-and-leave/minimum-wage-ireland/|/ie/work-and-benefits/pay-and-leave/annual-leave-ireland/,published
