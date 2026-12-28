@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,401k-ira-and-simple-ira-contribution-limits,"401(k), IRA, and SIMPLE IRA contribution limits compared","How much can go into a 401(k), an IRA, and a SIMPLE IRA, which limits are shared between accounts, how catch-up amounts work by age, and what counts.","401(k), IRA and SIMPLE IRA Limits","A 401(k), an IRA and a SIMPLE IRA each have their own yearly limit, with extra room from age 50. See which limits are shared and what counts toward them.","Each kind of retirement account has its own yearly limit. For tax year {tax_year} you can defer up to {fact:us_401k_limit} of pay into a 401(k), put up to {fact:us_ira_limit} into IRAs, or defer up to {fact:us_simple_limit} into a SIMPLE IRA. People aged 50 and over can add catch-up amounts.
+
+## How do the limits compare?
+
+| Account | Basic limit | Catch-up, 50 and over | Ages 60 to 63 |
+|---|---|---|---|
+| 401(k) | {fact:us_401k_limit} | {fact:us_401k_catchup} | {fact:us_401k_catchup_60} |
+| Traditional and Roth IRA | {fact:us_ira_limit} | {fact:us_ira_catchup} | No separate amount |
+| SIMPLE IRA | {fact:us_simple_limit} | {fact:us_simple_catchup} | {fact:us_simple_catchup_6063} |
+
+The amount for ages 60 to 63 takes the place of the ordinary catch-up and is not added to it. Certain SIMPLE plans allow a basic limit of {fact:us_simple_higher}, with a catch-up of {fact:us_simple_catchup_applic} from age 50.
+
+## Which limits are shared?
+
+The employee limit for a 401(k) covers you, not each plan. Deferrals to every plan of this kind, including 403(b) plans, are generally added together, even with different employers. Employer matching money does not count toward your deferral limit, although a separate overall limit covers everything paid into your account.
+
+The IRA limit is also shared: traditional and Roth IRA contributions draw on the same amount. It cannot be more than your taxable compensation for the year, but a spouse filing jointly may be able to contribute based on the other spouse's earnings. Rollovers do not count. Getting older does not stop you making regular contributions to an IRA.
+
+The [401(k) Contribution Limit](/us/savings-and-investments/retirement-accounts/401k-contribution-limit/) and [IRA Contribution Limits](/us/savings-and-investments/retirement-accounts/ira-contribution-limits/) pages give the details, including the income ranges that restrict Roth contributions and traditional IRA deductions.
+
+## What does a SIMPLE IRA employer add?
+
+A SIMPLE IRA is a plan for small employers, and the employer has to contribute. The usual choices are matching what you put in, up to {fact:us_simple_match} of pay, or paying {fact:us_simple_nonelective} of pay for each eligible employee whether or not they contribute. Some plans can use higher percentages. The money is yours from the start. See [SIMPLE IRA Contribution Limits](/us/savings-and-investments/retirement-accounts/simple-ira-contribution-limits/).
+
+## What happens if you put in too much?
+
+For a 401(k), tell the plan administrator about an excess deferral before April 15 of the following year so that it can be paid back with its earnings. For an IRA, an excess left in the account is taxed at 6% for each year it stays there. Taking it out, with its earnings, by the due date of your return, including extensions, avoids that tax.
+
+## What this guide doesn't cover
+
+This guide leaves out SEP and 457(b) plans in detail, the Saver's Credit, contributions to health savings accounts, and the rules for taking money out.
+","Internal Revenue Service: 401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500 | https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500
+Internal Revenue Service: Retirement topics: 401(k) and profit-sharing plan contribution limits | https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits
+Internal Revenue Service: Retirement topics: IRA contribution limits | https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits
+Internal Revenue Service: SIMPLE IRA plan | https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan",/us/savings-and-investments/retirement-accounts/401k-contribution-limit/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/|/us/savings-and-investments/retirement-accounts/simple-ira-contribution-limits/,published
