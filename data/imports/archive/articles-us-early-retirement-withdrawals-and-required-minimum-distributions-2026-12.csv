@@ -1,0 +1,45 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,early-retirement-withdrawals-and-required-minimum-distributions,Taking retirement money early or late: the penalty and required withdrawals,"When money taken from an IRA or workplace plan carries an extra tax, which exceptions apply to which accounts, and when withdrawals stop being optional.",401(k) and IRA Withdrawal Age Rules,"Withdrawals before age 59½ can carry an extra tax, and later on some accounts force you to take money out. See the exceptions and the deadlines.","Retirement accounts have a rule at each end. Money taken out before age 59½ can carry an additional tax of {fact:us_ew_pct} on top of ordinary income tax. From age {fact:us_rmd_age}, owners of many accounts have to take at least a minimum amount out each year.
+
+## What does the early withdrawal tax apply to?
+
+It is charged on the part of the withdrawal that counts as income. Money moved to another eligible plan by rollover is not taxed. The tax covers IRAs, 401(k) and 403(b) plans, and other qualified plans. Withdrawals from a governmental 457(b) plan are generally outside it, except money that was moved into the plan from one of those other accounts. Taking money from a SIMPLE IRA in the first two years of participation raises the rate to 25%.
+
+## Which exceptions apply to all these accounts?
+
+No additional tax is due in cases such as:
+
+- total and permanent disability, or terminal illness
+- payments to a beneficiary after the owner's death
+- a series of substantially equal periodic payments
+- an IRS levy on the account
+- a birth or adoption, up to {fact:us_ew_birth}
+- certain disaster, reservist, domestic abuse, and emergency expense withdrawals.
+
+Some medical costs are also protected.
+
+## Which exceptions differ?
+
+Only **IRAs** have exceptions for qualified higher education costs, up to {fact:us_ew_home} toward a first home, and certain health insurance premiums during unemployment.
+
+**Workplace plans** have one that IRAs do not: leaving the employer after reaching 55. Some public safety workers and firefighters can use it sooner. Under the periodic payments exception, you also have to leave the employer before the payments begin. See [Early Retirement Withdrawal Penalty](/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/).
+
+## When do withdrawals become compulsory?
+
+**Required minimum distributions** (RMDs) apply to traditional, SEP, and SIMPLE IRAs and to workplace plans. The first one from an IRA is due by April 1 of the year after you reach {fact:us_rmd_age}. A workplace plan may let you wait until the April 1 after you retire, if that is later. Every later one is due by December 31, so putting off the first can mean two taxable withdrawals in one year.
+
+Roth IRAs and designated Roth accounts require nothing from the owner during their lifetime, though beneficiaries have their own rules.
+
+## How is the amount set, and what if you miss it?
+
+To find the figure for a year, take what the account held when the year before closed and divide it by the number an IRS life expectancy table gives for you. You can take more than the minimum.
+
+A shortfall carries an excise tax of {fact:us_rmd_penalty} of the amount not withdrawn, lowered to {fact:us_rmd_penalty_fast} if it is made up within two years. The [Required Minimum Distributions](/us/savings-and-investments/retirement-accounts/required-minimum-distributions/) page has more.
+
+## What this guide doesn't cover
+
+This guide leaves out inherited accounts, Roth ordering rules, plan loans, hardship withdrawal conditions, and state taxes.
+","Internal Revenue Service: Topic no. 557, Additional tax on early distributions from traditional and Roth IRAs | https://www.irs.gov/taxtopics/tc557
+Internal Revenue Service: Topic no. 558, Additional tax on early distributions from retirement plans other than IRAs | https://www.irs.gov/taxtopics/tc558
+Internal Revenue Service: Retirement topics: required minimum distributions | https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds
+Internal Revenue Service: SIMPLE IRA plan | https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan",/us/savings-and-investments/retirement-accounts/early-retirement-withdrawal-penalty/|/us/savings-and-investments/retirement-accounts/required-minimum-distributions/,published
