@@ -1,0 +1,35 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+US,savings-and-investments,retirement-accounts,savers-credit,Saver's Match and Saver's Credit,"How the Saver's Match adds federal money to retirement savings, when the Saver's Credit still applies to 2026 and ABLE contributions, and who can qualify.","## Two programs, split by year
+
+For 2026 contributions to a retirement plan or individual retirement arrangement (IRA), the federal benefit is the Saver's Credit, formally the Retirement Savings Contributions Credit. It is a nonrefundable tax credit. For contributions from 2027, the Saver's Match replaces it, with money paid into your retirement savings. Money put into an Achieving a Better Life Experience (ABLE) account is the exception: it can still earn the credit.
+
+## How the Saver's Match works
+
+The federal government matches up to {fact:us_savers_match_rate} of the first {fact:us_savers_match_contrib} you contribute for a year, up to {fact:us_savers_match_max} per person. On a joint return, the match is worked out separately for each spouse who contributes. There is no minimum contribution.
+
+You can earn the match by saving in an IRA, whether traditional or Roth, or by having part of your pay go into a 401(k), 403(b), SIMPLE, SEP, or government 457(b) plan. After-tax money you choose to add to a qualified plan also qualifies, as does saving through a 501(c)(18) plan. IRA contributions for a year can be made up to the filing deadline, not counting extensions.
+
+You claim the match on Form 8880-A with your tax return, so a 2027 match is claimed in 2028. It goes into a traditional IRA, or the non-Roth part of a workplace plan, that you choose and that accepts it. It cannot go into a Roth IRA. It is not taxed when deposited, but it is taxed when you take it out. A match under {fact:us_savers_match_small} can be taken as a refundable tax credit instead.
+
+Withdrawals from a retirement plan or IRA, by you or by a spouse you file jointly with, can lower the contributions that count. The IRS looks at the year of the contributions, the two years before it, and the time up to your filing deadline, including extensions. Rollovers are not counted as withdrawals.
+
+## Saver's Match income limits
+
+The limits use modified adjusted gross income (MAGI): your adjusted gross income (AGI) plus items such as pretax 401(k) deferrals and deductible IRA contributions. For {tax_year}, you get the full rate with MAGI up to:
+
+- {fact:us_savers_match_full_j} for married couples filing jointly
+- {fact:us_savers_match_full_hoh} for heads of household
+- {fact:us_savers_match_full_s} for single filers and married people filing separately
+
+Above that, the rate shrinks. It reaches zero at {fact:us_savers_match_end_j}, {fact:us_savers_match_end_hoh}, and {fact:us_savers_match_end_s}, in the same order.
+
+## The Saver's Credit for 2026 and ABLE accounts
+
+For 2026, contributions to an IRA, a workplace plan, or your own ABLE account can qualify. Your AGI sets the rate: {fact:us_savers_rate_hi}, {fact:us_savers_rate_mid}, or {fact:us_savers_rate_lo}. The most that counts is {fact:us_savers_contrib_s}, or {fact:us_savers_contrib_j} for a married couple, so the credit is worth up to {fact:us_savers_max_s}, or {fact:us_savers_max_j} on a joint return. You claim it on Form 8880. The 2026 income limits are {fact:us_savers_inc_j_2026} for joint filers, {fact:us_savers_inc_hoh_2026} for heads of household, and {fact:us_savers_inc_s_2026} for others.
+
+From 2027, only ABLE contributions earn the credit, and the contribution amount used to work it out rises to {fact:us_savers_able_contrib}. The {tax_year} income limits are {fact:us_savers_inc_j} for joint filers, {fact:us_savers_inc_hoh} for heads of household, and {fact:us_savers_inc_s} for others.
+
+## Who is eligible
+
+Both programs shut out anyone under 18, students, and people who appear as a dependent on someone else's tax return. Nonresidents generally do not qualify for the match, and you can qualify even if you owe little or no federal income tax. A student for this purpose includes anyone enrolled full-time at a school during any part of 5 calendar months of the year, or taking full-time on-farm training.
+",Saver's Match and Saver's Credit {tax_year},The Saver's Match pays up to {fact:us_savers_match_max} a person into retirement savings for {tax_year}. See income limits and where the Saver's Credit still applies.,,
