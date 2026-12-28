@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,payments-for-families-with-children-in-ireland,Payments for families with children in Ireland: what you can claim,"A guide to Child Benefit, the Working Family Payment, One-Parent Family Payment and the back to school allowance: which are means tested and who qualifies.",Family Payments in Ireland Explained,"Child Benefit is {fact:ie_cb_rate} a month with no means test listed. See who also qualifies for Working Family Payment, the lone parent payment and school help.","[Child Benefit](/ie/work-and-benefits/families-and-children/child-benefit-ireland/) is the starting point: {fact:ie_cb_rate} a month for a qualifying child. On top of it, working families on lower incomes, lone parents and households on certain welfare payments may qualify for more. Those other payments depend on your income.
+
+## Child Benefit
+
+A child qualifies while living with you and supported by you, up to age {fact:ie_cb_age_under}, or up to {fact:ie_cb_age_edu} in full-time education, full-time training or with a disability that prevents them supporting themselves. You must meet the Habitual Residence Condition, which means having your home and close links in Ireland.
+
+Twins and other multiple births are paid at higher rates per child. Parents of a baby get one extra sum, the {fact:ie_cb_newborn} Newborn Baby Grant, when Child Benefit first arrives.
+
+## Working Family Payment
+
+Parents in paid employment can look at the [Working Family Payment](/ie/work-and-benefits/families-and-children/working-family-payment-ireland/), which is paid each week and is not taxed. You need to work {fact:ie_wfp_hours} or more a fortnight, and a couple can add their hours together. Self-employment doesn't count.
+
+It pays {fact:ie_wfp_pct} of the gap between your family's weekly income and a limit set by family size, starting at {fact:ie_wfp_lim_1} for one child. The rate is fixed for a year at a time.
+
+## One-Parent Family Payment
+
+The [One-Parent Family Payment](/ie/work-and-benefits/families-and-children/one-parent-family-payment-ireland/) is for a parent who is the main carer of a young child and not living with a partner. It is means tested, up to {fact:ie_opfp_rate} a week, with an extra payment for each qualified child. It normally ends when the youngest child turns {fact:ie_opfp_child}, with later limits for some carers, blind people and bereaved parents. Child maintenance is not counted as means.
+
+## Back to school help
+
+The [Back to School Clothing and Footwear Allowance](/ie/work-and-benefits/families-and-children/back-to-school-clothing-and-footwear-allowance-ireland/) is a means-tested once-off payment of {fact:ie_bscfa_young} for a child aged 2 to 11 and {fact:ie_bscfa_old} for one aged 12 to 22. From age 18 the child has to be returning to second-level school. You need a qualifying welfare payment or a place on an approved support scheme. Many awards are made automatically in June, and applications close on 30 September.
+
+## How do you apply?
+
+For a first baby born in Ireland, Child Benefit starts with a claim form sent after the birth is registered. Later babies are added automatically. The Working Family Payment can be applied for on MyWelfare.ie or by post, and the lone parent payment through your local Intreo Centre or Branch Office.
+
+## What this guide doesn't cover
+
+It leaves out maternity, paternity and parent's payments, childcare supports and fuel help.","Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/child-benefit/
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/working-family-payment-wfp/
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/one-parent-family-payment/
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/back-to-school-clothing-and-footwear-allowance/",/ie/work-and-benefits/families-and-children/child-benefit-ireland/|/ie/work-and-benefits/families-and-children/working-family-payment-ireland/|/ie/work-and-benefits/families-and-children/one-parent-family-payment-ireland/|/ie/work-and-benefits/families-and-children/back-to-school-clothing-and-footwear-allowance-ireland/,published
