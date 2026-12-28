@@ -1,0 +1,52 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,gift-and-inheritance-tax-in-ireland,"Gift and inheritance tax in Ireland: thresholds, groups and deadlines","How Capital Acquisitions Tax treats gifts and inheritances in Ireland: what your relationship to the giver changes, what is exempt and when a return is due.",Inheritance and Gift Tax in Ireland,"Gifts and inheritances are taxed at {fact:ie_cat_rate} above a threshold that depends on your relationship to the giver. See the groups, exemptions and filing dates.","Gifts and inheritances in Ireland fall under Capital Acquisitions Tax (CAT). The person receiving pays tax only on the value above a tax-free threshold, at {fact:ie_cat_rate}. The size of the threshold depends on how you are related to the person giving. Gifts and inheritances between spouses or civil partners are exempt. The [Capital Acquisitions Tax](/ie/tax/gifts-and-inheritance/capital-acquisitions-tax-ireland/) page holds the figures.
+
+## Which threshold applies to you?
+
+Revenue sorts people into three groups.
+
+| Group | Who is in it | Tax-free threshold |
+|---|---|---|
+| A | A child of the giver or of the giver's civil partner, plus the cases below the table | {fact:ie_cat_group_a} |
+| B | Close family such as brothers, sisters, nieces, nephews and grandchildren | {fact:ie_cat_group_b} |
+| C | Anyone not in Group A or B | {fact:ie_cat_group_c} |
+
+Stepchildren and adopted children count as children here. In some circumstances Group A also covers a foster child or a minor child of a child who has died, and a parent who takes an absolute interest on the death of their child. Cousins, in-laws and friends are in Group C.
+
+Which way the gift travels changes the group. An aunt giving to a niece falls in Group B, while a niece giving to an aunt falls in Group C.
+
+## Do earlier gifts count?
+
+Yes. The threshold is not a fresh allowance for each gift. Taxable gifts and inheritances received in the same group since 5 December 1991 are added together, and tax is due once the running total passes the threshold.
+
+A gift can also turn into an inheritance. That happens when the giver dies within two years of making it.
+
+## Small gifts are left out
+
+The first {fact:ie_cat_small_gift} of gifts from any one giver in a calendar year is exempt. Gifts within that amount are not counted towards your group threshold, and you can receive one from each of several people in the same year. The exemption is for gifts only, never for inheritances.
+
+## Inheriting a home
+
+There is a separate exemption for inheriting a dwelling house where certain conditions are met. A gift of a home can qualify only if the person receiving it is a dependent relative. The exemption can be withdrawn or clawed back.
+
+## When do you file and pay?
+
+A CAT return is needed once the taxable value goes over {fact:ie_cat_filing_pct} of the group threshold, counting earlier benefits in that group. That can happen while there is still no tax to pay. Separate filing rules apply to certain loans from close relatives.
+
+The deadline follows the valuation date, which is the date the property is valued at:
+
+If that date falls in the first eight months of a year, up to 31 August, your return and payment are due on 31 October of the same year. For a date from September to December, you have until 31 October of the next year.
+
+## Is there capital gains tax as well?
+
+The person giving an asset away can have a tax bill of their own. When you give an asset to someone other than your spouse or civil partner, [Capital Gains Tax](/ie/tax/capital-taxes/capital-gains-tax-ireland/) is worked out on its market value, even though no money changes hands. If you later sell something you inherited, market value is also used in that calculation.
+
+## What this guide doesn't cover
+
+It leaves out reliefs for farms and businesses, the rules for trusts and for people living outside Ireland. Revenue's pages deal with those cases.","Revenue | https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-groups.aspx
+Revenue | https://www.revenue.ie/en/gains-gifts-and-inheritance/gift-and-inheritance-tax-cat/index.aspx
+Revenue | https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/small-gift-exemption/index.aspx
+Revenue | https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-exemptions/dwelling-house/index.aspx
+Revenue | https://www.revenue.ie/en/gains-gifts-and-inheritance/filing-obligations/index.aspx
+Revenue | https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/important-dates-for-cat.aspx
+Revenue | https://www.revenue.ie/en/gains-gifts-and-inheritance/transfering-an-asset/how-to-calculate-cgt.aspx",/ie/tax/gifts-and-inheritance/capital-acquisitions-tax-ireland/|/ie/tax/capital-taxes/capital-gains-tax-ireland/,published
