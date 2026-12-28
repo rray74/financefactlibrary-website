@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,do-you-need-to-submit-a-tax-return-in-south-africa,Do you need to submit a tax return in South Africa?,"Whether you have to file depends on your income and assets, and SARS may work out your return for you through an auto-assessment.",Do You Need to Submit a Tax Return?,"You may not need to file if SARS auto-assesses you and the figures are right. See what can require a return, the filing dates and what to check.","You may need to submit a tax return if you traded, received certain allowances, held sizeable assets abroad or made larger capital gains. Many people with simple affairs are assessed automatically, and if that assessment is right they have nothing to file.
+
+## What can mean you have to file?
+
+SARS has an online questionnaire for people who are unsure. A 'yes' to questions like these points to filing:
+
+- you carried on a trade in South Africa, which for this purpose includes letting property but not being employed
+- your pay included an allowance, for instance for travel or for holding an office
+- SARS sent you a return or asked for one
+- as a resident, you worked or traded abroad
+- as a resident, your foreign currency and assets outside the country came to more than {fact:za_sr_foreign} at any point in the year
+- you are resident and made a capital gain or loss bigger than {fact:za_sr_cgt}
+
+The questionnaire has further questions about foreign structures and turnover tax. SARS calls it a guide and not a binding ruling, and suggests filing if you are unsure. See [Who Must Submit an Income Tax Return](/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/).
+
+## What is an auto-assessment?
+
+SARS completes the return itself from information supplied by employers, banks, medical schemes, retirement funds and insurers. SARS tells the people it has picked by text message or email. Notices start on {fact:za_aa_open} and end on {fact:za_aa_close}.
+
+Look over the figures online (eFiling) or in SARS's phone app. If it is complete and correct, you do not have to accept it or file anything, and a refund is paid into your bank account. If something is missing or wrong, add it and submit your own return. The [SARS Auto-Assessment](/za/tax/filing-and-returns/auto-assessment-south-africa/) page explains more.
+
+## When are returns due?
+
+SARS opened the 2026 season to individuals on {fact:za_fs_open}. Your closing date depends on your group. With no provisional tax to pay, you had until {fact:za_fs_close}. Provisional taxpayers were given longer, with a deadline of {fact:za_fs_prov_close}. Trusts run on a separate calendar, starting {fact:za_fs_trust_open} and ending {fact:za_fs_trust_close}.
+
+A provisional taxpayer is someone with income beyond a salary, for example from a business, freelancing or rent. SARS announces the dates season by season. The [Income Tax Return Filing Dates](/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/) page lists them.
+
+## What if you were not auto-assessed?
+
+Silence from SARS after {fact:za_aa_close} means you were not selected. Where the questions above apply to you, file an ITR12 on eFiling or the MobiApp within the filing season.
+
+## What this guide doesn't cover
+
+This guide leaves out returns for companies and trusts in detail, how to dispute an assessment and the penalties for late filing.","South African Revenue Service: Do you need to submit a return? | https://www.sars.gov.za/types-of-tax/personal-income-tax/do-you-need-to-submit-a-return/
+South African Revenue Service: Tax Season | https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/",/za/tax/filing-and-returns/who-must-submit-a-tax-return-south-africa/|/za/tax/filing-and-returns/income-tax-return-filing-dates-south-africa/|/za/tax/filing-and-returns/auto-assessment-south-africa/,published
