@@ -1,0 +1,37 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,salary-payment-overtime-and-rest-days-singapore,"Pay day, overtime and rest days: the rules in Singapore","When salary has to be paid in Singapore, who can claim overtime, the limits on working hours and how work on a rest day is paid under the Employment Act.",Overtime and Rest Day Pay Singapore,"Covered Singapore employees are paid at least monthly. See who can claim overtime, the hours limits, rest day pay and the deadlines for paying salary.","Under the Employment Act a month is the longest an employer can leave between pay runs. Once a pay period closes, the employer has {fact:sg_pay_days} to hand over ordinary salary and {fact:sg_pay_ot} for any overtime. The rules on hours, overtime and rest days cover only some employees: managers and executives are outside them. Singapore has no minimum wage, although a few sectors have set wage ladders.
+
+## Who can claim overtime?
+
+It turns on basic monthly pay and the kind of work. Manual workers, called workmen, qualify if they earn {fact:sg_ot_workman} or less. Everyone else in scope has a lower ceiling of {fact:sg_ot_nonworkman}.
+
+Overtime is work beyond the contractual hours, not counting breaks. It is paid at no less than {fact:sg_ot_rate} the hourly basic rate. Someone who is not a workman has overtime worked out on no more than that lower ceiling.
+
+## How long can a working day be?
+
+A typical contract is {fact:sg_ot_week} a week. An employee cannot normally be required to work more than {fact:sg_ot_day_max} in a day, or more than {fact:sg_ot_month_max} of overtime in a month, without an exemption. A break is generally due after 6 consecutive hours. See [overtime and rest days](/sg/work-and-benefits/working-hours/overtime-and-rest-days-singapore/).
+
+## What is a rest day?
+
+One whole day a week, which is not paid. The employer chooses it, and it need not be a Sunday. No more than {fact:sg_ot_rest_gap} may pass between two rest days.
+
+## How is work on a rest day paid?
+
+It depends on who asked for the work and how long it lasted.
+
+| Hours worked on a rest day | At the employer's request | At your request |
+|---|---|---|
+| No more than half your usual hours | A full day's pay | Half a day's pay |
+| Over half, up to a full day | Two days' pay | One day's pay |
+| Longer than a usual day | Two days' pay and overtime | One day's pay and overtime |
+
+## What happens to pay when a job ends?
+
+The deadline depends on how the job ended. See [paying salary](/sg/work-and-benefits/pay/paying-salary-singapore/).
+
+## What this guide doesn't cover
+
+It leaves out shift patterns, deductions from salary, pay for public holidays and the sector wage ladders.
+","Ministry of Manpower: Hours of work, overtime and rest day | https://www.mom.gov.sg/employment-practices/hours-of-work-overtime-and-rest-days
+Ministry of Manpower: Paying salary | https://www.mom.gov.sg/employment-practices/salary/paying-salary
+Ministry of Manpower: Progressive Wage Model, cleaning sector | https://www.mom.gov.sg/employment-practices/progressive-wage-model/cleaning-sector",/sg/work-and-benefits/working-hours/overtime-and-rest-days-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/,published
