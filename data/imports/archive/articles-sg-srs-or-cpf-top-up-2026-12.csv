@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,srs-contributions-or-cpf-cash-top-ups-for-tax-relief,SRS or CPF cash top-ups: how the two tax reliefs differ,"How putting money into the Supplementary Retirement Scheme compares with a cash top-up to CPF: who can use each, the yearly limits, and how the money comes out later.",SRS vs CPF Cash Top-Up: Tax Relief,"SRS contributions and CPF cash top-ups both cut taxable income. Compare the yearly limits, who can use each and how you get the money back later.","Both cut the income you are taxed on, but they lock money away differently. Supplementary Retirement Scheme (SRS) money can be taken out at any time, at a tax cost if it is early. A CPF cash top-up cannot be reversed and is paid out as retirement income. Both count towards the overall relief limit of {fact:sg_relief_cap}.
+
+| | SRS | CPF cash top-up |
+|---|---|---|
+| Who can use it | Citizens, Permanent Residents and foreigners who are adults | Tax relief is for Citizens and Permanent Residents |
+| Yearly limit | {fact:sg_srs_cap} for Citizens and Permanent Residents, {fact:sg_srs_cap_fr} for foreigners | Relief on up to {fact:sg_topup_self} for yourself and {fact:sg_topup_family} for family |
+| Getting money out | Any time, with tax consequences | Monthly retirement payouts |
+
+## How does SRS relief work?
+
+Each dollar you put into an SRS account by the end of December comes off your taxable income for that year, up to the yearly limit. Investment returns are not taxed while they stay in the account. The scheme is voluntary and run by private sector operators alongside CPF. You cannot open an account if you are an undischarged bankrupt. See the [Supplementary Retirement Scheme](/sg/pensions-and-retirement/other-retirement-schemes/supplementary-retirement-scheme-singapore/).
+
+## What happens when you take SRS money out?
+
+Timing decides the tax. A withdrawal before the retirement age that applied when you first contributed is taxed in full and carries a {fact:sg_srs_penalty} penalty. From that age, or on medical grounds, only {fact:sg_srs_conc} of the amount is taxed, and you can spread withdrawals over {fact:sg_srs_spread}. A larger concession applies if the money comes out because the holder has died or is terminally ill: tax is waived on as much as {fact:sg_srs_death}.
+
+## How does CPF top-up relief work?
+
+A cash top-up goes into a Special Account for younger members, and into a Retirement Account for older ones. You can claim for topping up your own account, and a further amount for parents, grandparents, parents-in-law, grandparents-in-law, a spouse or siblings. The two together come to no more than {fact:sg_topup_total} in a calendar year. A spouse or sibling must meet an income condition unless they have a disability. See [CPF top-ups and tax relief](/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/).
+
+## Does a matched top-up still get relief?
+
+No. Some recipients qualify for the Matched Retirement Savings Scheme, under which the Government adds to what they are given. You cannot claim relief on the dollars that were matched. The grant is up to {fact:sg_topup_match} a year, with a lifetime limit of {fact:sg_topup_match_life}. See [CPF matching grants](/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/).
+
+## What this guide doesn't cover
+
+It does not compare investment returns or say which suits a particular person. MediSave top-ups and transfers between your own CPF accounts are also left out.
+","Ministry of Finance: Supplementary Retirement Scheme | https://www.mof.gov.sg/news-resources/supplementary-retirement-scheme/
+CPF Board: Retirement top-ups and transfers | https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/top-up-to-enjoy-higher-retirement-payouts
+IRAS: CPF Cash Top-up Relief | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-cash-top-up-relief",/sg/pensions-and-retirement/other-retirement-schemes/supplementary-retirement-scheme-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/|/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/tax/income-tax/tax-reliefs-singapore/,published
