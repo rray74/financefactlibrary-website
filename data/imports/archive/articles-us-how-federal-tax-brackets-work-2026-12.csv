@@ -1,0 +1,45 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,how-federal-tax-brackets-work,How federal tax brackets work,"Why moving into a higher bracket does not raise the tax on all your income, where the brackets start, and why long-term capital gains are treated differently.",How Do Federal Tax Brackets Work?,"Federal income tax is charged in layers, so a higher bracket applies only to the income inside it. See where each bracket starts and what comes off first.","Federal income tax is charged in layers. Each tax bracket has its own rate, and that rate applies only to the slice of your taxable income that falls inside the bracket. Moving up a bracket therefore raises the tax on the extra income, not on everything you earned before it.
+
+## Where does each bracket start?
+
+The starting points depend on your filing status. For tax year {tax_year}, the 10% rate applies from the first dollar of taxable income, and each higher rate takes over once taxable income passes the amount shown.
+
+| Rate | Single, taxable income over | Married filing jointly, over |
+|---|---|---|
+| 12% | {fact:us_it_s_12} | {fact:us_it_j_12} |
+| 22% | {fact:us_it_s_22} | {fact:us_it_j_22} |
+| 24% | {fact:us_it_s_24} | {fact:us_it_j_24} |
+| 32% | {fact:us_it_s_32} | {fact:us_it_j_32} |
+| 35% | {fact:us_it_s_35} | {fact:us_it_j_35} |
+| 37% | {fact:us_it_s_37} | {fact:us_it_j_37} |
+
+Head of household filers and married people filing separately have their own ranges. The [Income Tax Rates](/us/tax/income-tax/income-tax-rates-united-states/) page has more.
+
+## How is the tax added up?
+
+Take a single filer whose taxable income is a little above the start of the 22% bracket. The first {fact:us_it_s_12} is taxed at 10%. The part from there up to {fact:us_it_s_22} is taxed at 12%. Only what is left above {fact:us_it_s_22} is taxed at 22%. The tax bill is the sum of those three pieces.
+
+This is why the rate on your top slice is higher than the share of your whole income that goes in tax.
+
+## What is taxable income?
+
+Brackets apply to **taxable income**, which is smaller than total pay for most people. Deductions come off first. Many taxpayers subtract the standard deduction, which for {tax_year} is:
+
+- {fact:us_sd_single} for single filers and married people filing separately
+- {fact:us_sd_joint} for married couples filing jointly
+- {fact:us_sd_hoh} for heads of household.
+
+Others itemize their expenses in place of it. The [Standard Deduction](/us/tax/income-tax/standard-deduction-united-states/) page covers who gets an extra amount and who cannot use it.
+
+## Do capital gains use the same brackets?
+
+It depends on how long you owned what you sold. A gain on an asset held for one year or less is short-term and is taxed like ordinary income, through the brackets above. A gain on an asset held for more than a year is long-term. A net capital gain can be taxed at a lower rate, which depends on your overall taxable income, and some of it may be taxed at 0%. Collectibles and certain real estate gains have higher maximum rates of their own. See the [Capital Gains Tax](/us/tax/capital-gains/capital-gains-tax-united-states/) page.
+
+## What this guide doesn't cover
+
+This guide leaves out state and local income taxes, payroll taxes, tax credits, the alternative minimum tax, and the tax on a child's unearned income.
+","Internal Revenue Service: Federal income tax rates and brackets | https://www.irs.gov/filing/federal-income-tax-rates-and-brackets
+Internal Revenue Service: IRS releases tax inflation adjustments for tax year 2027 | https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts
+Internal Revenue Service: Topic no. 409, Capital gains and losses | https://www.irs.gov/taxtopics/tc409
+Internal Revenue Service: Topic no. 551, Standard deduction | https://www.irs.gov/taxtopics/tc551",/us/tax/income-tax/income-tax-rates-united-states/|/us/tax/income-tax/standard-deduction-united-states/|/us/tax/capital-gains/capital-gains-tax-united-states/,published
