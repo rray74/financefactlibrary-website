@@ -1,0 +1,44 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,rent-tax-credit-and-rent-a-room-relief,Rent Tax Credit and Rent-a-Room Relief: tax help for tenants and hosts,"Two tax reliefs on rent in Ireland: a credit for people who pay rent and an exemption for people who let a room in their own home, with the conditions for each.",Rent Tax Credit and Rent-a-Room Relief,"Tenants can claim a credit of up to {fact:ie_rtc_single} single, and hosts can earn up to {fact:ie_rar_limit} tax-free from a room. See who qualifies and how to claim.","Ireland has a tax relief on each side of a tenancy. If you pay rent, the [Rent Tax Credit](/ie/mortgages-and-property/renting/rent-tax-credit/) can reduce your income tax. If you let a room in your own home, [Rent-a-Room Relief](/ie/tax/rental-income/rent-a-room-relief-ireland/) can make that rent tax-free. They have separate conditions and are claimed separately.
+
+## What is the Rent Tax Credit worth?
+
+The credit is {fact:ie_rtc_rate} of the rent you pay, up to a ceiling of {fact:ie_rtc_single}, or {fact:ie_rtc_couple} for a married couple or civil partners who are jointly assessed. These ceilings cover the tax years 2024 to 2028.
+
+It works only against income tax. A person whose income tax bill is smaller than the credit gets the benefit up to the size of the bill and no further. Your Universal Social Charge (USC) and Pay Related Social Insurance (PRSI) bills stay exactly as they were.
+
+## Who can claim the credit?
+
+You pay rent on a residential property in Ireland under a tenancy, and you make a claim for the year. Common reasons for not qualifying are receiving State housing support, such as the Housing Assistance Payment or Rent Supplement, or renting from a housing association or approved housing body.
+
+Where a tenancy has to be registered with the Residential Tenancies Board, the registration needs to be in place. Digs and rent-a-room arrangements can qualify without it, provided the landlord is not a relative. Extra conditions apply when the property is a second home used for work or study, or is used by your child for a course.
+
+## When is rent from a room tax-free?
+
+The gross rent for the year has to be no more than {fact:ie_rar_limit}. Gross means before expenses, and money you take for meals or other services is added in. Within the limit there is no income tax, USC or PRSI on it.
+
+The limit is all or nothing. Go over it and the whole amount is taxable, not only the excess.
+
+The room must be in a home in Ireland that is your main residence, which you do not have to own. A self-contained unit such as a basement flat can count if it is part of the house.
+
+## Lettings that don't qualify
+
+Rent is not exempt when it comes from:
+
+- your own child or your civil partner's child
+- your employer
+- short-term guests, including bookings made online
+
+Lettings of {fact:ie_rar_days} in a row or less are also excluded, apart from cases such as student digs and respite care.
+
+## How do you claim each one?
+
+Your annual income tax return is the route for each. PAYE taxpayers use myAccount and self-assessed people use the Revenue Online Service. If you are taxed through PAYE, there is no need to wait for the year to end to claim your 2026 rent credit.
+
+Rent-a-Room income still has to be declared even though it is exempt. There is a limit of {fact:ie_rar_years} for claiming it. You can also opt out and be taxed on the rent, on or before the filing date of the return.
+
+## What this guide doesn't cover
+
+It doesn't cover the taxation of ordinary rental property, tenants' legal rights or social housing supports.","Revenue | https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-credit/how-much-claim.aspx
+Revenue | https://revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-a-room-relief/qualifying-conditions.aspx
+Revenue | https://revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/land-and-property/rent-a-room-relief/how-is-relief-applied.aspx",/ie/mortgages-and-property/renting/rent-tax-credit/|/ie/tax/rental-income/rent-a-room-relief-ireland/,published
