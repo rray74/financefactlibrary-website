@@ -1,0 +1,42 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description
+ZA,work-and-benefits,pay-and-leave,maternity-leave-south-africa,Maternity and Parental Leave,"Time off for parents in South Africa after the 2025 Constitutional Court ruling: how long it lasts, how two parents share it, when it starts and how UIF fits in.","## What the Court changed
+
+On 3 October 2025 the Constitutional Court ruled, in Van Wyk v Minister of Employment and Labour, that the rules in the Basic Conditions of Employment Act treated different kinds of parent unfairly. Until Parliament amends the Act, those rules are read in the Court's wording, and maternity leave forms part of **parental leave**. The Court gave Parliament 36 months from the date of the ruling to fix the law.
+
+## How long the leave lasts
+
+- If you are a single parent, or the only one of the two with a job, you get at least {fact:za_ml_months} in a row.
+- If you both have jobs, you get {fact:za_ml_shared} between you. Leave taken before the birth comes out of this total.
+
+## Sharing it between two parents
+
+You can agree how to divide the leave. You can be off at the same time, one after the other or a mix of the two, but each of you takes your own share as one unbroken run of days.
+
+If you can't agree, the leave is split so that each of you gets as near to half as possible, and it must be completed within four months of the birth.
+
+## When it starts
+
+A pregnant employee can begin {fact:za_ml_start} before the expected date of birth, unless something else is agreed, or earlier if a doctor or midwife certifies that her health or the baby's needs it. Leave can also begin on the day the child is born.
+
+After giving birth, you may not work for {fact:za_ml_after} unless a doctor or midwife certifies that you are fit to.
+
+## Telling your employer
+
+Give written notice of the dates you plan to start and return, at least {fact:za_ml_notice} before the leave begins. If that isn't reasonably possible, give it as soon as you can. For adoption and surrogacy the notice period is one month.
+
+## Miscarriage and stillbirth
+
+After a miscarriage in the last three months of pregnancy, or a stillbirth, you get {fact:za_ml_loss} of leave, even if your leave had not started.
+
+## Adoption and surrogacy
+
+Adoptive parents of a child under two, and commissioning parents under a surrogacy agreement, also have this leave, and two of them share it. The Court found the age limit for adoption unconstitutional too, but it stays in place while Parliament has time to act.
+
+## Pay and UIF
+
+The Court's wording leaves benefits to the Unemployment Insurance Act, and it did not rewrite that Act. See [UIF maternity benefits](/za/work-and-benefits/government-payments/uif-maternity-benefits-south-africa/) for what the fund pays.
+
+## Safe work and who is covered
+
+If you are pregnant or nursing, section 26 of the Act says you may not be given work that is a risk to you or your child. The Defence Force, the intelligence agency, the Secret Service and unpaid charity volunteers are outside the Act. The Department of Employment and Labour's maternity guide, last modified in 2014, describes the earlier leave rules.
+",Maternity and Parental Leave South Africa,"Parental leave in South Africa: {fact:za_ml_shared} shared where both parents work, or {fact:za_ml_months} for a single parent. When it starts and UIF too."

@@ -148,6 +148,12 @@ const FACT_SOURCE_ALLOWLIST = [
     // states what deposits are insured and the amount. Read from the Mac and the server on 4 Dec 2026. Licence is NULL
     // (not verified).
     'sdic.org.sg'             => null,
+    // The Southern African Legal Information Institute, added 28 Dec 2026 on Richard's instruction, for South African
+    // court judgments. First use: Van Wyk v Minister of Employment and Labour [2025] ZACC 20 (parental leave), whose
+    // interim wording of the Basic Conditions of Employment Act is on no government page. NOT a government site.
+    // It reads from the Mac but answered HTTP 403 to the server on 28 Dec 2026, so the server's nightly checks
+    // cannot re-read it: check these sources from the Mac. Licence is NULL (not verified).
+    'saflii.org'              => null,
 ];
 
 /**
