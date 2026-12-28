@@ -276,6 +276,27 @@ Things to know:
 - Cards that render a unit (a years, weeks or days fact) are written around so the unit is not repeated.
 - The CCB reduction percentages by number of children are not cards and are not typed: the text says the percentage rises with the number of children.
 
+## Second batch: United States (10), written 28 Dec 2026
+
+Asked for by Richard as "10 new articles for us". Topics chosen from the US fact pages the first batch did not use; no Search Console or search-result check was made. Federal rules only. Sources read live from the Mac (irs.gov, ssa.gov, dol.gov). Imported on MAMP (ids 81 to 90). Richard approved all ten on 28 Dec 2026; one commit each, pushed, and imported on the server with `--reviewed` the same day (10 new, 0 errors; server ids also 81 to 90). They release through `drip_articles` (#7). No new facts were needed. CSVs are `data/imports/archive/articles-us-<slug>-2026-12.csv`. Near-copy check run on all ten after rewriting: no warnings.
+
+| MAMP id | Slug | Links to |
+|---|---|---|
+| 81 | `401k-ira-and-simple-ira-contribution-limits` | 401(k), IRA, SIMPLE IRA limits |
+| 82 | `early-retirement-withdrawals-and-required-minimum-distributions` | Early withdrawal tax, RMDs |
+| 83 | `how-federal-tax-brackets-work` | Income tax rates, Standard deduction, Capital gains tax |
+| 84 | `is-social-security-taxable` | Taxation of benefits, Tips/overtime/senior deductions |
+| 85 | `minimum-wage-and-overtime-rules` | Federal minimum wage, Overtime pay |
+| 86 | `ssdi-vs-ssi-differences` | SSDI (SGA), SSI |
+| 87 | `standard-deduction-or-itemized-deductions` | Standard deduction, Mortgage interest, Medical expenses, Charity |
+| 88 | `tax-breaks-for-college-costs` | Education credits, Student loan interest |
+| 89 | `tax-credits-for-families-with-children` | Child Tax Credit, EITC, Care credit |
+| 90 | `tax-extension-and-late-penalties` | Filing extensions, Late penalties |
+
+Things to know:
+- The Saver's Credit is left out: the IRS release of 12 Nov 2026 gives its 2027 income limits for contributions made to ABLE accounts after 31 Dec 2026, so the US Saver's Credit page needs checking.
+- Typed legal figures with no card: bracket rates 10% to 37%, age 59 and a half, 55, SIMPLE IRA 25% in the first two years, 6% excess IRA tax, 50% and 85% taxable shares, ages for the credits, youth wage age 20 and 90 days, 2025 to 2028 for the deductions.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
