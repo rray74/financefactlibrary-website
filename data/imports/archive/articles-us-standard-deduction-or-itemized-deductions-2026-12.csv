@@ -1,0 +1,44 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,standard-deduction-or-itemized-deductions,Standard deduction or itemized deductions: how the choice works,"What separates the standard deduction from itemizing, which expenses can be listed, who is not allowed the flat amount, and what you can deduct either way.",Standard Deduction vs Itemizing,"You deduct either a flat standard amount or your listed expenses, not both. See which costs can be itemized and which deductions apply whichever you use.","A federal return lets you subtract either the standard deduction or your itemized deductions from income, but not both. The standard deduction is a flat amount. Itemizing means listing particular expenses on Schedule A, and it gives the bigger reduction only when the total you are allowed to list is larger than the flat amount.
+
+## How big is the standard deduction?
+
+For tax year {tax_year} the basic amounts are {fact:us_sd_single} for single filers and married people filing separately, {fact:us_sd_joint} for married couples filing jointly, and {fact:us_sd_hoh} for heads of household. People who are 65 or older, or blind, get an additional amount on top. If someone else can claim you as a dependent, your standard deduction may be smaller. The [Standard Deduction](/us/tax/income-tax/standard-deduction-united-states/) page has more.
+
+## Who cannot take it?
+
+Some people have to itemize or go without. They include:
+
+- a married person filing separately whose spouse itemizes
+- anyone whose return covers less than a full year after switching accounting period
+- people who had nonresident or dual-status alien standing at some point in the year, with limited exceptions.
+
+## What can be itemized?
+
+Each kind of expense has its own limits. The main headings are home costs (mortgage interest and property taxes), health bills, donations, other state and local taxes on income or sales, and some losses from disasters or gambling.
+
+**Mortgage interest** qualifies if the home you live in, or a second one, stands as security for the debt. Interest is deductible on up to {fact:us_mid_limit} of borrowing for a home bought after December 15, 2017 ({fact:us_mid_limit_mfs} each for spouses who file separate returns). Older loans can have a higher limit: see [Mortgage Interest Deduction](/us/mortgages-and-property/tax-for-homeowners/mortgage-interest-deduction/).
+
+**Medical expenses** count only for the part above {fact:us_med_pct} of your adjusted gross income, and only for costs that insurance or another source did not repay. The [Medical Expense Deduction](/us/tax/income-tax/medical-expense-deduction/) page covers what qualifies.
+
+**Gifts to charity** have to go to a qualified organization. Money given to an individual does not count. Keep a bank record or a receipt for every cash gift, and get a written acknowledgment for any gift of {fact:us_char_ack} or more.
+
+## What can you deduct without itemizing?
+
+Some deductions are open to people who take the flat amount:
+
+- cash gifts to certain qualified charities, up to {fact:us_char_nonitem}, or {fact:us_char_nonitem_joint} on a joint return, as described on the [Charitable Contribution Deduction](/us/tax/income-tax/charitable-contribution-deduction/) page
+- student loan interest
+- the extra deduction for people 65 and older, up to {fact:us_wftc_senior_max} each, which phases out as income rises and runs for tax years 2025 through 2028
+- qualifying car loan interest, up to {fact:us_wftc_car_max} a year, for the same tax years and also subject to an income limit.
+
+## What this guide doesn't cover
+
+This guide leaves out the limits on state and local taxes, business deductions, casualty losses in detail, and state income tax returns, which have their own rules.
+","Internal Revenue Service: Topic no. 501, Should I itemize? | https://www.irs.gov/taxtopics/tc501
+Internal Revenue Service: Topic no. 551, Standard deduction | https://www.irs.gov/taxtopics/tc551
+Internal Revenue Service: Topic no. 505, Interest expense | https://www.irs.gov/taxtopics/tc505
+Internal Revenue Service: Topic no. 502, Medical and dental expenses | https://www.irs.gov/taxtopics/tc502
+Internal Revenue Service: Topic no. 506, Charitable contributions | https://www.irs.gov/taxtopics/tc506
+Internal Revenue Service: Working Families Tax Cuts: Tax deductions for working Americans and seniors | https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors
+Internal Revenue Service: IRS releases tax inflation adjustments for tax year 2027 | https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",/us/tax/income-tax/standard-deduction-united-states/|/us/mortgages-and-property/tax-for-homeowners/mortgage-interest-deduction/|/us/tax/income-tax/medical-expense-deduction/|/us/tax/income-tax/charitable-contribution-deduction/,published
