@@ -1,0 +1,45 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,claiming-tax-back-health-remote-working-and-donations,"Claiming tax back: health expenses, remote working and charity donations","Which everyday costs can bring tax relief in Ireland, who receives the money and how to claim health expenses, remote working costs and charitable donations.",Claim Tax Back in Ireland: What Counts,"Health costs, remote working bills and charity donations can carry tax relief in Ireland. See what qualifies, who gets it and how far back you can claim.","Health expenses and remote working costs can bring money back to you through your income tax return. Donations to charity carry relief too, but it goes to the charity and not to you. In each case the relief depends on tax you have paid.
+
+## Health expenses
+
+[Health Expenses Relief](/ie/tax/tax-reliefs/health-expenses-relief-ireland/) covers costs you paid for yourself, a family member or anyone else. For most costs the rate of relief is {fact:ie_he_rate}. Nursing home fees are the exception: they can be relieved at your own top rate of income tax, as far as {fact:ie_he_nursing}.
+
+Care from a registered doctor or dentist counts, along with hospital treatment, maternity care, IVF, ambulance transport and non-routine dental work. Medicines, physiotherapy and appliances such as hearing aids count when a practitioner prescribes or recommends them.
+
+Revenue rules out everyday dentistry, ordinary sight tests and cosmetic treatment. So is anything an insurer, the HSE or a compensation payment has covered or will cover.
+
+## Working from home
+
+[Remote Working Relief](/ie/tax/tax-reliefs/remote-working-relief-ireland/) applies to the electricity, heating and broadband bills of people who work from home for substantial periods. It does not cover work taken home outside normal hours.
+
+{fact:ie_rwr_pct} of those bills can be attributed to remote working, scaled by the number of days you worked from home. The share you can claim is then relieved at the top rate of income tax that you pay. Anything your employer paid towards these costs is taken off. Separately, an employer may give remote workers as much as {fact:ie_rwr_employer} for each day at home, free of tax.
+
+## Donations to charity
+
+[Charitable Donation Relief](/ie/tax/tax-reliefs/charitable-donation-relief-ireland/) works differently. The approved body claims the relief, at {fact:ie_cd_rate}, if you authorise it with a certificate. The donation has to be at least {fact:ie_cd_min}, in money or quoted securities, with nothing given back to you.
+
+Because the refund is taken from tax you paid, it reduces the other PAYE refunds you can claim for that year, such as for health expenses or rent.
+
+## How do you claim?
+
+- PAYE taxpayers use myAccount, either during the year or in the return after it ends.
+- Self-assessed people include the claim in their return on the Revenue Online Service.
+- For donations, you send the charity an annual certificate or an enduring certificate lasting {fact:ie_cd_enduring}.
+
+Health expenses can be claimed for {fact:ie_he_years} back, one year at a time. If care was given in one year and paid for in the next, you can choose which year to claim it in.
+
+## Which records do you keep?
+
+Revenue can ask to see evidence. Keep original receipts for health expenses for six years. For remote working, you can upload receipts and bill images, and if you don't, keep the originals for {fact:ie_rwr_keep}.
+
+## What this guide doesn't cover
+
+It leaves out tax credits that depend on family circumstances, pension contributions and relief on rent.","Revenue | https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/index.aspx
+Revenue | https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/what-are-qualifying-expenses.aspx
+Revenue | https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/health-and-age/health-expenses/how-do-you-claim-health-expenses.aspx
+Revenue | https://www.revenue.ie/en/jobs-and-pensions/eworking/index.aspx
+Revenue | https://www.revenue.ie/en/jobs-and-pensions/eworking/how-to-claim.aspx
+Revenue | https://www.revenue.ie/en/jobs-and-pensions/eworking/calculate-allowable-remote-working-costs.aspx
+Revenue | https://www.revenue.ie/en/jobs-and-pensions/eworking/allowance-paid.aspx
+Revenue | https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/donations-and-covenants/charitable-donations/index.aspx",/ie/tax/tax-reliefs/health-expenses-relief-ireland/|/ie/tax/tax-reliefs/remote-working-relief-ireland/|/ie/tax/tax-reliefs/charitable-donation-relief-ireland/,published
