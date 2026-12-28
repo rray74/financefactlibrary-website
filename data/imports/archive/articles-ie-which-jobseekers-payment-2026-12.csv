@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,which-jobseekers-payment-applies-in-ireland,"Jobseeker's payments in Ireland: Pay-Related Benefit, Benefit or Allowance","Ireland has three main payments for people out of work. What separates them: how you worked, what PRSI you have paid and whether your means are tested.",Which Jobseeker Payment Applies to You?,"Compare Jobseeker's Pay-Related Benefit, Jobseeker's Benefit and Jobseeker's Allowance: who each is for, the PRSI needed and whether means are tested.","Which payment applies depends on two things: the kind of work you did and your social insurance record. If you have lost all your work and your Pay Related Social Insurance (PRSI) record is long enough, the one to look at is Jobseeker's Pay-Related Benefit. Part-time, casual and seasonal workers look to Jobseeker's Benefit. People without the contributions, or whose benefit has run out, may qualify for the means-tested [Jobseeker's Allowance](/ie/work-and-benefits/government-payments/jobseekers-allowance-ireland/).
+
+## The three side by side
+
+| | Pay-Related Benefit | Jobseeker's Benefit | Jobseeker's Allowance |
+|---|---|---|---|
+| Based on | PRSI and past earnings | PRSI | A means test |
+| Typical claimant | Fully unemployed | Part-time, casual, short-time or seasonal | Not eligible for the other two |
+| How long | Up to {fact:ie_jprb_weeks_long} | {fact:ie_jb_months_short} or {fact:ie_jb_months_long} | While the conditions are met |
+
+## Jobseeker's Pay-Related Benefit
+
+This covers anyone whose job ended on 28 March 2025 or later. You need {fact:ie_jb_contribs} paid at Class A, H or P, with some of them recent.
+
+The weekly amount is a share of your earlier average earnings, subject to a ceiling. With five or more years of contributions it starts at {fact:ie_jprb_rate1}, up to {fact:ie_jprb_cap1}, and steps down twice over the claim. With two to five years it is {fact:ie_jprb_rate3}, up to {fact:ie_jprb_cap3}, for {fact:ie_jprb_weeks_short}. A minimum of {fact:ie_jprb_min} applies. The [Jobseeker's Benefit](/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/) page sets out each step.
+
+## Jobseeker's Benefit
+
+This one also covers retained fire-fighters, people whose work follows the school year, and those who last worked before 28 March 2025. The full rate is {fact:ie_jb_full} a week, with lower rates for average weekly earnings under {fact:ie_jb_earn_t3}. You must be without work on at least four days in seven.
+
+## Jobseeker's Allowance
+
+The department looks at your household's income, savings, investments and property other than your home, including a partner's income. A single person aged 25 or over with no means receives {fact:ie_jsa_rate} a week. Most people aged 18 to 24 get {fact:ie_jsa_u25}. You also need to be habitually resident in Ireland, which means living here with close links to the country.
+
+You can choose the allowance even if you qualify for one of the benefits, which can matter where it would pay more.
+
+## Conditions they share
+
+For all three you need to be able to work, available for full-time work and genuinely looking for it. Self-employed people on the allowance are treated differently on days of work. Getting redundancy money does not count against you for the Pay-Related Benefit. The department asks for Pay-Related Benefit applications within six weeks of the job ending.
+
+## What this guide doesn't cover
+
+It leaves out Jobseeker's Benefit for the Self-Employed, training supports and the payment for people who retire at 65.","Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/jobseekers-pay-related-benefit/
+Department of Social Protection | https://www.gov.ie/en/service/1221b0-jobseekers-benefit/
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/jobseekers-allowance/",/ie/work-and-benefits/government-payments/jobseekers-benefit-ireland/|/ie/work-and-benefits/government-payments/jobseekers-allowance-ireland/,published
