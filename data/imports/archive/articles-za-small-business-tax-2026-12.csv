@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,small-business-tax-in-south-africa-turnover-tax-sbc-and-vat,"Small business tax in South Africa: turnover tax, SBC rates and VAT","A small business may pay turnover tax on its sales, small business corporation rates on its profit or the standard company rate, with VAT on top.",Small Business Tax in South Africa,"Turnover tax works on sales, small business corporation rates work on profit and VAT registration depends on supplies. See who can use each one.","How a small business is taxed depends on its size and how it is set up. A micro business can choose turnover tax on its sales. A qualifying company can pay the lower small business corporation rates on its profit. Other companies pay {fact:za_cit_rate}, and VAT is a separate matter.
+
+## How does turnover tax work?
+
+Turnover tax is charged on total sales instead of profit. One payment on sales takes the place of the separate taxes on profit, gains and dividends, and of provisional tax and VAT. No tax is due on turnover up to {fact:za_tt_b1_top}. Above that the rate steps up from {fact:za_tt_r1} to a top rate of {fact:za_tt_r3}. It is open to businesses with yearly turnover of no more than {fact:za_tt_limit}, including sole traders, partnerships, close corporations, companies and co-operatives.
+
+## Who is shut out of turnover tax?
+
+Meeting the turnover limit is not enough on its own. A business can be excluded if more than 20% of its receipts come from professional services such as accounting or consulting, or more than 20% from investment income such as rent and dividends. Personal service providers and labour brokers are out, as is a company with a shareholder who is not a natural person.
+
+Registration is optional. A business that is just starting applies within two months, and an existing one before its tax year begins. Two payments are made during the year, followed by a final return. See [Turnover Tax](/za/tax/business-taxes/turnover-tax-south-africa/).
+
+## What are small business corporation rates?
+
+A company that qualifies pays nothing on taxable income up to {fact:za_sbc_b1_top}, then rates that rise from {fact:za_sbc_r1} to {fact:za_sbc_r3}. To qualify:
+
+- every shareholder or member is a natural person
+- gross income is no more than {fact:za_sbc_gross}
+- the business is neither a holding company nor one that mainly sells its owners' personal services
+
+The bands are on the [Company and Small Business Corporation Tax](/za/tax/business-taxes/company-and-small-business-tax-south-africa/) page.
+
+## When must a business register for VAT?
+
+Registration is compulsory once taxable supplies pass {fact:za_vat_reg} a year. A business with more than {fact:za_vat_vol} may register by choice. A registered business adds VAT at {fact:za_vat_rate} to taxable sales, deducts the VAT it paid on its purchases and pays SARS the difference. A turnover tax business can also be registered for VAT. See [Value-Added Tax](/za/tax/consumption-taxes/vat-south-africa/).
+
+## What this guide doesn't cover
+
+This guide leaves out payroll taxes, Special Economic Zone conditions, zero-rated and exempt supplies and the tax on money an owner takes out of the business.","South African Revenue Service: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/
+South African Revenue Service: Value-Added Tax | https://www.sars.gov.za/tax-rates/value-added-tax/",/za/tax/business-taxes/turnover-tax-south-africa/|/za/tax/business-taxes/company-and-small-business-tax-south-africa/|/za/tax/consumption-taxes/vat-south-africa/,published
