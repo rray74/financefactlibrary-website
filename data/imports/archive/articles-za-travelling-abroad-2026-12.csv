@@ -1,0 +1,43 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,duty-free-allowance-and-air-passenger-tax-for-travellers,Duty-free allowance and air passenger tax: what travellers pay,"Returning travellers can bring in goods within set allowances, and flights out of the country carry a passenger tax collected by the airline.",Duty-Free Allowance in South Africa,"You can bring back goods worth up to {fact:za_df_value} with no duty or VAT, within conditions. See the drink and tobacco limits, flat rate and flight tax.","A traveller arriving from abroad can bring in goods worth up to {fact:za_df_value} without duty or VAT. Separate limits cover drink, tobacco and perfume. Flying out of the country also carries a tax.
+
+## When can you use the duty-free allowance?
+
+You need to have been away for at least {fact:za_df_hours}, and you can use it once in {fact:za_df_days}. Each person has their own, including children for goods meant for their own use, and travellers cannot pool allowances to cover one item. The goods must be for your own use or for gifts. Commercial goods and things carried for someone else do not qualify. Crew members get {fact:za_df_crew}.
+
+## What drink, tobacco and perfume can you bring?
+
+These come on top of the main allowance:
+
+| Type | Limit for each person |
+|---|---|
+| Smoking | {fact:za_df_cigs}, plus {fact:za_df_cigars}, plus loose tobacco (pipe or rolling) to a total of 250 g |
+| Drink | Wine: {fact:za_df_wine}. Spirits, beer and the rest: 1 litre in all |
+| Scent | Perfume: 50 ml. Eau de toilette: 250 ml |
+
+Under-18s get no tobacco or alcohol allowance. Anything over a limit is charged full duty and VAT.
+
+## What if your goods are worth more?
+
+A further {fact:za_df_flat_limit} of goods can be charged at a flat {fact:za_df_flat_rate} duty with no VAT. You can ask, before the assessment, for the normal duty and VAT rates instead. A single item worth more than {fact:za_df_flat_limit} loses both allowances and is charged on its full value.
+
+Arrivals from Southern African Customs Union countries pay no customs duty and are free of VAT on goods up to {fact:za_df_sacu_vat}, after the same absence and once in the same period. The flat rate is not open to them. See [Duty-Free Allowances for Travellers](/za/tax/travel-taxes/duty-free-allowances-travellers-south-africa/).
+
+## What about things you take with you?
+
+Your own belongings can come back free of duty if they can be shown to be the same ones that left. Residents can register valuables with Customs before leaving, which helps prove it.
+
+## What is air passenger tax?
+
+It is charged on international departures by air, not on domestic flights. The airline collects it and pays SARS:
+
+- {fact:za_apt_beln} for flights to Botswana, eSwatini, Lesotho and Namibia
+- {fact:za_apt_intl} for other international flights
+
+The [Tax on International Air Travel](/za/tax/travel-taxes/international-air-travel-tax-south-africa/) page has more.
+
+## What this guide doesn't cover
+
+This guide leaves out restricted and prohibited goods, currency limits, parcels and freight and how to fill in a traveller declaration.","South African Revenue Service: Guide to Duty Free Allowances for Travellers | https://www.sars.gov.za/guide-to-duty-free-allowances-for-travellers/
+South African Revenue Service: Air Passenger Tax | https://www.sars.gov.za/types-of-tax/air-passenger-tax/
+South African Revenue Service: Other Taxes | https://www.sars.gov.za/tax-rates/other-taxes/",/za/tax/travel-taxes/duty-free-allowances-travellers-south-africa/|/za/tax/travel-taxes/international-air-travel-tax-south-africa/,published
