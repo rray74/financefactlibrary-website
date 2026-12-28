@@ -1,0 +1,38 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,sick-pay-illness-benefit-and-invalidity-pension,"Off work sick in Ireland: sick pay, Illness Benefit and Invalidity Pension","What you can be paid when illness keeps you from work in Ireland, from the first days paid by your employer to the longer-term payments based on your PRSI.",Sick Pay and Illness Benefit in Ireland,"Employers pay statutory sick leave for {fact:ie_ssl_days} a year. Longer illness may bring Illness Benefit, and lasting illness Invalidity Pension. See how they fit.","Support while sick comes in stages. Your employer pays [statutory sick leave](/ie/work-and-benefits/pay-and-leave/statutory-sick-leave-ireland/) for the first days. For a longer short-term illness there is [Illness Benefit](/ie/work-and-benefits/government-payments/illness-benefit-ireland/) from the Department of Social Protection. When an illness or disability lasts, [Invalidity Pension](/ie/work-and-benefits/disability-and-caring/invalidity-pension-ireland/) may follow.
+
+## What does your employer pay?
+
+Employees have {fact:ie_ssl_days} of paid sick leave in a calendar year, at {fact:ie_ssl_pct} of usual daily earnings and no more than {fact:ie_ssl_cap} a day. You need {fact:ie_ssl_service} of continuous service and a medical certificate. Unused days lapse at the end of the year.
+
+A contract or company scheme that is more generous applies in place of the statutory one.
+
+## When does Illness Benefit come in?
+
+You don't need to claim it for an illness that stays within your statutory sick leave days. Otherwise a claim is expected within {fact:ie_ib_claim_weeks} of becoming ill, whether or not your employer is paying you.
+
+No Illness Benefit is paid for the first {fact:ie_ib_waiting}, not counting Sunday as one of them. There are four weekly rates, from {fact:ie_ib_rate_low} to {fact:ie_ib_rate_top}, set by your average weekly earnings in the relevant tax year. In practice that means the year before last.
+
+You need {fact:ie_ib_prsi_total} of paid PRSI at Class A, E, H or P since starting work, plus a further test on recent years.
+
+## And if the illness lasts?
+
+Invalidity Pension requires that you have been unable to work for {fact:ie_inv_incap} and are likely to stay unable for at least as long again, or that you are permanently unable to work. It pays {fact:ie_inv_rate} a week, with possible increases for an adult and children.
+
+It needs {fact:ie_inv_paid} paid since you entered social insurance, together with {fact:ie_inv_recent} paid or credited in a recent year. Only Classes A, E, H and S count.
+
+Other routes open after more than six months on Illness Benefit: Partial Capacity Benefit for people returning to work with reduced capacity, and Disability Allowance.
+
+## Are these payments taxed?
+
+Illness Benefit and Invalidity Pension are taxable. The department pays them without deducting tax and tells Revenue, which collects anything due. Neither has PRSI or Universal Social Charge taken from it.
+
+## What if you don't qualify?
+
+If your income doesn't meet your needs while you wait for a decision, basic Supplementary Welfare Allowance may be available. It is a weekly payment for people without enough to live on.
+
+## What this guide doesn't cover
+
+It leaves out injuries caused at work, which have their own scheme, and Disability Allowance rules.","Workplace Relations Commission | https://www.workplacerelations.ie/en/what_you_should_know/leave/sick-leave/
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/illness-benefit/
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/invalidity-pension/",/ie/work-and-benefits/pay-and-leave/statutory-sick-leave-ireland/|/ie/work-and-benefits/government-payments/illness-benefit-ireland/|/ie/work-and-benefits/disability-and-caring/invalidity-pension-ireland/,published
