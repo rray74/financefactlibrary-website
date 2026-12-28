@@ -1,0 +1,42 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,tax-on-savings-interest-and-deposit-protection,Savings in Ireland: tax on interest and how deposits are protected,"What happens to interest on Irish savings, who can receive it without tax taken off, how foreign accounts are treated and what protects your deposit.",DIRT and Deposit Protection in Ireland,"Irish banks take DIRT of {fact:ie_dirt_rate} from deposit interest, and deposits are protected up to {fact:ie_dgs_limit} per person at each institution. See who is exempt.","Interest on an Irish deposit account reaches you after [Deposit Interest Retention Tax](/ie/tax/savings-tax/deposit-interest-retention-tax-ireland/) (DIRT) of {fact:ie_dirt_rate} has been taken off. The money itself is covered by the [Deposit Guarantee Scheme](/ie/savings-and-investments/savings-and-interest-rates/deposit-guarantee-scheme-ireland/) up to {fact:ie_dgs_limit} per person at each institution.
+
+## Is DIRT the end of the matter?
+
+DIRT is a final tax on the interest, and Universal Social Charge (USC) is not charged on it. Pay Related Social Insurance (PRSI) may apply in some cases.
+
+The interest still goes on your tax return, as the amount earned before DIRT was deducted. PAYE taxpayers can use Form 12 in myAccount when their taxable non-PAYE income, this interest included, is under {fact:ie_dirt_selfassess}. Once it reaches that figure, the route is self-assessment and a Form 11 instead.
+
+## Who can get interest without DIRT?
+
+You can ask for interest to be paid in full by making a declaration. It is open where you, or your spouse or civil partner, can be described in one of these ways:
+
+- has reached {fact:ie_dirt_exempt_age} and has income for the whole year, interest counted, below the exemption limit
+- has a permanent physical or mental incapacity
+
+The exemption also reaches some money paid out under the CervicalCheck and Mother and Baby Institutions schemes. Accounts of non-residents who meet the conditions are outside DIRT too.
+
+The age route has a form (DE1) that goes to your bank or credit union. The incapacity route uses Form DE2, which goes to Revenue.
+
+## Accounts abroad are treated differently
+
+Nothing is necessarily deducted for you, so you declare the interest yourself. Interest from another EU country is taxed at the DIRT rate, but a higher rate of {fact:ie_dirt_late_rate} applies if it isn't returned on time.
+
+## What does the guarantee cover?
+
+If a bank, credit union or building society that the Central Bank of Ireland has authorised is unable to give savers their money back, the scheme pays them. It covers current accounts, deposit accounts and share accounts held by eligible depositors.
+
+The limit applies to each person at each institution. Two accounts at one bank share a single limit, while money at separate institutions is protected at each of them.
+
+## Who runs it and who pays for it?
+
+The Central Bank of Ireland administers the scheme. The money for it comes from the credit institutions it covers. An institution authorised in another EU country belongs to that country's scheme, not the Irish one, even if it takes deposits from people in Ireland.
+
+## What this guide doesn't cover
+
+It doesn't cover investment funds, shares or life assurance products, and it doesn't compare accounts or rates.","Revenue | https://www.revenue.ie/en/additional-incomes/dirt/what-dirt-rate-is-applicable.aspx
+Revenue | https://www.revenue.ie/en/additional-incomes/dirt/who-is-exempt-from-dirt.aspx
+Revenue | https://www.revenue.ie/en/additional-incomes/dirt/how-do-you-declare-deposit-interest.aspx
+Revenue | https://www.revenue.ie/en/additional-incomes/dirt/index.aspx
+Central Bank of Ireland | https://www.centralbank.ie/consumer-hub/deposit-guarantee-scheme
+Central Bank of Ireland | https://www.centralbank.ie/consumer-hub/explainers/what-compensation-schemes-protect-consumers-of-authorised-firms",/ie/tax/savings-tax/deposit-interest-retention-tax-ireland/|/ie/savings-and-investments/savings-and-interest-rates/deposit-guarantee-scheme-ireland/,published
