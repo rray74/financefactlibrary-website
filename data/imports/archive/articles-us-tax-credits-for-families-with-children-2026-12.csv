@@ -1,0 +1,42 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,tax-credits-for-families-with-children,"Tax credits for families: Child Tax Credit, EITC, and child care","How the Child Tax Credit, the Earned Income Tax Credit, and the child and dependent care credit differ, who qualifies for each, and which can lead to a refund.",Tax Credits for Families With Children,"Three federal credits can cut a family's tax bill: the Child Tax Credit, the EITC, and the care credit. See who qualifies and which ones can pay a refund.","Three federal credits matter to many families: the Child Tax Credit, the Earned Income Tax Credit (EITC), and the Child and Dependent Care Credit. Each has its own tests. The EITC and part of the Child Tax Credit can be refunded to you, while the care credit can only reduce tax you owe.
+
+## Who counts for the Child Tax Credit?
+
+A qualifying child is under 17 at the end of the year, has a Social Security number valid for work, lives with you for more than half the year, and is claimed as your dependent. The child must be a close relative of the kinds the IRS lists, such as a son, daughter, stepchild, foster child, sibling, or grandchild, and must not have provided more than half of their own support. A citizenship or residency test and a limit on filing a joint return also apply.
+
+The maximum for tax year 2027 is {fact:us_ctc_max} per child. You get the full credit with income up to {fact:us_ctc_phase_single}, or {fact:us_ctc_phase_joint} on a joint return, and may get a partial credit above that.
+
+The **Additional Child Tax Credit** is the refundable part, up to {fact:us_ctc_refundable} per child for tax year 2027. It generally needs earned income of at least {fact:us_ctc_earned_min}, although families with three or more qualifying children may get it with less. A dependent who does not qualify for the Child Tax Credit may still bring a Credit for Other Dependents of up to {fact:us_ctc_odc}. See the [Child Tax Credit](/us/work-and-benefits/tax-credits/child-tax-credit/) page.
+
+## Who can claim the EITC?
+
+The EITC is for workers with low to moderate income. You need earned income, investment income no higher than {fact:us_eitc_inv}, a valid Social Security number, and to have been a U.S. citizen or resident alien from January through December. How much you get turns on how many children qualify, how you file, and what you earn. For tax year 2026:
+
+| Qualifying children | Maximum credit | AGI limit, single and most others | AGI limit, married filing jointly |
+|---|---|---|---|
+| None | {fact:us_eitc_max0} | {fact:us_eitc_agi0_s} | {fact:us_eitc_agi0_j} |
+| One | {fact:us_eitc_max1} | {fact:us_eitc_agi1_s} | {fact:us_eitc_agi1_j} |
+| Two | {fact:us_eitc_max2} | {fact:us_eitc_agi2_s} | {fact:us_eitc_agi2_j} |
+| Three or more | {fact:us_eitc_max3} | {fact:us_eitc_agi3_s} | {fact:us_eitc_agi3_j} |
+
+You can claim it without a child if you are at least 25 and under 65, lived in the United States for more than half the year, and are not someone else's dependent or qualifying child. The [Earned Income Tax Credit](/us/work-and-benefits/tax-credits/earned-income-tax-credit/) page sets out the rules.
+
+## When does child care count?
+
+The point of the care credit is work: it applies to care you paid for in order to hold or seek a job (both spouses, on a joint return). The person cared for is generally a child under 13, or a spouse or dependent who cannot care for themselves. You have to name the care provider on your return, and payments to your spouse, your dependent, or your own child under 19 do not count.
+
+The costs that count are capped: {fact:us_cdcc_expenses_one} where one person is cared for and {fact:us_cdcc_expenses_two} where there are more. The credit is a percentage of those costs, from {fact:us_cdcc_rate_max} at the lowest incomes down to {fact:us_cdcc_rate_min}. The [Child and Dependent Care Credit](/us/work-and-benefits/tax-credits/child-and-dependent-care-credit/) page shows where the percentage falls.
+
+## Why might a refund arrive later?
+
+By law, the IRS cannot issue a refund before mid-February on a return that claims the EITC or the Additional Child Tax Credit. The hold applies to the whole refund.
+
+## What this guide doesn't cover
+
+This guide leaves out the adoption and education credits, special EITC rules for military, clergy, and people with disabilities, and state credits.
+","Internal Revenue Service: Child Tax Credit and Credit for Other Dependents | https://www.irs.gov/credits-deductions/individuals/child-tax-credit
+Internal Revenue Service: Who qualifies for the Earned Income Tax Credit | https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc
+Internal Revenue Service: Earned income and EITC tables | https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables
+Internal Revenue Service: Child and Dependent Care Credit information | https://www.irs.gov/credits-deductions/individuals/child-and-dependent-care-credit-information
+Internal Revenue Service: IRS releases tax inflation adjustments for tax year 2027 | https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",/us/work-and-benefits/tax-credits/child-tax-credit/|/us/work-and-benefits/tax-credits/earned-income-tax-credit/|/us/work-and-benefits/tax-credits/child-and-dependent-care-credit/,published
