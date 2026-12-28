@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,tax-on-property-in-south-africa-buying-renting-and-selling,"Tax on property in South Africa: buying, renting out and selling","Three taxes can touch a property: transfer duty when you buy it, income tax on any rent and capital gains tax on the profit when you sell.",Tax on Property in South Africa,"Property can bring transfer duty when you buy, income tax on rent and capital gains tax when you sell. See how each one works and what is left out.","Tax can arise at three points in owning property in South Africa. Buying can bring transfer duty, letting brings income tax on the rent and selling can bring capital gains tax on the profit.
+
+## Do you pay transfer duty when you buy?
+
+Transfer duty applies to a property purchase that is not subject to VAT. Nothing is payable on a value up to {fact:za_td_b0_top}. Above that the duty is charged in bands, each rate applying only to the slice of value inside its band, and the rates climb to {fact:za_td_r5} on value above {fact:za_td_b4_top}. The [Transfer Duty](/za/mortgages-and-property/buying-a-home/transfer-duty-south-africa/) page sets out every band.
+
+## How is rent taxed?
+
+Rent from a house, a room, a garden flat or a holiday let is added to your other income and taxed at your income tax rates. Costs of earning it during the letting come off first. Examples are:
+
+- bond interest and municipal rates
+- insurance on the building, though not on your contents or bond insurance
+- agents' fees, advertising, security and levies
+- repairs to the part that is let
+
+An improvement is treated differently from a repair. It cannot be set against rent, but its cost can be added to the base cost of the property, which shrinks the gain on a later sale. If you let part of your home, shared costs are split by floor area. A loss can reduce tax on other income unless anti-avoidance rules ring-fence it. SARS also needs to accept that the letting is a real trade. The [Tax on Rental Income](/za/tax/income-tax/tax-on-rental-income-south-africa/) page lists what counts.
+
+A couple married in community of property, with the property in their joint estate, each report {fact:za_rent_split} of the result.
+
+## What tax is due when you sell?
+
+A profit on a sale is a capital gain. It does not have its own tax rate. Instead {fact:za_cgt_incl_ind} of an individual's net gain joins their taxable income. Two amounts reduce it first:
+
+- the first {fact:za_cgt_residence} of the gain on your main home is left out
+- an annual exclusion of {fact:za_cgt_aex} then applies to your total gains and losses for the year
+
+The sale counts from the date the agreement is signed, not the date the transfer is registered, and that date decides the tax year. More detail is on the [Capital Gains Tax](/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/) page.
+
+## Does using a room as a home office matter?
+
+It can. Where part of your home has served as a home office, that share of the gain loses the main home exclusion. The split depends on the floor area and on how long the room was used that way.
+
+## What this guide doesn't cover
+
+This guide leaves out VAT on property sales, homes held by companies or trusts, the extra rules for sellers who are not tax residents and the costs of conveyancing and bond registration.","South African Revenue Service: Transfer Duty | https://www.sars.gov.za/tax-rates/transfer-duty/
+South African Revenue Service: Tax on rental income | https://www.sars.gov.za/types-of-tax/personal-income-tax/tax-on-rental-income/
+South African Revenue Service: Home Office Expenses | https://www.sars.gov.za/types-of-tax/personal-income-tax/filing-season/home-office-expenses/
+South African Revenue Service: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",/za/mortgages-and-property/buying-a-home/transfer-duty-south-africa/|/za/tax/income-tax/tax-on-rental-income-south-africa/|/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,published
