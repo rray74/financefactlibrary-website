@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,tax-when-you-rent-out-property-in-singapore,Renting out property in Singapore: income tax and property tax,"What a landlord in Singapore pays when a property is let: income tax on the rent, which costs can be deducted, the deemed expenses option and the separate property tax.",Tax on Rental Income in Singapore,"Rent from a Singapore property is taxed as income. See which expenses a landlord can deduct, how deemed rental expenses work and where property tax fits.","Rent you receive from a property in Singapore is part of your income and has to be declared in your income tax return. Tax applies to what is left after allowable expenses. Property tax is a separate charge on owning the property, payable whether it is let, lived in or empty.
+
+## What counts as rent?
+
+More than the monthly figure. Payments for maintenance and for furniture and fittings are included, and so is an insurance recovery on the let property. A deposit you keep is generally taxable too, although repair costs for a tenant's damage can be claimed against it. Rent is taxed for the period in which it falls due, even if the tenant pays late. Renting out a spare room in your own home is also taxable.
+
+## How do deemed rental expenses work?
+
+For a tenanted residential property, IRAS pre-fills an expense figure of {fact:sg_rent_deemed} of the gross rent. You do not need receipts for the costs it covers, and you can claim mortgage interest in addition. The alternative is to claim what you actually spent, with tenancy agreements, bank statements, invoices and receipts to back it up. Records have to be kept for {fact:sg_rent_records}. Non-residential property has no deemed figure.
+
+## Which costs can be deducted?
+
+- Interest on the loan used to buy the property, but not repayments of the loan itself
+- Property tax and fire insurance for the rental period
+- Repairs that put the property back as it was, and upkeep such as painting and pest control
+- Agent's commission, advertising, legal fees and stamp duty for a lease of up to {fact:sg_rent_lease}
+
+Renovations, additions and improvements are not allowed. Some repair, insurance, upkeep and property tax costs for an empty period between tenants can be deducted if you made reasonable efforts to find a tenant.
+
+## What if the property is jointly owned?
+
+Each owner is taxed on their legal share of the rent, whoever actually collects it and whoever paid for the property. A rental loss is split in the same proportions.
+
+## How does property tax change when a home is let?
+
+Property tax is worked out on the Annual Value. Lower owner-occupier rates apply to one home that the owner lives in. A let home is taxed at the higher residential rates for owners who do not live there, and properties that are not residential are taxed at {fact:sg_pt_other}. See [property tax](/sg/tax/property-taxes/property-tax-singapore/).
+
+## What this guide doesn't cover
+
+It leaves out trusts, companies that let property and the stamp duty on buying. For the details of declaring rent, see [rental income tax](/sg/tax/income-tax/rental-income-tax-singapore/).
+","IRAS: Income from property rented out | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/what-is-taxable-what-is-not/income-from-property-rented-out
+IRAS: Property tax rates | https://www.iras.gov.sg/taxes/property-tax/property-owners/property-tax-rates",/sg/tax/income-tax/rental-income-tax-singapore/|/sg/tax/property-taxes/property-tax-singapore/,published
