@@ -1,0 +1,42 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,tax-extension-and-late-penalties,Tax extensions and late penalties: what an extension does and does not do,"How to get more time to file a federal return, why the payment deadline does not move, what late filing and late payment cost, and when relief is possible.",Tax Extension and Late Filing Penalties,"An extension gives more time to file, not to pay. See how to request one, what the late filing and late payment penalties are and when relief applies.","An extension gives you up to {fact:us_ext_months} more to file a federal income tax return. It does not give more time to pay. Tax still unpaid after the original due date, generally April 15, builds up interest and usually a penalty, even with an approved extension.
+
+## How do you get an extension?
+
+The request has to be made by the original due date. There are three routes:
+
+- pay some or all of the estimated tax electronically and mark the payment as being for an extension
+- file Form 4868 electronically
+- file Form 4868 on paper.
+
+The [Tax Filing Extensions](/us/tax/filing-and-paying/tax-filing-extensions/) page has more.
+
+## Do people abroad get extra time?
+
+U.S. citizens and resident aliens who live and work outside the United States and Puerto Rico, or serve in the military outside them, get {fact:us_ext_abroad_months} automatically, for both filing and payment. A statement attached to the return says why you qualify. Interest still runs from the original date. A further {fact:us_ext_extra_months} to file, though not to pay, can be requested on Form 4868.
+
+## What does filing late cost?
+
+A late return with tax owing is usually charged {fact:us_pen_file} of that tax for every month it is overdue, counting a part month as a whole one. The charge stops growing at {fact:us_pen_file_cap}. A return more than 60 days late has a minimum penalty of {fact:us_pen_min} (the figure for returns due in 2026) or all of the tax owed, whichever is less.
+
+## What does paying late cost?
+
+| Situation | Penalty per month or part month |
+|---|---|
+| Ordinary late payment | {fact:us_pen_pay} |
+| From the tenth day after the IRS warns it intends to seize property | {fact:us_pen_pay_levy} |
+| While an installment agreement is in effect, if you filed on time | {fact:us_pen_pay_plan} |
+
+The late payment penalty stops at {fact:us_pen_pay_cap}. Interest is charged as well. The IRS resets the rate every quarter, adding {fact:us_pen_interest_add} to the federal short-term rate, and interest builds on itself day by day. See [Late Filing and Payment Penalties](/us/tax/filing-and-paying/late-filing-and-payment-penalties/).
+
+Because the filing penalty is the larger one, a return filed on time with only part of the money costs less than a late return.
+
+## Can a penalty be removed?
+
+Relief may be available under First Time Abate. If not, the IRS may remove a penalty where there is reasonable cause and no willful neglect. Interest is generally not removed. Disputing a bill means contacting the IRS by the date it gives, either in writing to the issuing office or by phone.
+
+## What this guide doesn't cover
+
+This guide leaves out estimated tax penalties, business returns, combat zone and disaster postponements in detail, and state deadlines.
+","Internal Revenue Service: Topic no. 304, Extensions of time to file your tax return | https://www.irs.gov/taxtopics/tc304
+Internal Revenue Service: Topic no. 653, IRS notices and bills, penalties and interest charges | https://www.irs.gov/taxtopics/tc653",/us/tax/filing-and-paying/tax-filing-extensions/|/us/tax/filing-and-paying/late-filing-and-payment-penalties/,published
