@@ -1,0 +1,30 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,corporate-income-tax-and-start-up-exemption-singapore,Corporate income tax in Singapore and the start-up exemption,"How a Singapore company is taxed: the flat rate, the exemption for start-up companies in their early years, the partial exemption that follows and the conditions to meet.",Singapore Corporate Tax and Start-Ups,"Singapore companies pay a flat tax rate on chargeable income, reduced by exemptions. See how the start-up and partial exemptions work and who qualifies.","Singapore has one company tax rate, {fact:sg_cit_rate}, and it is charged on chargeable income. Foreign companies pay the same as local ones. Exemption schemes take a slice of that income out of tax first, so the effective bill on smaller profits is lower. Which scheme applies depends mainly on the company's age.
+
+| Scheme | First slice | Next slice |
+|---|---|---|
+| Start-up exemption | {fact:sg_cit_su_high} of the first {fact:sg_cit_su_first} | {fact:sg_cit_low} of the next {fact:sg_cit_su_next} |
+| Partial exemption | {fact:sg_cit_su_high} of the first {fact:sg_cit_pte_first} | {fact:sg_cit_low} of the next {fact:sg_cit_pte_next} |
+
+## Who can use the start-up exemption?
+
+It applies for a qualifying company's first 3 Years of Assessment. The company has to be incorporated in Singapore and tax resident there for the year. It can have no more than {fact:sg_cit_holders}, and either all of them are individuals or at least one individual holds {fact:sg_cit_holder_pct} or more of the ordinary shares.
+
+## Which companies are shut out?
+
+Investment holding companies cannot use it, and nor can companies that develop property for sale or investment. IRAS also acts against arrangements set up only to collect the exemption, such as dividing one profitable business among shell companies.
+
+## What happens after the third year?
+
+From the fourth Year of Assessment the company moves to the partial exemption, which covers a much smaller first slice at the higher percentage. The company does not apply separately: it claims either scheme inside its usual returns, which are the estimate of chargeable income and then Form C-S or Form C.
+
+## Was there a rebate as well?
+
+For the Year of Assessment 2026, which covers income earned in 2025, companies receive a rebate of {fact:sg_cit_rebate} of the tax payable. An active company that paid CPF contributions for at least one local employee in 2025 receives a cash grant of {fact:sg_cit_grant} as part of it. Rebate and grant together cannot exceed {fact:sg_cit_rebate_cap}. A shareholder who is also a director does not count as the local employee.
+
+See [corporate income tax](/sg/tax/business-tax/corporate-income-tax-singapore/) for the figures. A company making taxable sales may separately have to [register for GST](/sg/tax/consumption-tax/gst-registration-singapore/).
+
+## What this guide doesn't cover
+
+It does not cover sole proprietors and partnerships, how chargeable income is calculated, filing deadlines or industry incentives.
+","IRAS: Corporate Income Tax rate, rebates and tax exemption schemes | https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/corporate-income-tax-rate-rebates-and-tax-exemption-schemes",/sg/tax/business-tax/corporate-income-tax-singapore/|/sg/tax/consumption-tax/gst-registration-singapore/,published
