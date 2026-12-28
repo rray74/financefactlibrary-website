@@ -320,6 +320,28 @@ Things to know:
 - The Carer's Benefit earnings limit is left out (no card), as are Budget 2027 measures not in force.
 - Typed legal dates and ages with no card: 5 December 1991 and the CAT filing dates, 28 March 2025, ages 18 to 30 in the family and jobseeker texts, 30 September, the minimum wage age shares, Forms 11, 12, DE1 and DE2.
 
+## Second batch: South Africa (10), written 28 Dec 2026
+
+Asked for by Richard as "next 10 articles for SA". Topics chosen from the South African fact pages that had no guide; no Search Console or search-result check was made. Sources read live from the Mac (sars.gov.za, gov.za, labour.gov.za). Imported on MAMP (ids 101 to 110). Richard approved all ten on 28 Dec 2026; one commit each, pushed, then a server dry run (10 new, 0 errors) and the real import with `--reviewed` the same day (server ids also 101 to 110). They release through `drip_articles` (#7). No new facts were needed. About 325 to 490 words each.
+
+| MAMP id | CSV (`data/imports/archive/articles-za-<name>-2026-12.csv`) | Links to |
+|---|---|---|
+| 101 | `tax-return` | Who must submit, Filing dates, Auto-assessment |
+| 102 | `child-grants` | Child Support, Foster Child, Care Dependency grants |
+| 103 | `estate-duty-and-donations-tax` | Estate duty and donations tax, Capital gains tax |
+| 104 | `pay-rules` | Minimum wage, Deductions from pay, Public holidays |
+| 105 | `second-income` | Income from two sources, Provisional tax |
+| 106 | `small-business-tax` | Turnover tax, Company and SBC tax, VAT |
+| 107 | `tax-on-property` | Transfer duty, Rental income, Capital gains tax |
+| 108 | `tax-on-savings-and-shares` | Interest exemption, Dividends tax, STT, Tax-free account |
+| 109 | `travel-and-home-office` | Travel and subsistence, Home office |
+| 110 | `travelling-abroad` | Duty-free allowances, Air passenger tax |
+
+Things to know:
+- The tax return guide names the 2026 filing season; update it when the next season's dates are out.
+- SARS's home office page still gives the primary residence exclusion as R2 million (the Budget 2026 figure is R3 million): the guide states no amount.
+- Near-copy: duty-free limit lists scored 75 to 90% until put in a table; a dates table scored 100% until written as sentences.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
