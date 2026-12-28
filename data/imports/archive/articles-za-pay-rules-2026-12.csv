@@ -1,0 +1,30 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,minimum-wage-pay-deductions-and-public-holidays-in-south-africa,"Minimum wage, deductions from pay and public holidays in South Africa","The law sets a floor for hourly pay, limits what an employer can take from wages and fixes the public holidays in the year.",Minimum Wage and Pay Rules in South Africa,"The National Minimum Wage is {fact:za_mw_hourly} an ordinary hour. See who it covers, when money can be deducted from pay and how public holidays on a Sunday work.","Pay for an ordinary hour of work cannot be less than {fact:za_mw_hourly}, the National Minimum Wage. No contract or collective agreement can go below it. Separate rules limit what can be taken out of your pay.
+
+## Who does the minimum wage cover?
+
+Farm workers and domestic workers are covered like everyone else. Outside the law are people serving in the Defence Force or either of the two state security services (intelligence and Secret Service), along with unpaid volunteers. The rate is reviewed every year.
+
+Two groups have their own figures. Workers on the Expanded Public Works Programme have a minimum of {fact:za_mw_epwp} an hour, and people on learnerships get set allowances. Contract cleaning and the wholesale and retail trade also have sector rates.
+
+## What counts towards the minimum?
+
+Only pay for the work itself. Transport, tool, food and accommodation allowances, board and lodging in kind, tips, bonuses and gifts sit outside it. The [National Minimum Wage](/za/work-and-benefits/pay-and-leave/minimum-wage-south-africa/) page has the detail.
+
+## When can your employer deduct money from pay?
+
+A deduction needs a basis: your written agreement to repay a debt, or a law, court order, arbitration award or collective agreement that requires it. UIF contributions are an example of one set by law.
+
+Loss or damage is stricter. You must have caused it, the employer must follow a fair procedure and let you argue against the deduction, you must agree in writing and no more than {fact:za_ded_pct} of net pay can be taken.
+
+Money deducted for a pension, provident, retirement or medical aid fund has to reach the fund within {fact:za_ded_days}, along with the employer's own share. These deduction rules do not cover people working under 24 hours a month. See [Deductions from Pay](/za/work-and-benefits/pay-and-leave/deductions-from-pay-south-africa/).
+
+## What happens with public holidays?
+
+South Africa has {fact:za_ph_count}. They include Human Rights Day, Freedom Day, Workers' Day, Youth Day, Heritage Day and the Day of Reconciliation, with Good Friday and Family Day moving each year. A Sunday holiday carries over, so you also get the following Monday. The [Public Holidays](/za/work-and-benefits/pay-and-leave/public-holidays-south-africa/) page lists all the dates.
+
+## What this guide doesn't cover
+
+This guide leaves out pay for working on a public holiday or overtime, sector wage orders in detail and how to report an underpayment.","South African Government: Minister Nomakhosazana Meth increases statutory National Minimum Wage | https://www.gov.za/news/media-statements/minister-nomakhosazana-meth-increases-statutory-national-minimum-wage-r3023
+Department of Employment and Labour: Basic Guide to Deductions | https://www.labour.gov.za/DocumentCenter/Pages/Basic-Guide-to-Deductions.aspx
+South African Government: Public holidays in South Africa | https://www.gov.za/about-sa/public-holidays",/za/work-and-benefits/pay-and-leave/minimum-wage-south-africa/|/za/work-and-benefits/pay-and-leave/deductions-from-pay-south-africa/|/za/work-and-benefits/pay-and-leave/public-holidays-south-africa/,published
