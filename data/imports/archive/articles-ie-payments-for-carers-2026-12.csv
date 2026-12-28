@@ -1,0 +1,38 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,carers-allowance-carers-benefit-and-domiciliary-care,"Payments for carers in Ireland: Carer's Allowance, Carer's Benefit and more","How Carer's Allowance, Carer's Benefit and Domiciliary Care Allowance differ: means or PRSI tests, work limits, who is cared for and what each one pays.",Carer's Allowance vs Carer's Benefit,"Carer's Allowance is means tested, Carer's Benefit rests on PRSI and Domiciliary Care Allowance is for a child with a severe disability. Compare them.","The main difference is the test. [Carer's Allowance](/ie/work-and-benefits/disability-and-caring/carers-allowance-ireland/) looks at your means. [Carer's Benefit](/ie/work-and-benefits/disability-and-caring/carers-benefit-ireland/) looks at your social insurance record and is time limited. [Domiciliary Care Allowance](/ie/work-and-benefits/disability-and-caring/domiciliary-care-allowance-ireland/) is paid monthly where a child's severe disability creates extra care needs. What counts is the effect of the disability, not its name.
+
+## Compared
+
+| | Carer's Allowance | Carer's Benefit | Domiciliary Care Allowance |
+|---|---|---|---|
+| Test | Means | PRSI contributions | Child's medical need |
+| Paid | Weekly | Weekly | Monthly |
+| Time limit | While conditions are met | {fact:ie_carb_weeks} per person cared for | Until age {fact:ie_dca_age} |
+
+## Carer's Allowance
+
+You need to be {fact:ie_ca_age} or over, habitually resident in Ireland and giving full-time care. Work, study, training and volunteering together can take no more than {fact:ie_ca_hours} a week.
+
+The maximum for a carer under 66 with no income is {fact:ie_ca_full_u66} a week, and {fact:ie_ca_full_66} from age 66. Income of your own or a partner's can reduce it. If you already get certain other welfare payments, you can keep them and receive a half rate of Carer's Allowance as well.
+
+## Carer's Benefit
+
+People who give up a job, or reduce their hours, to look after someone can claim it. For a first claim you need {fact:ie_carb_paid} paid since starting work, plus recent contributions, and {fact:ie_carb_work} of work in the previous 26 weeks.
+
+It pays {fact:ie_carb_rate} a week for one person and {fact:ie_carb_rate2} for two or more. Send the application early: the department asks for it {fact:ie_carb_apply} or more ahead of your last day at work.
+
+A separate right, carer's leave, keeps your job open. The leave is unpaid and does not depend on getting either payment.
+
+## Domiciliary Care Allowance
+
+The child must be under {fact:ie_dca_age}, live at home with you as a rule and need care that is likely to last {fact:ie_dca_months} or more. The full rate is {fact:ie_dca_full} a month and the half rate, for two to four days of care a week, is {fact:ie_dca_half}. Recipients also get the Carer's Support Grant of {fact:ie_dca_csg} each June, and the child is entitled to a medical card without a means test.
+
+## Does the person cared for matter?
+
+Yes. For Carer's Allowance, someone under {fact:ie_ca_care_age} must be getting Domiciliary Care Allowance. Someone older must need full-time care, meaning constant supervision to stay safe, or supervision with frequent help with bodily functions, likely for a year or more.
+
+## What this guide doesn't cover
+
+It doesn't cover carers' tax credits, respite services or health supports other than those named.","Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/carers-allowance/
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/carers-benefit/
+Department of Social Protection | https://www.gov.ie/en/department-of-social-protection/services/domiciliary-care-allowance/",/ie/work-and-benefits/disability-and-caring/carers-allowance-ireland/|/ie/work-and-benefits/disability-and-caring/carers-benefit-ireland/|/ie/work-and-benefits/disability-and-caring/domiciliary-care-allowance-ireland/,published
