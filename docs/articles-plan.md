@@ -342,6 +342,28 @@ Things to know:
 - SARS's home office page still gives the primary residence exclusion as R2 million (the Budget 2026 figure is R3 million): the guide states no amount.
 - Near-copy: duty-free limit lists scored 75 to 90% until put in a table; a dates table scored 100% until written as sentences.
 
+## Second batch: Singapore (10), written 28 Dec 2026
+
+Asked for by Richard as "10 articles next", after the Singapore glossary. Topics chosen from the Singapore fact pages that had no guide; no Search Console or search-result check was made. Sources read live from the Mac (iras.gov.sg, cpf.gov.sg, mom.gov.sg, mof.gov.sg). Richard approved all ten on 28 Dec 2026; one commit each, pushed, then a server dry run (10 new, 0 errors) and the real import with `--reviewed` the same day (server ids also 111 to 120). They release through `drip_articles` (#7). No new facts were needed. About 320 to 510 words each.
+
+| Id | Guide | CSV (`data/imports/archive/articles-sg-<name>-2026-12.csv`) | Links to |
+|---|---|---|---|
+| 111 | Family tax reliefs | `family-tax-reliefs` | Qualifying Child Relief, Working Mother's Child Relief, Parent, Spouse, Reliefs |
+| 112 | SRS or CPF cash top-ups | `srs-or-cpf-top-up` | SRS, CPF top-ups, Matching grants, Reliefs |
+| 113 | Tax on rental property | `tax-on-rental-property` | Rental income tax, Property tax |
+| 114 | Corporate tax and start-up exemption | `corporate-tax` | Corporate income tax, GST registration |
+| 115 | GST registration | `gst-registration` | GST registration, GST |
+| 116 | CareShield Life and MediSave | `long-term-care` | CareShield Life, MediSave Care, Using MediSave |
+| 117 | Annual and sick leave, public holidays | `leave-and-holidays` | Annual and sick leave, Part-time leave, Public holidays |
+| 118 | Notice and retrenchment | `notice-and-retrenchment` | Notice period, Retrenchment, Paying salary |
+| 119 | Employment Pass or S Pass | `ep-or-s-pass` | Employment Pass, S Pass |
+| 120 | Pay day, overtime and rest days | `pay-overtime-rest-days` | Overtime and rest days, Paying salary |
+
+Things to know:
+- On 1 January 2027 the S Pass minimum salaries rise: the guide takes its figures from the `sg_sp_*` cards, so the card update in the Singapore key dates covers it.
+- The corporate tax guide names the Year of Assessment 2026 rebate and cash grant: re-read it when the YA 2027 measures are out.
+- The long-term care guide gives the CareShield Life payout for a 2026 claim by someone born in 1980 (card `sg_csl_payout`).
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
