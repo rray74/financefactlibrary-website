@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,estate-duty-and-donations-tax-on-inheritances-and-gifts,Tax on inheritances and gifts in South Africa: estate duty and donations tax,"Estate duty applies to what a person leaves at death and donations tax to what they give away in their lifetime, each with its own reliefs.",Tax on Inheritances and Gifts,"Estate duty falls on what someone leaves at death and donations tax on gifts made in life. See the rates, what is exempt and who the rules cover.","South Africa taxes wealth passing on in two ways: estate duty on an estate when someone dies and donations tax on gifts made while they are alive. Both use the same rates, {fact:za_ed_rate_low} up to {fact:za_ed_limit} and {fact:za_ed_rate_high} above it.
+
+## What is estate duty charged on?
+
+For a South African resident, the estate takes in their property. For a non-resident, it takes in their South African property. Allowable deductions come off to leave the dutiable amount. These include:
+
+- the person's debts and other liabilities
+- bequests to public benefit organisations
+- property passing to a surviving spouse
+
+A basic deduction of {fact:za_ed_basic} is also allowed. Duty applies only to what is left.
+
+## Which gifts are tax-free?
+
+Each tax year a person can give away {fact:za_dt_person} without donations tax. For a company or other body that is not a natural person, the yearly exemption is {fact:za_dt_entity}, and it is limited to casual gifts.
+
+Some gifts are exempt whatever their size:
+
+- a gift to your husband or wife, if they are resident for tax
+- between companies in the same South African group
+- to approved public benefit organisations
+
+## How does the higher rate apply to gifts?
+
+The limit for the lower rate is not a yearly one. SARS adds together the property a donor has given since 1 March 2018, and the higher rate applies once that running total passes {fact:za_ed_limit}. The [Estate Duty and Donations Tax](/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/) page covers both taxes.
+
+## Is capital gains tax involved as well?
+
+It is a separate tax with its own rules. In the year a person dies, the annual exclusion rises to {fact:za_cgt_aex_death}, which reduces any gain counted for that year. See [Capital Gains Tax](/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/) for how the rest of a gain is worked out.
+
+## What this guide doesn't cover
+
+This guide leaves out trusts, wills and intestate succession, how an executor reports and pays, how assets are valued and other special cases.","South African Revenue Service: Other Taxes | https://www.sars.gov.za/tax-rates/other-taxes/
+South African Revenue Service: Annual Exclusion | https://www.sars.gov.za/types-of-tax/capital-gains-tax/proceeds/calculation-of-taxable-capital-gains-and-assessed-capital-losses/annual-exclusion/
+South African Revenue Service: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",/za/tax/capital-and-estate-taxes/estate-duty-and-donations-tax-south-africa/|/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,published
