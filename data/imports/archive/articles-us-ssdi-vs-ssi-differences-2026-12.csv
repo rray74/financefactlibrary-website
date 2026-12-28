@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,ssdi-vs-ssi-differences,SSDI vs SSI: how the two disability programs differ,"What separates Social Security Disability Insurance from Supplemental Security Income: who each is for, how payments are set, and what happens if you work.",SSDI vs SSI: What Is the Difference?,"SSDI depends on your work history. SSI depends on having little income and few resources. See who each covers, how payments are set and the work limits.","The Social Security Administration (SSA) runs both programs. The main difference is what gets you in. Social Security Disability Insurance (SSDI) is for people with a disability who have worked enough, while Supplemental Security Income (SSI) is for people with little income and few resources, whatever their work record.
+
+| Point | SSDI | SSI |
+|---|---|---|
+| Who it is for | People with a disability or blindness and enough work history | People who are disabled, blind, or 65 or older, with little or no income and resources |
+| Age groups | Workers with a work record | Adults and children |
+| Payment based on | Work history before the disability | Income, living situation, things owned, and other factors |
+| Trial work period | Yes | No |
+
+## How much does SSI pay?
+
+For {tax_year}, the most the federal government pays each month is {fact:us_ssi_ind} to one person, or {fact:us_ssi_couple} where both spouses are eligible. Countable income is subtracted from the maximum, so many people get less. Some states add a supplement of their own. The [Supplemental Security Income](/us/social-security-and-retirement/disability-benefits/supplemental-security-income/) page has more.
+
+## How much does SSDI pay?
+
+There is no single figure. The amount comes from your earnings history, and the benefit can bring Medicare with it.
+
+## How much can you earn and still qualify?
+
+Disability benefits require that you are unable to do **substantial gainful activity**. Monthly earnings above a set level, after disability-related work costs are taken off, ordinarily count as that kind of activity. For {tax_year} the level is {fact:us_sga_nonblind}, or {fact:us_sga_blind} for people who are blind. The higher figure for blindness applies to SSDI but not to SSI. See [Social Security Disability (SGA)](/us/social-security-and-retirement/disability-benefits/social-security-disability-sga/).
+
+## Can you try going back to work?
+
+SSDI has a trial work period that lets you test a job while benefits continue. SSI does not have one.
+
+## What has to be reported?
+
+Both programs expect you to report changes. SSDI recipients report changes to work, income, and personal information, and the SSA sometimes reviews whether the disability continues. With SSI, reporting is a monthly job: what you earned, any other money coming in, and any shift in what you own or where and how you live.
+
+If an SSDI benefit has ended, it may be possible to restart it later.
+
+## What this guide doesn't cover
+
+This guide leaves out the medical test for disability, the application and appeal process, survivor and family benefits, and state supplement amounts.
+","Social Security Administration: Disability | https://www.ssa.gov/benefits/disability/
+Social Security Administration: Supplemental Security Income (SSI) | https://www.ssa.gov/ssi
+Social Security Administration: SSI federal payment amounts | https://www.ssa.gov/oact/cola/SSI.html
+Social Security Administration: Substantial gainful activity | https://www.ssa.gov/oact/cola/sga.html",/us/social-security-and-retirement/disability-benefits/social-security-disability-sga/|/us/social-security-and-retirement/disability-benefits/supplemental-security-income/,published
