@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,how-much-transfer-duty-do-you-pay,How much transfer duty do you pay on property?,"The transfer duty bands, the value below which nothing is payable, who pays, when it is due and when VAT applies instead.",Transfer Duty Rates and Bands,"No transfer duty is due on property up to {fact:za_td_b0_top}, and rates rise to {fact:za_td_r5} above that. See each band, who pays the duty and when it has to be paid.","Transfer duty is a tax on acquiring property, paid by the person who receives it. Nothing is due on a value up to {fact:za_td_b0_top}. Above that, each rate applies to the part of the value inside its band.
+
+## What are the bands?
+
+| Part of the value | Rate on that part |
+|---|---|
+| Up to {fact:za_td_b0_top} | none |
+| From there to {fact:za_td_b1_top} | {fact:za_td_r1} |
+| From there to {fact:za_td_b2_top} | {fact:za_td_r2} |
+| From there to {fact:za_td_b3_top} | {fact:za_td_r3} |
+| From there to {fact:za_td_b4_top} | {fact:za_td_r4} |
+| Above {fact:za_td_b4_top} | {fact:za_td_r5} |
+
+## When is it due?
+
+Within 6 months of the date you acquire the property. After that, interest of 10% a year is charged for each completed month. For a sale with conditions, the 6 months start when the last party signs, not when the conditions are met.
+
+## Who handles the payment?
+
+A conveyancer normally declares and pays it for you through SARS eFiling.
+
+## Is it ever VAT instead?
+
+Yes. A sale is subject to one or the other, not both. Where a VAT vendor sells the property as part of their business, VAT applies.
+
+See [Transfer Duty](/za/mortgages-and-property/buying-a-home/transfer-duty-south-africa/) for the figures. Tax when you sell is covered by [Capital Gains Tax](/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/).
+
+## What this guide doesn't cover
+
+It doesn't cover exemptions, conveyancing fees or bond costs.
+","SARS: Transfer Duty rates | https://www.sars.gov.za/tax-rates/transfer-duty/
+SARS: Transfer Duty | https://www.sars.gov.za/types-of-tax/transfer-duty/",/za/mortgages-and-property/buying-a-home/transfer-duty-south-africa/|/za/tax/capital-and-estate-taxes/capital-gains-tax-south-africa/,published
