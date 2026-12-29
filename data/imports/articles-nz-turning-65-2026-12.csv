@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,what-changes-at-65-nz-super-kiwisaver-and-tax,What changes when you turn 65 in New Zealand?,"NZ Super, KiwiSaver and tax at the age of eligibility: who can get the pension, when to apply, what happens to KiwiSaver contributions and why your tax code may change.",Turning 65: NZ Super and KiwiSaver,"When you are {fact:nz_super_age} old you may get NZ Super and can withdraw your KiwiSaver, while the government contribution stops. See when to apply for it.","Three things happen around your 65th birthday: you may qualify for New Zealand Superannuation, you can withdraw your KiwiSaver savings, and you stop being eligible for the KiwiSaver government contribution. None of them means you have to stop work.
+
+## Who can get NZ Super?
+
+Age is the first test: {fact:nz_super_age} or over. The second is status, meaning citizenship, permanent residency or a residence class visa. On the day you apply your ordinary home also has to be in New Zealand, Niue, Tokelau or the Cook Islands. Last, you must have lived in New Zealand long enough: between 10 and 20 years from age 20, depending on your date of birth, with 5 of them from age 50.
+
+## When should you apply?
+
+You can apply in the 12 weeks before your birthday. Apply by your 65th birthday and payment starts from that day. Apply later and it starts from the date you apply. You must also apply for any overseas pension you qualify for, which can affect your NZ Super.
+
+## How much is paid?
+
+These are fortnightly amounts before tax.
+
+| Your situation | Each fortnight |
+|---|---|
+| Single, living alone | {fact:nz_super_alone} |
+| Single, sharing a home | {fact:nz_super_shared} |
+| With a partner, each | {fact:nz_super_couple} |
+
+## Can you keep working?
+
+Yes. There is no income or asset test for NZ Super. Other income can change your [tax code](/nz/tax/income-tax/tax-codes-new-zealand/), which may lower the after-tax payment, and it can affect extras such as the Accommodation Supplement.
+
+## What happens to KiwiSaver?
+
+You can take out all your savings by contacting your provider, or leave them invested and keep contributing. Whether your employer carries on paying into it can turn on the terms of your job. If you would rather stop yours, give your employer a non-deduction notice (KS51). The [government contribution](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-government-contribution/) ends when you are {fact:nz_ks_age} old, so the final year's payment is only a part one.
+
+See [New Zealand Superannuation](/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/) and [KiwiSaver withdrawal at 65](/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-withdrawal-at-65/) for more.
+
+## What this guide doesn't cover
+
+It doesn't cover the Veteran's Pension, payments while living overseas or how partners are assessed.
+","Work and Income: Who can get NZ Super | https://www.workandincome.govt.nz/eligibility/seniors/superannuation/who-can-get-it
+Work and Income: New Zealand Superannuation | https://www.workandincome.govt.nz/eligibility/seniors/superannuation
+Work and Income: How much you can get for NZ Super | https://www.workandincome.govt.nz/eligibility/seniors/superannuation/how-much-you-can-get
+Inland Revenue: Getting my KiwiSaver savings when I retire | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/getting-my-kiwisaver-when-i-retire
+Inland Revenue: Getting the KiwiSaver government contribution | https://www.ird.govt.nz/kiwisaver/kiwisaver-individuals/growing-my-kiwisaver-account/getting-the-kiwisaver-government-contribution",/nz/kiwisaver-and-retirement/nz-super/new-zealand-superannuation/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-withdrawal-at-65/|/nz/kiwisaver-and-retirement/kiwisaver/kiwisaver-government-contribution/,published
