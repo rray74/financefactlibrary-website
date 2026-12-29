@@ -32,6 +32,7 @@
   - **Waiting for new figures: 75, unchanged.** None clearable. Re-read live: CRA pages show no 2027 figure, IRAS property tax rates last updated 4 Nov 2026, IRS Topic 653 still $525 for returns filed in 2026. Next look 8 Jan 2027.
   - **Needs reviewing: 4** (yesterday ended at 0): Age Pension and Filing an Income Tax Return (draft) from the findings, plus two published pages that were never reviewed: Capital Acquisitions Tax (Ireland) and Turnover Tax (South Africa).
   - **Needs a look 0; Couldn't be checked 0.**
+  - **End of day:** Needs reviewing ended at 1 (Turnover Tax, South Africa, the only never-reviewed page left): Age Pension, Filing an Income Tax Return and Capital Acquisitions Tax were all stamped. To do next: reword the sentence on Turnover Tax that near-copies SARS (79% of the words match), read its claims against SARS, then ask Richard to read it.
 
 ### Done in Claude Code, 28 Dec 2026: three pages fixed, revenue.scot 429 for the fourth night
 - **Morning state (read only):** `check-page-text` checked 5 pages (408 still to check). `check-sources` ended `error` on 27 and 28 Dec, and the only failures are the three revenue.scot LBTT sources (HTTP 429 on 25, 26, 27 and 28 Dec; the whole site refuses the Mac and the server). `send-alerts` said "Nothing new (1 waiting)"; the last `alert_emails` row is 25 Dec. Decide on or about 31 Dec between a `SOURCE_HOST_GAPS` entry and a dated note.
