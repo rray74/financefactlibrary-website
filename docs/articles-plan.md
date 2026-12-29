@@ -472,6 +472,29 @@ Things to know:
 - Typed legal figures with no card: HSA extra $1,000 from 55 and the 20% additional tax; more than 5 trust beneficiaries; Medicare 40 and 30 to 39 quarters and day 61; FEIE 12 months; FMLA 75 miles and 20 workweeks; conforming ceiling 150%.
 - Re-check: the mileage card (76 cents) is the rate for 1 July to 31 December 2026. The 2027 rate was not published when read, and article 167 does not date the figure. Already in the TODO key dates.
 
+## Third batch: Ireland (10), written 29 Dec 2026
+
+Part of Richard's request for 10 more articles for each country. Topics are ones the earlier Irish batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (revenue.ie, gov.ie, citizensinformation.ie). Imported on MAMP (ids 171 to 180). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-ie-<name>-2026-12.csv`.
+
+| MAMP id | Article | CSV name | Links to |
+|---|---|---|---|
+| 171 | How Local Property Tax is worked out | `local-property-tax` | Local Property Tax, Stamp duty |
+| 172 | How MyFutureFund auto-enrolment works | `myfuturefund` | MyFutureFund, Pension tax relief |
+| 173 | Tax relief on pension contributions | `pension-tax-relief` | Pension tax relief, MyFutureFund |
+| 174 | Stamp duty when you buy a home | `stamp-duty` | Stamp duty, Local Property Tax |
+| 175 | VAT rates | `vat-rates` | VAT rates, Income tax credits |
+| 176 | Help with energy bills | `fuel-and-household-benefits` | Fuel Allowance, Household Benefits Package |
+| 177 | Disability Allowance and Blind Pension | `disability-blind-pension` | Disability Allowance, Blind Pension |
+| 178 | Are welfare payments taxable | `welfare-tax` | Tax on social welfare payments, Income tax credits |
+| 179 | Bereaved Partner's (Contributory) Pension | `bereaved-partner` | Bereaved Partner's Pension, Tax on social welfare payments |
+| 180 | CGT reliefs on selling a business | `business-cgt-reliefs` | Retirement relief, Revised entrepreneur relief, Capital gains tax |
+
+Things to know:
+- The articles run about 240 to 330 words, under the house style's usual 600 to 1,200.
+- Typed figures with no card: LPT band 2 top (315,000) and the 1 November 2025 valuation date; MyFutureFund 5,000 over 13 weeks and opt-in ages 18 to 66; VAT children under 11, 30 days to register and 31 December 2030; bereaved partner yearly averages (39, 48, 36 to 47, 24 to 35, 24), cohabitation years and 21 July 2025; CGT retirement relief ages 55 to 69.
+- The VAT article leaves out the goods and services turnover thresholds: no card, and the Revenue page read did not show them.
+- Re-check: the tax on social welfare payments page lists a Revenue reference source that now returns "page not found" (`dsp-payments-declaration-required.aspx`).
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
