@@ -118,6 +118,7 @@ The old `ff-website` key is retired.
 - `docs/content-creation-process.md`: end-to-end process for creating content (start here).
 - `docs/claude-code-drafting-test.md`: the test that made Claude Code drafting the default.
 - `docs/page-checklist.md`: per-page finishing routine.
+- `docs/new-country-checklist.md`: everything a new country needs, including its details for the home, legal and About pages.
 - `docs/nightly-checks.md`: how the nightly AI check works and the routine for reading, fixing and recording its results (start here for any nightly check work).
 - `docs/house-style/core.md`, the country file (`uk.md`, `au.md` and so on) and `lessons.md` (25 numbered lessons from past edits, numbered up to L38; do not renumber): writing rules. Claude Code and the AI check read all three. `docs/house-style/glossary.md`: glossary terms and the `drip_glossary` job (import with `import-glossary.php`, keep related pages current with `glossary-links.php`).
 - `docs/articles-plan.md` and `docs/house-style/articles.md`: articles (guides and explainers), the pages `/xx/guides/` and the `drip_articles` job. Import with `scripts/import-articles.php` (CSV `data/imports/articles-*.csv`, dry run first, `--near-copy` reads the sources, `--reviewed` after approval).

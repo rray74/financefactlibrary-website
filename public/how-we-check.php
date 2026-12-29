@@ -53,23 +53,36 @@ echo jsonLdTag([
     <p class="mb-4">
         Figures are taken from the organisation that sets or publishes them: government
         departments, tax authorities and public bodies. Each fact links to the exact page it came
-        from. The figures on this site currently come from:
+        from. Choose a country to see where its figures currently come from:
     </p>
-    <?php // daisyUI list (restyle Step 5). ?>
-    <ul class="list rounded-box border border-base-300 bg-base-100 mb-8">
-        <?php foreach ($stats['publishers'] as $publisher): ?>
-        <li class="list-row items-center">
-            <span class="list-col-grow"><?= e($publisher['publisher']) ?></span>
-            <span class="text-xs opacity-70 tabular-nums"><?= (int) $publisher['facts'] ?> figures</span>
-        </li>
+    <?php // One closed section per country (daisyUI collapse on <details>, no JavaScript), so eight lists stay short. ?>
+    <div class="space-y-2 mb-8">
+        <?php foreach (getActiveCountries() as $liveCountry): ?>
+        <?php $publishers = $stats['publishers'][(int) $liveCountry['id']] ?? []; ?>
+        <?php if (!$publishers) { continue; } ?>
+        <details class="collapse collapse-arrow border border-base-300 bg-base-100">
+            <summary class="collapse-title flex items-center gap-2 font-semibold">
+                <?= flag($liveCountry['code'], 'size-5') ?><?= e($liveCountry['name']) ?>
+            </summary>
+            <div class="collapse-content">
+                <ul class="list">
+                    <?php foreach ($publishers as $publisher): ?>
+                    <li class="list-row items-center px-0">
+                        <span class="list-col-grow"><?= e($publisher['publisher']) ?></span>
+                        <span class="text-xs opacity-70 tabular-nums"><?= (int) $publisher['facts'] ?> <?= (int) $publisher['facts'] === 1 ? 'figure' : 'figures' ?></span>
+                    </li>
+                    <?php endforeach; ?>
+                </ul>
+            </div>
+        </details>
         <?php endforeach; ?>
-    </ul>
+    </div>
 
     <h2 class="font-display text-2xl font-semibold mb-3">Every figure has its own review schedule</h2>
     <p class="mb-4">
-        How often a figure is checked depends on how often it can change. Savings rates such as the
-        Premium Bonds prize fund rate are checked monthly. Tax rates and allowances, which normally
-        change once a year, are checked at least twice a year, including after each Budget.
+        How often a figure is checked depends on how often it can change. Savings and mortgage rates
+        that move often are checked about once a month. Most tax rates, allowances and benefit rates are
+        checked every six months, and figures that rarely change once a year.
     </p>
     <p class="mb-8">
         Each figure shows the date it was last checked against its source. Where a figure has a
@@ -85,16 +98,17 @@ echo jsonLdTag([
 
     <h2 class="font-display text-2xl font-semibold mb-3">One figure, used everywhere</h2>
     <p class="mb-8">
-        Each figure is stored once, even when it appears on several pages. The Personal Allowance,
-        for example, is used on the Income Tax, Scottish Income Tax and savings pages. When it
-        changes, every page and every worked example updates together, so the site can't disagree
+        Each figure is stored once, even when it appears on several pages. On the UK pages, for example,
+        the Personal Allowance is used for Income Tax, Scottish Income Tax and savings. When it changes,
+        every page and every worked example that uses it updates together, so the site can't disagree
         with itself.
     </p>
 
-    <h2 class="font-display text-2xl font-semibold mb-3">Figures that differ around the UK</h2>
+    <h2 class="font-display text-2xl font-semibold mb-3">Figures that differ within a country</h2>
     <p class="mb-8">
-        Some rules are different in Scotland, Wales or Northern Ireland, such as Income Tax bands
-        and the taxes on buying a home. Those figures are labelled with the nation they apply to.
+        Some rules change from one nation, state or province to another. Where a figure applies to only
+        one part of a country, such as the Scottish Income Tax bands, it is labelled with the place it
+        applies to.
     </p>
 
     <h2 class="font-display text-2xl font-semibold mb-3">Worked examples</h2>

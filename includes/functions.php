@@ -199,6 +199,18 @@ function getDefaultCountry(): ?array
 //   adjective - how it reads before a noun ("UK personal finance")
 //   sources   - examples of the official sources its figures come from,
 //               used on the About page once that country is live
+//   not_licensed      - finishes "In particular, it is not ..." on the
+//                       Disclaimer: the country's financial licence
+//   privacy_regulator - who a visitor can complain to, on the Privacy page
+//
+//   time_zones - a JavaScript regular expression (source only) matching the
+//               device time zones that mean this country, for the suggestion
+//               on "/". No two countries may match the same zone.
+//
+// Every live country needs all of these and a flag file
+// (public/assets/img/flags/<code>.svg). The home page reports what is missing
+// and scripts/check-site.php fails on it. Full steps for a new country:
+// docs/new-country-checklist.md.
 // ------------------------------------------------------------
 
 const COUNTRY_WORDING = [
@@ -206,26 +218,41 @@ const COUNTRY_WORDING = [
         'short'     => 'the UK',
         'adjective' => 'UK',
         'sources'   => 'GOV.UK, HMRC, the Scottish and Welsh governments and NS&I',
+        'not_licensed' => 'authorised or regulated by the Financial Conduct Authority (UK)',
+        'privacy_regulator' => "the Information Commissioner's Office in the UK",
+        'time_zones' => '^(Europe/(London|Belfast)|GB)$',
     ],
     'US' => [
         'short'     => 'the US',
         'adjective' => 'US',
         'sources'   => 'the IRS, the Social Security Administration and the Federal Reserve',
+        'not_licensed' => 'a registered investment adviser or broker-dealer (US)',
+        'privacy_regulator' => 'your state attorney general or the Federal Trade Commission in the US',
+        'time_zones' => '^(US/|Pacific/Honolulu$|America/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Adak|Yakutat|Metlakatla|Menominee|Indianapolis|Louisville|Indiana/|Kentucky/|North_Dakota/))',
     ],
     'CA' => [
         'short'     => 'Canada',
         'adjective' => 'Canadian',
         'sources'   => 'the Canada Revenue Agency, Employment and Social Development Canada and the Bank of Canada',
+        'not_licensed' => 'registered with any provincial or territorial securities regulator (Canada)',
+        'privacy_regulator' => 'the Office of the Privacy Commissioner of Canada',
+        'time_zones' => '^(Canada/|America/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Swift_Current|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Yellowknife|Inuvik|Cambridge_Bay|Rankin_Inlet|Resolute|Iqaluit|Thunder_Bay|Nipigon|Rainy_River|Atikokan|Blanc-Sablon)$)',
     ],
     'AU' => [
         'short'     => 'Australia',
         'adjective' => 'Australian',
         'sources'   => 'the Australian Taxation Office, Services Australia and the Reserve Bank of Australia',
+        'not_licensed' => 'the holder of an Australian financial services licence (Australia)',
+        'privacy_regulator' => 'the Office of the Australian Information Commissioner',
+        'time_zones' => '^Australia/',
     ],
     'NZ' => [
         'short'     => 'New Zealand',
         'adjective' => 'New Zealand',
         'sources'   => 'Inland Revenue, Work and Income and the Reserve Bank of New Zealand',
+        'not_licensed' => 'a licensed financial advice provider (New Zealand)',
+        'privacy_regulator' => 'the Office of the Privacy Commissioner in New Zealand',
+        'time_zones' => '^(Pacific/(Auckland|Chatham)|NZ)$',
     ],
     // Ireland (the Republic). Planned, not live: there is no IE jurisdiction row yet (docs/content-maps/ie-content-map.md).
     // The wording is provisional until Richard approves the plan and docs/house-style/ie.md. Revenue is the
@@ -234,6 +261,9 @@ const COUNTRY_WORDING = [
         'short'     => 'Ireland',
         'adjective' => 'Irish',
         'sources'   => 'Revenue, the Department of Social Protection and the European Central Bank',
+        'not_licensed' => 'authorised or regulated by the Central Bank of Ireland (Ireland)',
+        'privacy_regulator' => 'the Data Protection Commission in Ireland',
+        'time_zones' => '^(Europe/Dublin|Eire)$',
     ],
     // South Africa. Planned, not live: there is no ZA jurisdiction row until migration 050 (plan:
     // docs/content-maps/za-content-map.md, style: docs/house-style/za.md). SARS is the South African Revenue Service.
@@ -242,6 +272,9 @@ const COUNTRY_WORDING = [
         'short'     => 'South Africa',
         'adjective' => 'South African',
         'sources'   => 'SARS, the Department of Employment and Labour and SASSA',
+        'not_licensed' => 'a financial services provider licensed by the Financial Sector Conduct Authority (South Africa)',
+        'privacy_regulator' => 'the Information Regulator in South Africa',
+        'time_zones' => '^Africa/Johannesburg$',
     ],
     // Singapore. Planned, not live: there is no SG jurisdiction row until migration 054 (plan:
     // docs/content-maps/sg-content-map.md, style: docs/house-style/sg.md). IRAS is the Inland Revenue Authority of Singapore.
@@ -249,6 +282,9 @@ const COUNTRY_WORDING = [
         'short'     => 'Singapore',
         'adjective' => 'Singapore',
         'sources'   => 'IRAS, the CPF Board and the Ministry of Manpower',
+        'not_licensed' => 'a financial adviser licensed by, or exempt from licensing by, the Monetary Authority of Singapore (Singapore)',
+        'privacy_regulator' => 'the Personal Data Protection Commission in Singapore',
+        'time_zones' => '^(Asia/Singapore|Singapore)$',
     ],
 ];
 
@@ -275,6 +311,37 @@ function countryShortName(array $country): string
 function countrySourceExamples(array $country): string
 {
     return COUNTRY_WORDING[$country['code']]['sources'] ?? '';
+}
+
+/** What every live country must have: the COUNTRY_WORDING keys above. */
+const COUNTRY_DETAIL_KEYS = ['short', 'adjective', 'sources', 'not_licensed', 'privacy_regulator', 'time_zones'];
+
+/** Which of those a country lacks, plus 'flag' if it has no flag file. Empty when complete. */
+function countryMissingDetails(array $country): array
+{
+    $details = COUNTRY_WORDING[$country['code']] ?? [];
+    $missing = array_values(array_filter(COUNTRY_DETAIL_KEYS, fn($key) => ($details[$key] ?? '') === ''));
+    // flag() returns '' when there is no file for the code.
+    if (flag($country['code']) === '') {
+        $missing[] = 'flag';
+    }
+    return $missing;
+}
+
+/**
+ * One country detail from COUNTRY_WORDING (not_licensed, privacy_regulator, time_zones) for every live country that has it, keyed by
+ * URL prefix, in the order the countries are listed.
+ */
+function countryDetails(string $key): array
+{
+    $out = [];
+    foreach (getActiveCountries() as $country) {
+        $value = COUNTRY_WORDING[$country['code']][$key] ?? '';
+        if ($value !== '') {
+            $out[$country['url_prefix']] = $value;
+        }
+    }
+    return $out;
 }
 
 /**
@@ -581,12 +648,17 @@ function getSourcingStats(): array
          $visible"
     )->fetch();
 
-    $publishers = $pdo->query(
-        "SELECT src.publisher, COUNT(*) AS facts
+    // By country (keyed by jurisdiction id; j is the country, through the page's category), so a reader can find their own.
+    $publishers = [];
+    $rows = $pdo->query(
+        "SELECT j.id AS country_id, src.publisher, COUNT(*) AS facts
          $visible AND src.publisher IS NOT NULL
-         GROUP BY src.publisher
+         GROUP BY j.id, src.publisher
          ORDER BY facts DESC, src.publisher ASC"
     )->fetchAll();
+    foreach ($rows as $row) {
+        $publishers[(int) $row['country_id']][] = $row;
+    }
 
     return ['totals' => $totals, 'publishers' => $publishers];
 }

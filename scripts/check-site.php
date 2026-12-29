@@ -26,7 +26,9 @@
  *                   by two pages, a canonical that is not the page's own address, a sitemap page marked noindex,
  *                   no skip link or no <main id="main">, a subject page without its "Last updated" line, an unknown
  *                   address that does not show the branded 404 page, and a page linked from a country home that is
- *                   not in the sitemap but is not marked noindex (an empty category in a country mid-drip).
+ *                   not in the sitemap but is not marked noindex (an empty category in a country mid-drip), and a country
+ *                   on the home page that the Disclaimer or Privacy page has no line for, or that has any other detail
+ *                   missing (name forms, sources, time zones, flag: see docs/new-country-checklist.md).
  *                   Site search: each search page must be 200, noindex with one h1, a search for a page's exact name
  *                   must find that page, and a query of odd characters must not error.
  * WARN (worth a look): a title over 60 or a description under 70 characters, or a missing security header
@@ -367,6 +369,24 @@ foreach (array_unique($headerProbes) as $headerPath) {
 }
 
 // ---------------------------------------------------------------- report
+
+// Every country offered on "/" must have its line on the Disclaimer and Privacy pages (COUNTRY_WORDING in
+// includes/functions.php), so a newly launched country can't be left out of either.
+[, $homeBody] = fetchPage($base . '/');
+preg_match_all('/data-country-choice="([a-z]{2})"/', $homeBody, $homeCountries);
+// The home page also marks any country with details still missing (data-missing, from countryMissingDetails()).
+preg_match_all('/data-country-suggest="([a-z]{2})" data-missing="([^"]+)"/', $homeBody, $incomplete, PREG_SET_ORDER);
+foreach ($incomplete as [, $prefix, $missing]) {
+    $fails['/'][] = "country '$prefix' is missing: $missing (see docs/new-country-checklist.md)";
+}
+foreach (['/disclaimer/', '/privacy/'] as $legalPath) {
+    [, $legalBody] = fetchPage($base . $legalPath);
+    foreach (array_unique($homeCountries[1]) as $prefix) {
+        if (!str_contains($legalBody, 'data-country="' . $prefix . '"')) {
+            $fails[$legalPath][] = "no line for country '$prefix' (add it to COUNTRY_WORDING in includes/functions.php)";
+        }
+    }
+}
 
 $total = count($paths);
 echo "Checked $total pages at $base\n";

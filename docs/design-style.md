@@ -259,8 +259,9 @@ It's neutral text, not a brand colour, so it keeps its contrast whatever the pal
 *Restyled in Step 5.* One `article.max-w-2xl`: h1 `font-display text-4xl font-semibold mb-6`, a `text-lg opacity-80` lead, h2
 `font-display text-2xl font-semibold mb-3`, paragraphs `mb-4` or `mb-8` before the next heading, lists `list-disc pl-6
 space-y-1`, links `link`, and a `text-sm opacity-70` "Last updated" line. The live totals on How we check are a
-daisyUI `stats stats-vertical sm:stats-horizontal` (stacked on a phone), and the publisher list is a daisyUI `list` with
-`list-row` and `list-col-grow`.
+daisyUI `stats stats-vertical sm:stats-horizontal` (stacked on a phone), and the publishers are one closed
+`details.collapse.collapse-arrow` per country (flag and name as the title), each holding a `list` with `list-row` and
+`list-col-grow`.
 
 ### Article page
 *Restyled in Step 5.* The body is stored HTML with no classes, so the wrapper styles its children with Tailwind arbitrary

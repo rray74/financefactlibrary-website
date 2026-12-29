@@ -39,8 +39,14 @@ echo jsonLdTag([
     ?>
     <h2 class="font-display text-2xl font-semibold mb-3">Who is responsible for your data</h2>
     <p class="mb-8">
-        Finance Fact Library is run from the United Kingdom<?= SITE_OWNER_NAME !== '' ? ' by ' . e(SITE_OWNER_NAME) : '' ?>,
+        <?php // Two wordings, so the sentence still reads properly while SITE_OWNER_NAME is blank. ?>
+        <?php if (SITE_OWNER_NAME !== ''): ?>
+        Finance Fact Library is run from the United Kingdom by <?= e(SITE_OWNER_NAME) ?>,
         who is responsible for any personal information described on this page.
+        <?php else: ?>
+        Finance Fact Library is run from the United Kingdom, and the person who runs it is responsible
+        for any personal information described on this page.
+        <?php endif; ?>
     </p>
 
     <h2 class="font-display text-2xl font-semibold mb-3">Cookies and tracking</h2>
@@ -88,15 +94,13 @@ echo jsonLdTag([
     </p>
 
     <?php
-    // Australia (APP 8), New Zealand (IPP 12) and UK GDPR all ask sites to
-    // say when information may go to another country. The site's hosting
-    // and fonts both involve overseas providers, so it's stated here.
+    // Australia (APP 8), New Zealand (IPP 12) and UK GDPR all ask sites to say when information may go to another
+    // country. The hosting provider is the overseas party; the fonts are served from this site.
     ?>
     <h2 class="font-display text-2xl font-semibold mb-3">Where your information goes</h2>
     <p class="mb-8">
-        The site is hosted by Hostinger, and its fonts come from Google. Both may process the
-        technical information above in countries other than the one you're in. The site doesn't
-        sell or share personal information with anyone else.
+        The site is hosted by Hostinger, which may process the technical information above in countries
+        other than the one you're in. The site doesn't sell or share personal information with anyone else.
     </p>
 
     <?php if (SITE_CONTACT_EMAIL !== ''): ?>
@@ -115,8 +119,8 @@ echo jsonLdTag([
     </p>
 
     <?php
-    // Each target country gives people rights over their information and a
-    // regulator to complain to, so all five are named in one place.
+    // Each country gives people rights over their information and a regulator to complain to. The regulators come from
+    // 'privacy_regulator' in COUNTRY_WORDING (includes/functions.php), one for every live country.
     ?>
     <h2 class="font-display text-2xl font-semibold mb-3">Your rights</h2>
     <p class="mb-4">
@@ -125,13 +129,14 @@ echo jsonLdTag([
         To do this, or for any privacy question, email
         <a href="mailto:<?= e(SITE_CONTACT_EMAIL) ?>" class="link"><?= e(SITE_CONTACT_EMAIL) ?></a>.<?php endif; ?>
     </p>
-    <p class="mb-8">
+    <p class="mb-4">
         If you're not happy with the reply, you can complain to the privacy regulator where you live:
-        the Information Commissioner's Office in the UK, the Office of the Privacy Commissioner of
-        Canada, the Office of the Australian Information Commissioner, or the Office of the Privacy
-        Commissioner in New Zealand. In the US, you can contact your state attorney general or the
-        Federal Trade Commission.
     </p>
+    <ul class="list-disc pl-6 space-y-1 mb-8">
+        <?php foreach (countryDetails('privacy_regulator') as $prefix => $line): ?>
+        <li data-country="<?= e($prefix) ?>"><?= e($line) ?></li>
+        <?php endforeach; ?>
+    </ul>
 
     <p class="text-sm opacity-70">Last updated <?= e($lastUpdated) ?>.</p>
 </article>

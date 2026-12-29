@@ -54,7 +54,9 @@ if (($_GET['country'] ?? '') === '') {
         // nothing is sent to the server, and search engines and visitors without JavaScript see the page unchanged.
         ?>
         <?php foreach (getActiveCountries() as $liveCountry): ?>
-        <div data-country-suggest="<?= e($liveCountry['url_prefix']) ?>" hidden>
+        <?php // data-missing lists details not yet typed in for this country; scripts/check-site.php fails on it. ?>
+        <?php $missing = countryMissingDetails($liveCountry); ?>
+        <div data-country-suggest="<?= e($liveCountry['url_prefix']) ?>"<?= $missing ? ' data-missing="' . e(implode(' ', $missing)) . '"' : '' ?> hidden>
             <div class="card card-border border-primary bg-base-100 max-w-xl mb-6">
                 <div class="card-body p-5 gap-3 items-start">
                     <p data-reason="guess" hidden>Looks like you're in <?= e(countryShortName($liveCountry)) ?>.</p>
@@ -82,20 +84,11 @@ if (($_GET['country'] ?? '') === '') {
 
             var zone = '';
             try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-            // URL prefix => time zones. The US and Canada share "America/", so their cities are listed one by one.
-            // A new country needs a line here; without one it simply gets no suggestion from the time zone.
-            var zones = {
-                uk: /^(Europe\/(London|Belfast)|GB)$/,
-                ie: /^(Europe\/Dublin|Eire)$/,
-                au: /^Australia\//,
-                nz: /^(Pacific\/(Auckland|Chatham)|NZ)$/,
-                za: /^Africa\/Johannesburg$/,
-                sg: /^(Asia\/Singapore|Singapore)$/,
-                ca: /^(Canada\/|America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Swift_Current|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Yellowknife|Inuvik|Cambridge_Bay|Rankin_Inlet|Resolute|Iqaluit|Thunder_Bay|Nipigon|Rainy_River|Atikokan|Blanc-Sablon)$)/,
-                us: /^(US\/|Pacific\/Honolulu$|America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Adak|Yakutat|Metlakatla|Menominee|Indianapolis|Louisville|Indiana\/|Kentucky\/|North_Dakota\/))/
-            };
+            // URL prefix => time zones, from 'time_zones' in COUNTRY_WORDING (includes/functions.php). A country without
+            // one gets no suggestion.
+            var zones = <?= json_encode((object) countryDetails('time_zones'), JSON_HEX_TAG | JSON_UNESCAPED_SLASHES) ?>;
             for (var prefix in zones) {
-                if (zones[prefix].test(zone)) { show(prefix, 'guess'); return; }
+                if (new RegExp(zones[prefix]).test(zone)) { show(prefix, 'guess'); return; }
             }
         })();
         </script>

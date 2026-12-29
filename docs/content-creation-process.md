@@ -160,6 +160,8 @@ When a check flags a change, the fix goes through the same route as new content:
 
 ## 6. Launching a new country
 
+Work through `docs/new-country-checklist.md` as well: it covers the code settings and the shared pages.
+
 Pilot the claims table on the first country's pages before relying on the process there, since each country's official sites differ in readability and in how clearly they state who a rule covers.
 
 1. Write the country's house style file (`docs/house-style/<cc>.md`) and a content map.
