@@ -474,7 +474,7 @@ Things to know:
 
 ## Third batch: Ireland (10), written 29 Dec 2026
 
-Part of Richard's request for 10 more articles for each country. Topics are ones the earlier Irish batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (revenue.ie, gov.ie, citizensinformation.ie). Imported on MAMP (ids 171 to 180). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-ie-<name>-2026-12.csv`.
+Part of Richard's request for 10 more articles for each country. Topics are ones the earlier Irish batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (revenue.ie, gov.ie, citizensinformation.ie). Imported on MAMP (ids 171 to 180). Richard approved all ten on 29 Dec 2026; one commit each. Pushed and imported on the server with `--reviewed` the same day (server ids 171 to 180, all 10 new, 0 errors); the live site check ran clean (580 pages). No new facts were needed. CSVs are `data/imports/articles-ie-<name>-2026-12.csv`.
 
 | MAMP id | Article | CSV name | Links to |
 |---|---|---|---|
