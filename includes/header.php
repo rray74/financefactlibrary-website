@@ -51,6 +51,11 @@ $navCountry = $country ?? null;
 $navCategories = $navCountry ? getCategoriesForCountry((int) $navCountry['id']) : [];
 $homeUrl = $navCountry ? countryUrl($navCountry['url_prefix']) : '/';
 
+// "Guides" joins the category links once the country has a released article (the guides index is noindex until then).
+require_once __DIR__ . '/articles.php';
+$navGuidesUrl = $navCountry && getArticles((int) $navCountry['id']) ? guidesUrl($navCountry['url_prefix']) : '';
+$navGuidesCurrent = $navGuidesUrl !== '' && !empty($canonicalPath) && str_starts_with($canonicalPath, $navGuidesUrl) ? ' aria-current="true"' : '';
+
 // aria-current marks the category the visitor is in (the category page and everything under it), so screen readers
 // announce "current page". Subcategory and subject addresses start with their category's address, so a prefix match works.
 $navCurrent = function (array $cat) use ($navCountry, $canonicalPath): string {
@@ -236,6 +241,9 @@ if (!empty($metaDescription)) {
                         <?php foreach ($navCategories as $cat): ?>
                         <li><a href="<?= e(categoryUrl($navCountry['url_prefix'], $cat['slug'])) ?>"<?= $navCurrent($cat) ?>><?= e($cat['name']) ?></a></li>
                         <?php endforeach; ?>
+                        <?php if ($navGuidesUrl !== ''): ?>
+                        <li><a href="<?= e($navGuidesUrl) ?>"<?= $navGuidesCurrent ?>>Guides</a></li>
+                        <?php endif; ?>
                     </ul>
                 </div>
                 <?php endif; ?>
@@ -285,6 +293,9 @@ if (!empty($metaDescription)) {
                 <?php foreach ($navCategories as $cat): ?>
                 <li><a href="<?= e(categoryUrl($navCountry['url_prefix'], $cat['slug'])) ?>"<?= $navCurrent($cat) ?>><?= e($cat['name']) ?></a></li>
                 <?php endforeach; ?>
+                <?php if ($navGuidesUrl !== ''): ?>
+                <li><a href="<?= e($navGuidesUrl) ?>"<?= $navGuidesCurrent ?>>Guides</a></li>
+                <?php endif; ?>
             </ul>
         </nav>
         <?php endif; ?>

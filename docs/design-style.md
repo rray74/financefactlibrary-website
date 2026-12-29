@@ -155,6 +155,7 @@ Rules:
   any width. Links come from the country's categories, never typed into a page.
   Pages with no country (`/`, About, Privacy, search across all countries, errors, admin) have no menu and no hamburger,
   and the wordmark links to `/`.
+  A country with a released article has a "Guides" link after the category links, in both menus.
 - The wordmark is `text-lg` on a phone and `text-2xl` from `sm`, so it fits beside the hamburger and toggle at 320px.
 - Search (2 Dec 2026), in `navbar-end` before the toggle. From `md` up, a `form[role=search][aria-label="Site search"]` with an
   `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
@@ -246,10 +247,14 @@ with one sentence ("Looks like you're in ..." from the time zone, or "Last time 
 and a `btn btn-primary h-auto min-h-12 py-2` (so a wrapped label has room) holding the flag (`size-5`), the link text and an arrow. Sent hidden and shown by an inline script,
 so nothing shows without JavaScript or when there is no match. It never redirects.
 
-### Subject lists (country home page)
-*Restyled in Step 5.* Under each category: an h2 link (`link link-hover`) over a `border-b border-base-300` rule, then for each
-subcategory a small mono label and a list of `link link-hover inline-block py-2` links (the padding keeps each one a
-comfortable tap target).
+### Country home page
+*Rebuilt 29 Dec 2026.* In order: flag kicker, h1 and intro; below `md` a search form (`input` and `btn btn-primary`);
+"Latest guides", up to three `card card-border` links in `grid md:grid-cols-3` with "All ... guides" (left out until
+there is a released article); "Browse by topic", one closed `details.collapse.collapse-arrow` per category (h3 name,
+description, page count), holding each subcategory's mono label and `link link-hover inline-block py-2` page links in
+`grid sm:grid-cols-2`, then a link to the category page; and last the recent changes and glossary links. Categories
+with no published page are not listed. Section h2s are `font-display text-2xl font-semibold` over a
+`border-b border-base-300` rule.
 
 ### Section label
 *Restyled in Step 5.* The small uppercase label above a heading or list: `font-mono text-xs uppercase tracking-wide opacity-70`.

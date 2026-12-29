@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ . '/../includes/functions.php';
 require_once __DIR__ . '/../includes/country-detect.php';
+require_once __DIR__ . '/../includes/articles.php';
 // SITE_NAME is used for the feed title before header.php loads it, so load it here (require_once is safe to repeat).
 require_once __DIR__ . '/../includes/site-info.php';
 
@@ -173,8 +174,112 @@ echo jsonLdTag([
         Rates, thresholds and figures that matter for <?= e($countryAdjective) ?> personal finance,
         checked against primary sources and dated, so you always know how current a figure is.
     </p>
-    <?php // Recent changes (page and feed): every recorded change to a figure, newest first. ?>
+    <?php
+    // Phones only: the header has just a search icon below md, so the country home offers the field itself. A plain GET
+    // to the country's search page, the same as the header's form.
+    ?>
+    <form role="search" aria-label="<?= e($countryAdjective) ?> search" action="<?= e(searchUrl($country['url_prefix'])) ?>" method="get" class="md:hidden flex gap-2 mt-6 print:hidden">
+        <label class="sr-only" for="home-search-q">Search <?= e($countryAdjective) ?> figures</label>
+        <input id="home-search-q" type="search" name="q" maxlength="80" placeholder="Search figures" autocomplete="off" class="input flex-1 min-w-0">
+        <button type="submit" class="btn btn-primary">Search</button>
+    </form>
+</section>
+
+<?php // The three newest released guides; getArticles() returns newest release first. Nothing until there is one. ?>
+<?php $latestGuides = array_slice(getArticles((int) $country['id']), 0, 3); ?>
+<?php if ($latestGuides): ?>
+<section class="mb-14">
+    <h2 class="font-display text-2xl font-semibold border-b border-base-300 pb-2 mb-4">Latest guides</h2>
+    <ul class="grid md:grid-cols-3 gap-4">
+        <?php foreach ($latestGuides as $guide): ?>
+        <li class="flex">
+            <a href="<?= e(guideUrl($country['url_prefix'], $guide['slug'])) ?>"
+                class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors w-full">
+                <span class="card-body p-5 gap-2">
+                    <h3 class="card-title font-display text-lg leading-snug"><?= e($guide['title']) ?></h3>
+                    <?php if (!empty($guide['summary'])): ?>
+                    <p class="text-sm opacity-80"><?= e($guide['summary']) ?></p>
+                    <?php endif; ?>
+                </span>
+            </a>
+        </li>
+        <?php endforeach; ?>
+    </ul>
     <p class="mt-3">
+        <a href="<?= e(guidesUrl($country['url_prefix'])) ?>" class="link inline-flex items-center gap-1 min-h-11 print:hidden">
+            All <?= e($countryAdjective) ?> guides<?= icon('arrow-right', 'size-4') ?>
+        </a>
+    </p>
+</section>
+<?php endif; ?>
+
+<?php
+// Topics, closed: one section per category (daisyUI collapse on <details>, no JavaScript), so the page stays short while
+// every page link is still in the HTML. Categories and subcategories with no published page are left out here.
+$topics = [];
+foreach ($categories as $category) {
+    $groups = [];
+    $pageCount = 0;
+    foreach (getSubcategoriesByCategoryId((int) $category['id']) as $subcategory) {
+        $subjects = getSubjectsBySubcategoryId((int) $subcategory['id']);
+        if ($subjects) {
+            $groups[] = [$subcategory, $subjects];
+            $pageCount += count($subjects);
+        }
+    }
+    if ($groups) {
+        $topics[] = [$category, $groups, $pageCount];
+    }
+}
+?>
+<?php if ($topics): ?>
+<section class="mb-14">
+    <h2 class="font-display text-2xl font-semibold border-b border-base-300 pb-2 mb-4">Browse by topic</h2>
+    <div class="space-y-2">
+        <?php foreach ($topics as [$category, $groups, $pageCount]): ?>
+        <details class="collapse collapse-arrow border border-base-300 bg-base-100">
+            <summary class="collapse-title">
+                <h3 class="font-display text-xl font-semibold"><?= e($category['name']) ?></h3>
+                <?php if (!empty($category['description'])): ?>
+                <p class="text-sm opacity-80 mt-1"><?= e($category['description']) ?></p>
+                <?php endif; ?>
+                <p class="font-mono text-xs uppercase tracking-wide opacity-70 mt-2"><?= $pageCount ?> <?= $pageCount === 1 ? 'page' : 'pages' ?></p>
+            </summary>
+            <div class="collapse-content">
+                <div class="grid sm:grid-cols-2 gap-x-8 gap-y-4">
+                    <?php foreach ($groups as [$subcategory, $subjects]): ?>
+                    <div>
+                        <h4 class="font-mono text-xs uppercase tracking-wide opacity-70 mb-1">
+                            <?= e($subcategory['name']) ?>
+                        </h4>
+                        <ul>
+                            <?php foreach ($subjects as $subject): ?>
+                            <li>
+                                <a href="<?= e(subjectUrl($country['url_prefix'], $category['slug'], $subcategory['slug'], $subject['slug'])) ?>"
+                                    class="link link-hover inline-block py-2">
+                                    <?= e($subject['name']) ?>
+                                </a>
+                            </li>
+                            <?php endforeach; ?>
+                        </ul>
+                    </div>
+                    <?php endforeach; ?>
+                </div>
+                <p class="mt-3">
+                    <a href="<?= e(categoryUrl($country['url_prefix'], $category['slug'])) ?>" class="link inline-flex items-center gap-1 min-h-11">
+                        <?= e($category['name']) ?> overview<?= icon('arrow-right', 'size-4') ?>
+                    </a>
+                </p>
+            </div>
+        </details>
+        <?php endforeach; ?>
+    </div>
+</section>
+<?php endif; ?>
+
+<section class="print:hidden">
+    <?php // Recent changes (page and feed): every recorded change to a figure, newest first. ?>
+    <p>
         <a href="<?= e(changesUrl($country['url_prefix'])) ?>" class="link inline-flex items-center gap-1 min-h-11 print:hidden">
             See recent changes to <?= e($countryAdjective) ?> figures<?= icon('arrow-right', 'size-4') ?>
         </a>
@@ -188,44 +293,5 @@ echo jsonLdTag([
     </p>
     <?php endif; ?>
 </section>
-
-<?php foreach ($categories as $category): ?>
-<?php $subcategories = getSubcategoriesByCategoryId($category['id']); ?>
-<?php if (empty($subcategories)) continue; ?>
-
-<section class="mb-14">
-    <div class="flex items-baseline justify-between border-b border-base-300 pb-2 mb-6">
-        <h2 class="font-display text-2xl font-semibold">
-            <a href="<?= e(categoryUrl($country['url_prefix'], $category['slug'])) ?>" class="link link-hover">
-                <?= e($category['name']) ?>
-            </a>
-        </h2>
-    </div>
-
-    <div class="grid sm:grid-cols-2 gap-8">
-        <?php foreach ($subcategories as $subcategory): ?>
-        <?php $subjects = getSubjectsBySubcategoryId($subcategory['id']); ?>
-        <div>
-            <h3 class="font-mono text-xs uppercase tracking-wide opacity-70 mb-2">
-                <?= e($subcategory['name']) ?>
-            </h3>
-            <ul>
-                <?php foreach ($subjects as $subject): ?>
-                <li>
-                    <a href="<?= e(subjectUrl($country['url_prefix'], $category['slug'], $subcategory['slug'], $subject['slug'])) ?>"
-                        class="link link-hover inline-block py-2">
-                        <?= e($subject['name']) ?>
-                    </a>
-                </li>
-                <?php endforeach; ?>
-                <?php if (empty($subjects)): ?>
-                <li class="opacity-70 text-sm py-2">Nothing here yet.</li>
-                <?php endif; ?>
-            </ul>
-        </div>
-        <?php endforeach; ?>
-    </div>
-</section>
-<?php endforeach; ?>
 
 <?php include __DIR__ . '/../includes/footer.php'; ?>
