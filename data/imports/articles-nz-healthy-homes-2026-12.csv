@@ -1,0 +1,34 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,healthy-homes-standards-checklist-for-rentals,What do the healthy homes standards require in a rental?,"The five healthy homes standards for New Zealand rentals: heating, insulation, ventilation, damp and draughts, plus the paperwork a landlord must provide.",Healthy Homes Standards Checklist,"Rentals must meet five standards: heating, insulation, ventilation, moisture and drainage, and draughts. See what each asks for and the paperwork needed.","A New Zealand rental is measured against five sets of minimum rules, covering how it is heated, insulated and aired, how it keeps water out, and how draughts are stopped. Meeting them is the landlord's job, and it continues for as long as the property is let. Some exemptions apply.
+
+## What heating is required?
+
+The rule is aimed at the main living room, meaning the biggest of the everyday rooms, such as a lounge or family room. It needs one or more heaters fixed in place that warm it directly. Each must be rated {fact:nz_hh_heater} or higher, and must also meet the capacity calculated for that room. Portable heaters, open fires and unflued gas heaters don't count. Thermostat control is required on heat pumps and electric models. Where the room needs more than {fact:nz_hh_elec}, an ordinary electric heater is not acceptable, apart from some top-ups of older heating.
+
+## What insulation is required?
+
+Ceiling and underfloor insulation. The minimum for ceilings is {fact:nz_hh_ceil_a} in climate zones 1 and 2 and {fact:nz_hh_ceil_b} in zone 3, with {fact:nz_hh_floor} underfloor in every zone. R-values measure resistance to heat flow, so a higher number is better.
+
+## What ventilation is required?
+
+Living spaces must be able to take in outside air through a window, skylight or door that can be held open. Measured room by room, those openings need to add up to {fact:nz_hh_vent} or more of the floor space. Kitchens and bathrooms also need an extractor fan venting outside, or suitable continuous mechanical ventilation. For fans fitted after 1 July 2019, a kitchen one needs at least {fact:nz_hh_fan_k}, or a 150mm diameter, and a bathroom one at least {fact:nz_hh_fan_b}, or 120mm.
+
+## What about damp and draughts?
+
+The property needs drainage, gutters and downpipes that remove water effectively. An enclosed space under the floor needs a ground moisture barrier where one can be installed. Gaps and holes that cause noticeable draughts must be blocked, whatever the age of the house. An open fireplace has to be closed off unless tenant and landlord agree it stays in use.
+
+## What paperwork is needed?
+
+A signed compliance statement must go into each tenancy agreement that is signed, renewed or varied. Tenants can ask for compliance information, and the landlord has {fact:nz_hh_records} to give it. Leaving out the statement can cost up to {fact:nz_hh_stmt} per tenancy, and breaching the standards up to {fact:nz_hh_penalty}.
+
+See [Healthy Homes Standards](/nz/mortgages-and-property/renting/healthy-homes-standards-new-zealand/) for the figures and [Tenancy bonds and rent increases](/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/) for other costs of renting.
+
+## What this guide doesn't cover
+
+It doesn't set out the exemptions or how to calculate heating capacity.
+","Tenancy Services: Healthy homes standards, what a landlord needs to know | https://www.tenancy.govt.nz/healthy-homes/healthy-homes-standards-what-a-landlord-needs-to-know/
+Tenancy Services: Heating standard | https://www.tenancy.govt.nz/healthy-homes/heating-standard/
+Tenancy Services: Insulation standard | https://www.tenancy.govt.nz/healthy-homes/insulation-standard/
+Tenancy Services: Ventilation standard | https://www.tenancy.govt.nz/healthy-homes/ventilation-standard/
+Tenancy Services: Moisture ingress and drainage standard | https://www.tenancy.govt.nz/healthy-homes/moisture-ingress-and-drainage-standard/
+Tenancy Services: Draught stopping standard | https://www.tenancy.govt.nz/healthy-homes/draught/",/nz/mortgages-and-property/renting/healthy-homes-standards-new-zealand/|/nz/mortgages-and-property/renting/tenancy-bonds-and-rent-increases/,published
