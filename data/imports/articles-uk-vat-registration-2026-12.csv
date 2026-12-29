@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,when-do-you-have-to-register-for-vat,When do you have to register for VAT?,"The two turnover tests that make VAT registration compulsory, what counts as taxable turnover, the deadlines, and when a business can cancel its registration.",When Do You Have to Register for VAT?,"VAT registration is compulsory once taxable turnover passes {fact:vat_registration_threshold} over 12 months, or will within 30 days. See the deadlines and what counts.","A business has to register for VAT when its taxable turnover for the last 12 months goes over {fact:vat_registration_threshold}, or when it expects to go over that figure in the next 30 days alone. The 12 months roll forward; they aren't the tax year or your accounting year.
+
+## What counts as taxable turnover?
+
+It is the total value of what you sell, leaving out sales that are exempt from VAT or outside its scope. Zero-rated sales still count, even though no VAT is added to them. So do reduced-rated sales, goods you hire out, and goods swapped or given away.
+
+A business that sells only exempt or out-of-scope goods and services doesn't have to register, with an exception for some businesses in Northern Ireland that buy from the EU.
+
+## The two tests and their deadlines
+
+**Looking back.** Check the total at the end of each month. Once a month-end total is over the line, you have 30 days from that month-end to register. VAT then applies from the 1st of the month after next. For example, crossing in March means registering by 30 April, with effect from 1 May.
+
+**Looking forward.** If you realise the next 30 days alone will take you over, you register before those 30 days end. Registration takes effect from the date you realised, so VAT is due on sales from that day.
+
+Registering late means paying the VAT due from the date registration was due, and there may be a penalty.
+
+## Is there any way out?
+
+- **A temporary rise:** you can ask HMRC for an exception if turnover only goes over for a while.
+- **Zero-rated sales make up the bulk:** you can ask for exemption from registration.
+- **Below the threshold:** registration is still open to you by choice.
+
+A business based outside the UK that supplies goods or services here has to register whatever its turnover.
+
+## Cancelling a registration
+
+A registration must be cancelled within 30 days if the business stops being eligible, for example by ceasing to trade. You can also ask to cancel if taxable turnover falls below {fact:vat_deregistration_threshold}.
+
+The [VAT Rates and Thresholds](/uk/tax/business-taxes/vat-rates-and-thresholds/) page lists the rates. National Insurance for sole traders is separate: see [Self-Employed National Insurance](/uk/tax/national-insurance/self-employed-national-insurance/).
+
+## What this guide doesn't cover
+
+It doesn't cover VAT returns, the accounting schemes, selling to EU countries or buying a registered business.
+",GOV.UK: Register for VAT | https://www.gov.uk/register-for-vat,/uk/tax/business-taxes/vat-rates-and-thresholds/|/uk/tax/national-insurance/self-employed-national-insurance/,published
