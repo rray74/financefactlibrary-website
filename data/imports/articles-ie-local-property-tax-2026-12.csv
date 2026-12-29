@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,how-is-local-property-tax-worked-out,How is Local Property Tax worked out in Ireland?,"How your home's value puts it in a Local Property Tax band, what the bands charge, how homes above the top band are treated, and the local adjustment.",How Local Property Tax Is Calculated,Local Property Tax starts at {fact:ie_lpt_band1_charge} a year and depends on your home's value band. See how the bands work and how your council can raise or lower the charge.,"Local Property Tax (LPT) is a yearly tax on residential property, based on what the property is worth. You assess it yourself: you work out the value, pick the band it falls in and file a return with Revenue.
+
+## Which value counts?
+
+Your band for 2026 to 2030 is fixed by what the home was worth on 1 November 2025. A later rise or fall in the market does not move you to another band for that date.
+
+## What are the bands?
+
+There are 19 bands for homes worth up to {fact:ie_lpt_band19_top}. These are the basic charges at the two ends and for the second band:
+
+| Band | Property value | Basic yearly charge |
+|---|---|---|
+| 1 | up to {fact:ie_lpt_band1_top} | {fact:ie_lpt_band1_charge} |
+| 2 | above band 1, up to €315,000 | {fact:ie_lpt_band2_charge} |
+| 19 | the last band, up to {fact:ie_lpt_band19_top} | {fact:ie_lpt_band19_charge} |
+
+## What if your home is worth more?
+
+No band applies. You declare a specific market value, and the charge is added up in three slices:
+
+- {fact:ie_lpt_mv_rate_1} on the first {fact:ie_lpt_mv_split}
+- {fact:ie_lpt_mv_rate_2} on the part from there to {fact:ie_lpt_band19_top}
+- {fact:ie_lpt_mv_rate_3} on anything higher
+
+## Why might your bill differ from the basic charge?
+
+Each local authority can raise the rate by as much as {fact:ie_lpt_adj_up_max} or cut it by as much as {fact:ie_lpt_adj_down_max}. This is the local adjustment factor, so two homes in the same band can have different bills in different areas. Revenue publishes each authority's factor and has an online calculator.
+
+See [Local Property Tax](/ie/tax/capital-taxes/local-property-tax/) for the figures. When you buy, [Stamp Duty](/ie/mortgages-and-property/buying-property/stamp-duty-ireland/) is a separate one-off charge.
+
+## What this guide doesn't cover
+
+It doesn't cover exemptions, deferring payment, or how to pay.
+","Revenue: Valuation bands and rates | https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx
+Revenue: Local Property Tax | https://www.revenue.ie/en/property/local-property-tax/index.aspx",/ie/tax/capital-taxes/local-property-tax/|/ie/mortgages-and-property/buying-property/stamp-duty-ireland/,published
