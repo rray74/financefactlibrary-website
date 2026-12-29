@@ -222,11 +222,12 @@ foreach ($rows as $row) {
             if (!empty($f['source_url'])) { $urls[] = $f['source_url']; }
         }
         foreach (array_unique($urls) as $url) {
-            $text = fetchPageText($url);
-            if ($text === '') {
-                $warnings[] = "source page $url could not be read, so the near-copy check is incomplete";
-            } else {
-                $sourceTexts[$url] = $text;
+            // fetchPageText() throws when it can't read a page (a PDF, a refusal, a site that is down). That is a warning
+            // here, not the end of the run: the other sources are still compared, and the person is told which one wasn't.
+            try {
+                $sourceTexts[$url] = fetchPageText($url);
+            } catch (RuntimeException $e) {
+                $warnings[] = "source page $url could not be read, so the near-copy check is incomplete ({$e->getMessage()})";
             }
         }
     }

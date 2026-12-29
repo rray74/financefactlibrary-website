@@ -168,7 +168,8 @@ function fetchPageText(string $url, bool $isRetry = false): string
     // Keep table cells and blocks apart, so numbers in neighbouring cells don't run together.
     $html = preg_replace('#<(/?)(td|th|tr|p|li|div|br|h\d)\b[^>]*>#i', ' ', $html);
     $text = html_entity_decode(strip_tags($html), ENT_QUOTES | ENT_HTML5, 'UTF-8');
-    $text = preg_replace('/[\s\x{00A0}]+/u', ' ', $text);
+    // preg_replace() gives null for bytes that aren't valid UTF-8 (a PDF). Carry on with no text, so it is reported below.
+    $text = preg_replace('/[\s\x{00A0}]+/u', ' ', $text) ?? '';
 
     // 12,570 -> 12570 (repeat for numbers with several separators, like 1,073,100).
     do {
@@ -184,7 +185,8 @@ function fetchPageText(string $url, bool $isRetry = false): string
             sleep(3);
             return fetchPageText($url, true);
         }
-        throw new RuntimeException('page came back almost empty');
+        // Say when it is a PDF: this reader only reads web pages, so trying again later won't help.
+        throw new RuntimeException(str_starts_with($html, '%PDF') ? 'it is a PDF, which cannot be read' : 'page came back almost empty');
     }
 
     return $text;
