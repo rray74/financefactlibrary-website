@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,who-gets-the-gst-voucher,"Who gets the GST Voucher, and how much is it?","The GST Voucher cash and MediSave payments for 2026: the age, income and home value tests, the amounts and when they are paid.",GST Voucher Eligibility and Amounts,"GST Voucher cash for 2026 is {fact:sg_gstv_cash_high} or {fact:sg_gstv_cash_low}, depending on your home's Annual Value. See the income, age and property tests, and how it is paid.","The GST Voucher helps lower and middle income households with living costs. Its cash part pays {fact:sg_gstv_cash_high} or {fact:sg_gstv_cash_low} for 2026, and seniors can also get a MediSave top-up.
+
+## Who gets the 2026 cash payment?
+
+You need to be a Singapore Citizen living in Singapore, with all of these:
+
+- at least {fact:sg_gstv_age} old in 2026
+- assessable income for the Year of Assessment 2025 of no more than {fact:sg_gstv_income}
+- a home with an Annual Value of no more than {fact:sg_gstv_av} at 31 December 2025
+- no more than one property
+
+| Annual Value of your home | Cash |
+|---|---|
+| Up to {fact:sg_gstv_av_low} | {fact:sg_gstv_cash_high} |
+| Above that, up to {fact:sg_gstv_av} | {fact:sg_gstv_cash_low} |
+
+## What about the MediSave top-up?
+
+It starts at {fact:sg_gstv_ms_age} of age, with the same home tests and no income test. For homes up to {fact:sg_gstv_av_low} it is {fact:sg_gstv_ms_65} for ages 65 to 74, {fact:sg_gstv_ms_75} for 75 to 84 and {fact:sg_gstv_ms_85} from 85. Higher value homes get less.
+
+## When is it paid?
+
+Both are paid in August. HDB households can also get quarterly rebates on utilities (U-Save) and on service and conservancy charges.
+
+See [GST Voucher](/sg/work-and-benefits/government-support/gst-voucher-singapore/) for the figures, and [GST](/sg/tax/consumption-tax/gst-singapore/) for the tax itself.
+
+## What this guide doesn't cover
+
+It doesn't cover the U-Save amounts or how to choose a payment method.
+",GovBenefits: GST Voucher | https://www.govbenefits.gov.sg/government-benefits-schemes/gst-voucher/,/sg/work-and-benefits/government-support/gst-voucher-singapore/|/sg/tax/consumption-tax/gst-singapore/,published
