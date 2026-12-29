@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,what-is-the-retirement-age-in-singapore,What is the retirement age in Singapore?,"The minimum retirement age by birth date, the duty to offer re-employment, who is eligible and the payment if there is no job to offer.",Retirement and Re-employment Age,"The minimum retirement age is {fact:sg_ret_age} and re-employment runs to {fact:sg_reemp_age}, with lower retirement ages for some. See who is eligible for re-employment.","The minimum retirement age is {fact:sg_ret_age}, and employers must offer eligible employees re-employment up to {fact:sg_reemp_age} of age. An employer can't dismiss someone because of their age.
+
+## Does your birth date matter?
+
+Yes.
+
+| Born | Retirement age | Re-employment age |
+|---|---|---|
+| From July 1958 until the end of June 1960 | 62 | {fact:sg_reemp_age} |
+| From July 1960 until the end of June 1963 | 63 | {fact:sg_reemp_age} |
+| From July 1963 onwards | {fact:sg_ret_age} | {fact:sg_reemp_age} |
+
+Both ages are set to go up again at the start of 2029, to 65 and 70.
+
+## Who is eligible for re-employment?
+
+Singapore Citizens and Permanent Residents with satisfactory performance who are medically fit. Those hired at 55 or above also need {fact:sg_reemp_service} of service.
+
+## What is offered?
+
+Each contract runs for {fact:sg_reemp_contract} or longer and can be renewed every year until you reach the upper age. Pay may be adjusted, for instance if the duties differ. Employers should start talks at least {fact:sg_reemp_lead} before and make the offer at least {fact:sg_reemp_offer} before retirement.
+
+## What if there is no job?
+
+The employer can pass the obligation to another employer, with your agreement, or pay a one-off Employment Assistance Payment of {fact:sg_eap_months}, between {fact:sg_eap_min} and {fact:sg_eap_max}.
+
+See [Retirement and Re-employment Age](/sg/pensions-and-retirement/working-in-later-life/retirement-and-re-employment-age-singapore/) and [CPF Retirement Sums](/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/).
+
+## What this guide doesn't cover
+
+It doesn't cover CPF payout ages, or how to dispute a decision.
+",Ministry of Manpower: Responsible re-employment | https://www.mom.gov.sg/employment-practices/re-employment,/sg/pensions-and-retirement/working-in-later-life/retirement-and-re-employment-age-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,published
