@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,do-you-pay-interest-on-a-student-loan-if-you-move-overseas,Do you pay interest on a New Zealand student loan if you move overseas?,"When a student loan stops being interest-free, how the 32-day rule works, what overseas borrowers pay, late payment interest and coming home again.",Student Loan Interest When Overseas,A student loan is interest-free while you are New Zealand-based. Overseas-based borrowers pay {fact:nz_sl_int} a year. See how the 32-day rule and repayments work.,"Yes, if you become overseas-based. A student loan is interest-free while you are New Zealand-based. Once you count as overseas-based, interest is charged at {fact:nz_sl_int} a year, backdated to the day after you left.
+
+## When do you become overseas-based?
+
+It depends on how long you are away. IRD looks at blocks of 184 days. Clock up at least 32 days at home inside a block, whether in one visit or several, and your loan stays interest-free. Fall short of that and you are treated as overseas-based.
+
+In practice, that means you can't be away for more than 152 days in one stretch. Some reasons for being overseas let a loan stay interest-free, so check yours with IRD before you go. Some countries are also treated as if you were still in New Zealand.
+
+## How is the interest charged?
+
+It is worked out daily on your balance and added to the loan after 31 March. The rate is set on 1 April each year.
+
+## What changes about repayments?
+
+Overseas-based borrowers repay according to the size of the loan when they become overseas-based, not their income. A temporary repayment suspension can give a break of up to 12 months. Interest is still charged during it.
+
+## What if you pay late?
+
+Late payment interest of {fact:nz_sl_late} can apply to an overdue amount of {fact:nz_sl_late_min} or more. If you contact IRD, agree an instalment plan and keep to it, the rate on the late amount can drop to {fact:nz_sl_late_red}. There is also an administration fee of {fact:nz_sl_fee} for loans with a balance of $20 or more at 31 March.
+
+## How do you become New Zealand-based again?
+
+IRD counts 183 days from your arrival. The change happens if you spend 152 or more of them in the country. Interest charged since the day you got back is then written off, and repayments go back to being based on your income.
+
+A long absence can also affect your [tax residency](/nz/tax/overseas-tax/tax-residency-new-zealand/), which has a separate test. See [Student Loan Interest and Fees](/nz/tax/study-loans/student-loan-interest-and-fees-new-zealand/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't set out the repayment amounts or the list of exemptions.
+","Inland Revenue: Student loan interest and fees | https://www.ird.govt.nz/student-loans/tracking-my-student-loan-balance/student-loan-interest-and-fees
+Inland Revenue: I am going overseas | https://www.ird.govt.nz/student-loans/going-overseas-or-returning-to-new-zealand/i-am-going-overseas
+Inland Revenue: I am moving back to New Zealand | https://www.ird.govt.nz/student-loans/going-overseas-or-returning-to-new-zealand/i-am-moving-back-to-new-zealand",/nz/tax/study-loans/student-loan-interest-and-fees-new-zealand/|/nz/tax/overseas-tax/tax-residency-new-zealand/,published
