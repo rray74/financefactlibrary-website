@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,do-us-citizens-abroad-pay-us-tax,Do US citizens living abroad pay US tax?,"Why living abroad doesn't end US tax, how the foreign earned income exclusion works, the two ways to qualify, and what it doesn't remove.",US Tax When You Live Abroad,"Yes, US citizens are taxed on worldwide income, but up to {fact:us_feie} of foreign earnings can be excluded. See who qualifies and what you still owe.","Yes. US citizens and resident aliens are taxed on their worldwide income wherever they live. If you qualify, the foreign earned income exclusion lets you leave up to {fact:us_feie} of foreign earnings out of income for {tax_year}.
+
+## Who qualifies?
+
+Your main place of work must be abroad, the money must be pay you earned there, and one of two tests must apply:
+
+- physical presence: full days in foreign countries totaling at least {fact:us_feie_days} during any 12 months in a row
+- bona fide residence: living abroad as a resident for an uninterrupted period that includes a whole tax year
+
+The residence test is open to US citizens, and to resident aliens from countries with a US income tax treaty. You don't have a foreign tax home while your abode stays in the United States, apart from a combat zone exception.
+
+## What income counts?
+
+Wages, salaries, professional fees, and other pay for your own work, including self-employment. These don't count: pay from the US government as a military or civilian employee, pensions, annuities, Social Security, and pay for work in international waters or airspace.
+
+## What does the exclusion not remove?
+
+Self-employed people still owe [self-employment tax](/us/tax/payroll-taxes/self-employment-tax-united-states/) on the excluded amount. Other income is taxed at the rates that would have applied without the exclusion, so it doesn't drop into a lower bracket.
+
+## Is there anything for housing?
+
+Employees may be able to exclude some foreign housing costs, and self-employed people may be able to deduct them.
+
+The current limit is on the [Foreign Earned Income Exclusion](/us/tax/income-tax/foreign-earned-income-exclusion/) page.
+
+## What this guide doesn't cover
+
+It doesn't cover the foreign tax credit, tax treaties, reporting foreign accounts, or state taxes.
+","IRS: Foreign earned income exclusion | https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-exclusion
+IRS: Tax inflation adjustments for tax year 2027 | https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",/us/tax/income-tax/foreign-earned-income-exclusion/|/us/tax/payroll-taxes/self-employment-tax-united-states/,published
