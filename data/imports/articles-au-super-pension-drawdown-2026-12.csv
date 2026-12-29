@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,account-based-pension-minimum-withdrawals,How much must you take from a super pension?,"The minimum yearly withdrawal from an account-based pension by age, how it is worked out and pro-rated, and the cap on how much super can move into one.",Super Pension Minimum Withdrawals,"An account-based pension must pay a minimum each year, from {fact:au_minpay_u65} of the balance under 65 to {fact:au_minpay_95} at 95 or more. See how the yearly sum works.","An account-based pension pays you a regular income from your super, and it has to pay at least a set share of the balance each financial year. The share rises with age, from {fact:au_minpay_u65} for people under 65.
+
+## What is the minimum at each age?
+
+| Age | Minimum for the year |
+|---|---|
+| Under 65 | {fact:au_minpay_u65} |
+| 65 to 74 | {fact:au_minpay_65} |
+| 75 to 79 | {fact:au_minpay_75} |
+| 80 to 84 | {fact:au_minpay_80} |
+| 85 to 89 | {fact:au_minpay_85} |
+| 90 to 94 | {fact:au_minpay_90} |
+| 95 or more | {fact:au_minpay_95} |
+
+The ATO describes these factors as indicative. The exact amount follows pro-rating and rounding rules in the super regulations.
+
+## How is it worked out?
+
+Your provider calculates the figure on 1 July from the balance in the account. A pension that starts part of the way through a year has its first minimum reduced in proportion to the days left.
+
+For example, take the percentage for your age and multiply it by the balance on 1 July. The result is the least that must be paid to you before 30 June.
+
+## How much super can move into a pension?
+
+The general transfer balance cap limits the total you can move into the retirement phase. It is {fact:au_transfer_balance_cap}. You can keep making transfers while you're below your cap. Defined benefit pensions have special rules, including an income cap of {fact:au_dbic}. See [Transfer Balance Cap](/au/super-and-retirement/superannuation/transfer-balance-cap/).
+
+## When can you start one?
+
+Super stays locked until preservation age, and a condition of release has to be met as well. The [Super Pension Minimum Payments](/au/super-and-retirement/superannuation/super-pension-minimum-payments/) page shows the percentages.
+
+## What this guide doesn't cover
+
+It doesn't cover tax on pension payments, self-managed funds or how a pension counts for the Age Pension.
+","Australian Taxation Office: Payments from super | https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/payments-from-super
+Australian Taxation Office: Transfer balance cap | https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/transfer-balance-cap",/au/super-and-retirement/superannuation/super-pension-minimum-payments/|/au/super-and-retirement/superannuation/transfer-balance-cap/,published
