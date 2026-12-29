@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,when-do-you-have-to-register-for-gst-in-new-zealand,When do you have to register for GST in New Zealand?,"The turnover test that makes GST registration compulsory, why charging GST also triggers it, the case for and against registering early, and what follows.",When to Register for GST in New Zealand,Register for GST if your turnover reached {fact:nz_gst_thresh} in the last 12 months or you expect it to in the next 12. See the other triggers and duties.,"Registration is compulsory for a taxable activity once turnover reaches {fact:nz_gst_thresh} over 12 months, whether that is the 12 behind you or the 12 you expect ahead. It is also compulsory, at any level of sales, if your prices include a GST charge. Starting a business does not by itself require it.
+
+## Does the test look back or ahead?
+
+Both. A business that has passed the figure over the past year has to register, and so does one that expects to pass it over the coming year. It is worth checking turnover as you go and not only at the end of the tax year.
+
+## Can you register below the threshold?
+
+Yes. IRD lists these points on each side.
+
+| In favour | Against |
+|---|---|
+| Input tax on what the business buys can be claimed back | Your prices must carry GST |
+| It can help you keep on top of paperwork | You have to file returns regularly |
+| It might make dealing with suppliers easier | Late returns or payments bring penalties |
+
+## What happens once you register?
+
+You add GST at {fact:nz_gst_rate} to what you sell, keep records and file returns. Each return sets the GST you collected against the GST you paid: you pay the difference, or get a refund if you paid more than you collected. You also choose how often to file and which accounting basis to use.
+
+## Can registration be backdated?
+
+Only in exceptional circumstances. Contact IRD if you have been adding GST to prices without being registered, or have another reason for an earlier start date.
+
+See [GST](/nz/tax/gst-and-property-tax/gst-new-zealand/) for the figures. If you are self-employed, [provisional tax](/nz/tax/income-tax/provisional-tax-new-zealand/) is a separate thing to check.
+
+## What this guide doesn't cover
+
+It doesn't cover GST groups, overseas businesses, zero-rated or exempt supplies or cancelling a registration.
+","Inland Revenue: Registering for GST | https://www.ird.govt.nz/gst/registering-for-gst
+Inland Revenue: Registering for GST voluntarily | https://www.ird.govt.nz/gst/registering-for-gst/registering-for-gst-voluntarily
+Inland Revenue: Charging GST | https://www.ird.govt.nz/gst/charging-gst",/nz/tax/gst-and-property-tax/gst-new-zealand/|/nz/tax/income-tax/provisional-tax-new-zealand/,published
