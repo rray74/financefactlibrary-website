@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,who-can-claim-marriage-allowance,Who can claim Marriage Allowance?,"Which married couples and civil partners qualify for Marriage Allowance, what the transfer is worth, how to claim or backdate it, and when it has to be cancelled.",Who Can Claim Marriage Allowance?,"Marriage Allowance can cut a couple's tax by up to {fact:marriage_allowance_max_saving} a year. See which married couples and civil partners qualify, how to claim and backdating.","Marriage Allowance is for married couples and civil partners where one has income below the Personal Allowance and the other pays basic rate tax. The lower earner passes {fact:marriage_allowance_transfer} of their allowance across, which cuts the partner's tax by up to {fact:marriage_allowance_max_saving} in the {tax_year} tax year.
+
+## Who qualifies?
+
+All of these have to be true:
+
+- the two of you are spouses or civil partners (couples who only live together are left out)
+- the person giving up allowance pays no Income Tax, usually because their income is below the [Personal Allowance](/uk/tax/income-tax/income-tax-personal-allowance/) of {fact:personal_allowance}
+- the other partner's top rate of tax is the basic rate, so their income before the transfer doesn't pass {fact:higher_rate_threshold}
+
+For Scottish taxpayers, the partner gaining the allowance can't be above the intermediate band. A pension, or a home overseas, is no bar where a Personal Allowance is still due.
+
+## Can the person transferring it end up paying tax?
+
+Yes. Their own allowance goes down, and if their income is above the reduced figure some tax becomes due. The couple can still pay less between them, which is the figure that matters. Savings interest, dividends or benefits from a job can make this harder to judge.
+
+## How do you claim?
+
+The partner giving up part of their allowance applies, online or through their Self Assessment return. HMRC then changes the tax codes: the one receiving gets a code ending in M, and the one transferring a code ending in N. The transfer carries on every year until it is cancelled.
+
+A claim can be backdated as far as 6 April 2022 for any tax year in which you qualified. A death since 5 April 2022 doesn't close the door: the survivor can still claim.
+
+## When must it be cancelled?
+
+Cancel it if you divorce, end the civil partnership or legally separate, or if your income changes so that you no longer qualify. After a change of income it runs to the end of the tax year. Where the relationship has ended, the change may be backdated to the start of that tax year.
+
+The [Marriage Allowance](/uk/tax/income-tax/marriage-allowance/) page shows the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover Married Couple's Allowance, which applies where either partner was born before 6 April 1935. The two can't be claimed together.
+",GOV.UK: Marriage Allowance | https://www.gov.uk/marriage-allowance,/uk/tax/income-tax/marriage-allowance/|/uk/tax/income-tax/income-tax-personal-allowance/,published
