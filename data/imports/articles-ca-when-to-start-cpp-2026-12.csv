@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,when-should-you-start-your-cpp-retirement-pension,When should you start your CPP retirement pension?,"Starting CPP between 60 and 70: how much the pension falls or rises each month, who qualifies, backdating, working while you collect and Quebec.","When to Start CPP: Age 60, 65 or 70","CPP can start from 60 to 70. It is 0.6% less for each month before 65 and 0.7% more for each month after. See amounts, who qualifies and working.","You can start your Canada Pension Plan retirement pension at any time from 60 to 70. The standard age is 65. The trade-off is simple: take it sooner for less each month, or wait for more. No answer suits everyone: it turns on your health, your money and your plans.
+
+## How much does timing change it?
+
+| Start | Change to the monthly pension |
+|---|---|
+| Before 65 | 0.6% less for each month early, down 36% at 60 |
+| At 65 | No adjustment |
+| After 65 | 0.7% more for each month later, up 42% at 70 |
+
+There is no gain from waiting past 70.
+
+At 65, the maximum monthly pension is {fact:ca_cppr_max} and the average is {fact:ca_cppr_avg}. Your own figure turns on your contribution record.
+
+## Who qualifies?
+
+The bar is low: age 60 or over, plus one or more valid contributions on your record. Those can come from your own Canadian employment or from a share of a former partner's credits after a separation or divorce.
+
+## Can you keep working?
+
+Yes, and your pension is not reduced. If you are under 70 and still contributing, you build a post-retirement benefit that adds to your income from the following year. From 65 you can choose to stop those contributions.
+
+## Can a late application be backdated?
+
+If you apply after 65, you can ask for payments from up to 11 months before the application is received, but not earlier than the month after your 65th birthday.
+
+See [CPP Retirement Pension](/ca/retirement-and-pensions/canada-pension-plan/cpp-retirement-pension/) for the figures. [Old Age Security](/ca/retirement-and-pensions/old-age-security/old-age-security/) has its own start age and delay rules.
+
+## What this guide doesn't cover
+
+It doesn't cover the Quebec Pension Plan. If you have worked only in Quebec, or you live there after working in Quebec and elsewhere, contact Retraite Québec.
+","Government of Canada: CPP retirement pension, when to start | https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html
+Government of Canada: CPP retirement pension, do you qualify | https://www.canada.ca/en/services/benefits/publicpensions/cpp/eligibility.html
+Government of Canada: CPP retirement pension, how much you could receive | https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-benefit/amount.html",/ca/retirement-and-pensions/canada-pension-plan/cpp-retirement-pension/|/ca/retirement-and-pensions/old-age-security/old-age-security/,published
