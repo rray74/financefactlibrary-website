@@ -495,6 +495,28 @@ Things to know:
 - The VAT article leaves out the goods and services turnover thresholds: no card, and the Revenue page read did not show them.
 - Re-check: the tax on social welfare payments page lists a Revenue reference source that now returns "page not found" (`dsp-payments-declaration-required.aspx`).
 
+## Third batch: South Africa (10), written 29 Dec 2026
+
+Part of Richard's request for 10 more articles for each country. Topics are ones the earlier South African batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (sars.gov.za, gov.za, sanews.gov.za). Imported on MAMP (ids 181 to 190). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-za-<name>-2026-12.csv`.
+
+| MAMP id | Article | CSV name | Links to |
+|---|---|---|---|
+| 181 | How medical tax credits work | `medical-tax-credits` | Medical tax credits, Tax and disability |
+| 182 | How SARS auto-assessment works | `auto-assessment` | Auto-assessment, Filing dates |
+| 183 | Tax relief for disability costs | `tax-disability` | Tax and disability, Medical tax credits |
+| 184 | Do content creators pay tax | `content-creators` | Content creators, Turnover tax, Provisional tax |
+| 185 | Withholding tax for non-residents | `non-resident-withholding` | Withholding taxes, Dividends tax |
+| 186 | Social Relief of Distress | `social-relief` | Social Relief of Distress, Social grants |
+| 187 | Grant-in-Aid | `grant-in-aid` | Grant-in-Aid, Social grants |
+| 188 | Tax-free savings accounts | `tfsa` | TFSA, Interest exemption |
+| 189 | Transfer duty | `transfer-duty` | Transfer duty, Capital gains tax |
+| 190 | How provisional tax works | `provisional-tax` | Provisional tax, Income tax rates |
+
+Things to know:
+- The articles run about 220 to 280 words, under the house style's usual 600 to 1,200.
+- Typed figures with no card: 15% interest withholding; 12 months (royalty and VAT tests); ITR-DD 10 years; 90-day appeal; 10% transfer duty interest; 31 August.
+- **Grant cards look out of date.** On 29 Dec 2026 the gov.za pages for the Older Persons Grant, Disability Grant and War Veterans Grant showed higher income limits (R112,200 single, against R86,280 on the cards), different asset limits and R2,420 (against R2,400 for the first two). The asset limit figures on those pages also look muddled. No article in this batch uses them; the cards need checking.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
