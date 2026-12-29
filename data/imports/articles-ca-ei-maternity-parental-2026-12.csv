@@ -1,0 +1,41 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,how-long-and-how-much-is-ei-maternity-and-parental-leave,How long and how much is EI maternity and parental leave?,"Weeks and weekly amounts for EI maternity, standard parental and extended parental benefits, sharing between parents, the hours test and Quebec.",EI Maternity and Parental Benefits,"EI maternity benefits run up to {fact:ca_eimp_mat_weeks}, then parental benefits at a standard or extended rate. See weekly amounts, how sharing works and who qualifies.","A person who gives birth can get up to {fact:ca_eimp_mat_weeks} of EI maternity benefits, and parents can then get parental benefits under one of two options. Standard pays more over fewer weeks. Extended pays less over more weeks.
+
+## How much is paid?
+
+For claims that start in 2026:
+
+| Benefit | Share of earnings | Weekly maximum |
+|---|---|---|
+| Maternity and standard parental | {fact:ca_eimp_rate} | {fact:ca_eimp_max} |
+| Extended parental | {fact:ca_eimp_ext_rate} | {fact:ca_eimp_ext_max} |
+
+## How many weeks?
+
+| Option | One parent, at most | Shared, at most |
+|---|---|---|
+| Standard parental | {fact:ca_eimp_std_one} | {fact:ca_eimp_std_weeks} |
+| Extended parental | {fact:ca_eimp_ext_one} | {fact:ca_eimp_ext_weeks} |
+
+Maternity benefits cannot be shared. Parental weeks can be split between parents, who may take leave together or take turns. Both need to make their own application. The choice of standard or extended cannot be changed once a parental payment has been made.
+
+## Who qualifies?
+
+There are two tests for employees. The first is {fact:ca_eimp_hours} of insured work, counted over the past 52 weeks or from the start of an earlier claim if that is shorter. The second is a break in earnings: work has stopped, or weekly pay is down by over 40% for a week or more. If you work for yourself, you qualify only after signing up with the Canada Employment Insurance Commission.
+
+## When should you apply?
+
+As soon as you stop working. Leave it longer than 4 weeks past your final shift and some benefit can be lost.
+
+## Can an employer top it up?
+
+Yes. A top-up is not deducted from EI if the total stays within your normal weekly pay and it doesn't cut other job benefits.
+
+We keep these numbers up to date in one place, under [EI Maternity and Parental Benefits](/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/). After the child arrives, look at the [Canada Child Benefit](/ca/work-and-benefits/benefits/canada-child-benefit/) too.
+
+## What this guide doesn't cover
+
+It doesn't cover Quebec, which runs its own Québec Parental Insurance Plan, or the family supplement for lower-income families.
+","Government of Canada: EI maternity and parental benefits | https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html
+Government of Canada: EI maternity and parental benefits, eligibility | https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/eligibility.html
+Government of Canada: EI maternity and parental benefits, how much you could receive | https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental/benefit-amount.html",/ca/work-and-benefits/benefits/ei-maternity-and-parental-benefits/|/ca/work-and-benefits/benefits/canada-child-benefit/,published
