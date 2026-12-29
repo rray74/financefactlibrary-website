@@ -366,7 +366,7 @@ Things to know:
 
 ## Third batch: UK (10), written 29 Dec 2026
 
-Asked for by Richard as part of "10 new articles for each country", one country at a time. Topics chosen from UK pages with no guide and the server's Search Console queries (Junior ISA, shared ownership and Bank Rate were the largest clusters), with a search-result check of what people ask. Sources read live from the Mac (gov.uk, gov.scot, gov.wales, bankofengland.co.uk, fca.org.uk); revenue.scot answered HTTP 429, so the Scottish article rests on gov.scot only and leaves out filing deadlines. Imported on MAMP first (ids 121 to 130); Richard approved all ten on 29 Dec 2026. No new facts were needed. CSVs are `data/imports/articles-uk-<name>-2026-12.csv`.
+Asked for by Richard as part of "10 new articles for each country", one country at a time. Topics chosen from UK pages with no guide and the server's Search Console queries (Junior ISA, shared ownership and Bank Rate were the largest clusters), with a search-result check of what people ask. Sources read live from the Mac (gov.uk, gov.scot, gov.wales, bankofengland.co.uk, fca.org.uk); revenue.scot answered HTTP 429, so the Scottish article rests on gov.scot only and leaves out filing deadlines. Imported on MAMP first (ids 121 to 130); Richard approved all ten on 29 Dec 2026; one commit each, pushed, then a server dry run (10 new, 0 errors) and the real import with `--reviewed` the same day (server ids also 121 to 130). Live `check-site.php` 578 pages, 0 failures, 0 warnings. They release through `drip_articles` (#7). No new facts were needed. CSVs are `data/imports/articles-uk-<name>-2026-12.csv`.
 
 | MAMP id | Article (slug) | CSV name |
 |---|---|---|
