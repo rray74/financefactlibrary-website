@@ -146,7 +146,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
 <section class="mb-12">
     <div class="grid sm:grid-cols-3 gap-5">
         <?php foreach ($waiting as [$title, $count, $help]): ?>
-        <a href="/admin/review.php" class="card card-border border-base-content/20 bg-base-100 p-5 block hover:bg-base-200 transition-colors">
+        <a href="/admin/review.php" class="card card-border border-base-content/20 bg-base-100 p-5 block transition-colors">
             <?php // The badge sits outside the faded text, so opacity doesn't lower its contrast. ?>
             <p class="text-sm">
                 <span class="opacity-70"><?= e($title) ?></span>
@@ -221,7 +221,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <p class="text-xs opacity-70"><?= (int) $counts['draft_facts'] ?> draft &middot; <?= (int) $counts['sources_used'] ?> source pages</p>
         </div>
         <?php // Jumps to the list below when there is one. ?>
-        <<?= $writingQueue ? 'a href="#writing-queue"' : 'div' ?> class="card card-border border-base-content/20 bg-base-100 p-5 block<?= $writingQueue ? ' hover:bg-base-200 transition-colors' : '' ?>">
+        <<?= $writingQueue ? 'a href="#writing-queue"' : 'div' ?> class="card card-border border-base-content/20 bg-base-100 p-5 block transition-colors">
             <p class="text-sm opacity-70">Pages without an explanation</p>
             <?php // Content gaps on published pages: the plan is to expand intros and add explanations. ?>
             <p class="font-display text-3xl font-semibold my-1"><?= (int) $counts['no_explanation'] ?></p>

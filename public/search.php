@@ -113,7 +113,7 @@ $formAction = $canonicalPath;
     <ul class="grid grid-cols-1 gap-4">
         <?php foreach ($group['results'] as $result): ?>
         <li>
-            <a href="<?= e($result['url']) ?>" class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
+            <a href="<?= e($result['url']) ?>" class="card card-border border-base-content/20 bg-base-100 transition-colors">
                 <div class="card-body p-5 gap-1">
                     <h3 class="card-title font-display text-xl"><?= e($result['name']) ?></h3>
                     <p class="text-xs opacity-70 flex items-center gap-1.5"><?= $allCountries ? flag($result['country_code'], 'size-4') . e($result['country_adjective']) . ' · ' : '' ?><?= e($result['trail']) ?></p>

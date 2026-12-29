@@ -94,7 +94,7 @@ if (($_GET['country'] ?? '') === '') {
             <li>
                 <?php // daisyUI card as a link (restyle Step 5): the whole card is the tap target. ?>
                 <a href="<?= e(countryUrl($liveCountry['url_prefix'])) ?>" data-country-choice="<?= e($liveCountry['url_prefix']) ?>"
-                    class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
+                    class="card card-border border-base-content/20 bg-base-100 transition-colors">
                     <span class="card-body p-5 flex-row items-center gap-3">
                         <?php // Decorative flag: the country's name sits right beside it. ?>
                         <?= flag($liveCountry['code'], 'size-8') ?>
@@ -194,7 +194,7 @@ echo jsonLdTag([
         <?php foreach ($latestGuides as $guide): ?>
         <li class="flex">
             <a href="<?= e(guideUrl($country['url_prefix'], $guide['slug'])) ?>"
-                class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors w-full">
+                class="card card-border border-base-content/20 bg-base-100 transition-colors w-full">
                 <span class="card-body p-5 gap-2">
                     <h3 class="card-title font-display text-lg leading-snug"><?= e($guide['title']) ?></h3>
                     <?php if (!empty($guide['summary'])): ?>

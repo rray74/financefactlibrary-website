@@ -60,7 +60,7 @@ text that sits on it. Never use a raw hex value, `bg-white` or `text-black`.
 | Token | Light | Dark | Use |
 |---|---|---|---|
 | `base-100` | white | slate-800 | Page and card surface |
-| `base-200` | slate-50 | slate-900 | Footer, hover surface |
+| `base-200` | slate-50 | slate-900 | Footer |
 | `base-300` | slate-200 | slate-950 | Rules and borders |
 | `base-content` | slate-900 | slate-100 | Body text and headings; soften with opacity |
 | `primary` / `-content` | indigo-600 / white | indigo-400 / slate-950 | Main buttons, key highlights |
@@ -156,6 +156,7 @@ Rules:
   Pages with no country (`/`, About, Privacy, search across all countries, errors, admin) have no menu and no hamburger,
   and the wordmark links to `/`.
   A country with a released article has a "Guides" link after the category links, in both menus.
+- Hover and other states follow the site-wide rules under Motion and states.
 - The wordmark is `text-lg` on a phone and `text-2xl` from `sm`, so it fits beside the hamburger and toggle at 320px.
 - Search (2 Dec 2026), in `navbar-end` first. From `md` up, a `form[role=search][aria-label="Site search"]` with an
   `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
@@ -235,7 +236,7 @@ use it for anything a visitor sees.
 *Restyled in Step 5.* The whole card is one link, so the whole card is the tap target:
 
 ```
-<a href="..." class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
+<a href="..." class="card card-border border-base-content/20 bg-base-100 transition-colors">
   <div class="card-body p-5 gap-1"> <h3 class="card-title font-display text-xl">...</h3> <p class="text-sm opacity-80">...</p> </div>
 </a>
 ```
@@ -294,7 +295,7 @@ job and AI flows are unchanged: classes and markup only.
 - **Costs page (`/admin/costs.php`, 2 Dec 2026):** same stat cards as Drip and Checks (four across on a wide screen), one `table table-sm` in the usual `overflow-x-auto rounded-box border border-base-300 bg-base-100` panel with right-aligned `font-mono` money columns and a `badge badge-sm badge-ghost` on the unfinished day, a `alert alert-warning items-start` for a missing table or unpriced calls, and a one-line balance form. New nav icon `coins`. (`calendar-days` was in the Drip nav link but missing from `src/build-icons.js`, so the tab showed no icon until 2 Dec: it is in the build list now.)
 - **Flash message:** a daisyUI `alert` (`alert-success`, `alert-info` or `alert-error`), set in `admin-nav.php`.
 - **Panels:** the same card as the public site, `card card-border border-base-content/20 bg-base-100`, with `p-5` directly on
-  it (admin panels don't use `card-body`). Whole-card links add `hover:bg-base-200 transition-colors`.
+  it (admin panels don't use `card-body`). Whole-card links add `transition-colors` (the hover tint comes from the site-wide rules).
 - **Tables:** daisyUI `table table-sm`, inside `overflow-x-auto rounded-box border border-base-300 bg-base-100`. Cells take
   their padding from the table, so don't add `py-*` or `pr-*` to `td` and `th`. Header cells keep the small mono label style.
   Wide tables scroll inside their box on a phone; the page itself never widens.
@@ -395,11 +396,20 @@ footer, breadcrumbs, link, btn, and the admin form controls). Plain Tailwind is 
 component's own modifiers (`btn-primary`, `alert-warning`) rather than recolouring it with utility classes, and check any new
 component in light and dark and at 320px before using it.
 
-## Motion
+## Motion and states
 
-*Rewritten in Step 5.* Only two things move: link cards change background on hover and links change colour, both with
-`transition-colors`. No animation on load, no scroll effects, no carousels. Respect `prefers-reduced-motion` if anything else
-is ever added.
+*Rewritten 29 Dec 2026.* One rule per kind of element, everywhere, public and admin. The rules are in `src/input.css`, so
+templates need no hover classes; do not add `hover:` utilities.
+
+| Element | Hover, pressed, open, current | Keyboard focus |
+|---|---|---|
+| Boxes and controls: link cards, `btn-ghost`, `btn-outline`, menu links, expandable headings, admin tabs | Soft tint (`base-content` at 10%), no border change or shadow. A current menu link is also `font-semibold` | The same, plus a 2px `base-content` outline |
+| Text links | An underline appears (`link-hover`), or the existing underline gets thicker (`link`) | Browser and daisyUI default |
+| Solid buttons (`btn-primary`) | daisyUI's darker shade | daisyUI default |
+| Site name | No change | Default |
+
+Hover rules apply only with a real pointer (`hover: hover`). The only movement is `transition-colors` on link cards. No
+animation on load, no scroll effects, no carousels. Respect `prefers-reduced-motion` if anything else is ever added.
 
 ## Accessibility
 

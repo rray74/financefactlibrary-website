@@ -63,7 +63,7 @@ echo jsonLdTag([
     <?php foreach ($subcategories as $subcategory): ?>
     <?php // daisyUI card as a link (restyle Step 5): the whole card is the tap target. ?>
     <a href="<?= e(subcategoryUrl($country['url_prefix'], $category['slug'], $subcategory['slug'])) ?>"
-        class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
+        class="card card-border border-base-content/20 bg-base-100 transition-colors">
         <div class="card-body p-5 gap-1">
             <h2 class="card-title font-display text-xl"><?= e($subcategory['name']) ?></h2>
             <?php if ($subcategory['description']): ?>

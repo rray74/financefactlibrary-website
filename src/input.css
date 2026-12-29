@@ -69,6 +69,88 @@
   --color-error-content: var(--color-slate-950);
 }
 
+/* HOVER AND OTHER STATES, one rule per kind of element, the same across the whole site (29 Dec 2026):
+   1. Boxes and controls (link cards, ghost and outline buttons, menu links, expandable headings, admin tabs): a soft tint
+      (base-content at 10%) on hover, pressed, open and current, with no border change or shadow, and a 2px outline for
+      keyboard focus.
+   2. Text links: an underline appears (daisyUI's link-hover does this itself), or an existing underline gets thicker.
+   3. Solid buttons (btn-primary): daisyUI's darker shade, left as it is.
+   4. The site name: no hover.
+   Templates need no hover classes. Hover rules sit inside (hover: hover) so a tap on a touch screen leaves nothing behind.
+   All of this is deliberately outside any @layer, so it beats daisyUI's own styles and Tailwind utilities. */
+:root {
+  --hover-tint: color-mix(in oklab, var(--color-base-content) 10%, transparent);
+}
+
+/* 1. Buttons. --btn-* are daisyUI's own variables; the outline button keeps the border it has at rest. */
+.btn:is(.btn-ghost, .btn-outline):is(:active, :focus-visible),
+.dropdown:focus-within > .btn-ghost {
+  --btn-bg: var(--hover-tint);
+  --btn-inset: 0 0 #0000;
+  --btn-shadow: 0 0 #0000;
+  color: var(--color-base-content);
+}
+.btn-ghost:is(:active, :focus-visible),
+.dropdown:focus-within > .btn-ghost {
+  --btn-border: transparent;
+}
+.btn-outline:is(:active, :focus-visible) {
+  --btn-border: var(--btn-color, var(--color-base-content));
+}
+@media (hover: hover) {
+  .btn:is(.btn-ghost, .btn-outline):hover {
+    --btn-bg: var(--hover-tint);
+    --btn-inset: 0 0 #0000;
+    --btn-shadow: 0 0 #0000;
+    color: var(--color-base-content);
+  }
+  .btn-ghost:hover {
+    --btn-border: transparent;
+  }
+  .btn-outline:hover {
+    --btn-border: var(--btn-color, var(--color-base-content));
+  }
+}
+
+/* 1. Menu links: daisyUI's "active" colours (current page, and pressed) become the tint. */
+.menu {
+  --menu-active-bg: var(--hover-tint);
+  --menu-active-fg: var(--color-base-content);
+}
+.menu li > a {
+  box-shadow: none;
+}
+.menu li > a[aria-current] {
+  font-weight: 600;
+}
+
+/* 1. Link cards, expandable headings and the admin tabs. */
+a.card:active,
+summary:not(.link):active,
+.tab:active {
+  background-color: var(--hover-tint);
+}
+@media (hover: hover) {
+  a.card:hover,
+  summary:not(.link):hover,
+  .tab:hover {
+    background-color: var(--hover-tint);
+  }
+}
+a.card:focus-visible,
+summary:not(.link):focus-visible,
+.tab:focus-visible,
+.menu li > a:focus-visible {
+  outline: 2px solid var(--color-base-content);
+}
+
+/* 2. Text links that are underlined already. */
+@media (hover: hover) {
+  .link:not(.link-hover):hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
 /* Fonts are hosted on this site (public/assets/fonts), not loaded from Google Fonts (page speed step 5, 1 Dec 2026):
    no render-blocking request to another site, and no visitor IP address shared with Google. They are the same files
    Google served, so nothing looks different. Fraunces and IBM Plex Sans are variable fonts (one file covers every
