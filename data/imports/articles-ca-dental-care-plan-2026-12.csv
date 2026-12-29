@@ -1,0 +1,40 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,who-qualifies-for-the-canadian-dental-care-plan,Who qualifies for the Canadian Dental Care Plan?,"The four conditions for the Canadian Dental Care Plan, what counts as private dental coverage, how co-payments change with income and what the plan pays for.",Canadian Dental Care Plan: Who Qualifies,"You need no private dental coverage, filed tax returns, residency and family income under {fact:ca_cdcp_inc_max}. See how co-payments work and what is covered.","The Canadian Dental Care Plan (CDCP) has four tests, and passing only some of them is not enough:
+
+- dental costs are not insured for you privately, and you could not get such cover
+- your tax return is in, along with your partner's if you are married or living common-law
+- your adjusted family net income is under {fact:ca_cdcp_inc_max}
+- you and your partner are Canadian residents for tax purposes
+
+## What counts as private coverage?
+
+More than you might expect. A plan through your job or pension, a family member's plan, a professional or student organization, or a policy you bought yourself all count, including health spending accounts that pay for dental costs. It still counts if you never use it, chose not to enrol, pay a premium for it or it only covers part of the bill.
+
+Retirees get one limited let-out: those who gave up a pension plan's dental cover before December 11, 2023, with no way back into it, may still be eligible. Box 45 of a T4 slip, or box 015 of a T4A, shows what your employer or pension plan reported.
+
+## How much does the plan pay?
+
+The share falls as household income rises.
+
+| Family income | Share of eligible costs the plan covers |
+|---|---|
+| Under {fact:ca_cdcp_inc_full} | All of them |
+| From {fact:ca_cdcp_inc_full}, under {fact:ca_cdcp_inc_mid} | {fact:ca_cdcp_cov_mid} |
+| From {fact:ca_cdcp_inc_mid}, under {fact:ca_cdcp_inc_max} | {fact:ca_cdcp_cov_high} |
+
+The percentages apply to the plan's own fees. You can still be asked to pay more if your provider charges above what the CDCP reimburses, or if you agree to something it doesn't cover.
+
+## What services are covered?
+
+Examples include exams, x-rays, cleaning, fillings, root canals, gum treatment, dentures and removing teeth. Some services, such as crowns and partial dentures, need approval from the plan before the work is done. Orthodontic services are not available.
+
+## Can unpaid dental costs help at tax time?
+
+Dental services are on the CRA's list of eligible medical expenses, so the part you were not reimbursed for may count towards the [Medical Expense Tax Credit](/ca/tax/income-tax/medical-expense-tax-credit/). The [Canadian Dental Care Plan](/ca/work-and-benefits/benefits/canadian-dental-care-plan/) page shows the income figures.
+
+## What this guide doesn't cover
+
+It doesn't cover how to apply or renew, or how the plan works with provincial and territorial dental programs.
+","Government of Canada: CDCP, do you qualify | https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html
+Government of Canada: CDCP, what services are covered | https://www.canada.ca/en/services/benefits/dental/dental-care-plan/coverage.html
+Canada Revenue Agency: Eligible medical expenses | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",/ca/work-and-benefits/benefits/canadian-dental-care-plan/|/ca/tax/income-tax/medical-expense-tax-credit/,published
