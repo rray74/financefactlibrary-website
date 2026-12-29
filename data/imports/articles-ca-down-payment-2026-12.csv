@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,how-much-down-payment-do-you-need-in-canada,How much down payment do you need to buy a home in Canada?,"The minimum down payment by home price, when mortgage loan insurance applies, what it costs and where the deposit can come from.",How Much Down Payment Do You Need?,"The minimum down payment is {fact:ca_dp_low} on a home up to {fact:ca_dp_tier}, more on dearer ones. See the tiers, when mortgage insurance applies and what it costs.","Price decides the minimum, and it rises in steps.
+
+| Purchase price | Minimum down payment |
+|---|---|
+| Up to {fact:ca_dp_tier} | {fact:ca_dp_low} of the price |
+| Above {fact:ca_dp_tier}, under {fact:ca_dp_cap} | {fact:ca_dp_low} of the first {fact:ca_dp_tier} and {fact:ca_dp_high} of the rest |
+| {fact:ca_dp_cap} or more | {fact:ca_dp_full} of the price |
+
+For example, on a $600,000 home you work out the first slice and the remaining $100,000 separately and add them. Lenders can set the bar higher for borrowers with weak credit or income from self-employment.
+
+## When is mortgage insurance needed?
+
+Put down under {fact:ca_dp_full} and you will typically have to insure the loan, which is called mortgage loan insurance. It protects the lender, not you, if payments stop. A lender may ask for it even with {fact:ca_dp_full} down. Insured mortgages from CMHC are for homes priced under {fact:ca_dp_cap}.
+
+## What does the insurance cost?
+
+Premiums run from {fact:ca_mli_low} to {fact:ca_mli_high} of the mortgage, and a bigger down payment means a lower one. You can pay it up front or add it to the mortgage, in which case you pay interest on it too. Ontario, Manitoba and Quebec charge provincial sales tax on the premium, and that tax must be paid when you get the mortgage.
+
+## Where can the money come from?
+
+Savings, the sale of a property or a gift from a relative that does not have to be repaid are examples. First-time buyers can also look at the [Home Buyers' Plan](/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/), which lets you withdraw from an RRSP and repay later.
+
+See [Minimum Down Payment](/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover closing costs, land transfer taxes or whether you will pass a lender's tests.
+","Financial Consumer Agency of Canada: How much you need for a down payment | https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html
+Canada Mortgage and Housing Corporation: Homeowner mortgage loan insurance requirements | https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/what-are-the-general-requirements-to-qualify-for-homeowner-mortgage-loan-insurance
+Canada Revenue Agency: The Home Buyers' Plan | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html",/ca/mortgages-and-property/buying-a-home/minimum-down-payment-canada/|/ca/mortgages-and-property/first-home-buyers/home-buyers-plan/,published
