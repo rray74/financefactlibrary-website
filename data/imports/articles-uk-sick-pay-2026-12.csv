@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,how-statutory-sick-pay-works,How does Statutory Sick Pay work?,"Who can get Statutory Sick Pay, how much an employer pays and for how long, when a fit note is needed, how repeat absences link, and what follows when it ends.",How Statutory Sick Pay Works,"Statutory Sick Pay is up to {fact:ssp_weekly_rate} a week, paid by your employer for up to {fact:ssp_max_weeks}. See who qualifies, when a fit note is needed and what follows.","Statutory Sick Pay (SSP) is paid by an employer to an employee who is too ill to work. The weekly amount is the smaller of two figures: {fact:ssp_weekly_rate}, or {fact:ssp_earnings_percentage} of what you normally earn in a week. Payment can run for as long as {fact:ssp_max_weeks} and covers whole working days lost to illness.
+
+## Who qualifies?
+
+You need to be an employee who has done some work for the employer and has been ill for at least one full working day. Agency workers may qualify too. With two or more jobs, each employer may have to pay it.
+
+You can't get it if you've already had the maximum, or while you're getting Statutory Maternity Pay.
+
+## How is the amount worked out?
+
+To find your normal weekly pay, the employer averages what you earned across 8 weeks. You can still qualify with less than 8 weeks' pay behind you. SSP is taxed like wages. Some employers run their own sick pay scheme that pays more, so the contract is worth reading. Agricultural workers have separate rules.
+
+## What do you have to tell your employer?
+
+Tell them by the deadline they set, or within 7 days if they haven't set one. Telling them late can mean losing some pay.
+
+A fit note is needed once you've been off for more than 7 days in a row, counting days you don't work. A GP, hospital doctor, registered nurse, occupational therapist, pharmacist or physiotherapist can issue one.
+
+## What happens with repeat absences?
+
+Spells of sickness can be linked. They link when each lasts more than one full working day and they are 8 weeks apart or less. Entitlement ends if a chain of linked spells goes on for more than 3 years.
+
+## If you can't get it, or it ends
+
+Your employer gives you form SSP1 explaining the position. You may then be able to claim Universal Credit or Employment and Support Allowance, and the form can support that claim. See the [Universal Credit Rates](/uk/work-benefits/low-income-support/universal-credit-rates/) page, and [Statutory Sick Pay](/uk/work-benefits/pay/statutory-sick-pay/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover employer sick pay schemes, Northern Ireland's rules or the rules for agricultural workers.
+",GOV.UK: Statutory Sick Pay (SSP) | https://www.gov.uk/statutory-sick-pay,/uk/work-benefits/pay/statutory-sick-pay/|/uk/work-benefits/low-income-support/universal-credit-rates/,published
