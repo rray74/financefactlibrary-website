@@ -385,6 +385,26 @@ Things to re-check later:
 - Typed figures with no card, mostly in the shared ownership article: share sizes (10%, 25%, 75%, staircasing 10%, 5%, 1%, the 80% limit), household income limits (80,000 and 90,000 in London), 5% to 10% deposit, rent limit 3% and the usual 2.75%. Elsewhere: ages 16 and 18 (Junior ISA), the VAT and notice-period day counts, redundancy's 30,000 tax-free figure.
 - Marriage Allowance backdating "to 6 April 2022" moves on each April: re-read after 6 April 2027.
 
+## Third batch: Australia (10), written 29 Dec 2026
+
+Second of the eight countries in Richard's "10 new articles for each country". Topics chosen from AU pages with no guide and the server's Search Console queries. Sources read live from the Mac (servicesaustralia.gov.au, ato.gov.au). The ATO's retirement lump sum or pension page showed an outage notice, its employer super pages answered HTTP 403, and the Parental Leave Pay work and income test pages would not load, so the drafts say only what the readable pages state. Imported on MAMP first (ids 131 to 140); Richard approved all ten on 29 Dec 2026. No new facts were needed. CSVs are `data/imports/articles-au-<name>-2026-12.csv`.
+
+| MAMP id | Article (slug) | CSV name |
+|---|---|---|
+| 131 | Who can get JobSeeker Payment? (`who-can-get-jobseeker-payment`) | `jobseeker-payment` |
+| 132 | How is Rent Assistance worked out? (`how-rent-assistance-is-worked-out`) | `rent-assistance` |
+| 133 | How does Parental Leave Pay work? (`how-parental-leave-pay-works`) | `parental-leave-pay` |
+| 134 | Who can get the Disability Support Pension? (`who-can-get-disability-support-pension`) | `disability-support-pension` |
+| 135 | Who gets a Pensioner Concession Card? (`who-gets-a-pensioner-concession-card`) | `pensioner-concession-card` |
+| 136 | How much must you take from a super pension? (`account-based-pension-minimum-withdrawals`) | `super-pension-drawdown` |
+| 137 | How much super does your employer pay? (`how-much-super-should-your-employer-pay`) | `super-guarantee` |
+| 138 | How do downsizer contributions work? (`how-downsizer-contributions-work`) | `downsizer-contribution` |
+| 139 | When do you have to register for GST? (`when-must-you-register-for-gst`) | `gst-registration` |
+| 140 | How does the instant asset write-off work? (`how-the-instant-asset-write-off-works`) | `instant-asset-write-off` |
+
+Things to re-check later:
+- Typed figures with no card, among them: JobSeeker assets and hours wording (9 months, 15 hours, 12 fortnights), Disability Support Pension ages, points and hours, the small business pool rates (15% and 30%), GST's 11 month windows, the 20 September 1985 date.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
