@@ -1,0 +1,29 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,how-to-claim-medical-expenses-on-your-canadian-tax-return,How do you claim medical expenses on a Canadian tax return?,"How the medical expense tax credit is worked out, which 12 months you can use, whose costs you can include and the records to keep.",Claiming Medical Expenses on Taxes,"Claim unreimbursed medical costs above {fact:ca_met_pct} of net income or {fact:ca_met_cap}, whichever is less. See whose costs you can include and which expenses count.","You add up eligible medical costs that nobody paid you back for, take off a threshold, and claim the rest. The threshold is the lower of {fact:ca_met_pct} of your net income or {fact:ca_met_cap}.
+
+## Which period can you use?
+
+Any 12-month period that ends in the tax year, as long as you didn't claim the same expense the year before. So the period need not be January to December, which helps if costs bunched across 2 calendar years.
+
+## Whose costs can you include?
+
+Your own bills, your partner's and those of children who have not turned 18 are pooled into a single figure. Costs for other dependants, including children 18 or over, are claimed on a separate line, with the threshold worked out from each dependant's own net income.
+
+## Which partner should claim?
+
+Because the threshold depends on net income, the partner with the lower income often ends up with the larger claim. Work it out both ways. For example, the CRA shows a couple with $6,300 of costs where the partner earning less can claim more.
+
+## What counts?
+
+The list is long and includes dental services, dentures and implants, ambulance service, crutches and cancer treatment. Some items need a prescription, a written certification or an approved [Disability Tax Credit](/ca/tax/income-tax/disability-tax-credit/) form (T2201). Gym fees, blood pressure monitors and cosmetic procedures do not count.
+
+## What do you keep?
+
+Receipts stay with you and are only sent if the CRA requests them. Each one needs to name the person or business you paid.
+
+The [Medical Expense Tax Credit](/ca/tax/income-tax/medical-expense-tax-credit/) page shows the figures. Provinces and territories have their own matching credits.
+
+## What this guide doesn't cover
+
+It doesn't cover attendant care, claims for someone who has died or the refundable medical expense supplement.
+","Canada Revenue Agency: Lines 33099 and 33199, eligible medical expenses | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",/ca/tax/income-tax/medical-expense-tax-credit/|/ca/tax/income-tax/disability-tax-credit/,published
