@@ -1,0 +1,29 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-much-super-should-your-employer-pay,How much super does your employer pay?,"The super guarantee rate, when it has to be paid under Payday Super, the earnings ceiling that applies and how employer contributions count towards your cap.",How Much Super Does Your Employer Pay?,"Employers pay super guarantee of {fact:au_super_guarantee_rate} of qualifying earnings, each payday from 1 July 2026. See the earnings limit and how it counts to your cap.","Your employer pays super guarantee of at least {fact:au_super_guarantee_rate} of your qualifying earnings into your super fund. It is paid on top of your pay, up to an annual earnings limit.
+
+## When does it have to be paid?
+
+The timing changed with Payday Super. Since 1 July 2026 a contribution has been due for every pay run. For quarters ending on or before 30 June 2026 the rule was at least four times a year, worked out on ordinary time earnings.
+
+## Is there a limit on earnings?
+
+Yes. The maximum contribution base is {fact:au_super_max_contribution_base} of qualifying earnings for the {tax_year} income year. Once your earnings from an employer reach it, that employer can stop paying the minimum for the rest of the year. The limit is worked out from the concessional contributions cap and the guarantee rate, so it moves when they do.
+
+## Does it count towards your cap?
+
+It does. Employer contributions, including salary sacrificed amounts, are concessional contributions, along with personal contributions you claim as a deduction. The cap on all of them together is {fact:au_concessional_cap} a year, across every fund you have.
+
+Going over the cap means the extra is included in your taxable income. See [Super Contribution Caps](/au/super-and-retirement/superannuation/super-contribution-caps/).
+
+## What about Parental Leave Pay?
+
+The government pays a super contribution on Parental Leave Pay for children born or adopted from 1 July 2025. It comes from the ATO after the financial year ends, not from your employer.
+
+The [Super Guarantee Rate](/au/super-and-retirement/superannuation/super-guarantee-rate/) page shows the rate and limit.
+
+## What this guide doesn't cover
+
+It doesn't cover which workers are eligible, contractors, Norfolk Island's transitional rate or what to do about unpaid super.
+","Australian Taxation Office: Super guarantee | https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/super-guarantee
+Australian Taxation Office: Contributions caps | https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/contributions-caps
+Services Australia: How much Parental Leave Pay you can get | https://www.servicesaustralia.gov.au/how-much-parental-leave-pay-you-can-get",/au/super-and-retirement/superannuation/super-guarantee-rate/|/au/super-and-retirement/superannuation/super-contribution-caps/,published
