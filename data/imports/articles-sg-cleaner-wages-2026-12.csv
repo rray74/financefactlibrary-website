@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,what-is-the-minimum-wage-for-cleaners,What must cleaners be paid under the Progressive Wage Model?,"The monthly basic wage floors for full-time cleaners by job, who is covered, the yearly bonus and the training employers must arrange.",Cleaner Wages in Singapore,"Singapore has no national minimum wage, but cleaners have wage floors, from {fact:sg_pwm_general} a month for general cleaners. See the floor for each job level.","Singapore has no national minimum wage, but cleaning has its own wage floors. The Progressive Wage Model (PWM) sets the lowest basic monthly pay by job for Singapore Citizens and Permanent Residents.
+
+## Who is covered?
+
+The rules bind licensed cleaning firms, and also any employer with foreign workers who hires its own cleaners directly. Employers are encouraged, but not required, to apply the same ideas to foreign cleaners.
+
+## What are the wage floors?
+
+These are monthly basic wages for full-time outsourced cleaners, from 1 July 2026 to 30 June 2027. Full time here means {fact:sg_pwm_hours_low} to {fact:sg_pwm_hours_high} a week.
+
+| Job | Monthly basic wage |
+|---|---|
+| General or indoor cleaner, office and commercial sites | {fact:sg_pwm_general} |
+| Table-top cleaner, food and beverage places | {fact:sg_pwm_tabletop} |
+| Outdoor, healthcare or restroom cleaner | {fact:sg_pwm_outdoor} |
+| Multi-skilled cleaner or machine operator | {fact:sg_pwm_multi} |
+| Supervisor | {fact:sg_pwm_super} |
+| Truck driver, Class 4 or 5, conservancy | {fact:sg_pwm_truck} |
+
+Part-time pay is worked out in proportion.
+
+## Is there a bonus?
+
+Yes. Each year, employers pay those who are eligible an extra sum worth {fact:sg_pwm_bonus} or more of basic pay.
+
+## What training is required?
+
+Outsourced cleaners need one workplace safety module and one core skills module. Those employed directly can meet the rule with a single recognised course or with planned training at work.
+
+See [Progressive Wage Model for Cleaning](/sg/work-and-benefits/pay/progressive-wage-model-cleaning-singapore/) and [Paying Salary](/sg/work-and-benefits/pay/paying-salary-singapore/).
+
+## What this guide doesn't cover
+
+It doesn't cover the wage floors in other sectors.
+",Ministry of Manpower: Progressive Wage Model for the cleaning sector | https://www.mom.gov.sg/employment-practices/progressive-wage-model/cleaning-sector,/sg/work-and-benefits/pay/progressive-wage-model-cleaning-singapore/|/sg/work-and-benefits/pay/paying-salary-singapore/,published
