@@ -1,0 +1,34 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,how-much-stamp-duty-on-a-home-in-ireland,How much is stamp duty when you buy a home in Ireland?,"The stamp duty rates on homes, the different treatment of apartments and bulk purchases, who has to pay, and how a return is filed.",Stamp Duty on a Home in Ireland,"Stamp duty on a home is {fact:ie_sd_res_rate1} up to {fact:ie_sd_res_t1}, with higher rates above. See the rates for apartments and bulk purchases, and who has to pay the duty.","Stamp duty on a home is {fact:ie_sd_res_rate1} of the price up to {fact:ie_sd_res_t1}. Higher rates apply only to the part above that.
+
+## What are the rates?
+
+| Part of the price | Rate |
+|---|---|
+| Up to {fact:ie_sd_res_t1} | {fact:ie_sd_res_rate1} |
+| Above {fact:ie_sd_res_t1}, up to {fact:ie_sd_res_t2} | {fact:ie_sd_res_rate2} |
+| Above {fact:ie_sd_res_t2} | {fact:ie_sd_res_rate3} |
+
+If you buy 3 or more apartments in one block, the top rate above does not apply: everything over {fact:ie_sd_res_t1} is charged at {fact:ie_sd_res_rate2}.
+
+## What about buying many homes?
+
+A rate of {fact:ie_sd_multi_rate} applies when a person or company acquires at least {fact:ie_sd_multi_units} within any 12 months. Apartments don't count toward that number. Once the threshold is reached, the higher rate also reaches back to the earlier homes bought in those 12 months.
+
+## Who pays?
+
+Normally the person receiving the property. Where a home is given as a gift, everyone who is a party to the deed is liable. Property that passes to you under a will, or where there is no will, is not charged.
+
+## How is it paid?
+
+You file a stamp duty return with Revenue and pay as part of filing. Some reliefs and exemptions have to be claimed on the return.
+
+See [Stamp Duty](/ie/mortgages-and-property/buying-property/stamp-duty-ireland/) for the figures. Once you own the home, [Local Property Tax](/ie/tax/capital-taxes/local-property-tax/) is charged each year.
+
+## What this guide doesn't cover
+
+It doesn't cover non-residential or mixed use property, refunds, or filing deadlines.
+","Revenue: Stamp Duty rates on residential property | https://www.revenue.ie/en/property/stamp-duty/residential-property/rates.aspx
+Revenue: Higher rate for multiple acquisitions | https://www.revenue.ie/en/property/stamp-duty/residential-property/higher-rate-multiple-acquisitions.aspx
+Revenue: Who has to pay Stamp Duty | https://www.revenue.ie/en/property/stamp-duty/what-is-stamp-duty/who-has-to-pay-stamp-duty.aspx
+Revenue: Filing and paying Stamp Duty | https://www.revenue.ie/en/property/stamp-duty/filing-paying/index.aspx",/ie/mortgages-and-property/buying-property/stamp-duty-ireland/|/ie/tax/capital-taxes/local-property-tax/,published
