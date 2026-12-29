@@ -450,6 +450,28 @@ Things to know:
 - Re-check: the CPP maximum and average cards are behind the Service Canada page, which on 29 Dec 2026 already showed $1,578.42 (January 2027) and $871.84 (October 2026). Already in the TODO key dates for January 2027. The EI weekly maximums are for claims starting in 2026.
 - The FCAC down payment page still says insurance isn't available from $1 million, which conflicts with its own table and CMHC's $1.5 million. The article follows the card (CMHC) and leaves the $1 million line out.
 
+## Third batch: United States (10), written 29 Dec 2026
+
+Part of Richard's request for 10 more articles for each country. Topics are ones the earlier US batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (irs.gov, fdic.gov, cms.gov, medicare.gov, dol.gov, fhfa.gov). Imported on MAMP (ids 161 to 170). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-us-<name>-2026-12.csv`.
+
+| MAMP id | Article | CSV name | Links to |
+|---|---|---|---|
+| 161 | Is your money FDIC insured | `fdic-insurance` | FDIC deposit insurance, IRA limits |
+| 162 | Who can contribute to an HSA | `hsa` | HSA limits, Medical expense deduction |
+| 163 | Saver's Match and Saver's Credit | `savers-match` | Saver's Match and Credit, IRA limits |
+| 164 | Tax on gifts and estates | `estate-gift-tax` | Estate and gift tax, Capital gains tax |
+| 165 | How much Medicare costs | `medicare-costs` | Part B premium, Part D costs, late penalties |
+| 166 | US tax for citizens abroad | `foreign-earned-income` | Foreign earned income exclusion, Self-employment tax |
+| 167 | Home office and mileage deductions | `home-office-mileage` | Home office deduction, Standard mileage rates |
+| 168 | What is FICA tax | `fica` | FICA payroll tax, Self-employment tax |
+| 169 | How FMLA leave works | `fmla-leave` | Family and Medical Leave Act, Overtime pay |
+| 170 | What is a conforming loan | `conforming-loan` | Conforming loan limits, Mortgage interest deduction |
+
+Things to know:
+- The articles run about 230 to 340 words, under the house style's usual 600 to 1,200.
+- Typed legal figures with no card: HSA extra $1,000 from 55 and the 20% additional tax; more than 5 trust beneficiaries; Medicare 40 and 30 to 39 quarters and day 61; FEIE 12 months; FMLA 75 miles and 20 workweeks; conforming ceiling 150%.
+- Re-check: the mileage card (76 cents) is the rate for 1 July to 31 December 2026. The 2027 rate was not published when read, and article 167 does not date the figure. Already in the TODO key dates.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
