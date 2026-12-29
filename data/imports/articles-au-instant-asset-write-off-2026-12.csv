@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-the-instant-asset-write-off-works,How does the instant asset write-off work?,"Which small businesses can deduct an asset straight away, the cost limit for each item, what happens above it and how private use and GST change the sum.",How the Instant Asset Write-off Works,Small businesses with turnover under {fact:au_iawo_turnover} can deduct assets costing less than {fact:au_iawo_limit} each in one year. See the rules and what counts.,"The instant asset write-off lets an eligible small business claim the business share of an asset's cost as a deduction straight away, instead of spreading it over years. The asset has to cost less than {fact:au_iawo_limit}.
+
+## Which businesses can use it?
+
+It applies to businesses with an aggregated turnover below {fact:au_iawo_turnover} that use the simplified depreciation rules. Aggregated turnover includes connected entities and affiliates.
+
+## How does the limit work?
+
+The limit is for each asset, so several assets can be written off. Second-hand items count. What sets the year of the claim is when the asset is put to use, or set up so that it could be, rather than when it is paid for.
+
+The whole cost has to be under the limit, even if part of the use is private. You then deduct only the business share. A computer shared between work and home, say, is tested on its full price and claimed for its work percentage.
+
+## What happens at or above the limit?
+
+The business share goes into the small business pool. The pool loses 15% of that amount in the first year, then 30% a year.
+
+## Does GST change the cost?
+
+A registered business that gets the whole GST credit back tests the price with GST taken off. An unregistered one tests the full amount it paid.
+
+## Cars and excluded assets
+
+A car limit caps the cost used for many passenger vehicles, and some assets are excluded altogether.
+
+The [Instant Asset Write-off](/au/tax/business-tax/instant-asset-write-off/) page shows the figures. A company's taxable income is then taxed at the [Company Tax Rate](/au/tax/company-tax/company-tax-rate/).
+
+## What this guide doesn't cover
+
+It doesn't set out the car limit, later cost additions or the rules for larger businesses in earlier years.
+",Australian Taxation Office: Instant asset write-off | https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/depreciation-and-capital-expenses-and-allowances/simpler-depreciation-for-small-business/instant-asset-write-off,/au/tax/business-tax/instant-asset-write-off/|/au/tax/company-tax/company-tax-rate/,published
