@@ -1,0 +1,34 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,how-much-tax-relief-on-pension-contributions,How much tax relief can you get on pension contributions?,"The rate of income tax relief on pension contributions, the age-based limits, the earnings ceiling and how employees and the self-employed claim.",Pension Tax Relief Limits in Ireland,"Pension contributions get income tax relief at your highest rate, on {fact:ie_pen_u30} to {fact:ie_pen_60} of earnings by age. See the earnings ceiling and how to claim.","Money you pay into a pension can get income tax relief at your marginal rate, which is the highest rate you pay. It does not reduce your Universal Social Charge (USC) or Pay Related Social Insurance (PRSI).
+
+## Which pensions count?
+
+Relief can apply to a workplace scheme, a Personal Retirement Savings Account (PRSA), a retirement annuity contract, the pan-European product (PEPP) or a qualifying plan from abroad. Extra payments you choose to make, known as AVCs, count too.
+
+## How much of your pay can get relief?
+
+The limit is a share of your earnings, and it rises with age.
+
+| Age | Share of earnings |
+|---|---|
+| Under 30 | {fact:ie_pen_u30} |
+| 30 to 39 | {fact:ie_pen_30} |
+| 40 to 49 | {fact:ie_pen_40} |
+| 50 to 54 | {fact:ie_pen_50} |
+| 55 to 59 | {fact:ie_pen_55} |
+| 60 or over | {fact:ie_pen_60} |
+
+Only the first {fact:ie_pen_cap} of earnings in a year is counted. What your employer pays in doesn't use up your limit. If you have more than one income, the relief comes only from the income the contributions are paid for.
+
+## How do you claim it?
+
+If you are an employee and the money comes out of your pay, your employer usually gives the relief for you. If you pay it yourself, claim in myAccount. Self-employed people claim through the Revenue Online Service (ROS).
+
+See [Pension Tax Relief](/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/) for the figures. The auto-enrolment scheme works differently: see [MyFutureFund](/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/).
+
+## What this guide doesn't cover
+
+It doesn't cover tax on money taken out of a pension, or limits on the total size of a pension fund.
+","Revenue: Tax relief on pension contributions | https://www.revenue.ie/en/jobs-and-pensions/pension/relief/index.aspx
+Revenue: Tax relief limits on pension contributions | https://www.revenue.ie/en/jobs-and-pensions/pension/relief/tax-relief-limits.aspx
+Revenue: How to claim the tax relief | https://www.revenue.ie/en/jobs-and-pensions/pension/relief/how-to-claim.aspx",/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/|/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/,published
