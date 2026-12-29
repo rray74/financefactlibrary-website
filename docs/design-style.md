@@ -147,8 +147,8 @@ Rules:
 
 ### Header
 *Restyled in Step 3.* `includes/header.php`, a daisyUI `navbar` in a `bg-base-100` bar with a `border-b border-base-300`.
-- Top row: the wordmark (`font-display`, from `SITE_NAME`) and the light and dark toggle. The toggle is a `btn btn-ghost`
-  with a Lucide moon (shown in light mode) or sun (shown in dark mode) icon, swapped by the script in `<head>`; the words "Dark mode" or "Light mode" show from `sm` up, and the accessible name
+- Top row: the wordmark (`font-display`, from `SITE_NAME`) and the light and dark toggle. The toggle is a `btn btn-ghost btn-square`
+  with a Lucide moon (shown in light mode) or sun (shown in dark mode) icon, swapped by the script in `<head>`; it is icon only at every width, and the accessible name
   ("Switch to dark mode") is always set. It is wired by the script in `<head>` through the `data-theme-toggle` attribute.
 - Below `md`: a hamburger `btn btn-square` opens a daisyUI `dropdown` with a `menu` of the country's categories. It needs no
   JavaScript. From `md` up the same links sit on a second row (`menu menu-horizontal`), so any number of categories fits at
@@ -157,11 +157,11 @@ Rules:
   and the wordmark links to `/`.
   A country with a released article has a "Guides" link after the category links, in both menus.
 - The wordmark is `text-lg` on a phone and `text-2xl` from `sm`, so it fits beside the hamburger and toggle at 320px.
-- Search (2 Dec 2026), in `navbar-end` before the toggle. From `md` up, a `form[role=search][aria-label="Site search"]` with an
+- Search (2 Dec 2026), in `navbar-end` first. From `md` up, a `form[role=search][aria-label="Site search"]` with an
   `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
   icon `btn btn-ghost btn-square` linking to the search page (a field would crowd the wordmark at 320px). Inside a country it searches
   that country; on pages with no country it searches all.
-- Country switcher (2 Dec 2026), in `navbar-end` between search and the toggle, built by `countrySwitcher()` in
+- Country switcher (2 Dec 2026), last in `navbar-end`, after search and the toggle, built by `countrySwitcher()` in
   `includes/country-switcher.php`. A `dropdown dropdown-end` (opens on focus, no JavaScript, like the mobile menu) whose button is
   `btn btn-ghost` with the current country's round flag (`size-6`), a Lucide `chevron-down`, and from `sm` up the short code
   (`font-mono text-sm uppercase`, from the URL prefix: "UK"). On a phone it is the flag and chevron only, with tighter padding

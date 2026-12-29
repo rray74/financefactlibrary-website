@@ -156,8 +156,8 @@ if (!empty($metaDescription)) {
     // Applies a saved light or dark choice before the page is drawn, so there is no flash of the wrong
     // theme. Storage can be blocked (private windows), so every use is in try/catch and the page works
     // without it. Also wires the toggle button(s) marked data-theme-toggle: they switch to the other
-    // theme, save the choice, and keep their accessible name right ("Switch to dark mode"). A
-    // [data-theme-label] span inside the button, if present, shows the same words on wider screens.
+    // theme, save the choice, and keep their accessible name right ("Switch to dark mode"). The button
+    // shows an icon only, so that name is all a screen reader hears.
     ?>
     <script>
     (function () {
@@ -172,10 +172,7 @@ if (!empty($metaDescription)) {
         }
         function label() {
             document.querySelectorAll('[data-theme-toggle]').forEach(function (b) {
-                var text = current() === 'dark' ? 'Light mode' : 'Dark mode';
-                b.setAttribute('aria-label', 'Switch to ' + text.toLowerCase());
-                var span = b.querySelector('[data-theme-label]');
-                if (span) { span.textContent = text; }
+                b.setAttribute('aria-label', 'Switch to ' + (current() === 'dark' ? 'light' : 'dark') + ' mode');
                 // Show the moon while in light mode (it switches to dark) and the sun while in dark mode.
                 b.querySelectorAll('[data-theme-icon]').forEach(function (i) {
                     i.classList.toggle('hidden', i.getAttribute('data-theme-icon') === (current() === 'dark' ? 'dark' : 'light'));
@@ -252,7 +249,7 @@ if (!empty($metaDescription)) {
                     <?= e(SITE_NAME) ?>
                 </a>
             </div>
-            <?php // Light and dark toggle, wired by the script in <head>. Icon only on a phone, icon and words from sm up. ?>
+            <?php // Search, the light and dark toggle (icon only, wired by the script in <head>), then the country switcher. ?>
             <div class="navbar-end w-auto flex-none print:hidden gap-0 sm:gap-1">
                 <?php
                 // Search: inside a country it searches that country; on pages with no country (the landing page, About and so on)
@@ -268,6 +265,11 @@ if (!empty($metaDescription)) {
                     <button type="submit" class="btn btn-ghost btn-square" aria-label="Search"><?= icon('search', 'size-6') ?></button>
                 </form>
                 <a href="<?= e($headerSearchUrl) ?>" class="btn btn-ghost btn-square md:hidden" aria-label="Search"><?= icon('search', 'size-6') ?></a>
+                <button type="button" class="btn btn-ghost btn-square" data-theme-toggle aria-label="Switch to dark mode">
+                    <?php // Both icons are drawn; the script in <head> shows the one for the action (moon to go dark, sun to go light). ?>
+                    <span data-theme-icon="dark"><?= icon('moon', 'size-6') ?></span>
+                    <span data-theme-icon="light" class="hidden"><?= icon('sun', 'size-6') ?></span>
+                </button>
                 <?php
                 // Country switcher: only on pages that belong to a country. The landing page has its own country cards,
                 // and About, Privacy and error pages have no country (the navigation falls back to the default one there).
@@ -275,12 +277,6 @@ if (!empty($metaDescription)) {
                     echo countrySwitcher($country);
                 }
                 ?>
-                <button type="button" class="btn btn-ghost px-3" data-theme-toggle aria-label="Switch to dark mode">
-                    <?php // Both icons are drawn; the script in <head> shows the one for the action (moon to go dark, sun to go light). ?>
-                    <span data-theme-icon="dark"><?= icon('moon', 'size-6') ?></span>
-                    <span data-theme-icon="light" class="hidden"><?= icon('sun', 'size-6') ?></span>
-                    <span data-theme-label class="hidden sm:inline">Dark mode</span>
-                </button>
             </div>
         </div>
         <?php
