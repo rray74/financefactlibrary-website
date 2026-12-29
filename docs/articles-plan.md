@@ -407,7 +407,7 @@ Things to re-check later:
 
 ## Third batch: New Zealand (10), written 29 Dec 2026
 
-Part of Richard's request for 10 more articles for each country. Topics are ones the first two NZ batches did not take as their own. All sources read live from the Mac on 29 Dec 2026 (ird.govt.nz, workandincome.govt.nz, tenancy.govt.nz). Imported on MAMP (ids 141 to 150). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-nz-<name>-2026-12.csv`.
+Part of Richard's request for 10 more articles for each country. Topics are ones the first two NZ batches did not take as their own. All sources read live from the Mac on 29 Dec 2026 (ird.govt.nz, workandincome.govt.nz, tenancy.govt.nz). Imported on MAMP (ids 141 to 150). Richard approved all ten on 29 Dec 2026; one commit each. Pushed and imported on the server with `--reviewed` the same day (server ids 141 to 150, all 10 new, 0 errors); the live site check ran clean (579 pages). The first deploy run hit the SSH timeout and passed on a re-run. No new facts were needed. CSVs are `data/imports/articles-nz-<name>-2026-12.csv`.
 
 | MAMP id | Article | CSV name | Links to |
 |---|---|---|---|
