@@ -1,0 +1,32 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-parental-leave-pay-works,How does Parental Leave Pay work?,"Who can claim the government's Parental Leave Pay, how many days a family gets, how partners share them, the daily rate and the super paid on top of it.",How Parental Leave Pay Works,"Parental Leave Pay is {fact:au_ppl_daily_rate} a day before tax, for up to {fact:au_ppl_days} per family for children from 1 July 2026. See who can claim and how sharing works.","Parental Leave Pay is a government payment for people caring for a newborn or adopted child. For a child born or adopted from 1 July 2026, a family can get up to {fact:au_ppl_days}. Each day is worth {fact:au_ppl_daily_rate} before tax, so 5 days come to {fact:au_ppl_weekly_rate}.
+
+## Who can claim?
+
+The birth mother, adoptive parents, the biological father, partners of any of these and parents in a surrogacy arrangement can claim. Whoever claims has to be looking after the child, and is checked on recent work, on income and on residence. Self-employed people and sole traders can qualify.
+
+Twins or triplets don't add days: the payment is for one child.
+
+## How are the days shared?
+
+A single parent can use every day, or agree to share some with another parent.
+
+With a partner, {fact:au_ppl_reserved_days} are set aside for the partner, and you decide together how to use the rest. The reserved days stay reserved even if only one of you is eligible. Each parent claims separately, and the two of you can take no more than {fact:au_ppl_concurrent_days} at the same time, with some exemptions.
+
+## Which rate applies?
+
+The amount is tied to the minimum wage, so expect a different figure each July. You're paid the rate for the financial year in which you take each day, not the year the child was born. It is taxable, and in many cases your employer passes it on.
+
+## Is super paid on it?
+
+For children born or adopted from 1 July 2025, the ATO puts a contribution into your super fund, based on the super guarantee rate. It is worked out and paid after the financial year ends, with no separate claim.
+
+## If you don't qualify
+
+Two other payments remain possible, the Newborn Upfront Payment and the Newborn Supplement. The [Parental Leave Pay](/au/work-and-benefits/government-payments/parental-leave-pay/) page shows the figures, and [Family Tax Benefit](/au/work-and-benefits/government-payments/family-tax-benefit/) is a separate payment for families with children.
+
+## What this guide doesn't cover
+
+It doesn't set out the work and income test limits, stillbirth arrangements or an employer's own paid leave scheme.
+","Services Australia: Who can get Parental Leave Pay | https://www.servicesaustralia.gov.au/who-can-get-parental-leave-pay
+Services Australia: How much Parental Leave Pay you can get | https://www.servicesaustralia.gov.au/how-much-parental-leave-pay-you-can-get",/au/work-and-benefits/government-payments/parental-leave-pay/|/au/work-and-benefits/government-payments/family-tax-benefit/,published
