@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,statutory-maternity-and-paternity-pay-explained,How do maternity and paternity pay work?,"Who qualifies for Statutory Maternity and Paternity Pay, how long each lasts, the notice an employer needs, and what to look at if you don't qualify.",Maternity and Paternity Pay Explained,"Maternity pay lasts up to {fact:smp_max_weeks} and paternity pay up to 2 weeks. See the earnings and service tests, the weekly amounts and the notice to give.","An employer pays Statutory Maternity Pay over a period of as long as {fact:smp_max_weeks}. Statutory Paternity Pay covers up to 2 weeks. Both depend on your earnings and on how long you've worked for the employer, and the right to leave has easier tests than the right to pay.
+
+## How much is paid?
+
+| When | What the employer pays |
+|---|---|
+| Maternity, weeks 1 to 6 | A share of your usual weekly pay: {fact:smp_first_six_weeks}, before tax |
+| Maternity, after week 6 | The smaller of {fact:smp_weekly_rate} and that same share |
+| Paternity | The smaller of {fact:spp_weekly_rate} and the same share of your pay |
+
+Tax and National Insurance come out of it, and it arrives the same way as wages. An employer's own scheme can pay more.
+
+## Who qualifies for the pay?
+
+For both, you need to earn on average at least {fact:ni_lower_earnings_limit} a week and to have worked for the employer for at least 26 weeks up to the 15th week before the baby is due. For paternity pay you also need to be employed there up to the birth.
+
+Paternity covers the father, the mother's husband or partner (including a same-sex partner), and intended parents in a surrogacy arrangement.
+
+## Who qualifies for the leave?
+
+Maternity leave is 52 weeks for any employee who gives the right notice, however short their service. At least 2 weeks must be taken after the birth, or 4 weeks for factory workers. Paternity leave is also a right from the first day of a job. It can be taken as one block or two separate weeks, after the birth and within 52 weeks.
+
+## What notice does an employer need?
+
+Tell your employer at least 15 weeks before the due date. For maternity pay, give at least 28 days' notice of when you want it to start, with proof of the pregnancy such as a MATB1 certificate. For paternity leave, give 28 days' notice of the dates.
+
+## If you don't qualify
+
+An employer who turns down maternity pay has to give you form SMP1 explaining why. You may be able to get Maternity Allowance from the government instead. The [Statutory Maternity and Paternity Pay](/uk/work-benefits/pay/statutory-maternity-paternity-pay/) page shows the figures, and [Child Benefit](/uk/work-benefits/family/child-benefit/) is a separate claim once the baby arrives.
+
+## What this guide doesn't cover
+
+It doesn't cover adoption pay, Shared Parental Leave in detail, or the different paternity rules in Northern Ireland.
+","GOV.UK: Maternity pay and leave | https://www.gov.uk/maternity-pay-leave
+GOV.UK: Paternity pay and leave | https://www.gov.uk/paternity-pay-leave",/uk/work-benefits/pay/statutory-maternity-paternity-pay/|/uk/work-benefits/family/child-benefit/,published
