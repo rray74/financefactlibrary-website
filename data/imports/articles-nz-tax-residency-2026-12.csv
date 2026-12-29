@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,am-i-a-new-zealand-tax-resident,Am I a New Zealand tax resident?,"The day-count and home tests that decide whether you are a New Zealand tax resident, when you stop being one, and what residency means for income from overseas.",Am I a New Zealand Tax Resident?,"You become a tax resident after more than {fact:nz_res_183} in New Zealand in 12 months, or by having a permanent home here. See both tests and what follows.","There are two routes into New Zealand tax residency: spending more than {fact:nz_res_183} here within any 12 months, or having what the law calls a permanent place of abode. Meeting either one is enough, and the earlier of the two sets your start. Tax residency is separate from your immigration status.
+
+## How are the days counted?
+
+The days do not need to be in a row, and part of a day counts as a whole one, including the day you arrive and the day you leave. Once you pass the limit, residency is backdated to the first of those days.
+
+## What is a permanent place of abode?
+
+In plain terms, it is somewhere in New Zealand you can call home and normally live in, and short or long trips away do not undo that. You don't have to own it, and it doesn't have to sit empty while you are away. Your ties to the country also matter, such as how often you come back, your family, your job or business, your investments and whether you plan to return.
+
+## When do you stop being a resident?
+
+Losing residency takes both of these: no home of that kind in New Zealand, and an absence adding up to more than {fact:nz_res_325} within 12 months. Part days spent in New Zealand don't count as days away. Government staff posted abroad by New Zealand are an exception and stay resident for the whole posting.
+
+## What about visitors and seasonal workers?
+
+Some visitors can stay for up to {fact:nz_res_275} in an 18 month period without becoming resident. Conditions apply, including that you are not working for or paid by a New Zealand business and that you are taxed as a resident somewhere else. Seasonal workers and overseas fishing crew on the visas made for them are treated differently.
+
+## What does residency change?
+
+Residents pay New Zealand tax on income from anywhere in the world, even if the money stays overseas or another country has taxed it. A foreign tax credit may be available where the same income is taxed twice. For a non-resident, New Zealand taxes only what is earned from sources here.
+
+## Is there a break for people arriving or returning?
+
+If you have not been a tax resident for at least 10 years, you may get a temporary exemption on most foreign income for about {fact:nz_res_trans}. It covers things like overseas interest, dividends, rent and [foreign investment fund](/nz/tax/overseas-tax/foreign-investment-funds-new-zealand/) income, but not pay for work done overseas. It applies automatically, you can have it only once, and claiming Working for Families ends it.
+
+See [Tax Residency](/nz/tax/overseas-tax/tax-residency-new-zealand/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover double tax agreements, which can change how particular income is taxed.
+","Inland Revenue: Tax residency status for individuals | https://www.ird.govt.nz/international-tax/individuals/tax-residency-status-for-individuals
+Inland Revenue: Tax for New Zealand tax residents | https://www.ird.govt.nz/international-tax/individuals/tax-for-new-zealand-tax-residents
+Inland Revenue: Tax for non-resident taxpayers | https://www.ird.govt.nz/international-tax/individuals/tax-for-non-resident-taxpayers
+Inland Revenue: Temporary tax exemption | https://www.ird.govt.nz/roles/nz-tax-residents/exemption",/nz/tax/overseas-tax/tax-residency-new-zealand/|/nz/tax/overseas-tax/foreign-investment-funds-new-zealand/,published
