@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-rent-assistance-is-worked-out,How is Rent Assistance worked out?,"Which payments open the door to Rent Assistance, the rent you need to pay before it starts, how the amount rises with rent and the maximum for each household.",How Rent Assistance Is Worked Out,"Rent Assistance pays {fact:au_ra_rate} for each dollar of rent above a threshold, up to a maximum. See which payments qualify and the amounts for singles and couples.","Rent Assistance is extra money paid with certain Centrelink payments to people who pay rent. Once your rent passes a minimum, you get {fact:au_ra_rate} for every further $1, until you reach the maximum for your household.
+
+## Who can get it?
+
+It depends on your payment, your housing and your rent. The payment has to be on the list below, the type of accommodation has to count and the cost has to be higher than the threshold for your household.
+
+Eligible payments include the Age Pension, [JobSeeker Payment](/au/work-and-benefits/government-payments/jobseeker-payment/), Carer Payment, Disability Support Pension, Parenting Payment, Austudy, Youth Allowance and [Family Tax Benefit](/au/work-and-benefits/government-payments/family-tax-benefit/) Part A above the base rate. Some have extra rules for people aged 25 or younger, or younger still.
+
+Rent isn't the only cost that counts. Lodging, site and mooring fees and fees in a retirement village or over 55s village can also qualify.
+
+## How much is paid with an income support payment?
+
+| Household | Rent must be over | Maximum each fortnight |
+|---|---|---|
+| Single | {fact:au_ra_single_min} | {fact:au_ra_single_max} |
+| Single sharer | {fact:au_ra_single_min} | {fact:au_ra_sharer_max} |
+| Couple, combined | {fact:au_ra_couple_min} | {fact:au_ra_couple_max} |
+
+The sharer maximum applies to single people without dependent children who share private accommodation and get certain payments, including JobSeeker Payment and the Age Pension. It doesn't apply to everyone who shares.
+
+Families paid Rent Assistance with Family Tax Benefit have different thresholds and maximums, which depend on the number of children.
+
+## What if you pay board and lodging?
+
+Only the lodging part counts. If you can't say what that is, Services Australia treats two thirds of the total as rent.
+
+## Do you need to claim it?
+
+No separate claim is needed: it is paid with your main payment if you qualify. Tell Services Australia when your rent or living arrangements change. The amounts move twice a year, in March and September. The [Rent Assistance](/au/work-and-benefits/government-payments/rent-assistance/) page has the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover the Family Tax Benefit amounts, rules for separated couples or the special rules for younger people.
+","Services Australia: Who can get Rent Assistance | https://www.servicesaustralia.gov.au/who-can-get-rent-assistance
+Services Australia: How much Rent Assistance you can get | https://www.servicesaustralia.gov.au/how-much-rent-assistance-you-can-get",/au/work-and-benefits/government-payments/rent-assistance/|/au/work-and-benefits/government-payments/jobseeker-payment/|/au/work-and-benefits/government-payments/family-tax-benefit/,published
