@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,withholding-tax-for-non-residents,What tax is withheld from payments to non-residents?,"The withholding taxes on royalties and interest paid from South Africa to foreign persons, and the charge on visiting entertainers.",Withholding Tax on Non-Residents,"Royalties paid to a foreign person carry {fact:za_wt_royalty} withholding tax. See the charges on interest and entertainers, exemptions and when SARS is paid.","When certain South African income is paid to a foreign person, the payer holds back tax and sends it to SARS. The foreign person is the one liable for it.
+
+## What are the rates?
+
+| Payment | Rate |
+|---|---|
+| Royalties from a South African source | {fact:za_wt_royalty} |
+| Interest from a South African source | 15% |
+| Fees to non-resident entertainers and sportspersons for activities here | {fact:za_wt_entertainer} |
+
+The tax withheld is the final charge, though some recipients pay less or nothing.
+
+## When are royalties exempt or charged less?
+
+A person who was physically in South Africa for more than {fact:za_wt_days} in the 12 months before payment may be exempt. So may royalties tied to a permanent establishment here, where the recipient is registered as a taxpayer. A double taxation agreement can lower the rate or remove it.
+
+The foreign person has to give the payer a declaration before payment for these to apply. The payer keeps it for {fact:za_wt_keep_years}.
+
+## When is it paid to SARS?
+
+The payer has until the close of the following month, and sends a return for that tax with the money.
+
+See [Withholding Taxes for Non-Residents](/za/tax/international-tax/withholding-taxes-non-residents-south-africa/) for the figures and [Dividends Tax](/za/tax/investment-taxes/dividends-tax-south-africa/) for tax on dividends.
+
+## What this guide doesn't cover
+
+It doesn't cover the exemptions for interest, sales of property by non-residents, or rates under each agreement.
+","SARS: Withholding Tax on Royalties | https://www.sars.gov.za/types-of-tax/withholding-tax-on-royalties/
+SARS: Withholding Tax on Interest | https://www.sars.gov.za/types-of-tax/withholding-tax-on-interest/
+SARS: Other Taxes | https://www.sars.gov.za/tax-rates/other-taxes/",/za/tax/international-tax/withholding-taxes-non-residents-south-africa/|/za/tax/investment-taxes/dividends-tax-south-africa/,published
