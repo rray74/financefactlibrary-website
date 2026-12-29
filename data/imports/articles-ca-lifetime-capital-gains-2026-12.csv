@@ -1,0 +1,29 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,what-is-the-lifetime-capital-gains-exemption,What is the lifetime capital gains exemption?,"Which property qualifies for the lifetime capital gains exemption, the limit, how it turns into a deduction on your return and what it does not cover.",Lifetime Capital Gains Exemption,"Gains on qualified small business shares and farm or fishing property can be sheltered, up to a lifetime limit of {fact:ca_lcge_limit}. See how it works.","The lifetime capital gains exemption (LCGE) shelters gains on certain property, up to {fact:ca_lcge_limit} over your lifetime. It is not a general exemption for investments.
+
+## What qualifies?
+
+- qualified small business corporation shares
+- qualified farm or fishing property, which can include land, buildings, fishing vessels, quotas and licences, and shares or interests in a family farm or fishing business
+- amounts from these that are brought into income later as a reserve, or passed to you by a trust
+
+Each has detailed conditions about ownership and use.
+
+## How does it work on a return?
+
+It is claimed as a deduction against the taxable part of the gain. Because only {fact:ca_cg_incl} of a capital gain is taxable, the most you can deduct is {fact:ca_lcge_ded}, half of the exemption limit. You work it out on Form T657 and claim it on line 25400. The limit is indexed to inflation.
+
+## Who can claim it?
+
+Residents of Canada. Among the conditions, you need to have been a resident for at least part of the year of the gain and throughout the year before or after it. Factual and deemed residents count.
+
+## Is your home covered?
+
+A home is dealt with by the separate principal residence rules, not by this exemption.
+
+See [Lifetime Capital Gains Exemption](/ca/tax/capital-gains/lifetime-capital-gains-exemption/) for the figures and [Capital Gains Tax in Canada](/ca/tax/capital-gains/capital-gains-tax-canada/) for how gains are taxed in other cases.
+
+## What this guide doesn't cover
+
+It doesn't cover the tests a share or property must pass, business transfers to employees or cooperatives, or how other deductions affect the claim.
+","Canada Revenue Agency: Guide T4037, Capital Gains | https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",/ca/tax/capital-gains/lifetime-capital-gains-exemption/|/ca/tax/capital-gains/capital-gains-tax-canada/,published
