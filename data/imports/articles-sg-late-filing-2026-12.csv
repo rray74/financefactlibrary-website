@@ -1,0 +1,27 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,what-happens-if-you-file-your-tax-return-late,What happens if you file your income tax return late?,"What IRAS can do when an individual return is late: the estimated assessment, the composition amount, a court notice and longer-term non-filing.",Late Tax Filing in Singapore,"A late return can bring an estimated bill, a composition amount of up to {fact:sg_late_comp} or a court summons. See what IRAS can do and what it expects from you.","Filing your Singapore income tax return late is an offence. The Inland Revenue Authority of Singapore (IRAS) can issue an estimated assessment, offer to settle the offence for a payment, or send you to court.
+
+## What is an estimated assessment?
+
+IRAS can bill you based on earlier years' income or other information, and may assume your income went up. The bill is payable within {fact:sg_late_pay} of the notice, and lodging an objection doesn't pause that. File your return straight away so that it can be reviewed. Anything you overpaid is refunded.
+
+## What is the composition amount?
+
+It is a payment you can be offered in place of prosecution, up to {fact:sg_late_comp} for each offence, depending on your filing history. You must also file the outstanding return by the date given.
+
+You can appeal for a waiver if you have filed the outstanding documents in time and have filed on time for the past 2 years.
+
+## When does it go to court?
+
+A summons may follow if the return or the composition payment doesn't arrive by the due date. A conviction can bring a fine of up to {fact:sg_late_fine} per offence, and you still have to file.
+
+## What if you haven't filed for a long time?
+
+After {fact:sg_late_years} or more, a court can order a penalty of twice the tax assessed, plus a fine. Failing to pay the court can lead to up to {fact:sg_late_jail} in prison.
+
+See [Late Filing Penalties](/sg/tax/tax-filing/late-filing-penalties-singapore/) and [Income Tax Filing](/sg/tax/tax-filing/income-tax-filing-singapore/).
+
+## What this guide doesn't cover
+
+It doesn't cover late payment penalties, or companies and employers.
+",IRAS: Late filing or non-filing of Individual Income Tax Returns | https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/understanding-my-income-tax-filing/late-filing-or-non-filing-of-individual-income-tax-returns-form-b1-b-p-m,/sg/tax/tax-filing/late-filing-penalties-singapore/|/sg/tax/tax-filing/income-tax-filing-singapore/,published
