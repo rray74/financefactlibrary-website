@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,disability-allowance-and-blind-pension,Who can get Disability Allowance or Blind Pension?,"The two means-tested payments for people with a disability or sight loss: who qualifies, what they pay, and how earnings from work are treated.",Disability Allowance and Blind Pension,"Both pay up to {fact:ie_da_rate} a week and are means tested. See the age limits, the earnings you can keep, how each one is taxed and when you need to apply.","Disability Allowance and Blind Pension are weekly, means-tested payments. Disability Allowance is for a disability that limits the work you can do. Blind Pension is for people who are blind or visually impaired.
+
+## Who qualifies?
+
+Disability Allowance is for a condition, physical or mental, that has gone on or is likely to go on for a year or more and that badly limits the kind of work you could otherwise do. The youngest age is {fact:ie_da_age_min}, the payment is for people under {fact:ie_da_age_max} of age, and you must pass habitual residence rules.
+
+For Blind Pension, you need an eye test report from an eye surgeon and must be habitually resident. It stops being paid after {fact:ie_bp_age} of age.
+
+## How much is paid?
+
+| Weekly rate | Amount |
+|---|---|
+| Your own maximum rate | {fact:ie_da_rate} |
+| Extra for a qualifying adult | {fact:ie_da_adult} |
+| Extra for a child under 12 | {fact:ie_da_child_u12} |
+| Extra for a child aged 12 or over | {fact:ie_da_child_o12} |
+
+What you get depends on your means, and some people get half the child amount.
+
+## Can you work?
+
+Yes, on either payment. In the means test, the first {fact:ie_da_disregard} a week from work is ignored, then {fact:ie_da_pct} of earnings between that and {fact:ie_da_upper}. Anything above is counted in full.
+
+## Are they taxed?
+
+Disability Allowance is free of income tax, PRSI and USC. Blind Pension can be taxed.
+
+## When should you apply?
+
+For Disability Allowance, send a medical report from your doctor with the form. If you lost your sight before 18, claim Blind Pension {fact:ie_bp_early} before your 18th birthday; otherwise claim as soon as you can, as payment starts no earlier than your application.
+
+See [Disability Allowance](/ie/work-and-benefits/disability-and-caring/disability-allowance-ireland/) and [Blind Pension](/ie/work-and-benefits/disability-and-caring/blind-pension-ireland/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover the rest of the means test, appeals, or Invalidity Pension.
+","Department of Social Protection: Disability Allowance | https://www.gov.ie/en/department-of-social-protection/services/disability-allowance/
+Department of Social Protection: Blind Pension | https://www.gov.ie/en/department-of-social-protection/services/blind-pension/",/ie/work-and-benefits/disability-and-caring/disability-allowance-ireland/|/ie/work-and-benefits/disability-and-caring/blind-pension-ireland/,published
