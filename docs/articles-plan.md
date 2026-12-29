@@ -73,7 +73,7 @@ Things learned:
 
 ## First batch: New Zealand (5), approved by Richard 10 Dec 2026
 
-Topics came from the NZ page set (no NZ Search Console signal yet). Written 10 Dec 2026, imported on MAMP only (article ids 11 to 15), awaiting Richard's review. All sources read live from the Mac. NZ sources allowed: ird.govt.nz, employment.govt.nz, workandincome.govt.nz, tenancy.govt.nz. Release: needs two linked fact pages published, so most will wait on the global drip (7 of 50 NZ pages were published on 10 Dec).
+Topics came from the NZ page set (no NZ Search Console signal yet). Written 10 Dec 2026, imported on MAMP first (article ids 11 to 15); since reviewed and imported on the server (server database checked 29 Dec 2026). All sources read live from the Mac. NZ sources allowed: ird.govt.nz, employment.govt.nz, workandincome.govt.nz, tenancy.govt.nz. Release: needs two linked fact pages published, so most will wait on the global drip (7 of 50 NZ pages were published on 10 Dec).
 
 | # | Article (slug) | CSV | Links to (all drafts locally; check the server) | MAMP id |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ Things learned:
 
 ## First batch: Canada (5), approved by Richard 10 Dec 2026
 
-Topics came from the Canadian page set (no Canadian Search Console signal worth using). Written 10 Dec 2026, imported on MAMP only (article ids 16 to 20), awaiting Richard's review. Every source read live from the Mac on canada.ca (allowlisted as a whole). Federal rules only; Quebec and provincial differences are named only where a source says them. No new facts were needed. The "Unlocks article" drip rule (10 Dec 2026) brings the linked pages forward once the articles are reviewed and imported on the server.
+Topics came from the Canadian page set (no Canadian Search Console signal worth using). Written 10 Dec 2026, imported on MAMP first (article ids 16 to 20); since reviewed and imported on the server (server database checked 29 Dec 2026). Every source read live from the Mac on canada.ca (allowlisted as a whole). Federal rules only; Quebec and provincial differences are named only where a source says them. No new facts were needed. The "Unlocks article" drip rule (10 Dec 2026) brings the linked pages forward once the articles are reviewed and imported on the server.
 
 | # | Article (slug) | CSV | Links to | MAMP id |
 |---|---|---|---|---|
@@ -110,7 +110,7 @@ Things learned:
 
 ## First batch: United States (5), approved by Richard 10 Dec 2026
 
-Topics came from the US page set (no US Search Console signal used). Written 10 Dec 2026, imported on MAMP only (article ids 21 to 25), awaiting Richard's review. Sources read live from the Mac: irs.gov, ssa.gov, medicare.gov and cms.gov (all allowlisted). Federal rules only. No new facts were needed. Most US figures carry `tax_year` 2027, so `{tax_year}` in these articles shows 2027.
+Topics came from the US page set (no US Search Console signal used). Written 10 Dec 2026, imported on MAMP first (article ids 21 to 25); since reviewed and imported on the server (server database checked 29 Dec 2026). Sources read live from the Mac: irs.gov, ssa.gov, medicare.gov and cms.gov (all allowlisted). Federal rules only. No new facts were needed. Most US figures carry `tax_year` 2027, so `{tax_year}` in these articles shows 2027.
 
 | # | Article (slug) | CSV | Links to | MAMP id |
 |---|---|---|---|---|
@@ -129,7 +129,7 @@ Things learned:
 
 ## First batch: Ireland (5), approved by Richard 10 Dec 2026
 
-Topics came from the Irish page set (no Irish Search Console signal used). Written 10 Dec 2026, imported on MAMP only (article ids 26 to 30), awaiting Richard's review. Sources read live from the Mac: revenue.ie, gov.ie, citizensinformation.ie, workplacerelations.ie, firsthomescheme.ie and centralbank.ie (all allowlisted). No new facts were needed. Irish style: single quotation marks, no serial comma, euro sign before the figure. Budget 2027 (announced 6 October 2026) measures that are not yet in force are not used.
+Topics came from the Irish page set (no Irish Search Console signal used). Written 10 Dec 2026, imported on MAMP first (article ids 26 to 30); since reviewed and imported on the server (server database checked 29 Dec 2026). Sources read live from the Mac: revenue.ie, gov.ie, citizensinformation.ie, workplacerelations.ie, firsthomescheme.ie and centralbank.ie (all allowlisted). No new facts were needed. Irish style: single quotation marks, no serial comma, euro sign before the figure. Budget 2027 (announced 6 October 2026) measures that are not yet in force are not used.
 
 | # | Article (slug) | CSV | Links to | MAMP id |
 |---|---|---|---|---|
@@ -146,7 +146,7 @@ Things learned:
 
 ## First batch: South Africa (5), approved by Richard 10 Dec 2026
 
-Topics came from the South African page set (no South African Search Console signal used). Written 10 Dec 2026, imported on MAMP only (article ids 31 to 35), awaiting Richard's review. Sources read live from the Mac: sars.gov.za, gov.za and its departments (labour.gov.za, dsd.gov.za), the only two allowlisted domains. No new facts were needed. South African style: single quotation marks, no serial comma, rand sign before the figure. `{tax_year}` shows 2026/27.
+Topics came from the South African page set (no South African Search Console signal used). Written 10 Dec 2026, imported on MAMP first (article ids 31 to 35); since reviewed and imported on the server (server database checked 29 Dec 2026). Sources read live from the Mac: sars.gov.za, gov.za and its departments (labour.gov.za, dsd.gov.za), the only two allowlisted domains. No new facts were needed. South African style: single quotation marks, no serial comma, rand sign before the figure. `{tax_year}` shows 2026/27.
 
 | # | Article (slug) | CSV | Links to | MAMP id |
 |---|---|---|---|---|
@@ -164,7 +164,7 @@ Things learned:
 
 ## First batch: Singapore (5), approved by Richard 10 Dec 2026
 
-Topics came from the Singapore page set (no Singapore Search Console signal used). Written 10 Dec 2026, imported on MAMP only (article ids 36 to 40), awaiting Richard's review. Sources read live from the Mac: cpf.gov.sg, iras.gov.sg and mom.gov.sg (all under the one allowlisted domain `gov.sg`). No new facts were needed. Singapore style: single quotation marks, no serial comma, S$ before the figure. Only 1 of 43 Singapore pages was published on 10 Dec, so these rely on the "unlocks article" drip rule.
+Topics came from the Singapore page set (no Singapore Search Console signal used). Written 10 Dec 2026, imported on MAMP first (article ids 36 to 40); since reviewed and imported on the server (server database checked 29 Dec 2026). Sources read live from the Mac: cpf.gov.sg, iras.gov.sg and mom.gov.sg (all under the one allowlisted domain `gov.sg`). No new facts were needed. Singapore style: single quotation marks, no serial comma, S$ before the figure. Only 1 of 43 Singapore pages was published on 10 Dec, so these rely on the "unlocks article" drip rule.
 
 | # | Article (slug) | CSV | Links to | MAMP id |
 |---|---|---|---|---|
@@ -183,7 +183,7 @@ Things learned:
 
 ## Second batch: UK (10), written 14 Dec 2026
 
-Asked for by Richard as "10 articles for the UK". Topics chosen from the published UK pages and the Search Console signals (ISA allowance queries, inheritance tax allowance, self-employed National Insurance, Stamp Duty). All sources read live from the Mac on gov.uk (GOV.UK multi-page guides sometimes return the overview for a sub-page address: add `/print` to read the whole guide). Imported on MAMP only (ids 41 to 50), not reviewed, awaiting Richard's read in `/admin/preview-guide.php?id=`. No new facts were needed. CSVs are `data/imports/articles-uk-<name>-2026-12.csv`.
+Asked for by Richard as "10 articles for the UK". Topics chosen from the published UK pages and the Search Console signals (ISA allowance queries, inheritance tax allowance, self-employed National Insurance, Stamp Duty). All sources read live from the Mac on gov.uk (GOV.UK multi-page guides sometimes return the overview for a sub-page address: add `/print` to read the whole guide). Imported on MAMP first (ids 41 to 50); since reviewed and imported on the server (server database checked 29 Dec 2026). No new facts were needed. CSVs are `data/imports/articles-uk-<name>-2026-12.csv`.
 
 | MAMP id | Article (slug) | CSV name | Links to |
 |---|---|---|---|
@@ -207,7 +207,7 @@ Things to re-check later:
 
 ## Second batch: Australia (10), written 16 Dec 2026
 
-Asked for by Richard as "10 AUS articles". Topics chosen from the AU fact pages that had no article (the first batch covered the tax, HELP, minimum wage and Age Pension tests). All sources read live from the Mac (ato.gov.au, fairwork.gov.au, servicesaustralia.gov.au, firsthomebuyers.gov.au). Imported on MAMP only (ids 51 to 60), not reviewed, awaiting Richard's read in `/admin/preview-guide.php?id=`. No new facts were needed. CSVs are `data/imports/articles-au-<name>-2026-12.csv`.
+Asked for by Richard as "10 AUS articles". Topics chosen from the AU fact pages that had no article (the first batch covered the tax, HELP, minimum wage and Age Pension tests). All sources read live from the Mac (ato.gov.au, fairwork.gov.au, servicesaustralia.gov.au, firsthomebuyers.gov.au). Imported on MAMP first (ids 51 to 60); since reviewed and imported on the server (server database checked 29 Dec 2026). No new facts were needed. CSVs are `data/imports/articles-au-<name>-2026-12.csv`.
 
 | MAMP id | Article (slug) | CSV name | Links to |
 |---|---|---|---|
