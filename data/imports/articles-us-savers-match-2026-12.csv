@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,savers-match-and-savers-credit-explained,"What is the Saver's Match, and what happens to the Saver's Credit?","The federal match for retirement saving that starts with 2027 contributions, who it phases out for, and how it differs from the Saver's Credit.",Saver's Match vs. Saver's Credit,"From 2027 contributions, the Saver's Match replaces the Saver's Credit and pays up to {fact:us_savers_match_max} into a retirement account. See who gets it and how much.","The Saver's Match is a federal matching contribution for people with low or moderate incomes who save for retirement. Contributions made for 2027 onward can earn it. It takes over from the Saver's Credit, though the credit stays for money paid into ABLE accounts.
+
+## How much is the match?
+
+Up to {fact:us_savers_match_rate} of the first {fact:us_savers_match_contrib} you contribute, so at most {fact:us_savers_match_max} a year. It goes into a retirement plan or IRA, not to you in cash. On a joint return, each spouse's match is worked out separately.
+
+The rate phases down as modified adjusted gross income rises.
+
+| Filing status | Full rate up to | No match from |
+|---|---|---|
+| Single or married filing separately | {fact:us_savers_match_full_s} | {fact:us_savers_match_end_s} |
+| Married filing jointly | {fact:us_savers_match_full_j} | {fact:us_savers_match_end_j} |
+| Head of household | {fact:us_savers_match_full_hoh} | {fact:us_savers_match_end_hoh} |
+
+## What contributions count?
+
+You can earn a match on money you put into an IRA (traditional or Roth), or have taken from your pay into a 401(k), 403(b), or government 457(b) plan. There is no minimum contribution.
+
+## How do you claim it?
+
+On Form 8880-A with your 2027 return, filed in 2028. If the match would be under {fact:us_savers_match_small}, you can choose to take it as a refundable credit.
+
+## What happens to 2026 contributions?
+
+The match doesn't apply to them. The Saver's Credit still does: it is {fact:us_savers_rate_hi}, {fact:us_savers_rate_mid}, or {fact:us_savers_rate_lo} of up to {fact:us_savers_contrib_s} of contributions ({fact:us_savers_contrib_j} on a joint return), depending on adjusted gross income. It can only reduce tax you owe. You must be at least 18, not a student, and not claimed as a dependent. For 2026, income can't be more than {fact:us_savers_inc_s_2026} for single filers, {fact:us_savers_inc_hoh_2026} for a head of household, or {fact:us_savers_inc_j_2026} on a joint return.
+
+See [Saver's Match and Saver's Credit](/us/savings-and-investments/retirement-accounts/savers-credit/) for the figures and [IRA Contribution Limits](/us/savings-and-investments/retirement-accounts/ira-contribution-limits/) for how much can go into an IRA.
+
+## What this guide doesn't cover
+
+It doesn't cover the reduction for recent withdrawals or the credit for ABLE contributions from 2027.
+","IRS: Planning to save for retirement in 2027? What to know about the Saver's Match | https://www.irs.gov/newsroom/planning-to-save-for-retirement-in-2027-what-to-know-about-the-savers-match
+IRS: Internal Revenue Bulletin 2026-35 | https://www.irs.gov/irb/2026-35_IRB
+IRS: Retirement Savings Contributions Credit | https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-savings-contributions-savers-credit",/us/savings-and-investments/retirement-accounts/savers-credit/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/,published
