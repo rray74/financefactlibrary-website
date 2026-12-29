@@ -1,0 +1,28 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,when-are-taxes-due-in-canada-and-what-if-you-file-late,"When are taxes due in Canada, and what if you file late?","The yearly filing and payment dates for individuals and the self-employed, how the late-filing penalty is worked out and when interest is charged.",Canada Tax Deadline and Late Penalties,Most people file and pay by April 30. Self-employed people file by June 15 but still pay by April 30. See the late-filing penalty and interest.,"Most individuals must file their income tax and benefit return and pay what they owe by April 30 of the year after the tax year. If you or your spouse or common-law partner are self-employed, you have until June 15 to file, but money owing is still due by April 30.
+
+## What is the late-filing penalty?
+
+If you file late and have a balance owing, the penalty is {fact:ca_fd_pen} of that balance, plus another {fact:ca_fd_month} of it for every full month the return is late, for up to {fact:ca_fd_max}. Repeat late filers can face more: a late-filing penalty in one of the 3 years before may raise this one.
+
+For example, on a balance of $100 filed 3 full months late, the penalty is the first charge plus 3 monthly charges on that $100.
+
+## Is interest charged too?
+
+Yes, on both the tax you owe and the penalty itself. It compounds daily until the account is cleared. Filing on time but paying late avoids the late-filing penalty, not the interest.
+
+## What if you are owed a refund?
+
+There is no late-filing penalty. Filing late can still delay benefit and credit payments, because they are worked out from your return. That is also why it is worth filing even with no income, and why your partner needs to file as well.
+
+## When do tax slips arrive?
+
+Issuers such as employers and financial institutions must give you slips before March 1. If one is missing when the deadline nears, you can estimate the income from pay stubs or statements.
+
+See the [Tax Filing Deadline and Late-Filing Penalty](/ca/tax/income-tax/tax-filing-deadline-canada/) page for the figures and [Federal Income Tax Rates](/ca/tax/income-tax/income-tax-rates-canada/) for how the tax itself is worked out.
+
+## What this guide doesn't cover
+
+It doesn't cover instalment payments, business returns or asking the CRA to cancel a penalty.
+","Canada Revenue Agency: Preparing to do your taxes | https://www.canada.ca/en/revenue-agency/services/tax/individuals/educational-programs/preparing-your-taxes.html
+Canada Revenue Agency: What you need to know for the 2026 tax-filing season | https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2026/what-you-need-for-2026-tax-filing-season.html",/ca/tax/income-tax/tax-filing-deadline-canada/|/ca/tax/income-tax/income-tax-rates-canada/,published
