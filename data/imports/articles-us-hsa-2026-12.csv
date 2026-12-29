@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,who-can-contribute-to-an-hsa-and-how-much,"Who can contribute to a Health Savings Account, and how much?","The health plan and other rules for contributing to an HSA, the yearly limits, the extra amount at 55, and the tax on money taken for other things.",HSA Eligibility and Contribution Limits,You need a high deductible health plan to add to an HSA. The limit is {fact:us_hsa_self} self-only or {fact:us_hsa_family} family. See who qualifies and how it is taxed.,"To contribute to a Health Savings Account (HSA), you must be covered by a high deductible health plan on the first day of the month, have no other disqualifying health coverage, not be enrolled in Medicare, and not be claimed as someone's dependent.
+
+## What counts as a high deductible plan?
+
+| {tax_year} test | Self-only | Family |
+|---|---|---|
+| Deductible of at least | {fact:us_hsa_ded_self} | {fact:us_hsa_ded_family} |
+| Out-of-pocket costs no more than | {fact:us_hsa_oop_self} | {fact:us_hsa_oop_family} |
+
+## How much can go in?
+
+For {tax_year}, the limit is {fact:us_hsa_self} with self-only coverage and {fact:us_hsa_family} with family coverage. It covers everyone's contributions together, including your employer's. From age 55 at the end of the tax year, you can add another $1,000.
+
+If you were eligible for only part of the year, the limit is usually reduced month by month. A rule for people eligible on December 1 allows the full amount, but then you must stay eligible through the end of the following year.
+
+## When can you contribute?
+
+Up to the April filing deadline of the following year, for the months you were eligible.
+
+## What are the tax benefits?
+
+Your own contributions can be deducted even if you don't itemize, employer contributions can stay out of your income, and growth in the account isn't taxed. Money taken out for qualified medical expenses is tax-free.
+
+## What if you spend it on something else?
+
+You pay income tax on that money, and an extra 20% tax may apply on top. Keep records showing what each withdrawal paid for. The account is yours if you change jobs, and unused money carries over.
+
+See [HSA Contribution Limits](/us/savings-and-investments/health-accounts/hsa-contribution-limits/) for the figures. Costs paid from an HSA can't also be claimed under the [Medical Expense Deduction](/us/tax/income-tax/medical-expense-deduction/).
+
+## What this guide doesn't cover
+
+It doesn't cover the list of qualified expenses, rollovers, or rules for married couples.
+","IRS: Publication 969, Health Savings Accounts | https://www.irs.gov/publications/p969
+IRS: Internal Revenue Bulletin 2026-25 | https://www.irs.gov/irb/2026-25_irb",/us/savings-and-investments/health-accounts/hsa-contribution-limits/|/us/tax/income-tax/medical-expense-deduction/,published
