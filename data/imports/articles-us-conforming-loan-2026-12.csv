@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,what-is-a-conforming-loan-limit,"What is a conforming loan, and what is the limit?","What makes a mortgage conforming, the baseline and high-cost limits set each year, the different figures for Alaska and Hawaii, and jumbo loans.",Conforming Loan Limits Explained,"A conforming loan is within the size Fannie Mae and Freddie Mac can buy. The baseline is {fact:us_cll_base} for one unit in {tax_year}, with higher limits in costly areas.","A conforming loan is a mortgage small enough, and meeting the other rules, for Fannie Mae and Freddie Mac to buy. The Federal Housing Finance Agency (FHFA) sets the size limit each year. For {tax_year}, the baseline for a one-unit property is {fact:us_cll_base} in most of the United States.
+
+## Why can the limit be higher where you live?
+
+In areas where homes cost much more, the limit rises above the baseline. It is based on the local median home value, up to a ceiling of 150% of the baseline.
+
+| One-unit property, {tax_year} | Limit |
+|---|---|
+| Baseline | {fact:us_cll_base} |
+| High-cost ceiling | {fact:us_cll_ceiling} |
+| Baseline in Alaska, Hawaii, Guam and the US Virgin Islands | {fact:us_cll_ak_base} |
+| Ceiling in those four places | {fact:us_cll_ak_ceiling} |
+
+Limits are set county by county, and FHFA publishes a list and a map. Properties with 2 to 4 units have higher limits.
+
+## How does the limit change?
+
+The baseline follows the change in average US home prices, measured from the third quarter of one year to the third quarter of the next.
+
+## What about bigger loans?
+
+A loan above the local limit is not conforming. It is often called a jumbo loan, and lenders set their own terms for it.
+
+## Is this the same as the tax limit on mortgage interest?
+
+No. The [Mortgage Interest Deduction](/us/mortgages-and-property/tax-for-homeowners/mortgage-interest-deduction/) has its own debt limit for tax purposes. See [Conforming Loan Limits](/us/mortgages-and-property/loan-limits/conforming-loan-limits/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover FHA or VA loan limits, or whether you would qualify for a loan.
+","FHFA: Conforming loan limit announcement | https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027
+FHFA: Conforming loan limit | https://www.fhfa.gov/data/conforming-loan-limit",/us/mortgages-and-property/loan-limits/conforming-loan-limits/|/us/mortgages-and-property/tax-for-homeowners/mortgage-interest-deduction/,published
