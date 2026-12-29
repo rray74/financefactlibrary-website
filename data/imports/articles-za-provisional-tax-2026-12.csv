@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,how-does-provisional-tax-work,How does provisional tax work?,"Who is a provisional taxpayer, who is left out, the two compulsory payments and the optional third, and what happens with late estimates.",Provisional Tax Dates and Rules,"Provisional tax pays your income tax in advance on earnings other than a salary. See who has to pay it, the payment dates and who is left out.","Provisional tax is a way of paying income tax in advance, so you don't face one large bill at assessment. It is not a separate tax. What you pay is set against your final tax for the year.
+
+## Who has to pay it?
+
+Broadly, anyone who receives income other than a salary, such as from a business, freelancing or rent, and all companies. So is a salary earner whose employer isn't registered to deduct tax.
+
+A person who carries on no business is excluded if their taxable income won't be more than the tax threshold, or if their taxable income from interest, foreign dividends, letting and pay from an unregistered employer won't be more than {fact:za_pt_other_limit}.
+
+## When are the payments due?
+
+| Payment | Due |
+|---|---|
+| First | within {fact:za_pt_first_months} of the start of the tax year, normally by 31 August |
+| Second | by the last working day of February |
+| Third (optional) | by the last business day of September for individuals |
+
+## How are the amounts worked out?
+
+You estimate your taxable income for the year. Half of the year's expected tax is due at the first date, and the second payment brings you up to the full amount. Tax already deducted by an employer, rebates and credits come off.
+
+## How do you submit?
+
+Through eFiling, on the IRP6 return. If the final return is not in within {fact:za_pt_return_months} of the year end, SARS treats your estimate as nil. Late or low payments can bring penalties and interest.
+
+See [Provisional Tax](/za/tax/income-tax/provisional-tax-south-africa/) and [Income Tax Rates](/za/tax/income-tax/income-tax-rates-south-africa/).
+
+## What this guide doesn't cover
+
+It doesn't cover penalty calculations or the rules for trusts.
+",SARS: Provisional Tax | https://www.sars.gov.za/types-of-tax/provisional-tax/,/za/tax/income-tax/provisional-tax-south-africa/|/za/tax/income-tax/income-tax-rates-south-africa/,published
