@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,do-content-creators-pay-tax,Do content creators and influencers pay tax in South Africa?,"Why content income is taxable, what has to be declared, provisional tax, VAT registration and whether turnover tax is an option.",Tax for Influencers and Creators,"Money and free products earned from content are taxable. See provisional tax, the {fact:za_vat_reg} VAT threshold and whether turnover tax is an option.","Yes. Income from content is taxable, however many followers you have. SARS generally treats a creator who earns from it as running a business.
+
+## What has to be declared?
+
+Cash is only part of it. Free goods, services and perks given to you for posting or promoting count as well. Examples are advertising revenue, sponsorships, affiliate commission, subscriptions and brand deals.
+
+## How is it declared?
+
+If you earn in your own name, you are a sole proprietor. The business income goes on your personal return, the ITR12, along with any salary, rent or interest.
+
+## Do you have to pay provisional tax?
+
+Quite possibly. Earning income other than a salary can make you a [provisional taxpayer](/za/tax/income-tax/provisional-tax-south-africa/), which means paying income tax in advance during the year. It is not an extra tax.
+
+## When does VAT apply?
+
+You must register once taxable supplies pass {fact:za_vat_reg} in a 12-month period.
+
+## Is turnover tax an option?
+
+It is a simplified tax for qualifying sole proprietors and small businesses with turnover up to {fact:za_tt_limit} a year. SARS warns that it should not be the automatic choice: it depends on your costs, income sources, foreign platform receipts, equipment and VAT position.
+
+If the business becomes a company, it is taxed and registered separately.
+
+See [Tax for Content Creators](/za/tax/business-taxes/tax-for-content-creators-south-africa/) and [Turnover Tax](/za/tax/business-taxes/turnover-tax-south-africa/).
+
+## What this guide doesn't cover
+
+It doesn't cover which expenses can be deducted, or tax on income from other countries.
+",SARS: Social Media Influencers and Content Creators | https://www.sars.gov.za/businesses-and-employers/small-businesses-taxpayers/social-media-influencers-and-content-creators/,/za/tax/business-taxes/tax-for-content-creators-south-africa/|/za/tax/business-taxes/turnover-tax-south-africa/|/za/tax/income-tax/provisional-tax-south-africa/,published
