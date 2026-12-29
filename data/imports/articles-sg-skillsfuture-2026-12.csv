@@ -1,0 +1,24 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,how-much-skillsfuture-credit-do-you-have,How much SkillsFuture Credit do you get?,"The two tiers of SkillsFuture Credit for Singapore Citizens, the age each starts, what each can pay for and whether it expires.",SkillsFuture Credit Amounts and Ages,"Singapore Citizens get {fact:sg_sfc_open} of SkillsFuture Credit from age {fact:sg_sfc_age}, plus a mid-career credit later. See what each one pays for and where to check.","Singapore Citizens get an opening SkillsFuture Credit of {fact:sg_sfc_open} from age {fact:sg_sfc_age}. From {fact:sg_sfc_mc_age}, there is also a Mid-Career credit of {fact:sg_sfc_mc}. Neither expires.
+
+## How do the two differ?
+
+| Credit | Starts at | Amount | Use it for |
+|---|---|---|---|
+| Opening | {fact:sg_sfc_age} | {fact:sg_sfc_open} | any course on the MySkillsFuture portal |
+| Mid-Career | {fact:sg_sfc_mc_age} | {fact:sg_sfc_mc} | selected courses with stronger job outcomes |
+
+## What does it pay for?
+
+Credit goes toward course fees. It works alongside course fee subsidies, so it can cover part of what is left to pay. Among the courses it covers are ones backed by the Skills and Workforce Development Agency, some at polytechnics, universities and other publicly funded schools, and People's Association classes.
+
+## Where do you find your balance?
+
+Log in to MySkillsFuture with Singpass to see your balance, search for courses and submit a claim.
+
+See [SkillsFuture Credit](/sg/work-and-benefits/training-and-skills/skillsfuture-credit-singapore/) for the figures. Lower income workers may also get [Workfare](/sg/work-and-benefits/government-support/workfare-income-supplement-singapore/).
+
+## What this guide doesn't cover
+
+It doesn't cover training allowances or course fee subsidies.
+",MySkillsFuture: SkillsFuture Credit | https://www.myskillsfuture.gov.sg/content/portal/en/career-resources/career-resources/education-career-personal-development/SkillsFuture_Credit.html,/sg/work-and-benefits/training-and-skills/skillsfuture-credit-singapore/|/sg/work-and-benefits/government-support/workfare-income-supplement-singapore/,published
