@@ -1,0 +1,38 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,how-the-child-care-expenses-deduction-works-in-canada,How does the child care expenses deduction work in Canada?,"Which child care costs can be deducted, the yearly limit for each child, which parent has to make the claim and what you cannot include.",Child Care Expenses Deduction in Canada,"Deduct child care paid so you can work or study, up to $8,000, $5,000 or $11,000 per child. See which parent claims, what counts and what does not.","You can deduct what you paid for child care so that you could earn income, run a business, do grant-funded research or go to school. The claim is made on Form T778, and it lowers your taxable income.
+
+## How much can you claim?
+
+Each eligible child has a yearly limit.
+
+| Child | Yearly limit |
+|---|---|
+| Under 7 at the end of the year | $8,000 |
+| Over 6, and under 16 at some point in the year | $5,000 |
+| Qualifies for the disability tax credit | $11,000 |
+
+The deduction also cannot be more than what you actually paid, or two-thirds of your earned income. There are separate rules for students.
+
+## Which child counts?
+
+The child must be yours or your partner's, or be dependent on you with a net income of no more than {fact:ca_cc_child_inc}. They must be under 16 at some time in the year, unless they depend on you because of a mental or physical infirmity.
+
+## Which parent claims?
+
+If you lived with a partner, the person with the lower net income has to claim, even if that income is zero. The higher earner can claim in some cases, such as when the other person was in school, unable to care for children because of an infirmity, or in prison. Someone supporting a child alone claims their own costs.
+
+## What can and can't be included?
+
+Daycare centres, nursery schools, caregivers, day camps and the child care part of school fees can count. Medical care, clothing, transportation, regular tuition and leisure activities such as tennis lessons do not. Nor do costs you were reimbursed for.
+
+If an individual looks after your child, they cannot be the child's parent, your partner or a relative of yours under 18. Keep receipts, with the caregiver's social insurance number where an individual provided the care.
+
+The [Child Care Expenses Deduction](/ca/tax/income-tax/child-care-expenses-deduction/) page has the figures. The deduction is separate from the [Canada Child Benefit](/ca/work-and-benefits/benefits/canada-child-benefit/).
+
+## What this guide doesn't cover
+
+It doesn't cover overnight camp and boarding school limits, separated parents or Quebec's own child care rules.
+","Canada Revenue Agency: Line 21400, who is eligible | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-eligible.html
+Canada Revenue Agency: Line 21400, expenses you can claim | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/expenses-claim.html
+Canada Revenue Agency: Line 21400, who can claim | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-claim-deduction.html
+Canada Revenue Agency: Income Tax Folio S1-F3-C1, Child Care Expense Deduction | https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c1-child-care-expense-deduction.html",/ca/tax/income-tax/child-care-expenses-deduction/|/ca/work-and-benefits/benefits/canada-child-benefit/,published
