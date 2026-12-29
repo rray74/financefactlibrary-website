@@ -1,0 +1,43 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,who-can-get-disability-support-pension,Who can get the Disability Support Pension?,"The medical and non-medical rules for the Disability Support Pension, what stabilised means in practice, the maximum fortnightly rates and help while you wait.",Who Can Get Disability Support Pension?,"The Disability Support Pension has medical and non-medical tests. See the impairment and work rules, the age limits and the maximum fortnightly rates.","To get the Disability Support Pension (DSP) you have to pass two sets of rules. One set is about you and your finances. The other is about your condition: how lasting it is and how far it limits your ability to work. Having a disability or medical condition isn't enough on its own.
+
+## The non-medical rules
+
+The earliest age for a claim is 15 years and 9 months, and you need to lodge it before reaching Age Pension age. Residence, income and assets are checked too. A claim can start from 13 weeks before a 16th birthday, but nothing is paid until you turn 16.
+
+## The general medical rules
+
+Each of these is tested:
+
+| What is tested | What has to be shown |
+|---|---|
+| Duration | The condition is expected to go on for longer than 2 years |
+| Medical state | A diagnosis, reasonable treatment and a stabilised condition |
+| Impairment | At least 20 points when rated |
+| Work | No capacity for 15 or more hours a week during the coming 2 years |
+| Program of Support | Completion of any part of it that applies to the claimant |
+
+Some conditions qualify under separate 'manifest' medical rules instead.
+
+## How much is paid?
+
+The maximum fortnightly rates for adults aged 21 or older are:
+
+- {fact:au_dsp_single} for a single person
+- {fact:au_dsp_couple} for each member of a couple
+
+People under 21 have lower rates that depend on age and independence. For a single person under 18 who is still dependent it is {fact:au_dsp_u18_dep}. Income and assets can reduce any rate.
+
+## What can you get while you wait?
+
+You may be able to get another payment, such as JobSeeker Payment or Youth Allowance, while the claim is assessed. It may need its own claim, although an online DSP claim can include JobSeeker Payment. You can also use the National Disability Insurance Scheme while claiming or receiving DSP.
+
+DSP brings an automatic [Pensioner Concession Card](/au/work-and-benefits/government-payments/pensioner-concession-card/). See [Disability Support Pension](/au/work-and-benefits/government-payments/disability-support-pension/) for all the rates.
+
+## What this guide doesn't cover
+
+It doesn't cover residence rules, the Impairment Tables, the manifest rules in detail or Department of Veterans' Affairs payments.
+","Services Australia: Who can get Disability Support Pension | https://www.servicesaustralia.gov.au/who-can-get-disability-support-pension
+Services Australia: Non-medical rules | https://www.servicesaustralia.gov.au/non-medical-rules-for-disability-support-pension
+Services Australia: General medical rules | https://www.servicesaustralia.gov.au/general-medical-rules-for-disability-support-pension
+Services Australia: Payment rates for Disability Support Pension | https://www.servicesaustralia.gov.au/payment-rates-for-disability-support-pension",/au/work-and-benefits/government-payments/disability-support-pension/|/au/work-and-benefits/government-payments/pensioner-concession-card/,published
