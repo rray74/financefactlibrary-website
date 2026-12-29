@@ -452,7 +452,7 @@ Things to know:
 
 ## Third batch: United States (10), written 29 Dec 2026
 
-Part of Richard's request for 10 more articles for each country. Topics are ones the earlier US batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (irs.gov, fdic.gov, cms.gov, medicare.gov, dol.gov, fhfa.gov). Imported on MAMP (ids 161 to 170). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-us-<name>-2026-12.csv`.
+Part of Richard's request for 10 more articles for each country. Topics are ones the earlier US batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (irs.gov, fdic.gov, cms.gov, medicare.gov, dol.gov, fhfa.gov). Imported on MAMP (ids 161 to 170). Richard approved all ten on 29 Dec 2026; one commit each. Pushed and imported on the server with `--reviewed` the same day (server ids 161 to 170, all 10 new, 0 errors); the live site check ran clean (580 pages). No new facts were needed. CSVs are `data/imports/articles-us-<name>-2026-12.csv`.
 
 | MAMP id | Article | CSV name | Links to |
 |---|---|---|---|
