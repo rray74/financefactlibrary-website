@@ -515,7 +515,7 @@ Part of Richard's request for 10 more articles for each country. Topics are ones
 Things to know:
 - The articles run about 220 to 280 words, under the house style's usual 600 to 1,200.
 - Typed figures with no card: 15% interest withholding; 12 months (royalty and VAT tests); ITR-DD 10 years; 90-day appeal; 10% transfer duty interest; 31 August.
-- **Grant cards fixed 29 Dec 2026** (17 cards: income and asset limits from National Treasury's 2026 estimates, Foster Child Grant R1,300 from 1 October 2026). Five still cite the Treasury PDF, which the source checks can't read (Care Dependency income limits, Older Persons married income and single asset limits, Disability married asset limit), and `import-articles.php --near-copy` stops with an error on the two articles that use them. Several gov.za grant pages have typos, so don't copy from them without a second source.
+- **Grant cards fixed 29 Dec 2026** (17 cards: income and asset limits from National Treasury's 2026 estimates, Foster Child Grant R1,300 from 1 October 2026). Five still cite the Treasury PDF, which the source checks can't read (Care Dependency income limits, Older Persons married income and single asset limits, Disability married asset limit), and `import-articles.php --near-copy` stops with an error on the two articles that use them. Several gov.za grant pages have typos, so don't copy from them without a second source. Imported on the server the same day, with the Social Grants page and both articles stamped reviewed.
 
 ## Third batch: Singapore (10), written 29 Dec 2026
 
