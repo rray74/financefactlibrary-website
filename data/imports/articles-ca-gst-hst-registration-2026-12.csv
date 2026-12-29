@@ -1,0 +1,38 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,when-do-you-have-to-register-for-gst-hst,When do you have to register for GST/HST?,"The small supplier limit, how the date you must register depends on how fast you passed it, voluntary registration and the rate to charge by province.",When Do You Have to Register for GST/HST?,"You must register once you stop being a small supplier, at more than {fact:ca_gst_small} in taxable sales. See when registration starts and which rate to charge.","Once your taxable sales go over {fact:ca_gst_small} you stop being a small supplier and have to register for GST/HST. If you sell only exempt supplies, you can't register.
+
+## When does registration start?
+
+It depends on how quickly you passed the limit. The test looks at calendar quarters.
+
+| What happened | When you stop being a small supplier | Start charging |
+|---|---|---|
+| Over {fact:ca_gst_small} within one quarter | On the sale that took you over | On that sale |
+| Over it across the last 4 quarters or fewer | At the end of the month after the quarter | From your first sale after that |
+
+In the first case you have 29 days from the effective date to register.
+
+## Can you register early?
+
+Yes. A small supplier who makes taxable sales in Canada can register voluntarily. Registration then usually runs from the date of the request, although it can be set as much as 30 days earlier.
+
+## Which rate do you charge?
+
+The rate follows the place of supply, not where your business is.
+
+| Place of supply | Rate |
+|---|---|
+| Non-participating provinces and territories (GST) | {fact:ca_gst_rate} |
+| Ontario (HST) | {fact:ca_hst_on} |
+| Nova Scotia (HST) | {fact:ca_hst_ns} |
+| Other participating provinces (HST) | {fact:ca_hst_other} |
+
+Some goods, such as basic groceries, are zero-rated, so the rate is 0%. A province may also charge its own sales tax on top of GST.
+
+See [GST/HST in Canada](/ca/tax/gst-hst/gst-hst-canada/) for the figures. If you work for yourself, your return is due on a later date: see [Tax Filing Deadline and Late-Filing Penalty](/ca/tax/income-tax/tax-filing-deadline-canada/).
+
+## What this guide doesn't cover
+
+It doesn't cover charities and public bodies, taxi and ride-sharing drivers, or claiming input tax credits.
+","Canada Revenue Agency: When to register for and start charging the GST/HST | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html
+Canada Revenue Agency: Charge and collect the GST/HST | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html",/ca/tax/gst-hst/gst-hst-canada/|/ca/tax/income-tax/tax-filing-deadline-canada/,published
