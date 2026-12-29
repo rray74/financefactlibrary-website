@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,how-do-medical-tax-credits-work,How do medical tax credits work in South Africa?,"The monthly credit for medical scheme fees, the extra credit for other medical costs, how age and disability change it, and how to get them.",Medical Tax Credits Explained,The medical scheme fees tax credit is {fact:za_mtc_self} a month for one person. See the amounts with dependants and the extra credit for other medical costs.,"Medical tax credits reduce the income tax you pay. There are two: a fixed monthly credit for medical scheme fees, and an additional credit for other qualifying medical expenses.
+
+## What is the monthly credit for scheme fees?
+
+| Who is covered | Credit a month |
+|---|---|
+| You only | {fact:za_mtc_self} |
+| You and one dependant | {fact:za_mtc_self_one} |
+| Each further dependant | add {fact:za_mtc_extra} |
+
+These amounts are for the {tax_year} tax year. Fees count if they go to a registered scheme, and comparable funds based abroad are included. The credit can only bring your tax down: any part you can't use is lost, not paid out or carried forward.
+
+## Who gets it through their pay?
+
+Employers must take the credit into account when they work out the tax to deduct. If yours doesn't, or you are self-employed or retired, claim it on your annual income tax return.
+
+## What about other medical costs?
+
+A second credit can apply to qualifying expenses that you paid and did not get back.
+
+| Your situation | Rate of the additional credit |
+|---|---|
+| Aged 65 or older, or with a disability in the family | {fact:za_amtc_senior} |
+| Everyone else | {fact:za_amtc_other} |
+
+For the second group, only costs above {fact:za_amtc_floor} of taxable income count. The full formula also takes scheme fees into account and differs between the groups.
+
+See [Medical Tax Credits](/za/tax/income-tax/medical-tax-credits-south-africa/) for the figures and [Tax and Disability](/za/tax/income-tax/tax-and-disability-south-africa/) for the disability rules.
+
+## What this guide doesn't cover
+
+It doesn't cover the list of qualifying expenses or the full formulas.
+","SARS: Medical Credits | https://www.sars.gov.za/types-of-tax/personal-income-tax/medical-credits/
+SARS: Medical Tax Credit Rates | https://www.sars.gov.za/tax-rates/medical-tax-credit-rates/
+SARS: Budget 2026 Frequently Asked Questions | https://www.sars.gov.za/about/sars-tax-and-customs-system/budget/budget-2026-frequently-asked-questions/",/za/tax/income-tax/medical-tax-credits-south-africa/|/za/tax/income-tax/tax-and-disability-south-africa/,published
