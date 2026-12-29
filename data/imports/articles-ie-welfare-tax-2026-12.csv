@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,are-social-welfare-payments-taxable-in-ireland,Are social welfare payments taxable in Ireland?,"Which Department of Social Protection payments are taxed, which are exempt, which charges never apply, and how Revenue collects the tax.",Which Welfare Payments Are Taxable?,"Many payments are subject to income tax but not USC or PRSI, and others are exempt. See which is which and how Revenue collects any tax due.","Some are and some aren't. A Department of Social Protection payment counts as taxable income unless the law exempts it. Where it is taxed, only income tax applies: there is no Universal Social Charge (USC) or Pay Related Social Insurance (PRSI) on it.
+
+## Which payments are taxed, and which are not?
+
+| Taxable | Exempt |
+|---|---|
+| State Pension, contributory or non-contributory | Child Benefit |
+| Illness Benefit and Invalidity Pension | Disability Allowance |
+| Maternity, Paternity and Parent's Benefit | Jobseeker's Allowance |
+| Carer's Allowance and Carer's Benefit | Carer's Support Grant |
+| One-Parent Family Payment | Working Family Payment |
+| Jobseeker's Benefit | Fuel Allowance and Household Benefits |
+
+These are examples, not the full lists. Jobseeker's Benefit is only partly taxed, because {fact:ie_swtax_jb} of each week's payment is left out. With Illness Benefit, any part paid for a child is exempt.
+
+## How is the tax collected?
+
+If you work or have a pension, Revenue lowers your tax credits and rate band to allow for the payment, and your employer or pension provider collects the extra tax. You pay no tax on the payment directly.
+
+If you are self-employed, you include it on your Form 11.
+
+## Will you owe anything?
+
+Not necessarily. If a taxable payment is your only income, your [tax credits](/ie/tax/income-tax/income-tax-credits-ireland/) may cover the whole bill. With other income as well, you may have tax to pay.
+
+## Do you have to tell Revenue?
+
+The department reports many payments to Revenue itself. It is still worth checking that they appear on any return you file. A payment it doesn't report must be declared by you.
+
+See [Tax on Social Welfare Payments](/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/) for more.
+
+## What this guide doesn't cover
+
+It doesn't cover payments from other countries, or Community Employment pay.
+","Revenue: Taxation of DSP payments | https://www.revenue.ie/en/jobs-and-pensions/taxation-of-social-welfare-payments/index.aspx
+Revenue: How DSP payments are taxed | https://www.revenue.ie/en/jobs-and-pensions/taxation-of-social-welfare-payments/how-dsp-payments-taxed.aspx
+Revenue: Taxable payments you do not need to declare | https://www.revenue.ie/en/jobs-and-pensions/taxation-of-social-welfare-payments/no-declaration-needed.aspx
+Revenue: Tax-exempt DSP benefits | https://www.revenue.ie/en/jobs-and-pensions/taxation-of-social-welfare-payments/tax-exempt-dsp-benefits.aspx",/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/|/ie/tax/income-tax/income-tax-credits-ireland/,published
