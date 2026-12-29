@@ -261,7 +261,8 @@ It's neutral text, not a brand colour, so it keeps its contrast whatever the pal
 space-y-1`, links `link`, and a `text-sm opacity-70` "Last updated" line. The live totals on How we check are a
 daisyUI `stats stats-vertical sm:stats-horizontal` (stacked on a phone), and the publishers are one closed
 `details.collapse.collapse-arrow` per country (flag and name as the title), each holding a `list` with `list-row` and
-`list-col-grow`.
+`list-col-grow`. Sections are alphabetical, except that the reader's own country (last chosen, else from the time zone)
+is moved to the top and opened.
 
 ### Article page
 *Restyled in Step 5.* The body is stored HTML with no classes, so the wrapper styles its children with Tailwind arbitrary

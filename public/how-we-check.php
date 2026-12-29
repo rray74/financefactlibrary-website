@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/../includes/functions.php';
+require_once __DIR__ . '/../includes/country-detect.php';
 require_once __DIR__ . '/../includes/site-info.php';
 
 $canonicalPath = '/how-we-check-our-figures/';
@@ -56,11 +57,11 @@ echo jsonLdTag([
         from. Choose a country to see where its figures currently come from:
     </p>
     <?php // One closed section per country (daisyUI collapse on <details>, no JavaScript), so eight lists stay short. ?>
-    <div class="space-y-2 mb-8">
+    <div class="space-y-2 mb-8" data-country-sections>
         <?php foreach (getActiveCountries() as $liveCountry): ?>
         <?php $publishers = $stats['publishers'][(int) $liveCountry['id']] ?? []; ?>
         <?php if (!$publishers) { continue; } ?>
-        <details class="collapse collapse-arrow border border-base-300 bg-base-100">
+        <details data-country-section="<?= e($liveCountry['url_prefix']) ?>" class="collapse collapse-arrow border border-base-300 bg-base-100">
             <summary class="collapse-title flex items-center gap-2 font-semibold">
                 <?= flag($liveCountry['code'], 'size-5') ?><?= e($liveCountry['name']) ?>
             </summary>
@@ -77,6 +78,17 @@ echo jsonLdTag([
         </details>
         <?php endforeach; ?>
     </div>
+    <?php // The reader's own country first and open; the rest stay alphabetical. No match, or no JavaScript: no change. ?>
+    <?= countryDetectScript() ?>
+    <script>
+    (function () {
+        var found = window.fflDetectCountry();
+        var section = found && document.querySelector('[data-country-section="' + CSS.escape(found.prefix) + '"]');
+        if (!section) { return; }
+        section.open = true;
+        document.querySelector('[data-country-sections]').prepend(section);
+    })();
+    </script>
 
     <h2 class="font-display text-2xl font-semibold mb-3">Every figure has its own review schedule</h2>
     <p class="mb-4">

@@ -17,7 +17,7 @@ requireAdmin();
 
 $pdo = getDbConnection();
 
-$countries = $pdo->query('SELECT id, code, name, url_prefix, is_active FROM jurisdictions WHERE parent_id IS NULL AND url_prefix IS NOT NULL ORDER BY id')->fetchAll();
+$countries = $pdo->query('SELECT id, code, name, url_prefix, is_active FROM jurisdictions WHERE parent_id IS NULL AND url_prefix IS NOT NULL ORDER BY name')->fetchAll();
 $counts = [];
 foreach ($pdo->query('SELECT jurisdiction_id, COUNT(*) n FROM glossary_terms GROUP BY jurisdiction_id') as $row) {
     $counts[(int) $row['jurisdiction_id']] = (int) $row['n'];

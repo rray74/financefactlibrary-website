@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/../includes/functions.php';
+require_once __DIR__ . '/../includes/country-detect.php';
 // SITE_NAME is used for the feed title before header.php loads it, so load it here (require_once is safe to repeat).
 require_once __DIR__ . '/../includes/site-info.php';
 
@@ -69,27 +70,14 @@ if (($_GET['country'] ?? '') === '') {
         </div>
         <?php endforeach; ?>
         <?php // Inline, straight after the blocks, so the suggestion is there on first paint and the cards don't jump. ?>
+        <?= countryDetectScript() ?>
         <script>
         (function () {
-            function show(prefix, reason) {
-                var box = prefix && document.querySelector('[data-country-suggest="' + CSS.escape(prefix) + '"]');
-                if (!box) { return false; }
-                box.hidden = false;
-                box.querySelector('[data-reason="' + reason + '"]').hidden = false;
-                return true;
-            }
-            var saved = null;
-            try { saved = localStorage.getItem('ffl-country'); } catch (e) {}
-            if (show(saved, 'chosen')) { return; }
-
-            var zone = '';
-            try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-            // URL prefix => time zones, from 'time_zones' in COUNTRY_WORDING (includes/functions.php). A country without
-            // one gets no suggestion.
-            var zones = <?= json_encode((object) countryDetails('time_zones'), JSON_HEX_TAG | JSON_UNESCAPED_SLASHES) ?>;
-            for (var prefix in zones) {
-                if (new RegExp(zones[prefix]).test(zone)) { show(prefix, 'guess'); return; }
-            }
+            var found = window.fflDetectCountry();
+            var box = found && document.querySelector('[data-country-suggest="' + CSS.escape(found.prefix) + '"]');
+            if (!box) { return; }
+            box.hidden = false;
+            box.querySelector('[data-reason="' + found.reason + '"]').hidden = false;
         })();
         </script>
 

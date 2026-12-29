@@ -156,10 +156,11 @@ function getActiveCountries(): array
 
     if ($countries === null) {
         $pdo = getDbConnection();
+        // Alphabetical: every list of countries (home cards, header dropdown, legal pages, search) follows this order.
         $countries = $pdo->query(
             'SELECT * FROM jurisdictions
              WHERE parent_id IS NULL AND url_prefix IS NOT NULL AND is_active = 1
-             ORDER BY id ASC'
+             ORDER BY name ASC'
         )->fetchAll();
     }
 
@@ -183,7 +184,11 @@ function getCountryByPrefix(string $prefix): ?array
  */
 function getDefaultCountry(): ?array
 {
-    return getActiveCountries()[0] ?? null;
+    // The first country added (the UK), not the first in the alphabetical list: old addresses with no country in them
+    // were UK pages and must keep redirecting there.
+    $countries = getActiveCountries();
+    usort($countries, fn($a, $b) => (int) $a['id'] <=> (int) $b['id']);
+    return $countries[0] ?? null;
 }
 
 // ------------------------------------------------------------

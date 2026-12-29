@@ -41,7 +41,7 @@ function getAdminSubjectList(): array
          JOIN subcategories sc ON sc.id = s.subcategory_id
          JOIN categories c ON c.id = sc.category_id
          JOIN jurisdictions j ON j.id = c.jurisdiction_id
-         ORDER BY j.id, c.name, sc.name, s.name"
+         ORDER BY j.name, c.name, sc.name, s.name"
     )->fetchAll();
 }
 
@@ -118,7 +118,7 @@ function getAdminSubcategoryOptions(): array
          FROM subcategories sc
          JOIN categories c ON c.id = sc.category_id
          JOIN jurisdictions j ON j.id = c.jurisdiction_id
-         ORDER BY j.id, c.name, sc.name'
+         ORDER BY j.name, c.name, sc.name'
     )->fetchAll();
 }
 
@@ -301,7 +301,7 @@ function getContentCountsByCountry(): array
             (SELECT COUNT(*) FROM article_templates a WHERE a.jurisdiction_id = j.id) AS articles_total
          FROM jurisdictions j
          WHERE j.parent_id IS NULL AND j.url_prefix IS NOT NULL
-         ORDER BY j.id"
+         ORDER BY j.name"
     )->fetchAll();
 }
 

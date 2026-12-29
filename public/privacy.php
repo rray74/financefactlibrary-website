@@ -56,8 +56,8 @@ echo jsonLdTag([
     <?php // Matches src/main.js, the theme script in header.php and the suggestion script in index.php. ?>
     <p class="mb-4">
         Your browser can store two choices for this site: the country you last picked and whether you
-        chose light or dark mode. The home page may also use your device's time zone to suggest a
-        country. All of this happens in your browser and none of it is sent to the site. Clearing your
+        chose light or dark mode. The home page and the How we check page may also use your device's time
+        zone to show your likely country first. All of this happens in your browser and none of it is sent to the site. Clearing your
         browser's site data removes the stored choices.
     </p>
     <?php // California's CalOPPA requires a policy to say how the site responds to Do Not Track signals. ?>
