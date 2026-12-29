@@ -29,7 +29,7 @@
  *                   not in the sitemap but is not marked noindex (an empty category in a country mid-drip), and a country
  *                   on the home page that the Disclaimer or Privacy page has no line for, or that has any other detail
  *                   missing (name forms, sources, time zones, flag: see docs/new-country-checklist.md).
- *                   Site search: each search page must be 200, noindex with one h1, a search for a page's exact name
+ *                   Site search: each search page must be 200, noindex with one h1, a search for a page's exact name (and a guide's and a term's)
  *                   must find that page, and a query of odd characters must not error.
  * WARN (worth a look): a title over 60 or a description under 70 characters, or a missing security header
  *                   (nosniff, Referrer-Policy, Permissions-Policy, HSTS; live https runs only).
@@ -339,6 +339,22 @@ foreach ($countryPrefixes as $prefix) {
                 $fail("/$prefix/search/", "searching for the exact page name \"$subjectName\" did not find $subjectPath");
             }
             break;
+        }
+    }
+}
+// Guides and glossary term pages: the first of each in the sitemap for a country must be found by its own heading.
+foreach ($countryPrefixes as $prefix) {
+    foreach (['guides', 'glossary'] as $section) {
+        foreach ($paths as $entryPath) {
+            if (preg_match("#^/$prefix/$section/[^/]+/$#", $entryPath)) {
+                [, $entryHtml] = fetchPage($base . $entryPath);
+                $entryName = trim(loadXPath($entryHtml)->evaluate('string(//h1)'));
+                [$status, $html] = fetchPage($base . "/$prefix/search/?q=" . rawurlencode($entryName));
+                if ($status !== 200 || strpos($html, 'href="' . $entryPath . '"') === false) {
+                    $fail("/$prefix/search/", "searching for \"$entryName\" did not find $entryPath");
+                }
+                break;
+            }
         }
     }
 }

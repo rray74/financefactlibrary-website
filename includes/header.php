@@ -262,9 +262,9 @@ if (!empty($metaDescription)) {
                 ?>
                 <?php // toolname, tooldescription and toolparamdescription: declarative WebMCP, which lets an AI agent in the browser use this form as a tool (see also assets/js/webmcp.js). Ignored by other browsers. ?>
                 <form role="search" aria-label="Site search" action="<?= e($headerSearchUrl) ?>" method="get" class="hidden md:flex items-center gap-1"
-                    toolname="search_finance_facts" tooldescription="Search Finance Fact Library for a personal finance figure, rate, threshold or guide, for example 'state pension age' or 'ISA allowance'.">
+                    toolname="search_finance_facts" tooldescription="Search Finance Fact Library for a personal finance figure, rate, threshold, guide or glossary term, for example 'state pension age' or 'ISA allowance'.">
                     <label class="sr-only" for="site-search-q">Search the site</label>
-                    <input id="site-search-q" type="search" name="q" maxlength="80" toolparamdescription="What to look for, in plain words" placeholder="Search figures" autocomplete="off" class="input w-48 lg:w-60">
+                    <input id="site-search-q" type="search" name="q" maxlength="80" toolparamdescription="What to look for, in plain words" placeholder="Search the site" autocomplete="off" class="input w-48 lg:w-60">
                     <button type="submit" class="btn btn-ghost btn-square" aria-label="Search"><?= icon('search', 'size-6') ?></button>
                 </form>
                 <a href="<?= e($headerSearchUrl) ?>" class="btn btn-ghost btn-square md:hidden" aria-label="Search"><?= icon('search', 'size-6') ?></a>

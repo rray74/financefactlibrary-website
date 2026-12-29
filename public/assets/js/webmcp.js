@@ -18,7 +18,7 @@
     try {
       navigator.modelContext.registerTool({
         name: 'search_finance_facts',
-        description: 'Search Finance Fact Library for a personal finance figure, rate, threshold or guide, such as "state pension age" or "ISA allowance". Returns matching pages with their address, country, topic and a short description. Every figure on the site shows its official source and the date it was checked.',
+        description: 'Search Finance Fact Library for a personal finance figure, rate, threshold, guide or glossary term, such as "state pension age" or "ISA allowance". Returns matching fact pages, guides and terms, each with its type, address, country, topic and a short description. Every figure on the site shows its official source and the date it was checked.',
         inputSchema: {
           type: 'object',
           properties: {

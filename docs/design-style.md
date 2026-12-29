@@ -425,10 +425,13 @@ and again after any palette override.*
 - Search results (2 Dec 2026), `public/search.php` at `/uk/search/` and `/search/` (all countries): `noindex`, not in the sitemap. A `<header>`
   (h1, one line saying which country is searched plus a `link` to widen or narrow it), a `form[role=search][aria-label="Search this page"]`
   (`label` `font-semibold`, `input flex-1 min-w-0` and `btn btn-primary` with the `search` icon, in a `max-w-xl` flex row), a `role="status"`
-  count line (`opacity-80`), then `ul.grid.grid-cols-1.gap-4` of link cards in the same style as subcategory cards (h2 `card-title
-  font-display text-xl`, a `text-xs opacity-70` trail, a `text-sm opacity-80` description). `grid-cols-1` is needed or a long word makes
-  the column 1px too wide at 320px. No results (or no country chosen) shows buttons to browse instead of a dead end. Matching and ranking:
-  `includes/search.php`.
+  count line (`opacity-80`), then one `<section class="mb-10">` per kind that has results (**Pages**, **Guides**, **Terms**; added 29 Dec
+  2026. A query that is exactly a glossary term lifts that term into a **Definition** group at the top, and the rest become
+  **Other terms**), with an h2 (`font-display text-2xl font-semibold mb-3`), a `text-sm opacity-70` "Showing the best N" line when the group is full,
+  and a `ul.grid.grid-cols-1.gap-4` of link cards in the same style as subcategory cards (h3 `card-title font-display text-xl`, a
+  `text-xs opacity-70` trail, a `text-sm opacity-80` description).
+  `grid-cols-1` is needed or a long word makes the column 1px too wide at 320px. No results (or no country chosen) shows buttons to
+  browse instead of a dead end. Matching and ranking: `includes/search.php`.
 - Recent changes (1 Dec 2026), `public/changes.php` at `/uk/changes/` (one per country) and an Atom feed at `/uk/changes/feed.xml`: a `<header>`
   (h1, intro `text-lg opacity-80 max-w-xl`, and a "Subscribe with an Atom feed" `link` with the `rss` icon and `min-h-11`), then one
   `<section class="mb-10">` per month with an h2 (`font-display text-2xl font-semibold mb-3`) and a `ul.max-w-2xl` whose items are

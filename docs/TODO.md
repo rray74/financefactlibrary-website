@@ -214,7 +214,8 @@ Decided 2 Dec 2026: one glossary per country, nothing shared. Official terms onl
 - [ ] **Glossary related terms, still open:** the report's remaining suggestions per country are the declined ones above, so do not re-add them. Re-run `php scripts/glossary-links.php --country=XX` on the server after each batch of pages publishes. Canada's Policy interest rate and Prime rate are short until the Bank of Canada policy rate page publishes (one page each, plus each other).
 - [x] **Admin glossary page built 2 Dec 2026** (`/admin/glossary.php`, linked from the Dashboard): every term for a country with its full text, status, whether it has its own page, and related pages and terms.
 - [ ] **Target: 50 terms per country** (decided 2 Dec 2026, replacing the earlier 30 to 50 for the UK and 15 to 25 for newer countries). The UK has 50 (met 2 Dec 2026) and Australia has 50 (met 3 Dec 2026); Canada, New Zealand and the US start from none. The free candidate list is weak (the pages bold few terms); better candidates come from reading page text and fact labels. Each term is read from the official page first.
-- [ ] **Open ideas, not built:** an admin page listing terms (status, which have a page, how many pages mention each); glossary terms in site search; a desktop hover preview richer than the `title` tooltip.
+- [x] **Guides and glossary terms in site search (29 Dec 2026):** grouped as Pages, Guides, Terms, with an exact term on top as Definition; see `includes/search.php`.
+- [ ] **Open ideas, not built:** an admin page listing terms (status, which have a page, how many pages mention each); a desktop hover preview richer than the `title` tooltip.
 - [ ] **Keep it up to date:** step 11 of `docs/page-checklist.md` and the note in `docs/content-creation-process.md` make adding terms part of making each page or article.
 
 ### Multi-country expansion

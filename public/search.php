@@ -29,11 +29,13 @@ redirectToCanonical($canonicalPath);
 $rawQuery = $_GET['q'] ?? '';
 $query = is_string($rawQuery) ? trim(substr($rawQuery, 0, SEARCH_MAX_LENGTH)) : '';
 $searched = $query !== '';
-$results = $searched ? searchSubjects($allCountries ? null : (int) $country['id'], $query) : [];
+// Fact pages, guides and terms, each in its own group (includes/search.php).
+$groups = $searched ? searchSite($allCountries ? null : (int) $country['id'], $query) : [];
+$total = array_sum(array_map(fn($g) => count($g['results']), $groups));
 
 $scopeName = $allCountries ? 'all countries' : countryShortName($country);
 $pageTitle = $searched ? 'Search results' : 'Search';
-$metaDescription = 'Search the figures and guides on ' . SITE_NAME . '.';
+$metaDescription = 'Search the figures, guides and glossary terms on ' . SITE_NAME . '.';
 $noindex = true;
 
 // ?format=json returns the results as JSON instead of the page. Used by the WebMCP search tool (assets/js/webmcp.js),
@@ -44,13 +46,15 @@ if (($_GET['format'] ?? '') === 'json') {
     echo json_encode([
         'query'   => $query,
         'scope'   => $scopeName,
-        'results' => array_map(fn($r) => [
+        // One list in the order the page shows them; 'type' is page, guide or term.
+        'results' => array_merge([], ...array_map(fn($g) => array_map(fn($r) => [
+            'type'        => $g['type'],
             'title'       => $r['name'],
             'url'         => absoluteUrl($r['url']),
             'country'     => $r['country_adjective'] ?? null,
             'topic'       => $r['trail'],
             'description' => $r['description'],
-        ], $results),
+        ], $g['results']), $groups)),
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
     exit;
 }
@@ -90,31 +94,39 @@ $formAction = $canonicalPath;
 <?php if ($searched): ?>
 <?php // role="status" so a screen reader hears the count after the page loads. ?>
 <p class="mb-4 opacity-80" role="status">
-    <?php if ($results): ?>
-    <?= count($results) ?> <?= count($results) === 1 ? 'page' : 'pages' ?> found for “<?= e($query) ?>”<?= count($results) >= SEARCH_MAX_RESULTS ? ' (showing the best ' . SEARCH_MAX_RESULTS . ')' : '' ?>.
+    <?php if ($groups): ?>
+    <?= $total ?> <?= $total === 1 ? 'result' : 'results' ?> for “<?= e($query) ?>”.
     <?php else: ?>
     Nothing found for “<?= e($query) ?>”. Try fewer or simpler words, or browse below.
     <?php endif; ?>
 </p>
 <?php endif; ?>
 
-<?php if ($results): ?>
-<?php // grid-cols-1 (minmax(0, 1fr)) lets a card shrink to the screen; without it a long word makes the column 1px too wide at 320px. ?>
-<ul class="grid grid-cols-1 gap-4">
-    <?php foreach ($results as $result): ?>
-    <li>
-        <a href="<?= e($result['url']) ?>" class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
-            <div class="card-body p-5 gap-1">
-                <h2 class="card-title font-display text-xl"><?= e($result['name']) ?></h2>
-                <p class="text-xs opacity-70 flex items-center gap-1.5"><?= $allCountries ? flag($result['country_code'], 'size-4') . e($result['country_adjective']) . ' · ' : '' ?><?= e($result['trail']) ?></p>
-                <?php if ($result['description'] !== ''): ?>
-                <p class="text-sm opacity-80"><?= e($result['description']) ?></p>
-                <?php endif; ?>
-            </div>
-        </a>
-    </li>
-    <?php endforeach; ?>
-</ul>
+<?php if ($groups): ?>
+<?php foreach ($groups as $group): ?>
+<section class="mb-10">
+    <h2 class="font-display text-2xl font-semibold mb-3"><?= e($group['heading']) ?></h2>
+    <?php if (count($group['results']) >= $group['limit']): ?>
+    <p class="text-sm opacity-70 mb-3">Showing the best <?= (int) $group['limit'] ?>.</p>
+    <?php endif; ?>
+    <?php // grid-cols-1 (minmax(0, 1fr)) lets a card shrink to the screen; without it a long word makes the column 1px too wide at 320px. ?>
+    <ul class="grid grid-cols-1 gap-4">
+        <?php foreach ($group['results'] as $result): ?>
+        <li>
+            <a href="<?= e($result['url']) ?>" class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
+                <div class="card-body p-5 gap-1">
+                    <h3 class="card-title font-display text-xl"><?= e($result['name']) ?></h3>
+                    <p class="text-xs opacity-70 flex items-center gap-1.5"><?= $allCountries ? flag($result['country_code'], 'size-4') . e($result['country_adjective']) . ' · ' : '' ?><?= e($result['trail']) ?></p>
+                    <?php if ($result['description'] !== ''): ?>
+                    <p class="text-sm opacity-80"><?= e($result['description']) ?></p>
+                    <?php endif; ?>
+                </div>
+            </a>
+        </li>
+        <?php endforeach; ?>
+    </ul>
+</section>
+<?php endforeach; ?>
 <?php elseif (!$country): ?>
 <?php // No results, or nothing searched yet, and no country chosen: send the reader somewhere useful, not a dead end. ?>
 <h2 class="font-display text-2xl font-semibold mb-3">Browse by country</h2>

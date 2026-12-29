@@ -179,8 +179,8 @@ echo jsonLdTag([
     // to the country's search page, the same as the header's form.
     ?>
     <form role="search" aria-label="<?= e($countryAdjective) ?> search" action="<?= e(searchUrl($country['url_prefix'])) ?>" method="get" class="md:hidden flex gap-2 mt-6 print:hidden">
-        <label class="sr-only" for="home-search-q">Search <?= e($countryAdjective) ?> figures</label>
-        <input id="home-search-q" type="search" name="q" maxlength="80" placeholder="Search figures" autocomplete="off" class="input flex-1 min-w-0">
+        <label class="sr-only" for="home-search-q">Search <?= e($countryAdjective) ?> pages, guides and terms</label>
+        <input id="home-search-q" type="search" name="q" maxlength="80" placeholder="Search the site" autocomplete="off" class="input flex-1 min-w-0">
         <button type="submit" class="btn btn-primary">Search</button>
     </form>
 </section>
