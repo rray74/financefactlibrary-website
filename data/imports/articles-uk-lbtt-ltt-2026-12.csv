@@ -1,0 +1,49 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,buying-a-home-in-scotland-or-wales-property-tax,Buying a home in Scotland or Wales: what tax do you pay?,"Scotland charges Land and Buildings Transaction Tax and Wales charges Land Transaction Tax. How the bands work, and how they differ for first-time and second-home buyers.",Property Tax in Scotland and Wales,"Scotland has LBTT and Wales has LTT, not Stamp Duty. Compare the bands, first-time buyer relief and what is charged when you already own another home.","Stamp Duty doesn't apply to homes in Scotland or Wales. In its place, a Scottish purchase falls under Land and Buildings Transaction Tax (LBTT) and a Welsh one under Land Transaction Tax (LTT). Each government sets its own rates, so a change announced for England doesn't carry across.
+
+Both taxes are charged in slices: each rate applies only to the part of the price inside its band.
+
+## What are the Scottish bands?
+
+| Part of the price | LBTT rate |
+|---|---|
+| Up to {fact:lbtt_nil_rate_threshold} | No tax |
+| Next band, to £250,000 | {fact:lbtt_band_2pct} |
+| £250,000 to £325,000 | {fact:lbtt_band_5pct} |
+| £325,000 to £750,000 | {fact:lbtt_band_10pct} |
+| Above £750,000 | {fact:lbtt_band_12pct} |
+
+First-time buyers can qualify for a relief that moves the starting point for tax up to {fact:lbtt_ftb_nil_rate_threshold}. The [Scottish Stamp Duty (LBTT)](/uk/tax/stamp-duty/scottish-stamp-duty-lbtt/) page has the detail.
+
+## What are the Welsh bands?
+
+| Part of the price | LTT rate |
+|---|---|
+| Up to {fact:ltt_nil_rate_threshold} | No tax |
+| Next band, to £400,000 | {fact:ltt_band_6pct} |
+| £400,000 to £750,000 | {fact:ltt_band_7_5pct} |
+| £750,000 to £1.5 million | {fact:ltt_band_10pct} |
+| Above £1.5 million | {fact:ltt_band_12pct} |
+
+Wales has no first-time buyer relief. A first-time buyer pays the main rates shown above. See [Welsh Stamp Duty (LTT)](/uk/tax/stamp-duty/welsh-stamp-duty-ltt/).
+
+## What if you already own a home?
+
+The two nations handle this differently.
+
+- **Scotland** adds an Additional Dwelling Supplement of {fact:lbtt_ads_rate}, on top of LBTT, to some purchases such as a second home or a rental property.
+- **Wales** uses a separate set of higher residential rates instead. They start at {fact:ltt_higher_rate_first_band} on the first £180,000 and reach {fact:ltt_higher_rate_top_band} above £1.5 million.
+
+Swapping one main home for another can take a Welsh purchase out of the higher rates. Companies buying homes there pay them.
+
+## Filing in Wales
+
+In Wales the buyer is responsible for the return and the tax, though a solicitor or conveyancer usually handles both. A return is due within 30 days of the day after completion, even where no tax is owed, unless an exemption from filing applies. One example is a freehold bought for less than £40,000.
+
+## What this guide doesn't cover
+
+It doesn't cover non-residential property, leases, or the Scottish filing deadlines. For England and Northern Ireland, see [Stamp Duty Land Tax Rates](/uk/tax/stamp-duty/stamp-duty-land-tax-rates/).
+","Scottish Government: Land and Buildings Transaction Tax | https://www.gov.scot/policies/taxes/land-and-buildings-transaction-tax/
+Scottish Government: Scottish tax ready reckoners, LBTT | https://www.gov.scot/publications/scottish-budget-2026-2027-scottish-tax-ready-reckoners/pages/4/
+GOV.WALES: Land Transaction Tax: overview | https://www.gov.wales/land-transaction-tax-guide
+GOV.WALES: Land Transaction Tax rates and bands | https://www.gov.wales/land-transaction-tax-rates-and-bands",/uk/tax/stamp-duty/scottish-stamp-duty-lbtt/|/uk/tax/stamp-duty/welsh-stamp-duty-ltt/|/uk/tax/stamp-duty/stamp-duty-land-tax-rates/,published
