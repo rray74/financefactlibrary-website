@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,is-your-money-insured-in-a-singapore-bank,Is your money insured in a Singapore bank?,"How Singapore deposit insurance works: the limit, what is added together, joint and trust accounts, CPF cash and foreign currency.",Deposit Insurance in Singapore,"Singapore deposit insurance covers up to {fact:sg_di_limit} per depositor at each scheme member. See what is added together, joint accounts and what is left out.","Insured deposits are covered up to {fact:sg_di_limit} for each depositor at each member of the Deposit Insurance Scheme. The Singapore Deposit Insurance Corporation (SDIC) runs it and works out what you are owed if a member fails.
+
+## What is added together?
+
+Your insured deposits with one member count toward one limit, whichever branch or account type holds them. A savings account and a current account at the same bank are totalled. A sole proprietor's business money and personal money share the same limit.
+
+## How are joint accounts treated?
+
+Each holder's share is added to their other deposits at that bank. A joint balance is split evenly between the holders, unless the bank has records showing a different split.
+
+## Which money has its own limit?
+
+| Money | Cover |
+|---|---|
+| Your own insured deposits | {fact:sg_di_limit} |
+| CPF money placed with the bank for investment or the retirement sum | a separate {fact:sg_di_cpf} |
+| Each trust or client account held by a non-bank depositor | {fact:sg_di_trust} |
+
+## What is not covered?
+
+Foreign currency deposits are outside the scheme, so a US dollar fixed deposit is not insured.
+
+## Do your loans reduce the payout?
+
+No. What you owe the bank on a card or loan is not taken off the insured amount, but you still have to repay it.
+
+See [Deposit Insurance](/sg/savings-and-investments/deposit-insurance/deposit-insurance-singapore/) for the figures. Retirement savings in the CPF are covered in [CPF Retirement Sums](/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/).
+
+## What this guide doesn't cover
+
+It doesn't cover protection for insurance policies, or which banks are members.
+","SDIC: Deposit Insurance Scheme, Calculation of Compensation | https://www.sdic.org.sg/di_calc/",/sg/savings-and-investments/deposit-insurance/deposit-insurance-singapore/|/sg/pensions-and-retirement/cpf/cpf-retirement-sums-singapore/,published
