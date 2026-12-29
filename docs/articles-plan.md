@@ -517,6 +517,29 @@ Things to know:
 - Typed figures with no card: 15% interest withholding; 12 months (royalty and VAT tests); ITR-DD 10 years; 90-day appeal; 10% transfer duty interest; 31 August.
 - **Grant cards look out of date.** On 29 Dec 2026 the gov.za pages for the Older Persons Grant, Disability Grant and War Veterans Grant showed higher income limits (R112,200 single, against R86,280 on the cards), different asset limits and R2,420 (against R2,400 for the first two). The asset limit figures on those pages also look muddled. No article in this batch uses them; the cards need checking.
 
+## Third batch: Singapore (10), written 29 Dec 2026
+
+Part of Richard's request for 10 more articles for each country, and the last of the eight batches. Topics are ones the earlier Singapore batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (sdic.org.sg, iras.gov.sg, cpf.gov.sg, govbenefits.gov.sg, myskillsfuture.gov.sg, mom.gov.sg). Imported on MAMP (ids 191 to 200). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-sg-<name>-2026-12.csv`.
+
+| MAMP id | Article | CSV name | Links to |
+|---|---|---|---|
+| 191 | Is your money insured in a Singapore bank? | `deposit-insurance` | deposit-insurance-singapore, cpf-retirement-sums-singapore |
+| 192 | What happens if you file your income tax return late? | `late-filing` | late-filing-penalties-singapore, income-tax-filing-singapore |
+| 193 | How do the CPF matching grants work? | `cpf-matching` | cpf-matching-grants-singapore, cpf-top-ups-tax-relief-singapore |
+| 194 | Who gets the GST Voucher, and how much is it? | `gst-voucher` | gst-voucher-singapore, gst-singapore |
+| 195 | How does the Workfare Income Supplement work? | `workfare` | workfare-income-supplement-singapore, gst-voucher-singapore |
+| 196 | How much SkillsFuture Credit do you get? | `skillsfuture` | skillsfuture-credit-singapore, workfare-income-supplement-singapore |
+| 197 | What can you claim for a work injury in Singapore? | `work-injury` | work-injury-compensation-singapore, annual-leave-and-sick-leave-singapore |
+| 198 | What must cleaners be paid under the Progressive Wage Model? | `cleaner-wages` | progressive-wage-model-cleaning-singapore, paying-salary-singapore |
+| 199 | What leave do part-time employees get in Singapore? | `part-time-leave` | part-time-employee-leave-singapore, annual-leave-and-sick-leave-singapore |
+| 200 | What is the retirement age in Singapore? | `retirement-age` | retirement-and-re-employment-age-singapore, cpf-retirement-sums-singapore |
+
+Things to know:
+- The articles run about 180 to 265 words, under the house style's usual 600 to 1,200. SkillsFuture is the shortest.
+- Typed figures with no card: 12 months (Workfare income average); 30 days (cleaners); 20 and 44 (part-time leave working); 62, 63, 65 and 70 (retirement ages for earlier birth dates and from 2029).
+- Baby Bonus was left out: a new SG Child Support Package announced at the 2026 National Day Rally is due to replace it, so CPF matching grants took its place. The Baby Bonus fact page may need attention.
+- Dated figures: cleaner wage floors are for 1 July 2026 to 30 June 2027; the GST Voucher amounts are the 2026 payout.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
