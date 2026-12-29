@@ -1,0 +1,31 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,do-you-pay-tax-on-gifts-and-inheritances,Is there federal tax on gifts and estates?,"How the federal gift tax and estate tax work together, the yearly and lifetime exclusions, what counts as a gift, and when a return is needed.",Federal Gift and Estate Tax Explained,"You can give {fact:us_gift_annual} a year to each person, and estates under {fact:us_estate_exclusion} are below the filing line. See how the two taxes connect and who files.","The federal gift tax applies to what you give away during your life, and the estate tax to what you leave at death. The exclusions are large. For {tax_year}, you can give up to {fact:us_gift_annual} to each recipient, and the basic estate exclusion is {fact:us_estate_exclusion}.
+
+## What counts as a gift?
+
+You make a gift when you hand over cash or property, or let someone use it, and receive less than it is worth in return. Selling for less than full value, or lending with no or low interest, may count. It applies whether or not you meant it as a gift.
+
+## How do the two taxes connect?
+
+Taxable gifts made during life are added back when the estate tax is worked out. So large gifts use up part of the amount that could otherwise pass tax-free at death. Above the yearly exclusion, a gift is reported on Form 709; filing a return doesn't by itself mean tax is due.
+
+A spouse who is not a US citizen has a separate yearly exclusion of {fact:us_gift_noncitizen}.
+
+## What goes into an estate?
+
+Everything you own or have certain interests in at death, at fair market value: cash, investments, real estate, insurance, trusts, and business interests. Debts, administration costs, and property passing to a surviving spouse or qualified charity can be deducted.
+
+## When must an estate file?
+
+When the gross estate, plus earlier taxable gifts, is more than the threshold for the year of death. A surviving spouse can receive the unused exclusion, but only if the estate files a return to elect it.
+
+## Do heirs pay income tax?
+
+This guide is about the taxes on the giver and the estate. Selling inherited or gifted property is a separate question under [Capital Gains Tax](/us/tax/capital-gains/capital-gains-tax-united-states/). See [Estate and Gift Tax](/us/tax/estate-and-gift-tax/estate-and-gift-tax-united-states/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover state estate or inheritance taxes, the generation-skipping transfer tax, or people who are not US citizens or residents.
+","IRS: Estate tax | https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax
+IRS: Gift tax | https://www.irs.gov/businesses/small-businesses-self-employed/gift-tax
+IRS: Tax inflation adjustments for tax year 2027 | https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",/us/tax/estate-and-gift-tax/estate-and-gift-tax-united-states/|/us/tax/capital-gains/capital-gains-tax-united-states/,published
