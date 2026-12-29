@@ -1,0 +1,34 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,is-my-money-protected-if-a-bank-fails,Is your money protected if a bank fails?,"How the Financial Services Compensation Scheme protects bank and building society deposits, what joint accounts and shared brands mean for the limit, and how payouts work.",Is Your Money Safe if a Bank Fails?,"The FSCS protects up to {fact:fscs_deposit_limit} per person at each authorised bank or building society. See how joint accounts, shared brands and payouts work.","If a UK-authorised bank, building society or credit union fails, the Financial Services Compensation Scheme (FSCS) protects your deposits up to {fact:fscs_deposit_limit} per person, for each authorised firm. The firm has to be authorised by the Prudential Regulation Authority.
+
+## What counts towards the limit?
+
+Current accounts, savings accounts, cash ISAs and savings bonds are covered. Everything you hold with the same firm is added together against one limit.
+
+## One company, several brands
+
+A single authorised firm can run more than one banking brand. Money spread across those brands is still covered by only one limit. HSBC and First Direct are one example. People holding more than the limit sometimes spread it across separately authorised firms.
+
+## Joint accounts
+
+Each holder has their own protection, so an account shared by two people is covered for up to double the single figure. Your part of a joint account counts towards your own limit at that firm, along with any accounts in your name alone.
+
+## Temporary high balances
+
+Some large sums get extra protection for up to six months, for example the money from selling a private home. For most of these the ceiling is {fact:fscs_temporary_high_balance_limit}. Money connected to a personal injury or to incapacity has no ceiling. Claiming it means giving the FSCS more information.
+
+## How is money paid back?
+
+You don't have to do anything at first. The FSCS gets the account details from whoever is handling the failed firm and pays many account holders directly, by electronic payment or cheque. Payment typically arrives within a week of the firm failing. Complicated claims can take longer.
+
+The scheme is paid for by levies on the financial firms it covers.
+
+## What isn't the same
+
+Insurance and investments are covered under separate rules with different limits. A cash ISA counts as a deposit; the [Cash ISA Allowance](/uk/savings/isas/cash-isa-allowance/) page explains that account. The [Deposit Protection (FSCS)](/uk/savings/savings-accounts/deposit-protection-fscs/) page shows the limits.
+
+## What this guide doesn't cover
+
+It doesn't cover claims about pensions, investments, insurance or advice, or banks authorised outside the UK.
+","Bank of England: What is the FSCS and what is the new deposit protection limit? | https://www.bankofengland.co.uk/explainers/what-is-the-financial-services-compensation-scheme
+Bank of England: Depositor protection policy statement | https://www.bankofengland.co.uk/prudential-regulation/publication/2025/november/depositor-protection-policy-statement",/uk/savings/savings-accounts/deposit-protection-fscs/|/uk/savings/isas/cash-isa-allowance/,published
