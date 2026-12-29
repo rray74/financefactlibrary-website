@@ -1,0 +1,27 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,what-leave-do-part-time-employees-get,What leave do part-time employees get in Singapore?,"Paid annual, sick and hospitalisation leave for part-timers, how hours are worked out, encashing leave and parental leave entitlements.",Part-Time Employee Leave Rights,Part-timers covered by the Employment Act get paid leave in proportion to their hours after {fact:sg_pt_service}. See how the hours are worked out and encashed.,"Part-time employees covered by the Employment Act get paid annual, sick and hospitalisation leave, in proportion to their hours. You qualify for annual leave after {fact:sg_pt_service} in the job.
+
+## How is leave worked out?
+
+It compares your yearly working hours with those of a similar full-time employee, then applies that share to the full-time entitlement. Your balance is counted and used in hours rather than days.
+
+For example, working 20 hours a week against a full-time 44 gives you 20 parts in 44 of the full-time leave.
+
+## Can annual leave be turned into pay?
+
+Yes, if your contract of service says so: the value is added to your hourly rate. This option is closed to people on a week of 5 days or more who work between {fact:sg_pt_encash_hours_low} and {fact:sg_pt_encash_hours_high}. Sick leave can't be encashed.
+
+## Is a sick note paid for?
+
+Your employer pays the consultation fee if you have {fact:sg_pt_service} of service, got at least one day of paid sick leave and saw a company or approved public doctor.
+
+## What about parents?
+
+Mothers and fathers who meet the conditions have rights to leave for a birth and for looking after children. Time off for childcare is scaled to your hours but never falls below {fact:sg_pt_childcare_min}.
+
+See [Part-Time Employee Leave](/sg/work-and-benefits/leave/part-time-employee-leave-singapore/) and, for full-timers, [Annual and Sick Leave](/sg/work-and-benefits/leave/annual-leave-and-sick-leave-singapore/).
+
+## What this guide doesn't cover
+
+It doesn't cover public holidays, overtime or the conditions for parental leave.
+",Ministry of Manpower: Leave for part-time employees | https://www.mom.gov.sg/employment-practices/part-time-employment/leave,/sg/work-and-benefits/leave/part-time-employee-leave-singapore/|/sg/work-and-benefits/leave/annual-leave-and-sick-leave-singapore/,published
