@@ -405,6 +405,28 @@ Second of the eight countries in Richard's "10 new articles for each country". T
 Things to re-check later:
 - Typed figures with no card, among them: JobSeeker assets and hours wording (9 months, 15 hours, 12 fortnights), Disability Support Pension ages, points and hours, the small business pool rates (15% and 30%), GST's 11 month windows, the 20 September 1985 date.
 
+## Third batch: New Zealand (10), written 29 Dec 2026
+
+Part of Richard's request for 10 more articles for each country. Topics are ones the first two NZ batches did not take as their own. All sources read live from the Mac on 29 Dec 2026 (ird.govt.nz, workandincome.govt.nz, tenancy.govt.nz). Imported on MAMP (ids 141 to 150). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-nz-<name>-2026-12.csv`.
+
+| MAMP id | Article | CSV name | Links to |
+|---|---|---|---|
+| 141 | How to claim donation tax credits | `donation-tax-credits` | Donation tax credits, Income tax rates |
+| 142 | Am I a New Zealand tax resident? | `tax-residency` | Tax residency, Foreign investment funds |
+| 143 | Student loan interest if you move overseas | `student-loan-overseas` | Student loan interest and fees, Tax residency |
+| 144 | How child support is worked out | `child-support` | Child support, Working for Families |
+| 145 | Are work perks taxed? Fringe benefit tax | `work-perks-fbt` | Fringe benefit tax, Income tax rates |
+| 146 | Tax code for a second job | `secondary-tax` | Tax codes, Income tax rates |
+| 147 | When you get a tax refund or a bill | `tax-refunds` | Tax codes, Independent earner tax credit, Provisional tax |
+| 148 | When you have to register for GST | `gst-registration` | GST, Provisional tax |
+| 149 | What changes when you turn 65 | `turning-65` | NZ Super, KiwiSaver withdrawal at 65, Government contribution |
+| 150 | What the healthy homes standards require | `healthy-homes` | Healthy homes standards, Tenancy bonds and rent increases |
+
+Things to know:
+- The articles run about 310 to 460 words, under the house style's usual 600 to 1,200.
+- Typed legal figures with no card: the $5 minimum donation; the 18-month visitor period and 10 years for the temporary exemption; the student loan 32, 184, 152 and 183 days, the 12-month suspension and $20 balance; child support ages, hours and payment dates; FBT return dates; the $200 income for an IR3 and the 7 February and 7 April due dates; NZ Super residence years; fan diameters.
+- Re-check: child support, student loan and GST figures at 1 April 2027. The child support rates and Best Start wording are set yearly.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
