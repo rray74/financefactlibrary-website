@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,what-are-the-vat-rates-in-ireland,What are the VAT rates in Ireland?,"The standard, reduced, second reduced, zero and livestock rates of VAT, everyday examples of each, and when a business has to register.",VAT Rates in Ireland and What They Cover,"The standard VAT rate is {fact:ie_vat_standard}, with lower rates of {fact:ie_vat_reduced} and {fact:ie_vat_second} and a zero rate. See everyday examples of each and when a business has to register.","Value-Added Tax (VAT) is charged at {fact:ie_vat_standard} on the bulk of what you buy, and that is called the standard rate. Others are taxed at a lower rate or at zero, and some are exempt.
+
+## Which rate applies to what?
+
+| Rate | Examples |
+|---|---|
+| {fact:ie_vat_standard} standard | furniture, cars, tyres, solicitor and consultancy services |
+| {fact:ie_vat_reduced} reduced | certain fuels and building services, repairs, cleaning, short-term hire, cinema tickets |
+| {fact:ie_vat_second} second reduced | gas and electricity, catering and hot takeaway food, hairdressing, periodicals |
+| {fact:ie_vat_livestock} livestock | the separate rate for livestock |
+| zero | certain food, drink and medicine, books, young children's clothes and shoes, exports |
+
+Alcohol, soft drinks and bottled water are left out of the second reduced rate for catering. The lower rate on gas and electricity runs until 31 December 2030.
+
+## What counts as children's clothing?
+
+Zero rating covers clothing and footwear suitable for children under 11. Solar panels supplied and fitted on private homes are also zero rated.
+
+## When does a business register?
+
+Generally, as soon as its turnover passes the threshold that applies to it. You then have 30 days to apply to Revenue. Two thresholds cover trade with the rest of the European Union: {fact:ie_vat_distance} for distance sales and cross-border electronic services into Ireland, and {fact:ie_vat_acquisitions} for acquisitions from other member states.
+
+A business below the threshold can still choose to register.
+
+See [VAT Rates](/ie/tax/vat/vat-rates-ireland/) for the figures. Sole traders also pay income tax on profits, with [tax credits](/ie/tax/income-tax/income-tax-credits-ireland/) reducing the bill.
+
+## What this guide doesn't cover
+
+It doesn't cover the turnover thresholds for goods and services, exempt activities, or VAT returns.
+","Revenue: Standard rate of VAT | https://www.revenue.ie/en/vat/vat-rates/what-are-vat-rates/standard-rate-vat.aspx
+Revenue: Reduced rate of VAT | https://www.revenue.ie/en/vat/vat-rates/what-are-vat-rates/reduced-rate-vat.aspx
+Revenue: Second reduced rate of VAT | https://www.revenue.ie/en/vat/vat-rates/what-are-vat-rates/second-reduced-rate-vat.aspx
+Revenue: Zero rate of VAT | https://www.revenue.ie/en/vat/vat-rates/what-are-vat-rates/zero-rate-vat.aspx
+Revenue: Who needs to register for VAT | https://www.revenue.ie/en/vat/vat-registration/who-should-register-for-vat/vat-thresholds.aspx",/ie/tax/vat/vat-rates-ireland/|/ie/tax/income-tax/income-tax-credits-ireland/,published
