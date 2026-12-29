@@ -4,7 +4,7 @@
  * dropdown (no JavaScript, like the mobile menu) that lists every live country with its flag.
  *
  * The list comes from getActiveCountries(), so a country appears here the moment it is marked is_active; nothing is
- * typed into this file. Choosing a country goes to that country's home page (the same subject in another country
+ * typed into this file. A last row, "All countries", goes to the main home page. Choosing a country goes to that country's home page (the same subject in another country
  * needs a mapping that does not exist yet; see docs/TODO.md).
  *
  * The caller passes the page's country and shows the switcher only on pages that have one (header.php): the landing
@@ -33,10 +33,13 @@ function countrySwitcher(array $current): string
     $html .= '<ul tabindex="0" class="menu dropdown-content bg-base-100 rounded-box z-10 mt-2 w-56 p-2 shadow-lg border border-base-300">';
     foreach ($countries as $c) {
         $isCurrent = (int) $c['id'] === (int) $current['id'];
-        $html .= '<li><a href="' . e(countryUrl($c['url_prefix'])) . '"' . ($isCurrent ? ' aria-current="true" class="menu-active"' : '') . '>'
+        // data-country-choice: a click is remembered in the browser, so "/" can offer that country next time (src/main.js).
+        $html .= '<li><a href="' . e(countryUrl($c['url_prefix'])) . '" data-country-choice="' . e($c['url_prefix']) . '"' . ($isCurrent ? ' aria-current="true" class="menu-active"' : '') . '>'
             . flag($c['code'], 'size-5') . '<span class="flex-1">' . e($c['name']) . '</span>'
             . ($isCurrent ? icon('check', 'size-4') : '') . '</a></li>';
     }
+    // Back to the main home page (every country), below a divider. The empty <li> is daisyUI's menu divider.
+    $html .= '<li></li><li><a href="/">All countries</a></li>';
     $html .= '</ul></div>';
     return $html;
 }

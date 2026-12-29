@@ -48,6 +48,58 @@ if (($_GET['country'] ?? '') === '') {
     </section>
 
     <section class="mb-14">
+        <?php
+        // Suggested country. All of it is sent hidden, one block per country; the script below shows at most one: the
+        // country this browser picked last time, or else a guess from the device's time zone. Nothing is redirected,
+        // nothing is sent to the server, and search engines and visitors without JavaScript see the page unchanged.
+        ?>
+        <?php foreach (getActiveCountries() as $liveCountry): ?>
+        <div data-country-suggest="<?= e($liveCountry['url_prefix']) ?>" hidden>
+            <div class="card card-border border-primary bg-base-100 max-w-xl mb-6">
+                <div class="card-body p-5 gap-3 items-start">
+                    <p data-reason="guess" hidden>Looks like you're in <?= e(countryShortName($liveCountry)) ?>.</p>
+                    <p data-reason="chosen" hidden>Last time you chose <?= e(countryShortName($liveCountry)) ?>.</p>
+                    <a href="<?= e(countryUrl($liveCountry['url_prefix'])) ?>" data-country-choice="<?= e($liveCountry['url_prefix']) ?>" class="btn btn-primary h-auto min-h-12 py-2">
+                        <?= flag($liveCountry['code'], 'size-5') ?>Go to <?= e(countryAdjective($liveCountry)) ?> finance facts<?= icon('arrow-right', 'size-4') ?>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <?php endforeach; ?>
+        <?php // Inline, straight after the blocks, so the suggestion is there on first paint and the cards don't jump. ?>
+        <script>
+        (function () {
+            function show(prefix, reason) {
+                var box = prefix && document.querySelector('[data-country-suggest="' + CSS.escape(prefix) + '"]');
+                if (!box) { return false; }
+                box.hidden = false;
+                box.querySelector('[data-reason="' + reason + '"]').hidden = false;
+                return true;
+            }
+            var saved = null;
+            try { saved = localStorage.getItem('ffl-country'); } catch (e) {}
+            if (show(saved, 'chosen')) { return; }
+
+            var zone = '';
+            try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+            // URL prefix => time zones. The US and Canada share "America/", so their cities are listed one by one.
+            // A new country needs a line here; without one it simply gets no suggestion from the time zone.
+            var zones = {
+                uk: /^(Europe\/(London|Belfast)|GB)$/,
+                ie: /^(Europe\/Dublin|Eire)$/,
+                au: /^Australia\//,
+                nz: /^(Pacific\/(Auckland|Chatham)|NZ)$/,
+                za: /^Africa\/Johannesburg$/,
+                sg: /^(Asia\/Singapore|Singapore)$/,
+                ca: /^(Canada\/|America\/(Toronto|Montreal|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Swift_Current|Moncton|Glace_Bay|Goose_Bay|Whitehorse|Dawson|Dawson_Creek|Fort_Nelson|Creston|Yellowknife|Inuvik|Cambridge_Bay|Rankin_Inlet|Resolute|Iqaluit|Thunder_Bay|Nipigon|Rainy_River|Atikokan|Blanc-Sablon)$)/,
+                us: /^(US\/|Pacific\/Honolulu$|America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Adak|Yakutat|Metlakatla|Menominee|Indianapolis|Louisville|Indiana\/|Kentucky\/|North_Dakota\/))/
+            };
+            for (var prefix in zones) {
+                if (zones[prefix].test(zone)) { show(prefix, 'guess'); return; }
+            }
+        })();
+        </script>
+
         <h2 class="font-mono text-xs uppercase tracking-wide opacity-70 mb-4">
             Choose your country
         </h2>
@@ -59,7 +111,7 @@ if (($_GET['country'] ?? '') === '') {
             <?php foreach (getActiveCountries() as $liveCountry): ?>
             <li>
                 <?php // daisyUI card as a link (restyle Step 5): the whole card is the tap target. ?>
-                <a href="<?= e(countryUrl($liveCountry['url_prefix'])) ?>"
+                <a href="<?= e(countryUrl($liveCountry['url_prefix'])) ?>" data-country-choice="<?= e($liveCountry['url_prefix']) ?>"
                     class="card card-border border-base-content/20 bg-base-100 hover:bg-base-200 transition-colors">
                     <span class="card-body p-5 flex-row items-center gap-3">
                         <?php // Decorative flag: the country's name sits right beside it. ?>

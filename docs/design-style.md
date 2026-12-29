@@ -153,6 +153,8 @@ Rules:
 - Below `md`: a hamburger `btn btn-square` opens a daisyUI `dropdown` with a `menu` of the country's categories. It needs no
   JavaScript. From `md` up the same links sit on a second row (`menu menu-horizontal`), so any number of categories fits at
   any width. Links come from the country's categories, never typed into a page.
+  Pages with no country (`/`, About, Privacy, search across all countries, errors, admin) have no menu and no hamburger,
+  and the wordmark links to `/`.
 - The wordmark is `text-lg` on a phone and `text-2xl` from `sm`, so it fits beside the hamburger and toggle at 320px.
 - Search (2 Dec 2026), in `navbar-end` before the toggle. From `md` up, a `form[role=search][aria-label="Site search"]` with an
   `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
@@ -165,7 +167,7 @@ Rules:
   (`px-1.5`) and the navbar's gaps set to `gap-0 sm:gap-1`, so the wordmark still fits on two lines at 320px (checked 2 Dec 2026).
   Its `aria-label` is "Country: <name>. Change country". The list is a `menu dropdown-content` (`w-56`) of every live country
   from `getActiveCountries()` (flag, name; the current one has `menu-active`, `aria-current` and a check icon) and goes to that
-  country's home page. It shows only on pages that belong to a country: not on the landing page (the country cards do the job),
+  country's home page. A last row, "All countries", below a menu divider, goes to the main home page. It shows only on pages that belong to a country: not on the landing page (the country cards do the job),
   About, Privacy or error pages. Hidden if only one country is live. Header only, not in the footer.
 
 ### Footer
@@ -238,6 +240,11 @@ use it for anything a visitor sees.
 ```
 In a `grid sm:grid-cols-2 gap-4 sm:gap-5`. The country picker on the main home page uses the same card with
 `card-title font-display text-2xl`.
+
+Above the picker, `/` can show one suggested country (29 Dec 2026): a `card card-border border-primary bg-base-100 max-w-xl`
+with one sentence ("Looks like you're in ..." from the time zone, or "Last time you chose ..." from the browser's storage)
+and a `btn btn-primary h-auto min-h-12 py-2` (so a wrapped label has room) holding the flag (`size-5`), the link text and an arrow. Sent hidden and shown by an inline script,
+so nothing shows without JavaScript or when there is no match. It never redirects.
 
 ### Subject lists (country home page)
 *Restyled in Step 5.* Under each category: an h2 link (`link link-hover`) over a `border-b border-base-300` rule, then for each

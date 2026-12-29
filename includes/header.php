@@ -44,9 +44,10 @@ if (!function_exists('assetUrl')) {
 // Fall back to the site name on pages that don't set their own title.
 $pageTitle = $pageTitle ?? SITE_NAME;
 
-// Pages that aren't tied to a country (admin, articles, error pages) get
-// the default country's navigation.
-$navCountry = $country ?? getDefaultCountry();
+// Pages that aren't tied to a country (the main home page, About, Privacy, search across all countries, error and
+// admin pages) get no country navigation: no category menu, and the site name links to "/". They used to borrow the
+// first country's, which showed every visitor to "/" a UK menu before they had chosen anything.
+$navCountry = $country ?? null;
 $navCategories = $navCountry ? getCategoriesForCountry((int) $navCountry['id']) : [];
 $homeUrl = $navCountry ? countryUrl($navCountry['url_prefix']) : '/';
 
@@ -59,7 +60,7 @@ $navCurrent = function (array $cat) use ($navCountry, $canonicalPath): string {
 
 // e.g. en-GB for the UK, so browsers and search engines know the regional
 // variant of English the page is written in.
-$htmlLang = $navCountry['locale'] ?? 'en';
+$htmlLang = $navCountry['locale'] ?? 'en-GB'; // British English where there is no country.
 
 // Search engines show roughly 155 to 160 characters, so trim anything
 // longer (such as a long subject intro). The /u regex counts characters

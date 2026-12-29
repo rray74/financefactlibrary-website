@@ -1,8 +1,14 @@
-// Entry point for any site JS. Currently nothing is needed for the pages
-// we've built, but this gives you a bundling/minifying pipeline ready to
-// go the moment you add interactivity (e.g. a fact search box, a filter
-// toggle on category pages).
-//
-// import { something } from './lib/something.js';
+// Entry point for site JS, loaded on every page. Build with `npm run build:js`.
 
-console.log("Finance Fact Library — JS bundle loaded");
+// Remember the country a visitor picks (a card or suggestion on "/", or the header switcher), so "/" can offer it
+// next time. Kept in localStorage, not a cookie, and never sent to the server. The privacy page says so: keep the two
+// in step. The reading side is the inline script in public/index.php.
+document.addEventListener("click", function (event) {
+    const link = event.target.closest("[data-country-choice]");
+    if (!link) return;
+    try {
+        localStorage.setItem("ffl-country", link.getAttribute("data-country-choice"));
+    } catch (e) {
+        // Storage blocked (some private modes): the link still works, there is just nothing to remember.
+    }
+});

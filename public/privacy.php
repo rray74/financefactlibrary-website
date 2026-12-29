@@ -11,7 +11,7 @@ $metaDescription = 'How Finance Fact Library handles your data: no accounts, no 
 // Change this whenever the wording below changes. Several of the privacy
 // laws that apply to visitors (UK GDPR, California's CalOPPA, Australia's
 // Privacy Act) expect a policy to show when it was last revised.
-$lastUpdated = '2 December 2026';
+$lastUpdated = '29 December 2026';
 
 include __DIR__ . '/../includes/header.php';
 
@@ -46,6 +46,13 @@ echo jsonLdTag([
     <h2 class="font-display text-2xl font-semibold mb-3">Cookies and tracking</h2>
     <p class="mb-4">
         The public site doesn't set any cookies, and there is no advertising, analytics or tracking.
+    </p>
+    <?php // Matches src/main.js, the theme script in header.php and the suggestion script in index.php. ?>
+    <p class="mb-4">
+        Your browser can store two choices for this site: the country you last picked and whether you
+        chose light or dark mode. The home page may also use your device's time zone to suggest a
+        country. All of this happens in your browser and none of it is sent to the site. Clearing your
+        browser's site data removes the stored choices.
     </p>
     <?php // California's CalOPPA requires a policy to say how the site responds to Do Not Track signals. ?>
     <p class="mb-8">
