@@ -1,0 +1,41 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+GB,redundancy-pay-and-notice-explained,What are you entitled to if you are made redundant?,"Statutory redundancy pay by age and length of service, minimum notice periods, what is taxed, consultation rules and the time limit for claiming the payment.",Redundancy Pay and Notice Explained,"Redundancy pay needs {fact:redundancy_min_service} of service as a rule, and depends on age, weekly pay and years worked. See the notice periods, tax and time limit.","An employee who has worked for the same employer for at least {fact:redundancy_min_service} is normally entitled to statutory redundancy pay. The amount depends on age, length of service and weekly pay. A notice period, or pay in place of it, comes on top.
+
+## How is redundancy pay worked out?
+
+For each full year of service you get:
+
+- {fact:redundancy_weeks_under_22} for years when you were under 22
+- {fact:redundancy_weeks_22_to_40} for years when you were 22 to 40
+- {fact:redundancy_weeks_41_plus} for years when you were 41 or older
+
+Only {fact:redundancy_max_years} of service count. A week's pay is your average over the 12 weeks before you were given notice, limited to {fact:redundancy_weekly_pay_cap}, so the most anyone can get from the statutory scheme is {fact:redundancy_max_payment}. A contract can promise more.
+
+## How much notice must you get?
+
+| Length of employment | Minimum notice |
+|---|---|
+| 1 month to 2 years | 1 week |
+| 2 to 12 years | 1 week for each year |
+| 12 years or more | 12 weeks |
+
+Your employer can pay you in place of notice. Contracts often give longer periods than the legal minimum.
+
+## What is taxed?
+
+Statutory redundancy pay under £30,000 isn't taxed. Other parts of a leaving payment, such as unpaid wages or holiday pay, are treated differently. See [Statutory Holiday Entitlement](/uk/work-benefits/pay/statutory-holiday-entitlement/) for how holiday builds up.
+
+## When can you lose the payment?
+
+There is no statutory payment if you're dismissed for misconduct, if your employer keeps you on, or if you turn down suitable alternative work without good reason. You have a 4-week trial in any alternative job, and need to say within it if the job doesn't suit.
+
+## Consultation and time limits
+
+You're entitled to be consulted. Where 20 or more people are being made redundant at once, formal collective rules apply.
+
+The statutory payment has to be applied for within 6 months of the date your job ends. The [Statutory Redundancy Pay](/uk/work-benefits/pay/statutory-redundancy-pay/) page shows the limits.
+
+## What this guide doesn't cover
+
+It doesn't cover claims when an employer is insolvent, unfair selection claims in detail, or Northern Ireland's limits.
+",GOV.UK: Redundancy: your rights | https://www.gov.uk/redundancy-your-rights,/uk/work-benefits/pay/statutory-redundancy-pay/|/uk/work-benefits/pay/statutory-holiday-entitlement/,published
