@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+CA,is-your-money-covered-by-cdic-deposit-insurance,Is your money covered by CDIC deposit insurance?,"What the Canada Deposit Insurance Corporation protects, which products are left out, how coverage is counted by category and how joint accounts work.",What Does CDIC Deposit Insurance Cover?,"CDIC insures eligible deposits at member institutions up to {fact:ca_cdic_limit} in each category. See what is covered, what is left out and how joint accounts work.","Eligible deposits at a CDIC member institution are insured up to {fact:ca_cdic_limit}, including principal and interest, in each coverage category. There is nothing to apply for and no charge to depositors.
+
+## What is covered, and what isn't?
+
+| Covered | Not covered |
+|---|---|
+| Chequing and savings accounts | Mutual funds |
+| Guaranteed Investment Certificates (GICs) | Stocks and bonds |
+| Other term deposits | Exchange traded funds |
+| Deposits in Canadian or foreign currency | Cryptocurrencies, including stablecoins |
+
+## What are the categories?
+
+Each is insured separately:
+
+- deposits held in one name
+- joint deposits
+- deposits in an RRSP, a RRIF, a TFSA, an RDSP, an RESP or an FHSA, each counted on its own
+- deposits held in trust
+
+So one person can be covered for more than {fact:ca_cdic_limit} at a single institution by holding money in more than one category.
+
+## Does it help to use more than one institution?
+
+Yes. The limit applies at each member separately. Savings, chequing and GICs in your name alone at one member are added together, while the same kinds of deposits at another member have their own limit. Trade names used by one member don't give extra coverage.
+
+## How do joint accounts work?
+
+The same set of owners shares one limit across all their joint accounts at a member. A different set of owners, such as you, your partner and your child, gets another. The institution's records need to say the deposit is jointly owned and show each owner's name and address.
+
+Check that your institution is a member on CDIC's list. See the [CDIC Deposit Insurance](/ca/savings-and-investments/deposit-protection/cdic-deposit-insurance/) page for the limit, and [TFSA Contribution Limit](/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/) for how much can go into a TFSA.
+
+## What this guide doesn't cover
+
+It doesn't cover provincial deposit insurers for credit unions or changes that have been proposed but are not in force.
+","Canada Deposit Insurance Corporation: What's covered | https://www.cdic.ca/depositors/whats-covered/
+Canada Deposit Insurance Corporation: Deposits held in one name | https://www.cdic.ca/depositors/whats-covered/deposits-held-in-one-name/
+Canada Deposit Insurance Corporation: Joint deposits | https://www.cdic.ca/depositors/whats-covered/deposits-held-in-more-than-one-name-joint-deposits/",/ca/savings-and-investments/deposit-protection/cdic-deposit-insurance/|/ca/savings-and-investments/registered-accounts/tfsa-contribution-limit/,published
