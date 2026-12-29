@@ -427,6 +427,29 @@ Things to know:
 - Typed legal figures with no card: the $5 minimum donation; the 18-month visitor period and 10 years for the temporary exemption; the student loan 32, 184, 152 and 183 days, the 12-month suspension and $20 balance; child support ages, hours and payment dates; FBT return dates; the $200 income for an IR3 and the 7 February and 7 April due dates; NZ Super residence years; fan diameters.
 - Re-check: child support, student loan and GST figures at 1 April 2027. The child support rates and Best Start wording are set yearly.
 
+## Third batch: Canada (10), written 29 Dec 2026
+
+Part of Richard's request for 10 more articles for each country. Topics are ones the first two Canada batches did not take as their own. All sources read live from the Mac on 29 Dec 2026 (canada.ca, cdic.ca, cmhc-schl.gc.ca). Imported on MAMP (ids 151 to 160). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-ca-<name>-2026-12.csv`.
+
+| MAMP id | Article | CSV name | Links to |
+|---|---|---|---|
+| 151 | Who qualifies for the Canadian Dental Care Plan | `dental-care-plan` | Canadian Dental Care Plan, Medical Expense Tax Credit |
+| 152 | Tax deadlines and late filing | `tax-filing-deadline` | Tax filing deadline, Federal income tax rates |
+| 153 | Child care expenses deduction | `child-care-expenses` | Child care expenses deduction, Canada Child Benefit |
+| 154 | Claiming medical expenses | `medical-expenses` | Medical expense tax credit, Disability tax credit |
+| 155 | CDIC deposit insurance | `cdic-coverage` | CDIC deposit insurance, TFSA limit |
+| 156 | When to register for GST/HST | `gst-hst-registration` | GST/HST, Tax filing deadline |
+| 157 | When to start CPP | `when-to-start-cpp` | CPP retirement pension, Old Age Security |
+| 158 | EI maternity and parental leave | `ei-maternity-parental` | EI maternity and parental benefits, Canada Child Benefit |
+| 159 | How much down payment you need | `down-payment` | Minimum down payment, Home Buyers' Plan |
+| 160 | Lifetime capital gains exemption | `lifetime-capital-gains` | Lifetime capital gains exemption, Capital gains tax |
+
+Things to know:
+- The articles run about 260 to 390 words, under the house style's usual 600 to 1,200.
+- Typed legal figures with no card: child care limits ($8,000, $5,000, $11,000, two-thirds of earned income, from CRA folio S1-F3-C1); CPP early and late percentages (0.6% and 0.7% a month, 36% and 42%) and the 11-month backdating; the April 30, June 15 and March 1 dates; GST/HST 29 and 30 days; EI 40% earnings drop and 4-week application point; the December 11, 2023 dental date.
+- Re-check: the CPP maximum and average cards are behind the Service Canada page, which on 29 Dec 2026 already showed $1,578.42 (January 2027) and $871.84 (October 2026). Already in the TODO key dates for January 2027. The EI weekly maximums are for claims starting in 2026.
+- The FCAC down payment page still says insurance isn't available from $1 million, which conflicts with its own table and CMHC's $1.5 million. The article follows the card (CMHC) and leaves the $1 million line out.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
