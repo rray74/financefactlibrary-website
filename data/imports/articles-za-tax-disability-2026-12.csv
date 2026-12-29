@@ -1,0 +1,25 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,tax-relief-for-disability-costs,What tax relief is there for disability costs?,"How SARS defines a disability, the form a doctor completes, the higher medical tax credit, and what counts as a physical impairment.",Disability Tax Relief in South Africa,"A disability in your household can give a {fact:za_amtc_senior} tax credit on medical costs. See what counts as a disability, the form you need and how to claim.","If you, your spouse or your child has a disability, you can claim an additional medical expenses tax credit at {fact:za_amtc_senior} of qualifying costs you paid and did not get back.
+
+## What counts as a disability?
+
+SARS looks at how much everyday life is affected. The limitation has to be at least moderate, and it can come from the body, the senses, communication, the intellect or mental health. It also needs to go on for longer than {fact:za_dis_year}, either already or according to the prognosis, and to be diagnosed by a doctor trained for that kind of condition. Other organisations may define disability differently.
+
+## What proof do you need?
+
+Form ITR-DD records the diagnosis. Part A is yours to complete and the practitioner does the others. A permanent condition needs a fresh form only after 10 years, a temporary one after a year. Keep it: you don't send it with your return, but SARS can ask for it.
+
+## Which costs count?
+
+Qualifying medical expenses, including items on SARS's list of disability expenses. A listed item only counts if it is needed to ease the limitation. Medical scheme fees above {fact:za_dis_times} your monthly-fee credits also go into the calculation.
+
+## What about other relatives or a milder impairment?
+
+For dependants other than a spouse or child, such as a parent, further limits apply. A physical impairment that is less than moderate to severe can still support a claim for listed expenses.
+
+You claim on your ITR12. See [Tax and Disability](/za/tax/income-tax/tax-and-disability-south-africa/) and [Medical Tax Credits](/za/tax/income-tax/medical-tax-credits-south-africa/).
+
+## What this guide doesn't cover
+
+It doesn't cover the full list of expenses, or disability grants.
+",SARS: Tax and Disability | https://www.sars.gov.za/types-of-tax/personal-income-tax/tax-and-disability/,/za/tax/income-tax/tax-and-disability-south-africa/|/za/tax/income-tax/medical-tax-credits-south-africa/,published
