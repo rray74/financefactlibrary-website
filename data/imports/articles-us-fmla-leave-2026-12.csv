@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,how-does-fmla-leave-work,"How does FMLA leave work, and who can take it?","Who is covered by the Family and Medical Leave Act, how much unpaid, job-protected leave it gives, the reasons that count, and state rules.",FMLA Leave: Who Qualifies and How Long,"FMLA gives eligible employees up to {fact:us_fmla_leave_weeks} of unpaid, job-protected leave a year. See who qualifies, which reasons count and what states add.","If you qualify, the Family and Medical Leave Act (FMLA) holds your job open while you are away for certain family or health needs, for as long as {fact:us_fmla_leave_weeks} across 12 months. The leave is unpaid, and your employer keeps your group health cover in place as though you were still working.
+
+## Who is eligible?
+
+Three tests apply, on top of working for a covered employer:
+
+- you have worked for the employer for {fact:us_fmla_months} or more
+- your hours over the year before the leave add up to {fact:us_fmla_hours} or more
+- the employer has {fact:us_fmla_employer_size} or more on its payroll within 75 miles of where you work
+
+For a business, the test is headcount: {fact:us_fmla_employer_size} or more for at least 20 workweeks, counted in either the current calendar year or the one before. Government agencies and public and private elementary and secondary schools are covered whatever their size. Airline flight crews have their own hours test.
+
+## Which reasons count?
+
+- having a baby, or a child placed with you to adopt or foster
+- a serious health condition of your own that stops you doing your job
+- looking after your husband, wife, son, daughter, mother, or father through a serious illness
+- certain needs arising from a family member's military active duty
+
+To care for a seriously injured or ill servicemember, a spouse, child, parent, or next of kin can take up to {fact:us_fmla_military_weeks} in a single 12-month period.
+
+## Can the leave be taken in pieces?
+
+Yes, when medically necessary or for military needs. Splitting leave to bond with a child needs the employer's agreement.
+
+## Do states add more?
+
+Some do. Your state labor department can tell you about extra or longer protection.
+
+See [Family and Medical Leave Act](/us/work-and-benefits/pay-and-leave/family-and-medical-leave-act/) for the figures. Pay while you work is covered by rules such as [Overtime Pay](/us/work-and-benefits/pay-and-leave/overtime-pay-united-states/).
+
+## What this guide doesn't cover
+
+It doesn't cover notice and medical certification, using paid leave at the same time, or state paid leave programs.
+",Department of Labor: Family and Medical Leave Act | https://www.dol.gov/agencies/whd/fmla,/us/work-and-benefits/pay-and-leave/family-and-medical-leave-act/|/us/work-and-benefits/pay-and-leave/overtime-pay-united-states/,published
