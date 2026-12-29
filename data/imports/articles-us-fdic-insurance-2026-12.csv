@@ -1,0 +1,36 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,is-your-money-fdic-insured,"Is your money FDIC insured, and how much is covered?","What FDIC deposit insurance covers and leaves out, how the limit works by ownership category and by bank, and the rule for trust accounts.",What Does FDIC Insurance Cover?,"FDIC insurance covers deposits up to {fact:us_fdic_standard} per depositor, per bank and per ownership category. See which accounts count and which products do not.","Money in a deposit account at an FDIC-insured bank is insured up to {fact:us_fdic_standard} for each depositor, at each insured bank, in each ownership category. You don't have to apply: opening the account is enough.
+
+## What is covered, and what isn't?
+
+| Insured | Not insured |
+|---|---|
+| Checking and savings accounts | Stocks, bonds, and mutual funds |
+| Money market deposit accounts | Annuities and life insurance |
+| Certificates of deposit (CDs) | Crypto assets |
+| Cashier's checks and money orders from a bank | Safe deposit boxes and what's in them |
+
+Treasury bills, bonds, and notes aren't FDIC insured either, although the US government stands behind them. A product bought at a bank is not insured just because the bank sold it.
+
+## How is the limit counted?
+
+Think of one limit for each category at each bank. If you hold a checking account and a savings account in your name alone, the FDIC totals the two balances and applies a single limit.
+
+You get a further limit for each other category you use, for example money held jointly, in an IRA, or in trust. In a joint account, the limit applies to each co-owner. Accounts at a second insured bank also get their own coverage.
+
+## What about accounts with beneficiaries?
+
+For trust accounts, including payable-on-death accounts, coverage is {fact:us_fdic_trust_per_beneficiary} for each eligible beneficiary, up to {fact:us_fdic_trust_max} per owner at one bank. Naming more than 5 beneficiaries doesn't raise that ceiling.
+
+## What happens if a bank fails?
+
+Coverage includes the balance and interest earned up to the date of the failure. Often another bank takes over the accounts; if not, the FDIC pays insured depositors. Theft and fraud are handled by other laws.
+
+You can check a bank with the FDIC's BankFind tool. See [FDIC Deposit Insurance](/us/savings-and-investments/deposit-protection/fdic-deposit-insurance/) for the figures and [IRA Contribution Limits](/us/savings-and-investments/retirement-accounts/ira-contribution-limits/) for how much can go into an IRA.
+
+## What this guide doesn't cover
+
+It doesn't cover credit unions, business accounts, or government accounts.
+","FDIC: Understanding Deposit Insurance | https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance/
+FDIC: Deposit Insurance At A Glance | https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance
+FDIC: Your Insured Deposits | https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits",/us/savings-and-investments/deposit-protection/fdic-deposit-insurance/|/us/savings-and-investments/retirement-accounts/ira-contribution-limits/,published
