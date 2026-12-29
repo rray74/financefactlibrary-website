@@ -1,0 +1,32 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,bereaved-partners-contributory-pension-explained,Who can get the Bereaved Partner's (Contributory) Pension?,"The weekly pension for a surviving spouse, civil partner or qualified cohabitant: the PRSI conditions, the rates and the time to apply.",Bereaved Partner's Pension in Ireland,"A surviving spouse or partner may get up to {fact:ie_bpp_66_max} a week, based on PRSI records. See who can claim, the contributions needed and when to apply.","If your husband, wife, civil partner or long-term partner has died, the Bereaved Partner's (Contributory) Pension may pay you an amount each week. It rests on PRSI contributions, either yours or those of the person who died. The two records can't be added together.
+
+## Who is a qualified cohabitant?
+
+A partner in a couple who lived together in a committed relationship for 2 years where they had children together, or 5 years where they didn't. Cohabitants have been able to claim since 21 July 2025. The pension is not payable to someone who is cohabiting.
+
+## What contributions are needed?
+
+First, at least {fact:ie_bpp_paid} actually paid, all on one record. Second, a yearly average: either 39 in the 3 or 5 years before the death or pension age, or at least 24 over the whole record. Where the test refers to pension age, it is the age reached by whoever's contributions are being counted.
+
+## How much is it?
+
+A short average of 39 or more gives the maximum rate. Otherwise the long average decides.
+
+| Yearly average | Under 66 | 66 or over |
+|---|---|---|
+| 48 or more | {fact:ie_bpp_u66_max} | {fact:ie_bpp_66_max} |
+| 36 to 47 | {fact:ie_bpp_u66_mid} | {fact:ie_bpp_66_mid} |
+| 24 to 35 | {fact:ie_bpp_u66_low} | {fact:ie_bpp_66_low} |
+
+## When should you apply?
+
+Claim early. The department's limit is {fact:ie_bpp_apply} from the date of death, and there is an online form on MyWelfare as well as a paper one.
+
+The pension is taxable: see [tax on social welfare payments](/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/). The figures are on [Bereaved Partner's Pension](/ie/pensions-and-retirement/state-pension/bereaved-partners-contributory-pension-ireland/).
+
+## What this guide doesn't cover
+
+It doesn't cover increases for children, the means-tested version of the pension, or claims involving other countries.
+","Department of Social Protection: Bereaved Partner's (Contributory) Pension | https://www.gov.ie/en/department-of-social-protection/services/bereaved-partners-contributory-pension/
+Revenue: Taxable payments you do not need to declare | https://www.revenue.ie/en/jobs-and-pensions/taxation-of-social-welfare-payments/no-declaration-needed.aspx",/ie/pensions-and-retirement/state-pension/bereaved-partners-contributory-pension-ireland/|/ie/tax/income-tax/tax-on-social-welfare-payments-ireland/,published
