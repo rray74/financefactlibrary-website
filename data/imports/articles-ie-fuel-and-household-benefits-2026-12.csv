@@ -1,0 +1,32 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,help-with-energy-bills-fuel-allowance-household-benefits,What help is there with energy bills in Ireland?,"The Fuel Allowance and the Household Benefits Package compared: what each one pays, who can get it, the age rules and when to apply.",Fuel Allowance and Household Benefits,"Fuel Allowance pays {fact:ie_fa_rate} a week for {fact:ie_fa_weeks}, and the Household Benefits Package helps with bills all year. See who qualifies for each, and when to apply.","Two payments from the Department of Social Protection help with energy costs. The Fuel Allowance is a winter payment toward heating. The Household Benefits Package is paid all year and covers part of an electricity or gas bill, with the television licence on top.
+
+## What does the Fuel Allowance pay?
+
+{fact:ie_fa_rate} a week for {fact:ie_fa_weeks}, in a season that usually runs from late September to April. Some people can take it in two instalments. Only one is paid to each household.
+
+## Who can get it?
+
+Once you are {fact:ie_fa_age} old you don't need another social welfare payment, but there is a means test. Under that age you need a qualifying payment, such as Disability Allowance, Carer's Allowance, One-Parent Family Payment or Working Family Payment. There are also rules about who lives with you.
+
+Apply before the season starts, because a late claim isn't backdated. People leaving Disability Allowance or Blind Pension for a job can sometimes hold on to the fuel payment for as long as {fact:ie_fa_ext}.
+
+## What is in the Household Benefits Package?
+
+You get {fact:ie_hbp_rate} a day toward one fuel, electricity or gas, plus a free television licence.
+
+| Your age | Main condition |
+|---|---|
+| {fact:ie_hbp_age_70} of age or more | no means test and no qualifying payment needed |
+| From {fact:ie_hbp_age_66} of age up to that point | a qualifying payment, or a means test |
+| Younger than {fact:ie_hbp_age_66} | certain payments only, such as Disability Allowance or Invalidity Pension |
+
+Again, one package per household. You must live in Ireland all year.
+
+See [Fuel Allowance](/ie/work-and-benefits/household-supports/fuel-allowance-ireland/) and [Household Benefits Package](/ie/work-and-benefits/household-supports/household-benefits-package-ireland/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover the income limits in the means tests, or other supports for one-off needs.
+","Department of Social Protection: Fuel Allowance | https://www.gov.ie/en/department-of-social-protection/services/fuel-allowance/
+Department of Social Protection: Household Benefits Package | https://www.gov.ie/en/department-of-social-protection/services/household-benefits-package/",/ie/work-and-benefits/household-supports/fuel-allowance-ireland/|/ie/work-and-benefits/household-supports/household-benefits-package-ireland/,published
