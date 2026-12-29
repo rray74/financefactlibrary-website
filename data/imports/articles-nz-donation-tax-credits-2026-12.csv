@@ -1,0 +1,42 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,how-to-claim-donation-tax-credits-in-new-zealand,How to claim donation tax credits in New Zealand,"Who can claim money back on donations, which gifts count, the limit linked to your taxable income, how to send in receipts and how long you have to do it.",How to Claim Donation Tax Credits,"You can claim back {fact:nz_dtc_rate} of eligible donations, up to your taxable income. See which gifts count, how to send in your receipts and the time limit.","If you give money to an approved organisation, you can claim back {fact:nz_dtc_rate} of it as a donation tax credit. Each donation has to be $5 or more, you need a proper receipt, and the credit is limited by your taxable income for that tax year.
+
+## What counts as a donation?
+
+The money must be given freely, with nothing of direct value coming back to you. It also has to go to a donee organisation on IRD's approved list, which takes in many charities as well as schools, kindergartens and religious groups.
+
+These do not qualify:
+
+- gifts of goods or services, such as food or artworks
+- payments that bring you or your family a direct benefit
+- childcare or housekeeper payments
+- money given by forgiving a debt, or left in a will
+- payroll giving through your employer, because the credit has been given to you during the year
+
+## Who can claim?
+
+The claim is made by an individual, not a company, trust or partnership. You need to have had taxable income in the tax year of the donation and to have been a New Zealand tax resident at some time in that year.
+
+## How much comes back?
+
+You get one third of the lower of two amounts: your total donations or your taxable income. Where your giving for the year is larger than your income, the surplus is not lost if you have a partner: they can claim it against their own income. You can also share a receipt with your partner when you send it in, even if their name is not on it.
+
+For example, say your donations for the year were $1,500 and your taxable income was $1,000. The credit would be one third of $1,000. The other $500 of receipts could be shared with your partner.
+
+## How do you send in receipts?
+
+In myIR, you can add receipts at any time during the year. Without myIR, you send the tax credit claim form (IR526) with your receipts after 31 March. IRD processes claims once the tax year has ended, and needs to know your taxable income first. If you file an IR3 return, the claim waits until the return is in.
+
+## How long do you have?
+
+You have {fact:nz_dtc_years} to submit a receipt. For most people the time starts on the 1 April after the donation, and the credit belongs to the year you gave the money.
+
+If you owe IRD money when you claim, the credit may go towards that debt. See [Donation Tax Credits](/nz/tax/income-tax/donation-tax-credits-new-zealand/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover donations made by businesses or claims for someone who has died.
+","Inland Revenue: About donation tax credits | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/individual-tax-credits/donation-tax-credits/about-donation-tax-credits
+Inland Revenue: Check your donation receipt is correct | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/individual-tax-credits/donation-tax-credits/check-your-donation-receipt-is-correct
+Inland Revenue: Submit a donation receipt | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/individual-tax-credits/donation-tax-credits/submit-a-donation-receipt
+Inland Revenue: Sharing and transferring your donation tax credit | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/individual-tax-credits/donation-tax-credits/sharing-and-transferring-your-donation-tax-credit",/nz/tax/income-tax/donation-tax-credits-new-zealand/|/nz/tax/income-tax/income-tax-rates-new-zealand/,published
