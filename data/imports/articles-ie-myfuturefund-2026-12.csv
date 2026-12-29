@@ -1,0 +1,42 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+IE,how-does-myfuturefund-auto-enrolment-work,How does MyFutureFund auto-enrolment work?,"Who is put into Ireland's auto-enrolment pension, what you, your employer and the State pay in, and when you can leave or pause.",MyFutureFund Auto-Enrolment Explained,"MyFutureFund enrols employees from {fact:ie_ae_age_min} to {fact:ie_ae_age_max} of age with no payroll pension. See what you, your employer and the State pay, and how to leave.","MyFutureFund is a workplace pension that began on 1 January 2026. If you are an employee without a pension through payroll, you may be put into it without having to apply. You, your employer and the State all pay in.
+
+## Who is enrolled automatically?
+
+All of these need to be true for a job:
+
+- you don't pay into a pension through that job's payroll
+- your age is in the range {fact:ie_ae_age_min} to {fact:ie_ae_age_max}
+- you earn {fact:ie_ae_earn} or more a year across all your jobs, or more than €5,000 over 13 weeks
+
+If you fall outside the age or pay tests, you can choose to join, as long as you are an employee aged over 18 and under 66 with no payroll pension.
+
+## How much goes in?
+
+Rates are a share of your salary and rise in steps.
+
+| When | You pay, and your employer matches it | The State adds |
+|---|---|---|
+| First 3 years of the scheme | {fact:ie_ae_emp1} | {fact:ie_ae_gov1} |
+| Years 4 to 6 | {fact:ie_ae_emp2} | {fact:ie_ae_gov2} |
+| Years 7 to 9 | {fact:ie_ae_emp3} | {fact:ie_ae_gov3} |
+| Year 10 and later | {fact:ie_ae_emp4} | {fact:ie_ae_gov4} |
+
+The employer and State shares stop once your salary for the year reaches {fact:ie_ae_cap}. You can't choose to pay a different rate.
+
+## Do you get tax relief?
+
+No. The State's payment takes its place: €1 for every €3 you put in. Other pensions work through [pension tax relief](/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/) instead.
+
+## Can you leave?
+
+You have to stay for {fact:ie_ae_optout}. You can then opt out until you reach {fact:ie_ae_window} in the scheme, and your own contributions are refunded. After that you can pause, but not opt out. A pause lasts at least {fact:ie_ae_pause}.
+
+People who leave or pause are enrolled again after {fact:ie_ae_reenrol} if they still qualify.
+
+See [MyFutureFund](/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover opting out after a rate rise, investment choices, or taking the money at retirement.
+","Citizens Information: Auto-enrolment pension, MyFutureFund | https://www.citizensinformation.ie/en/money-and-tax/personal-finance/pensions/auto-enrolment/",/ie/pensions-and-retirement/workplace-pensions/myfuturefund-auto-enrolment/|/ie/pensions-and-retirement/workplace-pensions/pension-tax-relief-ireland/,published
