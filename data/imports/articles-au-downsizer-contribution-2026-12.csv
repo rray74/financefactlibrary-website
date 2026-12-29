@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,how-downsizer-contributions-work,How do downsizer contributions work?,"Who can put money from a home sale into super as a downsizer contribution, the limit for each person, the deadline and what the money still counts towards.",How Downsizer Contributions Work,"From {fact:au_downsizer_age} of age you may put up to {fact:au_downsizer_limit} from a home sale into super, outside the contribution caps. See the conditions and deadline.","A downsizer contribution lets someone aged {fact:au_downsizer_age} or older put up to {fact:au_downsizer_limit} from the sale of a home into super. It doesn't count towards the concessional or non-concessional contribution caps.
+
+## What are the conditions?
+
+You need to meet all of them:
+
+- you're old enough when you make the contribution
+- before the sale, the home was held for no less than {fact:au_downsizer_owned}, by you, your spouse or both
+- the property is an Australian residence: houseboats, caravans and mobile homes are excluded
+- at least part of any capital gain is covered by the [main residence exemption](/au/tax/capital-gains-tax/main-residence-exemption/); a home bought before 20 September 1985 passes if it would have been covered
+- you haven't made a downsizer contribution from an earlier sale
+
+Selling part of your interest in a home can count, but you get one sale only.
+
+## How much can a couple contribute?
+
+Each eligible spouse can contribute up to the limit, even if only one of them was on the title. Together you can't put in more than the sale brought in.
+
+## What is the deadline?
+
+The money has to reach the fund within {fact:au_downsizer_deadline} of receiving the sale proceeds, which is often at settlement. The ATO can extend the time where circumstances warrant it, but not to let you reach the minimum age.
+
+Give your fund the downsizer contribution form before or with the payment.
+
+## What does it still count towards?
+
+The amount is part of your total super balance and counts towards the transfer balance cap if it moves into a pension. It can also affect income support such as the Age Pension.
+
+The [Downsizer Contribution](/au/super-and-retirement/superannuation/downsizer-contribution/) page shows the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover how the sale affects Age Pension rates, self-managed fund rules or whether a contribution suits your circumstances.
+",Australian Taxation Office: Downsizer super contributions | https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/growing-and-keeping-track-of-your-super/how-to-save-more-in-your-super/downsizer-super-contributions,/au/super-and-retirement/superannuation/downsizer-contribution/|/au/tax/capital-gains-tax/main-residence-exemption/,published
