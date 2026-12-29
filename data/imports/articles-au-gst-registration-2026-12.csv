@@ -1,0 +1,32 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,when-must-you-register-for-gst,When do you have to register for GST?,"The GST turnover threshold, how current and projected turnover are measured, the deadline to register, who must register at any income and backdating.",When Do You Have to Register for GST?,"A business must register for GST once turnover reaches {fact:au_gst_threshold}, within {fact:au_gst_register_days}. See how turnover is measured and who has to register at any level.","A business has to register for GST once its GST turnover reaches {fact:au_gst_threshold}, and it has {fact:au_gst_register_days} to do it. For non-profit organisations the threshold is {fact:au_gst_threshold_nonprofit}. Registration requires an ABN.
+
+## How is turnover measured?
+
+GST turnover is business income, not profit, leaving out items such as the GST in your sales, input-taxed sales and sales not connected with Australia. There are two views:
+
+- **Current turnover:** the month you're in plus the 11 months before it.
+- **Projected turnover:** the month you're in plus the 11 months after it.
+
+Reaching the threshold on either counts. One exception: a current figure over the line doesn't force registration if the ATO is satisfied your projected figure will be under it. Sales of capital assets and sales made only because you're closing or permanently shrinking the business are left out of the projection.
+
+A business that is starting up registers if it expects to reach the threshold in its first year.
+
+## Who has to register whatever they earn?
+
+Taxi, limousine and ride sourcing drivers must register at any turnover. So must a business that wants to claim fuel tax credits.
+
+## Can you register below the threshold?
+
+Yes. Registration is then your choice, and you generally have to stay registered for at least {fact:au_gst_min_registration_months}. Registered businesses lodge business activity statements.
+
+## What if you're late?
+
+The ATO can require GST on every sale since registration fell due, including sales where none was added to the price, along with interest and penalties. Fraud and evasion aside, it won't reach back further than {fact:au_gst_backdate_years} when backdating a registration.
+
+The [GST Registration Threshold](/au/tax/gst/gst-registration-threshold/) page shows the figures. Buying equipment has its own tax rules: see [Instant Asset Write-off](/au/tax/business-tax/instant-asset-write-off/).
+
+## What this guide doesn't cover
+
+It doesn't cover GST groups, branches, non-resident businesses or how to complete a statement.
+",Australian Taxation Office: Registering for GST | https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst,/au/tax/gst/gst-registration-threshold/|/au/tax/business-tax/instant-asset-write-off/,published
