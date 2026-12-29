@@ -1,0 +1,38 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,what-is-fica-tax,"What is FICA tax, and how much comes out of your pay?","The Social Security and Medicare taxes taken from wages, what your employer pays, the wage base, the extra Medicare tax, and self-employment.",What Is FICA Tax on Your Paycheck?,"FICA takes {fact:us_fica_ss_rate} for Social Security and {fact:us_fica_medicare} for Medicare from wages. See the wage base, the employer's share and the extra Medicare tax rate.","FICA stands for the Federal Insurance Contributions Act. It is the tax that funds Social Security and Medicare, taken from wages alongside federal income tax.
+
+## What are the rates?
+
+| Tax | You pay | Your employer pays |
+|---|---|---|
+| Social Security | {fact:us_fica_ss_rate} | {fact:us_fica_ss_rate} |
+| Medicare | {fact:us_fica_medicare} | {fact:us_fica_medicare} |
+
+## Is there a limit?
+
+Social Security tax stops once your wages for the year reach the wage base, which is {fact:us_fica_wage_base} for {tax_year}. Medicare tax has no limit: it applies to all covered wages.
+
+## What is the Additional Medicare Tax?
+
+A further {fact:us_fica_addl_rate} on higher earnings, paid by the employee only. The threshold depends on filing status.
+
+| Filing status | Threshold |
+|---|---|
+| Married filing jointly | {fact:us_fica_addl_joint} |
+| Married filing separately | {fact:us_fica_addl_mfs} |
+| Everyone else | {fact:us_fica_addl_employer} |
+
+Your employer starts withholding it once your wages from that job pass {fact:us_fica_addl_employer}, whatever your filing status. So the amount withheld can differ from what you owe, and Form 8959 settles it. A two-earner couple may need extra withholding or estimated payments.
+
+## What if you work for yourself?
+
+You pay both halves through [self-employment tax](/us/tax/payroll-taxes/self-employment-tax-united-states/).
+
+See [FICA Payroll Tax](/us/tax/payroll-taxes/fica-payroll-tax/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover railroad retirement tax, jobs that are exempt from FICA, or claiming back excess Social Security tax from two employers.
+","IRS: Topic no. 751, Social Security and Medicare withholding rates | https://www.irs.gov/taxtopics/tc751
+IRS: Topic no. 560, Additional Medicare tax | https://www.irs.gov/taxtopics/tc560
+Social Security Administration: Contribution and benefit base | https://www.ssa.gov/oact/cola/cbb.html",/us/tax/payroll-taxes/fica-payroll-tax/|/us/tax/payroll-taxes/self-employment-tax-united-states/,published
