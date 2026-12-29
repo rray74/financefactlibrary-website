@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,how-is-child-support-worked-out-in-new-zealand,How is child support worked out in New Zealand?,"Which children qualify, what the formula looks at, how much care counts, the yearly figures IRD uses and when payments are due and passed on.",How Child Support Is Worked Out,"IRD's formula uses both parents' incomes, the child's age, nights of care and the cost of raising a child. See who qualifies and when payments are made.","Under a formula assessment, IRD works child support out from each parent's income and living situation, the child's age, how much of the time the child is with each parent, the cost of raising a child and any other children the parents support. Parents can instead agree an amount between themselves.
+
+## Which children qualify?
+
+The child has to be under 18, or 18 and still at school, in which case payments stop on 31 December of that year. They must be a New Zealand citizen or ordinarily resident, not living with a partner, and financially dependent. An older child, 16 or over, stops counting as dependent if they average 30 or more hours of work a week, or receive a main benefit or student allowance.
+
+## How does shared care affect it?
+
+The yardstick is normally the number of nights. Two thresholds matter. Below {fact:nz_cs_care_formula} of nights, roughly 2 a week, your share is treated as nothing. A carer can only be paid child support from {fact:nz_cs_care_receive} upwards, which is around 5 nights in every 14. IRD can only recognise ongoing arrangements, so a changed holiday week may make no difference.
+
+Tell IRD about a lasting change within 28 days and it applies from the date of the change. Tell them later and it applies from the date you tell them.
+
+## Which yearly figures go into the formula?
+
+A living allowance of {fact:nz_cs_living} is used, or {fact:nz_cs_living_slp} for someone getting a Supported Living Payment. The minimum yearly amount of child support is {fact:nz_cs_min}. These figures are updated each year.
+
+## Can the answer be that nobody pays?
+
+Yes. If the parent with the higher income also has many nights of care, the formula may point to payment from them to a parent who doesn't have enough care to receive it. In that case no one pays.
+
+## When are payments made?
+
+A liable parent gets 30 days for the opening monthly instalment. Each later month's amount must reach IRD by the 20th of the month after, and if it does, the carer has it by the 23rd. For many people who pay, employers take it from wages.
+
+Child support has different care rules from [Working for Families](/nz/work-and-benefits/benefits/working-for-families-tax-credits/), so one change can affect the two differently. See [Child Support](/nz/work-and-benefits/benefits/child-support/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover private agreements, overseas parents or how to disagree with an assessment.
+","Inland Revenue: How formula assessments work | https://www.ird.govt.nz/child-support/types/formula-assessment/how-it-works
+Inland Revenue: Sharing care of children | https://www.ird.govt.nz/child-support/types/formula-assessment/sharing-care
+Inland Revenue: Can you get child support? | https://www.ird.govt.nz/child-support/can-you-get-child-support
+Inland Revenue: Child support rates | https://www.ird.govt.nz/child-support/how-much-you-might-get-or-pay/rates
+Inland Revenue: Payment cycles and due dates | https://www.ird.govt.nz/child-support/managing-payments/payment-cycles-due-dates",/nz/work-and-benefits/benefits/child-support/|/nz/work-and-benefits/benefits/working-for-families-tax-credits/,published
