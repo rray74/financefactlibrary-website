@@ -1,0 +1,39 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,what-tax-code-do-you-use-for-a-second-job-in-new-zealand,What tax code do you use for a second job in New Zealand?,"Why a second job or payment needs its own secondary tax code, which code matches your total yearly income, and what to do if your tax keeps coming out wrong.",Tax Code for a Second Job in NZ,"A second source of income needs a secondary tax code, picked from your total yearly income: SB, S, SH, ST or SA. See the rate for each and what to do.","Use a secondary tax code, chosen by the total you expect to earn in the year from all sources. Your main or highest income keeps its own code, and each other source gets a secondary one.
+
+## Why is a second income taxed differently?
+
+Income is taxed in layers, with higher layers taxed at higher rates. A second payer can't see what you earn elsewhere, so the secondary code tells them which rate to use. It is not an extra tax: it aims to stop you overpaying during the year or facing a bill after 31 March.
+
+## Which code applies?
+
+| Total yearly income from all sources | Code | Tax rate |
+|---|---|---|
+| Up to {fact:nz_it_b1_top} | SB | {fact:nz_tc_sb} |
+| Over {fact:nz_it_b1_top}, up to {fact:nz_it_b2_top} | S | {fact:nz_tc_s} |
+| Over {fact:nz_it_b2_top}, up to {fact:nz_it_b3_top} | SH | {fact:nz_tc_sh} |
+| Over {fact:nz_it_b3_top}, up to {fact:nz_it_b4_top} | ST | {fact:nz_tc_st} |
+| Over {fact:nz_it_b4_top} | SA | {fact:nz_tc_sa} |
+
+The rates shown leave out the ACC earners' levy.
+
+## Which payments need a code?
+
+Not only a second job. A benefit, NZ Super, a pension, an ACC payment, paid parental leave or a student allowance can each be a separate source.
+
+## How do you set it?
+
+Fill in the tax code declaration (IR330), whose flowchart helps you choose, and give it to the payer. They don't need IRD to confirm it. Tell your payer again whenever the code changes. If you give no declaration, tax comes off at {fact:nz_tc_nondecl}.
+
+## What if the code is wrong?
+
+IRD can ask your payer to change an unsuitable code and will tell you when it does. People who keep finishing the year well over or under can apply for a tailored tax code or rate, which runs no later than the next 31 March.
+
+See [Tax Codes](/nz/tax/income-tax/tax-codes-new-zealand/) and [Income Tax Rates](/nz/tax/income-tax/income-tax-rates-new-zealand/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover contractor tax rates or the student loan codes.
+","Inland Revenue: Secondary tax codes | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/secondary-tax-codes
+Inland Revenue: About tax codes | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/about-tax-codes
+Inland Revenue: Which tailored tax option is right for me? | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tailored-tax-options",/nz/tax/income-tax/tax-codes-new-zealand/|/nz/tax/income-tax/income-tax-rates-new-zealand/,published
