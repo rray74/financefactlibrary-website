@@ -364,6 +364,27 @@ Things to know:
 - The corporate tax guide names the Year of Assessment 2026 rebate and cash grant: re-read it when the YA 2027 measures are out.
 - The long-term care guide gives the CareShield Life payout for a 2026 claim by someone born in 1980 (card `sg_csl_payout`).
 
+## Third batch: UK (10), written 29 Dec 2026
+
+Asked for by Richard as part of "10 new articles for each country", one country at a time. Topics chosen from UK pages with no guide and the server's Search Console queries (Junior ISA, shared ownership and Bank Rate were the largest clusters), with a search-result check of what people ask. Sources read live from the Mac (gov.uk, gov.scot, gov.wales, bankofengland.co.uk, fca.org.uk); revenue.scot answered HTTP 429, so the Scottish article rests on gov.scot only and leaves out filing deadlines. Imported on MAMP first (ids 121 to 130); Richard approved all ten on 29 Dec 2026. No new facts were needed. CSVs are `data/imports/articles-uk-<name>-2026-12.csv`.
+
+| MAMP id | Article (slug) | CSV name |
+|---|---|---|
+| 121 | How does a Junior ISA work? (`how-a-junior-isa-works`) | `junior-isa` |
+| 122 | How does shared ownership work? (`how-shared-ownership-works-in-england`) | `shared-ownership` |
+| 123 | How does Bank Rate affect your mortgage and savings? (`how-bank-rate-affects-mortgages-and-savings`) | `bank-rate` |
+| 124 | Buying a home in Scotland or Wales (`buying-a-home-in-scotland-or-wales-property-tax`) | `lbtt-ltt` |
+| 125 | Is your money protected if a bank fails? (`is-my-money-protected-if-a-bank-fails`) | `fscs` |
+| 126 | When do you have to register for VAT? (`when-do-you-have-to-register-for-vat`) | `vat-registration` |
+| 127 | Who can claim Marriage Allowance? (`who-can-claim-marriage-allowance`) | `marriage-allowance` |
+| 128 | How do maternity and paternity pay work? (`statutory-maternity-and-paternity-pay-explained`) | `maternity-paternity` |
+| 129 | Redundancy (`redundancy-pay-and-notice-explained`) | `redundancy` |
+| 130 | How does Statutory Sick Pay work? (`how-statutory-sick-pay-works`) | `sick-pay` |
+
+Things to re-check later:
+- Typed figures with no card, mostly in the shared ownership article: share sizes (10%, 25%, 75%, staircasing 10%, 5%, 1%, the 80% limit), household income limits (80,000 and 90,000 in London), 5% to 10% deposit, rent limit 3% and the usual 2.75%. Elsewhere: ages 16 and 18 (Junior ISA), the VAT and notice-period day counts, redundancy's 30,000 tax-free figure.
+- Marriage Allowance backdating "to 6 April 2022" moves on each April: re-read after 6 April 2027.
+
 ## Reviewing an article
 
 An imported article has no public page until the drip releases it, and the drip only releases a reviewed one. To read it first, log in to the admin and open `/admin/preview-guide.php?id=<article id>` (noindex, with a banner). The id is in the importer output / `article_templates`. After approval: `import-articles.php --reviewed`, deploy, enqueue the drip once.
