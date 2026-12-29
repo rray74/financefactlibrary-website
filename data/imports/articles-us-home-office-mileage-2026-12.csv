@@ -1,0 +1,30 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+US,can-you-deduct-a-home-office-and-car-mileage,Can you deduct a home office and business mileage?,"Who can deduct the business use of a home or car, the simplified home office method, the standard mileage rate, and the rules for choosing.",Home Office and Mileage Deductions,Self-employed people can deduct business use of a home and car. The simplified home rate is {fact:us_home_rate} a square foot. See who qualifies and the rules for each.,"People who work for themselves, including partners, can often claim for the part of their home and car that the business uses. Most employees cannot deduct unreimbursed car expenses.
+
+## When does part of a home qualify?
+
+It normally has to be used regularly and only for business, as your main place of business, a place where you meet clients or customers, or a separate structure used for the business. A room that doubles as a family space fails the test. Daycare and storing stock have their own exceptions.
+
+A home can be the main place of business if you do the administration there and have no other fixed place to do it.
+
+## How is the home deduction worked out?
+
+- simplified option: {fact:us_home_rate} for each square foot used for business, up to {fact:us_home_sqft}
+- regular method: the business share of costs such as rent, mortgage interest, utilities, insurance, repairs, and depreciation
+
+The simplified option counts no depreciation. Spending on the garden, or on rooms you keep for private use, can't be claimed.
+
+## How are car costs deducted?
+
+Use the standard mileage rate or your actual costs. The standard rate for business is {fact:us_mile_business} a mile. Parking fees and tolls for business trips come on top under either method. For a car used for both purposes, only the business share counts.
+
+For your own car, the standard rate is only open to you later if you picked it in the car's first year of business use. On a leased car, you keep it for the whole lease. You can't use it if you run 5 or more cars at once. Keep records of your miles and costs.
+
+See [Home Office Deduction](/us/tax/income-tax/home-office-deduction/) and [Standard Mileage Rates](/us/tax/income-tax/standard-mileage-rates/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover depreciation limits, rental use, or the exceptions for reservists, performing artists, and some officials.
+","IRS: Topic no. 509, Business use of home | https://www.irs.gov/taxtopics/tc509
+IRS: Topic no. 510, Business use of car | https://www.irs.gov/taxtopics/tc510
+IRS: Standard mileage rates | https://www.irs.gov/tax-professionals/standard-mileage-rates",/us/tax/income-tax/home-office-deduction/|/us/tax/income-tax/standard-mileage-rates/,published
