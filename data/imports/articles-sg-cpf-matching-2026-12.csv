@@ -1,0 +1,33 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+SG,how-do-cpf-matching-grants-work,How do the CPF matching grants work?,"The two schemes where the Government matches cash top-ups to retirement or MediSave savings: who qualifies, the yearly caps and tax relief.",CPF Matching Grants Explained,"The Government matches cash top-ups dollar for dollar, up to {fact:sg_topup_match} a year for retirement savings. See who qualifies for each and how tax relief works.","Under two schemes, the Government adds a dollar for each dollar of cash topped up into an eligible person's CPF. The Matched Retirement Savings Scheme (MRSS) covers retirement savings and the Matched MediSave Scheme (MMSS) covers the MediSave Account. Anyone can make the top-up, including family.
+
+## How much is matched?
+
+The retirement grant is up to {fact:sg_topup_match} a year and {fact:sg_topup_match_life} over a lifetime. The MediSave grant is up to {fact:sg_mmss_grant} a year.
+
+## Who qualifies for each?
+
+| Test | MRSS | MMSS |
+|---|---|---|
+| Age | {fact:sg_mrss_age} or over, or younger with a verified disability | {fact:sg_mmss_age_low} to {fact:sg_mmss_age_high} |
+| Savings below | {fact:sg_mrss_ra} in the Retirement Account | {fact:sg_mmss_ma} in the MediSave Account |
+| Average monthly income | not more than {fact:sg_mrss_income} | the same |
+| Home's Annual Value | not more than {fact:sg_mrss_av} | the same |
+
+Both are for Singapore Citizens. You can own one property at most.
+
+## Is there tax relief as well?
+
+A top-up that earns the MRSS grant gets no tax relief. Other cash top-ups can still qualify: see [CPF Top-Ups and Tax Relief](/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/). Moving your own CPF savings across doesn't count for the grant.
+
+## Can you take the money back?
+
+No. Retirement top-ups can't be reversed and are kept for monthly payouts.
+
+See [CPF Matching Grants](/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/) for the figures.
+
+## What this guide doesn't cover
+
+It doesn't cover how eligibility is assessed, or payouts under CPF LIFE.
+","CPF Board: Matching grants under MRSS and MMSS | https://www.cpf.gov.sg/member/infohub/educational-resources/enjoy-dollar-for-dollar-matching-grants-with-mrss-and-mmss
+CPF Board: Top up to enjoy higher retirement payouts | https://www.cpf.gov.sg/member/growing-your-savings/saving-more-with-cpf/top-up-to-enjoy-higher-retirement-payouts",/sg/pensions-and-retirement/cpf/cpf-matching-grants-singapore/|/sg/pensions-and-retirement/cpf/cpf-top-ups-tax-relief-singapore/,published
