@@ -1,0 +1,43 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,who-can-get-jobseeker-payment,Who can get JobSeeker Payment?,"The age, residence, income and assets rules for JobSeeker Payment, the fortnightly maximum rates for different households, and what you have to do to keep it.",Who Can Get JobSeeker Payment?,JobSeeker Payment is for people at least {fact:au_jobseeker_min_age} old and under Age Pension age who are out of work or briefly unwell. See the tests and rates.,"JobSeeker Payment is a Centrelink payment for people who are at least {fact:au_jobseeker_min_age} old, haven't reached Age Pension age ({fact:au_age_pension_age}) and are looking for work or are too sick or injured to do their usual work or study for a short time. Residence, income and assets rules also apply.
+
+## Do you have to be out of a job?
+
+No. Being without full time work can be enough. That covers part time and casual workers, people who have been temporarily stood down and people whose hours have been cut. What you earn then affects how much is paid.
+
+If illness or injury is the reason, you need a medical certificate.
+
+## How much is it?
+
+These are the maximum fortnightly amounts. Income can reduce them.
+
+| Your situation | Maximum each fortnight |
+|---|---|
+| Single, no children | {fact:au_jobseeker_single} |
+| Single with a dependent child | {fact:au_jobseeker_single_child} |
+| Partnered | {fact:au_jobseeker_partnered} |
+| Single principal carer with certain exemptions | {fact:au_jobseeker_carer_exempt} |
+
+Two other groups of single people are paid at the same level as a single parent: those aged 55 or over who have spent 9 continuous months on income support, and those whose assessed work capacity is under 15 hours a week. Services Australia updates the rates on 20 March and 20 September, and the payment is taxable.
+
+## What do the income and assets tests look at?
+
+Both your income and your partner's count. Assets include what either of you owns in full or part, but not your main home. The assets limit depends on whether you're single or a couple and whether you own your home. Going over it cancels the payment.
+
+## What do you have to do to keep it?
+
+Getting the payment comes with agreed activities, known as mutual obligations. A report to Services Australia is also due each fortnight, including fortnights with no work at all.
+
+Earnings can wipe out a fortnight's payment without ending your claim. This can happen for 12 fortnights running, and if your income falls within that stretch, money flows again with no need to reapply. See [JobSeeker Payment](/au/work-and-benefits/government-payments/jobseeker-payment/) for the figures.
+
+## Can you get help with rent?
+
+[Rent Assistance](/au/work-and-benefits/government-payments/rent-assistance/) is added to JobSeeker Payment for eligible renters.
+
+## What this guide doesn't cover
+
+It doesn't cover residence rules, waiting periods, the income test limits or payments from the Department of Veterans' Affairs.
+","Services Australia: Who can get JobSeeker Payment | https://www.servicesaustralia.gov.au/who-can-get-jobseeker-payment
+Services Australia: How much JobSeeker Payment you can get | https://www.servicesaustralia.gov.au/how-much-jobseeker-payment-you-can-get
+Services Australia: Income and assets tests for JobSeeker Payment | https://www.servicesaustralia.gov.au/income-and-assets-tests-for-jobseeker-payment
+Services Australia: Your commitments for JobSeeker Payment | https://www.servicesaustralia.gov.au/what-your-commitments-are-to-get-jobseeker-payment",/au/work-and-benefits/government-payments/jobseeker-payment/|/au/work-and-benefits/government-payments/rent-assistance/,published
