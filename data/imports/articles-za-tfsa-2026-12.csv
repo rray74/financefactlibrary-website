@@ -1,0 +1,25 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+ZA,how-do-tax-free-savings-accounts-work,How do tax-free savings accounts work in South Africa?,"What is tax free, the yearly and lifetime contribution limits, the penalty for going over, and how withdrawals and transfers count.",Tax-Free Savings Account Limits,You can put {fact:za_tfsa_annual} a year and {fact:za_tfsa_lifetime} in a lifetime into tax-free investments. See the penalty for going over and how your withdrawals count.,"Interest, dividends and capital gains earned inside a tax-free investment are not taxed. You can put in up to {fact:za_tfsa_annual} a year, and {fact:za_tfsa_lifetime} over your lifetime.
+
+## How do the limits work?
+
+They apply to each person, across all their accounts together, not to each account. An unused part of the yearly limit is lost; it doesn't move to the next year. A child has their own limits, and a parent can invest for them.
+
+## What happens if you go over?
+
+Tax at {fact:za_tfsa_penalty} applies to the amount above the yearly or lifetime limit. It is added to your tax assessment.
+
+## Do returns and withdrawals count?
+
+Returns that stay in the account don't use up your limit. But money you take out and pay back in counts as a fresh contribution, whether it was returns or your own capital. Moving money between tax-free accounts through a transfer is allowed.
+
+## Where can you open one?
+
+With authorised providers such as banks, long-term insurers and unit trust managers. Fixed deposits, unit trusts and certain exchange traded funds are examples of what can qualify. They can't be used for debit orders or ATM withdrawals.
+
+See [Tax-Free Savings Account](/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/) for the figures. Interest earned elsewhere has its own [interest exemption](/za/tax/income-tax/interest-exemption-south-africa/).
+
+## What this guide doesn't cover
+
+It doesn't compare providers, fees or returns.
+",SARS: Tax Free Investments | https://www.sars.gov.za/types-of-tax/personal-income-tax/tax-free-investments/,/za/savings-and-investments/tax-free-savings/tax-free-savings-account-south-africa/|/za/tax/income-tax/interest-exemption-south-africa/,published
