@@ -387,7 +387,7 @@ Things to re-check later:
 
 ## Third batch: Australia (10), written 29 Dec 2026
 
-Second of the eight countries in Richard's "10 new articles for each country". Topics chosen from AU pages with no guide and the server's Search Console queries. Sources read live from the Mac (servicesaustralia.gov.au, ato.gov.au). The ATO's retirement lump sum or pension page showed an outage notice, its employer super pages answered HTTP 403, and the Parental Leave Pay work and income test pages would not load, so the drafts say only what the readable pages state. Imported on MAMP first (ids 131 to 140); Richard approved all ten on 29 Dec 2026. No new facts were needed. CSVs are `data/imports/articles-au-<name>-2026-12.csv`.
+Second of the eight countries in Richard's "10 new articles for each country". Topics chosen from AU pages with no guide and the server's Search Console queries. Sources read live from the Mac (servicesaustralia.gov.au, ato.gov.au). The ATO's retirement lump sum or pension page showed an outage notice, its employer super pages answered HTTP 403, and the Parental Leave Pay work and income test pages would not load, so the drafts say only what the readable pages state. Imported on MAMP first (ids 131 to 140); Richard approved all ten on 29 Dec 2026; one commit each, pushed, then a server dry run (10 new, 0 errors) and the real import with `--reviewed` the same day (server ids also 131 to 140). Live `check-site.php` 578 pages with one failure, the UK Universal Credit rates page (HTTP 0), which answered 200 on three retries. They release through `drip_articles` (#7). No new facts were needed. CSVs are `data/imports/articles-au-<name>-2026-12.csv`.
 
 | MAMP id | Article (slug) | CSV name |
 |---|---|---|
