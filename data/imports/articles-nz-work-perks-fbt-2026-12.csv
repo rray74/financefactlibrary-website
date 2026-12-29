@@ -1,0 +1,40 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,are-work-perks-taxed-in-new-zealand-fringe-benefit-tax,Are work perks taxed in New Zealand? How fringe benefit tax works,"What counts as a fringe benefit, who pays the tax, the limits for gifts and discounts, how work cars are treated, the rates and when returns are due.",Are Work Perks Taxed? NZ Fringe Benefit Tax,"Non-cash perks can attract fringe benefit tax, paid by the employer at {fact:nz_fbt_single} or an alternate rate. See the gift limits, car rules and dates.","Many non-cash perks can be taxed, and the tax is the employer's to pay. It is called fringe benefit tax (FBT) and applies to benefits given to employees, including shareholder-employees, and in some cases past and future staff.
+
+## What counts as a fringe benefit?
+
+- a work vehicle that is available for private use
+- low-interest loans
+- subsidised transport
+- employer contributions to funds, insurance and superannuation schemes
+- gift cards, prizes, and things the business sells or does for staff at no charge or a reduced price
+
+Arranging for another business to provide the benefit does not remove the tax.
+
+## Are small gifts taxed?
+
+Gifts, discounts and similar unclassified benefits have limits. Below them, no FBT is due. The limit for each employee is {fact:nz_fbt_lim_q} in a quarterly return period or {fact:nz_fbt_lim_y} for a year, and there is an overall limit of {fact:nz_fbt_lim_all} a year across all employees. Go over either one and FBT applies to the whole value, not just the excess. For quarterly filers, the overall test looks at the last 4 quarters.
+
+## How are work cars treated?
+
+FBT is charged for each day a vehicle is available for private use, whether or not it is used. Driving between home and work counts as private, although a vehicle that meets the work-related definition can be exempt. Sole traders and partners don't pay FBT on their own business vehicles, charities are exempt for work vehicles outside any business they run, and close companies can opt out of the vehicle rules.
+
+## What rate applies?
+
+An employer can simply apply a single rate of {fact:nz_fbt_single} to everything provided. There is also an alternate rate of {fact:nz_fbt_alt}, which may suit staff whose pay plus benefits is under {fact:nz_fbt_alt_cap}. An employer that uses it has to do a further calculation at the end of the year.
+
+## When are returns due?
+
+Quarterly returns are due on 20 July, 20 October, 20 January and 31 May. Some employers can elect to file once a year instead.
+
+The [Fringe Benefit Tax](/nz/tax/employer-tax/fringe-benefit-tax/) page shows the figures, including vehicle values. For tax on your pay itself, see [Income Tax Rates](/nz/tax/income-tax/income-tax-rates-new-zealand/).
+
+## What this guide doesn't cover
+
+It doesn't cover the vehicle calculations, loan interest rates or FBT exemptions in detail.
+","Inland Revenue: Fringe benefit tax | https://www.ird.govt.nz/employing-staff/deductions-from-other-payments/fringe-benefit-tax
+Inland Revenue: Types of fringe benefits | https://www.ird.govt.nz/employing-staff/deductions-from-other-payments/fringe-benefit-tax/types
+Inland Revenue: Limits for FBT on unclassified benefits and gift cards | https://www.ird.govt.nz/employing-staff/deductions-from-other-payments/fringe-benefit-tax/types/unclassified-benefits-and-gift-cards/limits-for-fbt
+Inland Revenue: About FBT for motor vehicles | https://www.ird.govt.nz/employing-staff/deductions-from-other-payments/fringe-benefit-tax/types/motor-vehicles/about
+Inland Revenue: Calculation options and rates | https://www.ird.govt.nz/employing-staff/deductions-from-other-payments/fringe-benefit-tax/calculating/how-fbt-is-calculated/calculation-options-and-rates
+Inland Revenue: Filing frequency for FBT | https://www.ird.govt.nz/employing-staff/deductions-from-other-payments/fringe-benefit-tax/registering-and-choosing-filing-frequency/filing-frequency",/nz/tax/employer-tax/fringe-benefit-tax/|/nz/tax/income-tax/income-tax-rates-new-zealand/,published
