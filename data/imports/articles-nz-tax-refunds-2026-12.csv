@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+NZ,when-do-you-get-a-tax-refund-or-bill-in-new-zealand,When do you get a tax refund or a bill in New Zealand?,"How IRD works out your tax after the year ends, who needs to file a return, when assessments arrive, why a bill can happen and when it has to be paid.",When Do You Get a Tax Refund in NZ?,"After 31 March, IRD assesses most people automatically, from late May to July. See who must file, why bills happen and how refunds are paid.","The tax year ends on 31 March, and IRD then works out whether you paid the right amount. If it has all your income details, it sends an income tax assessment showing a refund, a bill or neither. The first batch is sent at the end of May, and the rest follow over the next 2 months.
+
+## Who gets an assessment automatically?
+
+You are likely to get one if tax has already come off everything you earn. Examples are pay, NZ Super, a main benefit, bank interest, dividends, PIE income such as KiwiSaver, and schedular payments to contractors. IRD may ask for more information before it confirms the result, and you need to tell it if anything is wrong or missing.
+
+## Who has to file a return?
+
+Some people need to send in an IR3, the individual return. The usual trigger is over $200 of pre-tax income that nobody has reported to IRD, for instance from renting out property or working for yourself.
+
+## Why might you get a bill?
+
+- your income changed during the year
+- the wrong tax code or interest tax rate was used
+- your prescribed investor rate on KiwiSaver or another PIE was too low
+- you received the [Independent Earner Tax Credit](/nz/tax/income-tax/independent-earner-tax-credit/) but earned over the limit
+- your tax rate on contractor payments was too low
+
+Using the right [tax code](/nz/tax/income-tax/tax-codes-new-zealand/) helps to avoid this.
+
+## When is a bill due?
+
+Most people have until 7 February of the year after the bill arrives, or 7 April with a tax agent's extension of time. Instalment arrangements are available. In some cases IRD writes off the amount automatically. A bill over {fact:nz_pt_thresh} also means you start paying [provisional tax](/nz/tax/income-tax/provisional-tax-new-zealand/).
+
+## How is a refund paid?
+
+It goes to the bank account IRD holds when it processes your assessment, so not everyone is paid at once. Keep those details up to date in myIR. If you owe IRD money, including for Working for Families, expect part or all of the refund to be set against it.
+
+## What this guide doesn't cover
+
+It doesn't cover due dates for filing a return or how to change an assessment.
+","Inland Revenue: What happens at the end of the tax year | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year
+Inland Revenue: Income tax assessments | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/income-tax-assessments
+Inland Revenue: Refunds and tax bills | https://www.ird.govt.nz/income-tax/income-tax-for-individuals/what-happens-at-the-end-of-the-tax-year/income-tax-assessments/refunds-and-tax-bills",/nz/tax/income-tax/tax-codes-new-zealand/|/nz/tax/income-tax/independent-earner-tax-credit/|/nz/tax/income-tax/provisional-tax-new-zealand/,published
