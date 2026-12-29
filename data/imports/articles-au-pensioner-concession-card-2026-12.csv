@@ -1,0 +1,35 @@
+country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
+AU,who-gets-a-pensioner-concession-card,Who gets a Pensioner Concession Card?,"The Centrelink payments that bring a Pensioner Concession Card automatically, the extra rules for older people and carers, and what the card helps with.",Who Gets a Pensioner Concession Card?,"The Pensioner Concession Card comes automatically with certain Centrelink payments, such as the Age Pension. See who qualifies and what it is for.","There is no application form. Services Australia mails a Pensioner Concession Card to people on a payment that carries it, such as the Age Pension, Carer Payment or Disability Support Pension. Holders pay less for medicines, can be bulk billed by doctors and can get support for their hearing.
+
+## Which payments bring the card?
+
+The card comes automatically with:
+
+- the [Age Pension](/au/super-and-retirement/retirement/age-pension/)
+- [Carer Payment](/au/work-and-benefits/government-payments/carer-payment/)
+- Disability Support Pension
+- Parenting Payment single
+
+## Which other payments count at an older age?
+
+An Australian resident who is at least {fact:au_pcc_age} old also gets it after more than {fact:au_pcc_months} on JobSeeker Payment, partnered Parenting Payment or Special Benefit.
+
+## Other ways to qualify
+
+| Your situation | Payments that carry the card |
+|---|---|
+| Reduced ability to work | JobSeeker, Parenting Payment (partnered), Youth Allowance for job seekers |
+| Raising a child alone as principal carer | JobSeeker, Youth Allowance for job seekers |
+- **New Zealand:** an eligible payment under the social security agreement with New Zealand can also count.
+
+## Can you keep it when a payment stops?
+
+A single parent's Parenting Payment stops once the youngest child is {fact:au_pcc_child_age} old. The card stays valid for a further {fact:au_pcc_weeks}. Starting work doesn't always end it straight away either.
+
+If you think you qualify and no card arrives, call your regular Centrelink payment line. The [Pensioner Concession Card](/au/work-and-benefits/government-payments/pensioner-concession-card/) page has more.
+
+## What this guide doesn't cover
+
+It doesn't list state and territory concessions, or the card issued by the Department of Veterans' Affairs.
+","Services Australia: Who can get a Pensioner Concession Card | https://www.servicesaustralia.gov.au/who-can-get-pensioner-concession-card
+Services Australia: Pensioner Concession Card | https://www.servicesaustralia.gov.au/pensioner-concession-card",/au/work-and-benefits/government-payments/pensioner-concession-card/|/au/super-and-retirement/retirement/age-pension/|/au/work-and-benefits/government-payments/carer-payment/,published
