@@ -519,7 +519,7 @@ Things to know:
 
 ## Third batch: Singapore (10), written 29 Dec 2026
 
-Part of Richard's request for 10 more articles for each country, and the last of the eight batches. Topics are ones the earlier Singapore batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (sdic.org.sg, iras.gov.sg, cpf.gov.sg, govbenefits.gov.sg, myskillsfuture.gov.sg, mom.gov.sg). Imported on MAMP (ids 191 to 200). Richard approved all ten on 29 Dec 2026; one commit each. No new facts were needed. CSVs are `data/imports/articles-sg-<name>-2026-12.csv`.
+Part of Richard's request for 10 more articles for each country, and the last of the eight batches. Topics are ones the earlier Singapore batches did not take as their own. Sources read live from the Mac on 29 Dec 2026 (sdic.org.sg, iras.gov.sg, cpf.gov.sg, govbenefits.gov.sg, myskillsfuture.gov.sg, mom.gov.sg). Imported on MAMP (ids 191 to 200). Richard approved all ten on 29 Dec 2026; one commit each. Pushed and imported on the server with `--reviewed` the same day (server ids 191 to 200, all 10 new, 0 errors); the live site check ran clean (580 pages). No new facts were needed. CSVs are `data/imports/articles-sg-<name>-2026-12.csv`.
 
 | MAMP id | Article | CSV name | Links to |
 |---|---|---|---|
