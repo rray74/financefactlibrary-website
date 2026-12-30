@@ -205,6 +205,11 @@ try {
         if (in_array($source['url'], SKIP_SOURCE_URLS, true)) {
             continue;
         }
+        // Left alone until a date while the site refuses us (includes/source-pages.php).
+        if (date('Y-m-d') < (SKIP_SOURCE_URLS_UNTIL[$source['url']] ?? '')) {
+            echo 'Skipped until ' . SKIP_SOURCE_URLS_UNTIL[$source['url']] . ': ' . $source['url'] . "\n";
+            continue;
+        }
         // Out of time: stop cleanly. The row is closed and the summary says so below.
         if (time() - $runStartedAt > CHECK_SOURCES_TIME_BUDGET_SECONDS) {
             $stoppedEarly = true;

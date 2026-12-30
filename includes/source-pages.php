@@ -12,6 +12,18 @@
 const SKIP_SOURCE_URLS = ['https://www.bankofengland.co.uk/boeapps/database/'];
 
 /**
+ * Sources the daily source check (check-sources.php) leaves alone until a date, because the site is
+ * refusing it: url => the first day (YYYY-MM-DD) they are checked again. Only for pages no figure cites,
+ * which a dated note on a figure cannot park. The date makes sure the skip cannot be forgotten.
+ * revenue.scot: HTTP 429 on every request since 25 Dec 2026, from the Mac and the server.
+ */
+const SKIP_SOURCE_URLS_UNTIL = [
+    'https://revenue.scot/taxes/land-buildings-transaction-tax' => '2027-01-31',
+    'https://revenue.scot/taxes/land-buildings-transaction-tax/residential-property' => '2027-01-31',
+    'https://revenue.scot/taxes/land-buildings-transaction-tax/additional-dwelling-supplement-ads' => '2027-01-31',
+];
+
+/**
  * The headers a desktop browser sends when you open a page by typing its address.
  * Some sites refuse a request without them: on 4 November 2026 the ATO answered 403
  * (Akamai), and Services Australia and the Fair Work Ombudsman reset the connection,
