@@ -1,0 +1,12 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description,text_reviewed_at,exported_at
+ZA,tax,capital-and-estate-taxes,estate-duty-and-donations-tax-south-africa,"Estate Duty and Donations Tax","How estate duty and donations tax work in South Africa, the rates, the basic deduction for estates and the yearly donations tax exemptions.","## Two taxes on what you pass on, at the same rates
+
+South Africa charges estate duty on property when someone dies, and donations tax on gifts made while they are alive. SARS gives both the same two rates: {fact:za_ed_rate_low} on the first {fact:za_ed_limit} and {fact:za_ed_rate_high} on anything above it.
+
+## Estate duty is charged on the dutiable value of an estate after a basic deduction
+
+Estate duty is charged on the dutiable value of an estate, which is the property of a resident, plus South African property of a non-resident, less the deductions the law allows. A basic deduction of {fact:za_ed_basic} comes off first. Deductions are also allowed for liabilities, for bequests to public benefit organisations and for property that passes to a surviving spouse. SARS's 25 February 2026 update shows no change from the year before.
+
+## Donations tax adds up gifts since 2018, with a yearly exemption
+
+Everything given away since 1 March 2018 is added up, and the total is taxed at the same two rates. An individual can give away the first {fact:za_dt_person} in each tax year without tax. Any other donor is limited to casual gifts totalling {fact:za_dt_entity} a year. Both exemptions went up on 1 March 2026, from R100,000 and R10,000. Gifts between spouses where the recipient is resident, within a South African company group, or to approved public benefit organisations carry no donations tax.","South Africa Estate Duty and Donations Tax","Estate duty and donations tax in South Africa are {fact:za_ed_rate_low} up to {fact:za_ed_limit} and {fact:za_ed_rate_high} above. See the estate deduction, donations exemptions and what is exempt.",,"2026-12-30 16:37:20"
