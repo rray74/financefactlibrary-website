@@ -172,6 +172,11 @@ Rules:
   country's home page. A last row, "All countries", below a menu divider, goes to the main home page. It shows only on pages that belong to a country: not on the landing page (the country cards do the job),
   About, Privacy or error pages. Hidden if only one country is live. Header only, not in the footer.
 
+### Back button
+`includes/header.php`, at the top of `<main>` (above any breadcrumb) on every public page: a `btn btn-ghost -ml-4` with a
+Lucide `arrow-left` and the word "Back", which goes to the previous page. It is shown only when that page is on this site
+(not on arrival from a search engine, in a new tab or without JavaScript). Not in admin, not printed.
+
 ### Footer
 *Restyled in Step 3.* `includes/footer.php`, a daisyUI `footer` on `bg-base-200` with `border-t border-base-300`. It stacks on a
 phone and sits in two columns from `sm` (`footer sm:footer-horizontal`). Column one is an "About this site" `footer-title`

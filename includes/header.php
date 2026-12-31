@@ -299,3 +299,24 @@ if (!empty($metaDescription)) {
 
     <?php // tabindex="-1" lets the skip link move focus here, so the next Tab continues from the page content. ?>
     <main id="main" tabindex="-1" class="focus:outline-none flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-10 w-full">
+<?php
+// Back button, for moving between linked pages (article, term, fact and so on) without losing your place. Not in admin,
+// which has its own navigation. It starts hidden and the script shows it only when the previous page is on this site,
+// so it never appears to someone arriving from a search engine, in a new tab or without JavaScript. The Navigation API
+// answers that directly; older browsers fall back to the referrer. The script sits straight after the button so it is
+// shown before the page is drawn (no jump). history.back() also returns you to where you had scrolled to.
+if (!str_contains($_SERVER['SCRIPT_NAME'] ?? '', '/admin/')):
+?>
+<div id="back-nav" class="print:hidden mb-2" hidden>
+    <button type="button" class="btn btn-ghost -ml-4"><?= icon('arrow-left', 'size-5') ?> Back</button>
+</div>
+<script>
+(function () {
+    var box = document.getElementById('back-nav');
+    var canGoBack = window.navigation ? navigation.canGoBack
+        : history.length > 1 && document.referrer.indexOf(location.origin + '/') === 0;
+    if (canGoBack) { box.hidden = false; }
+    box.querySelector('button').addEventListener('click', function () { history.back(); });
+})();
+</script>
+<?php endif; ?>

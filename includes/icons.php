@@ -3,6 +3,7 @@
 // Each value is the inside of a 24x24 stroked SVG; icon() in includes/icons-helper.php wraps it.
 return [
     'archive' => '<rect width="20" height="5" x="2" y="3" rx="1" /><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" /><path d="M10 12h4" />',
+    'arrow-left' => '<path d="m12 19-7-7 7-7" /><path d="M19 12H5" />',
     'arrow-right' => '<path d="M5 12h14" /><path d="m12 5 7 7-7 7" />',
     'calendar-days' => '<path d="M8 2v3" /><path d="M16 2v3" /><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="M8 13h.01" /><path d="M12 13h.01" /><path d="M16 13h.01" /><path d="M8 17h.01" /><path d="M12 17h.01" /><path d="M16 17h.01" />',
     'check' => '<path d="M20 6 9 17l-5-5" />',
