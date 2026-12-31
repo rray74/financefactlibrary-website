@@ -1,6 +1,6 @@
 # Article headings and meta titles: proposed changes (31 Dec 2026)
 
-Approved by Richard on 31 Dec 2026. Applied to the CSVs and imported on the local site; not yet on the server.
+Approved by Richard on 31 Dec 2026. Applied to the CSVs, and imported on the local site and on the server the same day.
 
 **The rule:** drop the country from the visible heading (H1) unless the meaning needs it or it is part of an official
 name; keep it in the meta title (the Google result title).
