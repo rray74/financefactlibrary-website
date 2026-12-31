@@ -17,4 +17,4 @@ The airline collects the tax from the passenger and passes it on to SARS. Operat
 ## Registering
 
 To register, operators, agents and charter companies go to the OR Tambo International Airport branch office of Customs and Excise. They then join SARS eFiling for the monthly APT201 return and payments.
-",International Air Travel Tax,South Africa charges Air Passenger Tax of {fact:za_apt_intl} per passenger on most international flights and {fact:za_apt_beln} to some neighbours. See who collects it and when.,,
+","South Africa Air Passenger Tax",South Africa charges Air Passenger Tax of {fact:za_apt_intl} per passenger on most international flights and {fact:za_apt_beln} to some neighbours. See who collects it and when.,,

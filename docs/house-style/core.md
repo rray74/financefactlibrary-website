@@ -86,8 +86,10 @@ The headline in search results.
 - Lead with what people search for: the subject's usual name, then
   `{tax_year}` if people search by year, then the headline figure as a
   placeholder if it's the answer they want.
-- Name the country if the subject isn't unique to it ("UK Minimum Wage",
-  but not "UK Personal Allowance").
+- Name the country ("UK Minimum Wage", "UK Personal Allowance"), because the
+  page heading usually doesn't. A region that already places it (Scotland,
+  England) is enough. If the headline figure won't fit as well, choose which
+  matters more to a searcher.
 - Example: `Carer's Allowance {tax_year}: {fact:ca_weekly_rate} a Week`
 - No clickbait, no "ultimate guide", no exclamation marks.
 

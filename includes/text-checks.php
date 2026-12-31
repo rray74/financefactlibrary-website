@@ -809,6 +809,21 @@ function placeholderUnitRepeats(string $text, array $facts): array
 }
 
 /**
+ * How a title names each country, or a region that places it. Used to check titles (decided 31 Dec 2026): the meta title
+ * (the search result headline) names the country, and an article's heading leaves it out.
+ */
+const TITLE_COUNTRY_PATTERNS = [
+    'GB' => '/\bUK\b|Britain|British|England|Scotland|Scottish|Wales|Welsh|Northern Ireland/',
+    'US' => '/\bUS\b|United States|America/',
+    'CA' => '/Canad/',
+    'AU' => '/Australia/',
+    'NZ' => '/\bNZ\b|New Zealand/',
+    'IE' => '/Ireland|Irish/',
+    'ZA' => '/South Africa/',
+    'SG' => '/Singapore/',
+];
+
+/**
  * House style rules checked exactly, on the text as typed (placeholders
  * not filled in). Returns a list of sentences, one per problem.
  *
@@ -872,6 +887,12 @@ function quickTextChecks(array $fields, array $facts, ?string $countryCode = nul
                 $notes[] = "$label: exactly $columnMax characters as typed, the most the page can hold, so it may have been cut off. "
                     . 'Check that it ends where you meant.';
             }
+        }
+
+        // --- The country in the meta title. The page heading usually doesn't name it, so the search result has to. ---
+        if ($field === 'meta_title' && isset(TITLE_COUNTRY_PATTERNS[$countryCode])
+            && !preg_match(TITLE_COUNTRY_PATTERNS[$countryCode], $text)) {
+            $notes[] = "$label: doesn't name the country (core.md section 3).";
         }
 
         // --- Typed numbers. ---

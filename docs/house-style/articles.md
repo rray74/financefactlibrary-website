@@ -23,8 +23,11 @@ Length, title and headings follow the searcher's question and what already ranks
 - **Length:** as long as the question needs and no longer. About 600 to 1,200 words is the usual range. Check the top results first
   (free) and match their depth where it helps the reader. Never pad to reach a count, and never walk through figures one by one.
 - **Title (h1):** the question or topic in the words people search, plain and specific. No "ultimate guide", no clickbait, no year
-  typed in (use `{tax_year}` if the query carries a year).
-- **Meta title:** about 42 characters or fewer before " | Finance Fact Library", as in core.md section 3. Lead with the query.
+  typed in (use `{tax_year}` if the query carries a year). Leave the country out ("Minimum wage, rest breaks and public
+  holiday pay"): the reader can see which section they are in. Keep it where the meaning needs it ("Do US citizens living
+  abroad pay US tax?"), where it is part of an official name (Canada Child Benefit), and keep regions (Scotland, England).
+- **Meta title:** about 42 characters or fewer before " | Finance Fact Library", as in core.md section 3. Lead with the query,
+  and name the country (UK, US, NZ, Canada and so on), unless a region already places it (Scotland, England).
 - **Meta description:** 140 to 155 characters, the answer in the first half. No "Learn about" or "Find out".
 - **Summary (shown under the title and on "Further reading" cards):** one sentence, 120 to 200 characters, no figures. It is the
   meta description if that is blank.

@@ -27,4 +27,4 @@ For AMT purposes, capital gains and qualified dividends keep the regular tax's s
 To see whether you might be caught by the AMT, look at the AMT line in the Instructions for Form 1040 and Form 1040-SR. People subject to it may have to file Form 6251 (Alternative Minimum Tax – Individuals) with their return.
 
 AMT paid in an earlier year can come back as a minimum tax credit against regular tax, in a year when you owe no AMT, if you are eligible. To claim it, you use Form 8801.
-",Alternative Minimum Tax {tax_year},The AMT exemption is {fact:us_amt_ex_s} for unmarried people and {fact:us_amt_ex_j} for joint filers in {tax_year}. See how the tax works and the credit for AMT paid before.,,
+","US Alternative Minimum Tax {tax_year}",The AMT exemption is {fact:us_amt_ex_s} for unmarried people and {fact:us_amt_ex_j} for joint filers in {tax_year}. See how the tax works and the credit for AMT paid before.,,

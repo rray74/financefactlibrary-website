@@ -25,4 +25,4 @@ Whether a child has special needs is decided by a state or Indian tribal governm
 ## Employer benefits and the form
 
 For tax year 2026, you can exclude up to {fact:us_adopt_excl} of benefits your employer paid under a written qualified adoption assistance program. You claim the exclusion before the credit, subtracting it from your expenses. Both go on Form 8839, Qualified Adoption Expenses, attached to your return.
-",Adoption Tax Credit {tax_year}: Up to {fact:us_adopt_max},"The Adoption Credit covers qualified adoption expenses up to {fact:us_adopt_max} per child for {tax_year}, with up to {fact:us_adopt_refund} refundable. See who qualifies and when to claim.",,
+","US Adoption Tax Credit {tax_year}","The Adoption Credit covers qualified adoption expenses up to {fact:us_adopt_max} per child for {tax_year}, with up to {fact:us_adopt_refund} refundable. See who qualifies and when to claim.",,

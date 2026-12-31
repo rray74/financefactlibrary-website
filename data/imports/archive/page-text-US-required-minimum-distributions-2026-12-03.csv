@@ -22,4 +22,4 @@ An excise tax of {fact:us_rmd_penalty} applies to the amount that should have be
 ## After an owner dies
 
 In the year of death, the RMD is whatever the owner still had to take. Afterwards the amount hinges on the designated beneficiary's characteristics.
-",Required Minimum Distributions at Age {fact:us_rmd_age},"Required minimum distributions generally start at age {fact:us_rmd_age}. See which accounts are covered, when they are due, and the {fact:us_rmd_penalty} excise tax for missing one.",,
+","US Required Minimum Distributions","Required minimum distributions generally start at age {fact:us_rmd_age}. See which accounts are covered, when they are due, and the {fact:us_rmd_penalty} excise tax for missing one.",,

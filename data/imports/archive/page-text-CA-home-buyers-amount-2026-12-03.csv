@@ -20,4 +20,4 @@ Eligibility for the disability tax credit lifts the first-time buyer condition, 
 When several eligible people share one home, for example spouses or joint buyers, each may claim a portion. The total claimed by everyone for that home cannot exceed the maximum for the year. If only one spouse or partner qualifies, the credit cannot be split. Only the person who qualifies claims it, and can claim the full amount.
 
 Supporting documents stay with you rather than going in with the return, so that you can produce them if the CRA later asks.
-",Home Buyers' Amount {tax_year}: {fact:ca_hba_max},"First-time home buyers can claim up to {fact:ca_hba_max} on line 31270. See what a qualifying home is, who is a first-time buyer and how couples split it.",,
+","Canada Home Buyers' Amount {tax_year}","First-time home buyers can claim up to {fact:ca_hba_max} on line 31270. See what a qualifying home is, who is a first-time buyer and how couples split it.",,

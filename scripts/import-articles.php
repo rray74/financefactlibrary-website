@@ -244,6 +244,14 @@ foreach ($rows as $row) {
             $warnings[] = preg_replace('/^Explanation:/', 'Body:', preg_replace('/^Intro:/', 'Summary:', $note));
         }
     }
+    // The heading leaves the country out (articles.md). A warning, not an error: an official name or the meaning may need it.
+    // Regions are fine in a heading, so England, Scotland and Wales are not counted here.
+    if ($country && isset(TITLE_COUNTRY_PATTERNS[$code])) {
+        $countryOnly = str_replace('|England|Scotland|Scottish|Wales|Welsh|Northern Ireland', '', TITLE_COUNTRY_PATTERNS[$code]);
+        if (preg_match($countryOnly, $title)) {
+            $warnings[] = 'the title (heading) names the country: keep it only for an official name or where the meaning needs it';
+        }
+    }
     $words = preg_match_all('/\S+/u', $body);
     $summaryLen = mb_strlen($summaryText);
     if ($summaryLen < 120 || $summaryLen > 200) { $warnings[] = "the summary is $summaryLen characters (the target is 120 to 200)"; }

@@ -18,4 +18,4 @@ Special statutory provisions set different limits in these four areas. The basel
 ## Where to look up a county
 
 FHFA publishes the limits for every county and county equivalent, along with a map, a description of how the limits are set, and a list of frequently asked questions. FHFA keeps the limits for earlier years on the same page.
-",Conforming Loan Limit {tax_year}: {fact:us_cll_base},"The baseline conforming loan limit for {tax_year} is {fact:us_cll_base} for one-unit properties, up to {fact:us_cll_ceiling} in high-cost areas. See how the FHFA sets it.",,
+","US Conforming Loan Limit {tax_year}","The baseline conforming loan limit for {tax_year} is {fact:us_cll_base} for one-unit properties, up to {fact:us_cll_ceiling} in high-cost areas. See how the FHFA sets it.",,

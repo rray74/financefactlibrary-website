@@ -25,4 +25,4 @@ The standard deduction is not available to everyone:
 - Most nonresident aliens and dual-status aliens, with exceptions in some cases
 - A person whose return covers fewer than 12 months because their accounting period changed
 - Estates, trusts, common trust funds, and partnerships
-",Standard Deduction {tax_year}: {fact:us_sd_single},The standard deduction for {tax_year} is {fact:us_sd_single} for single filers and {fact:us_sd_joint} for married couples filing jointly. See age add-ons and who cannot claim it.,,
+","US Standard Deduction {tax_year}",The standard deduction for {tax_year} is {fact:us_sd_single} for single filers and {fact:us_sd_joint} for married couples filing jointly. See age add-ons and who cannot claim it.,,

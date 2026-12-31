@@ -23,4 +23,4 @@ Contributions more than {fact:ca_rrsp_buffer} above your deduction limit general
 
 ## Tax inside the plan
 
-While the money stays in the plan, the income it earns is usually exempt from tax.",RRSP Contribution Limit {tax_year}: {fact:ca_rrsp_limit},The RRSP dollar limit is {fact:ca_rrsp_limit}. New room is {fact:ca_rrsp_pct} of earned income up to that. See how the limit is worked out and what over-contributing costs.,,
+While the money stays in the plan, the income it earns is usually exempt from tax.","Canada RRSP Limit {tax_year}: {fact:ca_rrsp_limit}",The RRSP dollar limit is {fact:ca_rrsp_limit}. New room is {fact:ca_rrsp_pct} of earned income up to that. See how the limit is worked out and what over-contributing costs.,,

@@ -22,4 +22,4 @@ Tax applies to what the employer contributes, called employer superannuation con
 When a temporary rate reduction applies, the employer must lower the employee's rate, and it can choose to match that lower figure with its own contribution. An employer can stop compulsory contributions for an employee who becomes eligible for New Zealand Superannuation, though some keep paying under an agreement.
 
 Where an employer and employee agree a total pay package, the employer's contribution must be paid on top unless the package already includes it. Take-home pay should not fall because of the compulsory contribution, and the employee must still receive at least the minimum wage without it.
-",KiwiSaver Contributions: {fact:nz_ks_default} Default Rate,"The KiwiSaver default employee rate is {fact:nz_ks_default} of pay, and an employer must add at least {fact:nz_ks_employer_min}. See the rate choices and how to change your rate.",,
+","NZ KiwiSaver Contributions","The KiwiSaver default employee rate is {fact:nz_ks_default} of pay, and an employer must add at least {fact:nz_ks_employer_min}. See the rate choices and how to change your rate.",,

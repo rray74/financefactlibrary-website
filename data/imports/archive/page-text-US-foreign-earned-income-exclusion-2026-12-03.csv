@@ -22,4 +22,4 @@ Pay for personal services you performed, such as wages, salaries, and profession
 ## Self-employment and the tax on what remains
 
 A self-employed person can claim the exclusion on foreign earned self-employment income. It reduces regular income tax but leaves self-employment tax unchanged. Instead of the housing exclusion, a self-employed person may be able to take the foreign housing deduction. Whatever income is left after the exclusion is taxed at the rates that would apply had you claimed none, using the Foreign Earned Income Tax Worksheet in the Form 1040 instructions.
-",Foreign Earned Income Exclusion {tax_year},"The foreign earned income exclusion is {fact:us_feie} for {tax_year}. See the two qualifying tests, the tax home rule, and which kinds of pay do not count.",,
+","US Foreign Earned Income Exclusion {tax_year}","The foreign earned income exclusion is {fact:us_feie} for {tax_year}. See the two qualifying tests, the tax home rule, and which kinds of pay do not count.",,

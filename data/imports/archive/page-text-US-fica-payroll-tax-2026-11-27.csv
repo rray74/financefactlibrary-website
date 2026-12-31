@@ -20,4 +20,4 @@ On your own return, the threshold depends on filing status: {fact:us_fica_addl_j
 ## Self-employed people pay both halves
 
 People who work for themselves pay the Social Security and Medicare taxes as self-employment tax instead of through an employer, and the same wage base applies.
-",FICA Payroll Tax: Rates and Wage Base,"Social Security tax is {fact:us_fica_ss_rate} and Medicare tax {fact:us_fica_medicare}, each paid by employee and employer. See the {tax_year} wage base and the Additional Medicare Tax.",,
+","US FICA Tax Rates and Wage Base","Social Security tax is {fact:us_fica_ss_rate} and Medicare tax {fact:us_fica_medicare}, each paid by employee and employer. See the {tax_year} wage base and the Additional Medicare Tax.",,

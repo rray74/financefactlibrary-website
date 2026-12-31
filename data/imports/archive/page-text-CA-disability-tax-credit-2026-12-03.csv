@@ -26,4 +26,4 @@ When the person's own tax is too low to use the whole amount, the unused part ca
 ## Fees for the application
 
 A medical practitioner may charge a fee for completing the form. That fee may be claimed as a medical expense on line 33099 or 33199.
-",Disability Tax Credit {tax_year}: {fact:ca_dtc_amount},"The {tax_year} disability amount is {fact:ca_dtc_amount}, plus {fact:ca_dtc_child} for under 18s. See who qualifies for the disability tax credit and how it can be transferred.",,
+","Canada Disability Tax Credit {tax_year}","The {tax_year} disability amount is {fact:ca_dtc_amount}, plus {fact:ca_dtc_child} for under 18s. See who qualifies for the disability tax credit and how it can be transferred.",,

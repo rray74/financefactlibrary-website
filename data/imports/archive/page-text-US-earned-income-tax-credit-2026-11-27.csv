@@ -18,4 +18,4 @@ Interest, dividends, pensions, Social Security, unemployment benefits, workers' 
 ## Which year the table covers
 
 The IRS tables show tax year {tax_year}, which is for returns filed in 2027. The IRS has announced that the maximum credit for tax year 2027 with three or more qualifying children rises, and that a revenue procedure holds the full table of credit amounts, income thresholds, and phase-outs for the later year.
-",Earned Income Tax Credit {tax_year}: Limits,The maximum Earned Income Tax Credit for {tax_year} is {fact:us_eitc_max3} with three or more children. See the income limits and the investment income cap for the year.,,
+","US Earned Income Tax Credit {tax_year}",The maximum Earned Income Tax Credit for {tax_year} is {fact:us_eitc_max3} with three or more children. See the income limits and the investment income cap for the year.,,

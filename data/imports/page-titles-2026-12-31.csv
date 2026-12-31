@@ -1,0 +1,163 @@
+jurisdiction_code,subject_slug,meta_title
+AU,age-pension,Australia Age Pension: {fact:au_age_pension_single}
+AU,age-pension-income-and-assets-tests,Australia Age Pension Means Tests
+AU,austudy,Austudy in Australia: Who Can Get It
+AU,capital-gains-tax-discount,Australia Capital Gains Tax Discount
+AU,carer-allowance,Australia Carer Allowance: {fact:au_ca_rate}
+AU,carer-payment,Australia Carer Payment: {fact:au_cp_single}
+AU,casual-employment-australia,Casual Employment Rights in Australia
+AU,child-care-subsidy,Australia Child Care Subsidy: Up to {fact:au_ccs_pct}
+AU,disability-support-pension,Australia Disability Pension: {fact:au_dsp_single}
+AU,division-293-tax,Australia Division 293 Tax: Who Pays It
+AU,downsizer-contribution,Australia Downsizer Super Contribution
+AU,family-tax-benefit,Australia Family Tax Benefit {tax_year}
+AU,financial-claims-scheme,Australia Deposit Guarantee: {fact:au_fcs_deposit_limit}
+AU,first-home-super-saver-scheme,First Home Super Saver in Australia
+AU,foreign-resident-tax-rates,Australia Foreign Resident Tax {tax_year}
+AU,help-loan-repayments,Australia HELP Repayments {tax_year}
+AU,instant-asset-write-off,Australia Instant Asset Write-Off Limit
+AU,low-income-super-tax-offset,LISTO: Low Income Super Offset Australia
+AU,low-income-tax-offset,Australia Low Income Tax Offset (LITO)
+AU,main-residence-exemption,Australia Main Residence CGT Exemption
+AU,maximum-weekly-hours-australia,Australia Maximum Weekly Work Hours
+AU,medicare-levy,Australia Medicare Levy {tax_year}
+AU,medicare-levy-surcharge,Medicare Levy Surcharge Australia {tax_year}
+AU,notice-of-termination,Notice of Termination in Australia
+AU,parenting-payment,Australia Parenting Payment: {fact:au_pp_single}
+AU,pensioner-concession-card,Australia Pensioner Concession Card
+AU,rent-assistance,Rent Assistance in Australia
+AU,super-co-contribution,Australia Super Co-Contribution {tax_year}
+AU,super-contribution-age-limits,Australia Super Contribution Age Limits
+AU,super-contribution-caps,Australia Super Contribution Caps {tax_year}
+AU,super-pension-minimum-payments,Australia Super Pension Minimum Payments
+AU,tax-on-super-lump-sums,Australia Tax on Super Lump Sums by Age
+AU,tax-free-threshold,Australia Tax-Free Threshold {tax_year}
+AU,transfer-balance-cap,Australia Transfer Balance Cap {tax_year}
+AU,youth-allowance-students-and-apprentices,Youth Allowance in Australia
+CA,oas-allowance,Canada OAS Allowance: Up to {fact:ca_allow_max}
+CA,allowance-for-the-survivor,Canada Survivor Allowance: {fact:ca_afs_max}
+CA,cpp-retirement-pension,Canada CPP Pension: Up to {fact:ca_cppr_max}
+CA,cdic-deposit-insurance,Canada CDIC Limit: {fact:ca_cdic_limit}
+CA,child-care-expenses-deduction,Canada Child Care Deduction {tax_year}
+CA,cpp-death-benefit,Canada CPP Death Benefit: {fact:ca_cppdb_max}
+CA,cpp-disability-benefit,Canada CPP Disability: Up to {fact:ca_cppd_max}
+CA,cpp-survivors-pension,Canada CPP Survivor's Pension Amounts
+CA,disability-tax-credit,Canada Disability Tax Credit {tax_year}
+CA,ei-caregiving-benefits,Canada EI Caregiving Benefits
+CA,ei-maternity-and-parental-benefits,Canada EI Parental: {fact:ca_eimp_max} a Week
+CA,ei-sickness-benefits,Canada EI Sickness Benefits: {fact:ca_eis_weeks}
+CA,federal-annual-vacation,Federal Vacation Entitlement in Canada
+CA,federal-bereavement-leave,Canada Federal Bereavement Leave
+CA,federal-general-holidays,Canada Federal General Holidays
+CA,federal-hours-of-work-and-overtime,Canada Federal Overtime Pay Rules
+CA,federal-medical-leave,Canada Federal Medical Leave
+CA,home-buyers-amount,Canada Home Buyers' Amount {tax_year}
+CA,lifetime-capital-gains-exemption,Canada Capital Gains Exemption {tax_year}
+CA,medical-expense-tax-credit,Canada Medical Expense Tax Credit
+CA,pension-income-amount,Canada Pension Income Amount {tax_year}
+CA,registered-disability-savings-plan,Canada RDSP Contribution Limit
+CA,rrsp-contribution-limit,Canada RRSP Limit {tax_year}: {fact:ca_rrsp_limit}
+CA,rrif-minimum-withdrawal,Canada RRIF Minimum Withdrawal by Age
+CA,tfsa-contribution-limit,Canada TFSA Limit {tax_year}: {fact:ca_tfsa_limit}
+GB,approved-mileage-rates,UK Mileage Rates: {fact:amap_car_first_10000}
+GB,auto-enrolment-pension,UK Auto-Enrolment {tax_year}
+GB,bank-of-england-base-rate,UK Bank of England Base Rate and History
+GB,buy-to-let-mortgage-rates,UK Buy-to-Let Mortgage Rates
+GB,buying-your-first-home,UK First-Time Buyer Stamp Duty
+GB,carers-allowance,UK Carer's Allowance: {fact:ca_weekly_rate} a Week
+GB,cash-isa-allowance,UK Cash ISA Allowance {tax_year}
+GB,child-benefit,UK Child Benefit Rates {tax_year}
+GB,corporation-tax-rates,UK Corporation Tax Rates {tax_year}
+GB,deposit-protection-fscs,UK FSCS Protection: {fact:fscs_deposit_limit}
+GB,dividend-tax-rates,UK Dividend Tax Rates {tax_year}
+GB,employee-national-insurance,UK Employee National Insurance {tax_year}
+GB,employer-payroll-costs,UK Employer Payroll Costs {tax_year}
+GB,help-to-save,UK Help to Save: {fact:hts_bonus_rate} Bonus
+GB,income-tax-personal-allowance,UK Personal Allowance {tax_year}
+GB,income-tax-rates-and-bands,UK Income Tax Rates and Bands {tax_year}
+GB,inheritance-tax-gifts,UK Inheritance Tax on Gifts
+GB,inheritance-tax-thresholds,UK Inheritance Tax Thresholds and Rates
+GB,junior-isa-allowance,UK Junior ISA Allowance {tax_year}
+GB,lifetime-isa,UK Lifetime ISA Rules: {fact:lisa_bonus_rate} Bonus
+GB,making-tax-digital-income-tax,UK Making Tax Digital for Income Tax
+GB,marriage-allowance,UK Marriage Allowance {tax_year}
+GB,minimum-pension-age,UK Minimum Pension Age
+GB,nsandi-savings-rates,UK NS&I Savings Accounts and Bonds
+GB,pension-annual-allowance,UK Pension Annual Allowance {tax_year}
+GB,pension-credit,UK Pension Credit {tax_year}
+GB,pension-tax-relief,UK Pension Tax Relief {tax_year}
+GB,personal-savings-allowance,UK Personal Savings Allowance
+GB,pip-and-attendance-allowance,UK PIP and Attendance Allowance {tax_year}
+GB,premium-bonds,UK Premium Bonds Prize Rate and Odds
+GB,self-employed-national-insurance,UK Self-Employed NI {tax_year}
+GB,standard-variable-rate,UK Standard Variable Rate Mortgages
+GB,state-pension-age,UK State Pension Age by Date of Birth
+GB,state-pension-amount,UK State Pension: {fact:new_state_pension_full_weekly} a Week
+GB,statutory-holiday-entitlement,UK Statutory Holiday Entitlement
+GB,statutory-maternity-paternity-pay,UK Maternity and Paternity Pay {tax_year}
+GB,statutory-redundancy-pay,UK Statutory Redundancy Pay {tax_year}
+GB,statutory-sick-pay,UK Statutory Sick Pay {tax_year}
+GB,student-loan-repayment-thresholds,UK Student Loan Thresholds {tax_year}
+GB,tax-free-pension-lump-sum,UK Tax-Free Pension Lump Sum
+GB,trading-and-property-allowances,UK Trading and Property Allowances
+GB,universal-credit-rates,UK Universal Credit Rates {tax_year}
+IE,ecb-interest-rates,ECB Interest Rates and Ireland
+IE,one-parent-family-payment-ireland,Ireland One-Parent Family Payment
+NZ,acc-earners-levy,NZ ACC Earners' Levy {tax_year}
+NZ,kiwisaver-contributions,NZ KiwiSaver Contributions
+NZ,kiwisaver-first-home-withdrawal,NZ KiwiSaver First Home Withdrawal
+NZ,kiwisaver-government-contribution,NZ KiwiSaver Government Contribution
+NZ,kiwisaver-savings-suspension,NZ KiwiSaver Savings Suspension
+NZ,kiwisaver-moving-overseas,NZ KiwiSaver When Moving Overseas
+US,401k-contribution-limit,US 401(k) Limit {tax_year}: {fact:us_401k_limit}
+US,adoption-tax-credit,US Adoption Tax Credit {tax_year}
+US,alternative-minimum-tax,US Alternative Minimum Tax {tax_year}
+US,backup-withholding,US Backup Withholding: {fact:us_bw_rate} Flat Rate
+US,charitable-contribution-deduction,US Charitable Deduction Rules
+US,child-and-dependent-care-credit,US Child and Dependent Care Credit
+US,child-tax-credit,US Child Tax Credit {tax_year}: {fact:us_ctc_max}
+US,conforming-loan-limits,US Conforming Loan Limit {tax_year}
+US,early-retirement-withdrawal-penalty,US Early Retirement Withdrawal Penalty
+US,earned-income-tax-credit,US Earned Income Tax Credit {tax_year}
+US,education-tax-credits,US Education Tax Credits: AOTC and LLC
+US,estate-and-gift-tax-united-states,US Estate and Gift Tax Limits {tax_year}
+US,estimated-tax-payments,US Estimated Tax Underpayment Penalty
+US,family-and-medical-leave-act,US FMLA: {fact:us_fmla_leave_weeks} of Unpaid Leave
+US,fdic-deposit-insurance,US FDIC Insurance: {fact:us_fdic_standard} Limit
+US,federal-funds-rate,US Federal Funds Rate: Fed Target Range
+US,income-tax-rates-united-states,US Federal Income Tax Rates {tax_year}
+US,foreign-earned-income-exclusion,US Foreign Earned Income Exclusion {tax_year}
+US,home-office-deduction,US Home Office Deduction
+US,home-sale-gain-exclusion,US Home Sale Tax Exclusion
+US,hsa-contribution-limits,US HSA Contribution Limits {tax_year}
+US,ira-contribution-limits,US IRA Contribution Limits {tax_year}
+US,late-filing-and-payment-penalties,US Tax Late Filing and Payment Penalties
+US,medical-expense-deduction,US Medical Expense Deduction
+US,medicare-enrollment-periods,US Medicare Enrollment Periods
+US,medicare-late-enrollment-penalties,US Medicare Late Enrollment Penalties
+US,medicare-part-b-premium,US Medicare Part B Premium {tax_year}
+US,medicare-part-d-costs,US Medicare Part D Cap {tax_year}
+US,mortgage-interest-deduction,US Mortgage Interest Deduction Limit
+US,net-investment-income-tax,US Net Investment Income Tax: {fact:us_cg_niit_rate}
+US,qualified-business-income-deduction,US Qualified Business Income Deduction
+US,required-minimum-distributions,US Required Minimum Distributions
+US,savers-credit,US Saver's Match and Credit {tax_year}
+US,self-employment-tax-united-states,US Self-Employment Tax: Rates and Rules
+US,simple-ira-contribution-limits,US SIMPLE IRA Limit {tax_year}
+US,fica-payroll-tax,US FICA Tax Rates and Wage Base
+US,social-security-cola,US Social Security COLA: {fact:us_ss_cola}
+US,social-security-disability-sga,US Social Security SGA Limit {tax_year}
+US,social-security-earnings-test,US Social Security Earnings Test {tax_year}
+US,social-security-retirement-age,US Social Security Retirement Age
+US,standard-deduction-united-states,US Standard Deduction {tax_year}
+US,standard-mileage-rates,US IRS Mileage Rate: {fact:us_mile_business}
+US,student-loan-interest-deduction,US Student Loan Interest Deduction
+US,supplemental-security-income,US SSI Payment Amounts {tax_year}
+US,tax-filing-extensions,US Tax Filing Extension
+US,taxation-of-social-security-benefits,US Tax on Social Security Benefits
+US,tips-overtime-senior-deductions,"US Tips, Overtime and Senior Deductions"
+ZA,duty-free-allowances-travellers-south-africa,South Africa Duty-Free Allowances
+ZA,international-air-travel-tax-south-africa,South Africa Air Passenger Tax
+ZA,uif-illness-adoption-dependants-benefits-south-africa,South Africa UIF Illness and Adoption
+ZA,who-must-submit-a-tax-return-south-africa,Who Must Submit a Tax Return: South Africa
+ZA,withholding-taxes-non-residents-south-africa,South Africa Non-Resident Withholding Tax

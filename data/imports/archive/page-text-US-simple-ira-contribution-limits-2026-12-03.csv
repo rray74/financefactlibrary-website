@@ -18,4 +18,4 @@ Total contributions to each employee's SIMPLE IRA are limited, contributions are
 ## Withdrawals
 
 You can withdraw while still working, but the amount is included in income and carries a 10% additional tax if you are under age 59½. For withdrawals in the first two years of participation, that additional tax rises to 25%.
-",SIMPLE IRA Limit {tax_year}: {fact:us_simple_limit},"The SIMPLE IRA employee contribution limit is {fact:us_simple_limit} for {tax_year}, with catch-up amounts from age 50. See employer contributions and early withdrawal tax.",,
+","US SIMPLE IRA Limit {tax_year}","The SIMPLE IRA employee contribution limit is {fact:us_simple_limit} for {tax_year}, with catch-up amounts from age 50. See employer contributions and early withdrawal tax.",,

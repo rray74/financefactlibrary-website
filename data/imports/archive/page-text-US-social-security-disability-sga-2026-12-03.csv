@@ -18,4 +18,4 @@ After you become eligible for disability benefits, you can try returning to work
 ## Working while on disability
 
 Returning to work, or continuing to work, does not necessarily end your benefits, according to Social Security. After approval, changes to your work, income, and personal details must be reported, and Social Security periodically reviews whether the disability continues.
-",Social Security Disability SGA Limit {tax_year},"In {tax_year}, earning over {fact:us_sga_nonblind} a month ({fact:us_sga_blind} if blind) counts as substantial gainful activity for Social Security disability. See how work counts.",,
+","US Social Security SGA Limit {tax_year}","In {tax_year}, earning over {fact:us_sga_nonblind} a month ({fact:us_sga_blind} if blind) counts as substantial gainful activity for Social Security disability. See how work counts.",,

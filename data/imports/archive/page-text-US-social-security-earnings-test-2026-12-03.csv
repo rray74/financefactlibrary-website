@@ -22,4 +22,4 @@ Only wages from a job or, for the self-employed, net profit are counted, togethe
 ## Survivors benefits and work abroad
 
 Survivors benefits are tested against your full retirement age for retirement benefits, even where the survivors age is earlier. Working outside the United States is subject to different rules.
-",Social Security Earnings Test {tax_year},"Before full retirement age, Social Security withholds $1 for every $2 you earn above {fact:us_ret_earn_low} in {tax_year}. See the higher limit and what is counted.",,
+","US Social Security Earnings Test {tax_year}","Before full retirement age, Social Security withholds $1 for every $2 you earn above {fact:us_ret_earn_low} in {tax_year}. See the higher limit and what is counted.",,

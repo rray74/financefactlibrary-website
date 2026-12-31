@@ -27,4 +27,4 @@ Separate letters apply to staff based at designated special tax sites in Freepor
 
 An employer pays {fact:ni_employer_rate} on each employee's earnings above the Secondary Threshold of {fact:ni_secondary_threshold} a year, and there is no upper limit. Eligible employers can reduce the annual bill by up to the Employment Allowance of {fact:ni_employment_allowance}.
 
-Class 1A National Insurance is also due from employers on work expenses and benefits, as well as on some other lump sum payments, redundancy pay among them.",Employee National Insurance Rates {tax_year},"Employees pay {fact:ni_employee_main_rate} Class 1 National Insurance on earnings above {fact:ni_primary_threshold} a year, and employers also pay on top. How thresholds and categories work.",,
+Class 1A National Insurance is also due from employers on work expenses and benefits, as well as on some other lump sum payments, redundancy pay among them.","UK Employee National Insurance {tax_year}","Employees pay {fact:ni_employee_main_rate} Class 1 National Insurance on earnings above {fact:ni_primary_threshold} a year, and employers also pay on top. How thresholds and categories work.",,

@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-CA,when-do-you-have-to-register-for-gst-hst,When do you have to register for GST/HST?,"The small supplier limit, how the date you must register depends on how fast you passed it, voluntary registration and the rate to charge by province.",When Do You Have to Register for GST/HST?,"You must register once you stop being a small supplier, at more than {fact:ca_gst_small} in taxable sales. See when registration starts and which rate to charge.","Once your taxable sales go over {fact:ca_gst_small} you stop being a small supplier and have to register for GST/HST. If you sell only exempt supplies, you can't register.
+CA,when-do-you-have-to-register-for-gst-hst,When do you have to register for GST/HST?,"The small supplier limit, how the date you must register depends on how fast you passed it, voluntary registration and the rate to charge by province.","When to Register for GST/HST in Canada","You must register once you stop being a small supplier, at more than {fact:ca_gst_small} in taxable sales. See when registration starts and which rate to charge.","Once your taxable sales go over {fact:ca_gst_small} you stop being a small supplier and have to register for GST/HST. If you sell only exempt supplies, you can't register.
 
 ## When does registration start?
 

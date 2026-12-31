@@ -18,4 +18,4 @@ Recipients report wages and other income every month, along with any change to t
 ## Help while on SSI
 
 Programs such as the Supplemental Nutrition Assistance Program (SNAP) and Medicaid can help recipients with basic needs and costs.
-",SSI Payment Amounts {tax_year},The maximum federal SSI payment is {fact:us_ssi_ind} a month for an individual and {fact:us_ssi_couple} for a couple in {tax_year}. See who qualifies and how income reduces it.,,
+","US SSI Payment Amounts {tax_year}",The maximum federal SSI payment is {fact:us_ssi_ind} a month for an individual and {fact:us_ssi_couple} for a couple in {tax_year}. See who qualifies and how income reduces it.,,

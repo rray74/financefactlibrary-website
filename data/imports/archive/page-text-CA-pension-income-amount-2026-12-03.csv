@@ -18,4 +18,4 @@ Both spouses' line 31400 amounts follow Step 4 of Form T1032 where pension incom
 ## Where to enter it
 
 The federal amount is entered on line 31400. Special rules cover a claim on behalf of someone who has died.
-",Pension Income Amount {tax_year}: {fact:ca_pia_max},You can claim up to {fact:ca_pia_max} federally on line 31400 for eligible pension income in {tax_year}. See which income counts and how the provincial amounts differ.,,
+","Canada Pension Income Amount {tax_year}",You can claim up to {fact:ca_pia_max} federally on line 31400 for eligible pension income in {tax_year}. See which income counts and how the provincial amounts differ.,,

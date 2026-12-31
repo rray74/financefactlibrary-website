@@ -106,7 +106,7 @@ Two reviews happen, and the second only works because of the first.
 
 Also check:
 
-- Intro and meta description must not promise anything the headings don't cover. Meta description 140 to 155 characters, meta title 42 or fewer, counted with figures filled in.
+- Intro and meta description must not promise anything the headings don't cover. Meta description 140 to 155 characters, meta title 42 or fewer, counted with figures filled in. The meta title names the country (core.md section 3); an article heading leaves it out (articles.md).
 - Rate pages: no rate or odds in any field, not even as a placeholder, and nothing about rising or falling.
 - The near-copy result is clean.
 - Spelling: British for the UK (no Oxford comma), Macquarie for Australia.

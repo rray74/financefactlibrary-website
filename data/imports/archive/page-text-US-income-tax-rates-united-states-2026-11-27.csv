@@ -20,4 +20,4 @@ Figures for tax year {tax_year} are meant for returns filed in 2028, according t
 ## Some income is taxed differently
 
 Net capital gains are not taxed at these rates. A net capital gain is taxed on its own schedule: how much of it falls at 0% depends on your overall taxable income, and the remainder generally faces rates below the ordinary ones. Short-term gains are taxed as ordinary income.
-",Federal Income Tax Rates {tax_year},"See the federal income tax brackets for {tax_year}: where each rate starts for single filers and married couples filing jointly, and how marginal rates work.",,
+","US Federal Income Tax Rates {tax_year}","See the federal income tax brackets for {tax_year}: where each rate starts for single filers and married couples filing jointly, and how marginal rates work.",,

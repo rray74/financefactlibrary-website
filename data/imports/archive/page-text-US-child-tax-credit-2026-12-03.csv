@@ -28,4 +28,4 @@ The Credit for Other Dependents (ODC) covers dependents who cannot be used for t
 ## How to claim the credits
 
 On Form 1040 you list your children and other dependents, and Schedule 8812 goes with it to work out the credits. Claiming the Earned Income Tax Credit or the ACTC means the IRS holds your whole refund until mid-February at the earliest, not only the part tied to those credits.
-",Child Tax Credit {tax_year}: Up to {fact:us_ctc_max},"The Child Tax Credit is worth up to {fact:us_ctc_max} per child for {tax_year}, and up to {fact:us_ctc_refundable} is refundable. See who qualifies, the income limits and how to claim it.",,
+","US Child Tax Credit {tax_year}: {fact:us_ctc_max}","The Child Tax Credit is worth up to {fact:us_ctc_max} per child for {tax_year}, and up to {fact:us_ctc_refundable} is refundable. See who qualifies, the income limits and how to claim it.",,

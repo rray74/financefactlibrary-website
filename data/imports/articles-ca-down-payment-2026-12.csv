@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-CA,how-much-down-payment-do-you-need-in-canada,How much down payment do you need to buy a home in Canada?,"The minimum down payment by home price, when mortgage loan insurance applies, what it costs and where the deposit can come from.",How Much Down Payment Do You Need?,"The minimum down payment is {fact:ca_dp_low} on a home up to {fact:ca_dp_tier}, more on dearer ones. See the tiers, when mortgage insurance applies and what it costs.","Price decides the minimum, and it rises in steps.
+CA,how-much-down-payment-do-you-need-in-canada,"How much down payment do you need to buy a home?","The minimum down payment by home price, when mortgage loan insurance applies, what it costs and where the deposit can come from.","Minimum Down Payment on a Home in Canada","The minimum down payment is {fact:ca_dp_low} on a home up to {fact:ca_dp_tier}, more on dearer ones. See the tiers, when mortgage insurance applies and what it costs.","Price decides the minimum, and it rises in steps.
 
 | Purchase price | Minimum down payment |
 |---|---|

@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-ZA,how-do-tax-free-savings-accounts-work,How do tax-free savings accounts work in South Africa?,"What is tax free, the yearly and lifetime contribution limits, the penalty for going over, and how withdrawals and transfers count.",Tax-Free Savings Account Limits,You can put {fact:za_tfsa_annual} a year and {fact:za_tfsa_lifetime} in a lifetime into tax-free investments. See the penalty for going over and how your withdrawals count.,"Interest, dividends and capital gains earned inside a tax-free investment are not taxed. You can put in up to {fact:za_tfsa_annual} a year, and {fact:za_tfsa_lifetime} over your lifetime.
+ZA,how-do-tax-free-savings-accounts-work,"How do tax-free savings accounts work?","What is tax free, the yearly and lifetime contribution limits, the penalty for going over, and how withdrawals and transfers count.","Tax-Free Savings Accounts: South Africa",You can put {fact:za_tfsa_annual} a year and {fact:za_tfsa_lifetime} in a lifetime into tax-free investments. See the penalty for going over and how your withdrawals count.,"Interest, dividends and capital gains earned inside a tax-free investment are not taxed. You can put in up to {fact:za_tfsa_annual} a year, and {fact:za_tfsa_lifetime} over your lifetime.
 
 ## How do the limits work?
 

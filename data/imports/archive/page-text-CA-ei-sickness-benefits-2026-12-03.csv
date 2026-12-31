@@ -26,4 +26,4 @@ Ask your employer first about any sick pay or short-term disability scheme it pr
 ## A supplement for lower-income families
 
 Families on lower incomes can get a supplement. It needs annual net family income of {fact:ca_eis_family} or less, a child under 18, and the Canada Child Benefit going to you or your spouse. It is added to your weekly payments automatically, and the total still cannot go above {fact:ca_eis_max} a week.
-",EI Sickness Benefits: Up to {fact:ca_eis_weeks},EI sickness benefits pay {fact:ca_eis_rate} of earnings up to {fact:ca_eis_max} a week for up to {fact:ca_eis_weeks} if you cannot work for medical reasons. See who qualifies and the paperwork.,,
+","Canada EI Sickness Benefits: {fact:ca_eis_weeks}",EI sickness benefits pay {fact:ca_eis_rate} of earnings up to {fact:ca_eis_max} a week for up to {fact:ca_eis_weeks} if you cannot work for medical reasons. See who qualifies and the paperwork.,,

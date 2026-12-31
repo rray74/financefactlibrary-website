@@ -24,4 +24,4 @@ To count as a qualified student loan, the money must have been borrowed only to 
 ## Form 1098-E and special cases
 
 Form 1098-E, Student Loan Interest Statement, is what the entity you paid is expected to send once your interest for the year reaches {fact:us_sli_form}. If you file Form 2555 or Form 4563, or you exclude income from sources inside Puerto Rico, Publication 970 has a separate worksheet for working out the deduction.
-",Student Loan Interest Deduction: {fact:us_sli_max},"You can deduct up to {fact:us_sli_max} of student loan interest without itemizing. See who qualifies, what a qualified loan is, and how income reduces it.",,
+","US Student Loan Interest Deduction","You can deduct up to {fact:us_sli_max} of student loan interest without itemizing. See who qualifies, what a qualified loan is, and how income reduces it.",,

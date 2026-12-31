@@ -14,4 +14,4 @@ Extra Help pays plan premiums and other drug costs for people with limited incom
 ## Joining a drug plan
 
 A drug plan can be joined with just Part A or just Part B. A Part D late enrollment penalty is avoided by having drug coverage from the time you first get Medicare and by keeping any gap in creditable drug coverage (similar in value to Part D) under {fact:us_mcr_d_days}.
-",Medicare Part D Out-of-Pocket Limit {tax_year},Medicare drug coverage (Part D) has a yearly limit on what you pay out of pocket: {fact:us_mcr_d_oop} in {tax_year}. See what else varies by plan and how Extra Help works.,,
+","US Medicare Part D Cap {tax_year}",Medicare drug coverage (Part D) has a yearly limit on what you pay out of pocket: {fact:us_mcr_d_oop} in {tax_year}. See what else varies by plan and how Extra Help works.,,

@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-SG,what-leave-do-part-time-employees-get,What leave do part-time employees get in Singapore?,"Paid annual, sick and hospitalisation leave for part-timers, how hours are worked out, encashing leave and parental leave entitlements.",Part-Time Employee Leave Rights,Part-timers covered by the Employment Act get paid leave in proportion to their hours after {fact:sg_pt_service}. See how the hours are worked out and encashed.,"Part-time employees covered by the Employment Act get paid annual, sick and hospitalisation leave, in proportion to their hours. You qualify for annual leave after {fact:sg_pt_service} in the job.
+SG,what-leave-do-part-time-employees-get,"What leave do part-time employees get?","Paid annual, sick and hospitalisation leave for part-timers, how hours are worked out, encashing leave and parental leave entitlements.","Part-Time Leave Rights in Singapore",Part-timers covered by the Employment Act get paid leave in proportion to their hours after {fact:sg_pt_service}. See how the hours are worked out and encashed.,"Part-time employees covered by the Employment Act get paid annual, sick and hospitalisation leave, in proportion to their hours. You qualify for annual leave after {fact:sg_pt_service} in the job.
 
 ## How is leave worked out?
 

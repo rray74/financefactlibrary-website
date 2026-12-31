@@ -22,4 +22,4 @@ For {tax_year}, the first {fact:us_gift_annual} of gifts to any one person is le
 ## Who files what
 
 US citizens and residents report gifts on Form 709, and estates of citizens and residents use Form 706. For gift tax, residency is closer to domicile, so a person can be a US resident for income tax and still be a nonresident for gift tax. A green card is not conclusive. People who are neither citizens nor residents use Form 709-NA for gifts of US real or tangible property, and Form 706-NA for estates.
-",Estate and Gift Tax Exclusions {tax_year},"The basic estate tax exclusion is {fact:us_estate_exclusion} for {tax_year}, and the annual gift exclusion is {fact:us_gift_annual}. See who must file, and how gifts count toward the limits.",,
+","US Estate and Gift Tax Limits {tax_year}","The basic estate tax exclusion is {fact:us_estate_exclusion} for {tax_year}, and the annual gift exclusion is {fact:us_gift_annual}. See who must file, and how gifts count toward the limits.",,

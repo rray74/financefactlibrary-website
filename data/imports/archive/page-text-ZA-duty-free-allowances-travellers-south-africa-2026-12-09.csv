@@ -20,4 +20,4 @@ Anything over a limit is charged full duty and VAT. The consumables allowance si
 ## Travellers from Southern African Customs Union countries
 
 Customs duties do not apply to arrivals from Southern African Customs Union countries. They also get VAT relief on goods up to {fact:za_df_sacu_vat}, once in the cycle, after at least {fact:za_df_hours} away.
-",Duty-Free Allowances for Travellers,Travellers to South Africa can bring in goods worth {fact:za_df_value} duty and VAT free. See the flat rate for extra goods and the limits on tobacco and alcohol.,,
+","South Africa Duty-Free Allowances",Travellers to South Africa can bring in goods worth {fact:za_df_value} duty and VAT free. See the flat rate for extra goods and the limits on tobacco and alcohol.,,

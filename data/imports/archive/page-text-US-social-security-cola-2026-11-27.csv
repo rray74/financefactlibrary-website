@@ -16,4 +16,4 @@ Social Security tax applies only to earnings up to an annual limit, the contribu
 ## Quarters of coverage
 
 Social Security uses quarters of coverage, also known as credits, to decide if a worker is insured. For {tax_year}, one quarter of coverage takes {fact:us_ss_qc} in earnings. However much you earn, you cannot get more than four quarters of coverage in a year. Since 1978 the figure has moved on its own each year, tracking the national average wage index.
-",Social Security COLA: {fact:us_ss_cola} Increase,"Social Security benefits rise {fact:us_ss_cola} with the cost-of-living adjustment. See how COLAs are calculated, the taxable maximum, and quarters of coverage.",,
+","US Social Security COLA: {fact:us_ss_cola}","Social Security benefits rise {fact:us_ss_cola} with the cost-of-living adjustment. See how COLAs are calculated, the taxable maximum, and quarters of coverage.",,

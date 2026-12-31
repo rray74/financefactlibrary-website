@@ -18,4 +18,4 @@ Roughly 99% of beneficiaries pay no Part A premium, because the Social Security 
 ## The Part A hospital deductible
 
 If you are admitted to the hospital, the Part A deductible is {fact:us_mc_parta_deductible}. You pay it once per benefit period, and it takes care of your share for the first 60 days of covered hospital care. Daily coinsurance applies after that, including for days 61 through 90 and for lifetime reserve days.
-",Medicare Part B {tax_year}: {fact:us_mc_partb_premium} a Month,"The standard Medicare Part B premium is {fact:us_mc_partb_premium} a month in {tax_year}, with a {fact:us_mc_partb_deductible} deductible. See the Part A costs and the income-related surcharges.",,
+","US Medicare Part B Premium {tax_year}","The standard Medicare Part B premium is {fact:us_mc_partb_premium} a month in {tax_year}, with a {fact:us_mc_partb_deductible} deductible. See the Part A costs and the income-related surcharges.",,

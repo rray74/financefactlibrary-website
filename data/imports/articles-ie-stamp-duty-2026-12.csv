@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-IE,how-much-stamp-duty-on-a-home-in-ireland,How much is stamp duty when you buy a home in Ireland?,"The stamp duty rates on homes, the different treatment of apartments and bulk purchases, who has to pay, and how a return is filed.",Stamp Duty on a Home in Ireland,"Stamp duty on a home is {fact:ie_sd_res_rate1} up to {fact:ie_sd_res_t1}, with higher rates above. See the rates for apartments and bulk purchases, and who has to pay the duty.","Stamp duty on a home is {fact:ie_sd_res_rate1} of the price up to {fact:ie_sd_res_t1}. Higher rates apply only to the part above that.
+IE,how-much-stamp-duty-on-a-home-in-ireland,"How much is stamp duty when you buy a home?","The stamp duty rates on homes, the different treatment of apartments and bulk purchases, who has to pay, and how a return is filed.",Stamp Duty on a Home in Ireland,"Stamp duty on a home is {fact:ie_sd_res_rate1} up to {fact:ie_sd_res_t1}, with higher rates above. See the rates for apartments and bulk purchases, and who has to pay the duty.","Stamp duty on a home is {fact:ie_sd_res_rate1} of the price up to {fact:ie_sd_res_t1}. Higher rates apply only to the part above that.
 
 ## What are the rates?
 

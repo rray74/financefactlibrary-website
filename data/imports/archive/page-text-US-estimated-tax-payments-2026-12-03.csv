@@ -24,4 +24,4 @@ The law lets the IRS waive the penalty in two situations:
 - You retired at 62 or older, or became disabled, in the year of the payments or the year before, and the shortfall had a reasonable cause rather than willful neglect
 
 The Instructions for Form 2210 and the IRS Penalties page give the detail.
-",Estimated Tax Underpayment Penalty,"You generally avoid the estimated tax penalty by owing under {fact:us_est_floor}, or paying {fact:us_est_current_pct} of the year's tax or {fact:us_est_prior_pct} of the prior year's. See exceptions.",,
+","US Estimated Tax Underpayment Penalty","You generally avoid the estimated tax penalty by owing under {fact:us_est_floor}, or paying {fact:us_est_current_pct} of the year's tax or {fact:us_est_prior_pct} of the prior year's. See exceptions.",,

@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-ZA,how-much-transfer-duty-do-you-pay,How much transfer duty do you pay on property?,"The transfer duty bands, the value below which nothing is payable, who pays, when it is due and when VAT applies instead.",Transfer Duty Rates and Bands,"No transfer duty is due on property up to {fact:za_td_b0_top}, and rates rise to {fact:za_td_r5} above that. See each band, who pays the duty and when it has to be paid.","Transfer duty is a tax on acquiring property, paid by the person who receives it. Nothing is due on a value up to {fact:za_td_b0_top}. Above that, each rate applies to the part of the value inside its band.
+ZA,how-much-transfer-duty-do-you-pay,How much transfer duty do you pay on property?,"The transfer duty bands, the value below which nothing is payable, who pays, when it is due and when VAT applies instead.","Transfer Duty Rates in South Africa","No transfer duty is due on property up to {fact:za_td_b0_top}, and rates rise to {fact:za_td_r5} above that. See each band, who pays the duty and when it has to be paid.","Transfer duty is a tax on acquiring property, paid by the person who receives it. Nothing is due on a value up to {fact:za_td_b0_top}. Above that, each rate applies to the part of the value inside its band.
 
 ## What are the bands?
 

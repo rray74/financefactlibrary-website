@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-ZA,withholding-tax-for-non-residents,What tax is withheld from payments to non-residents?,"The withholding taxes on royalties and interest paid from South Africa to foreign persons, and the charge on visiting entertainers.",Withholding Tax on Non-Residents,"Royalties paid to a foreign person carry {fact:za_wt_royalty} withholding tax. See the charges on interest and entertainers, exemptions and when SARS is paid.","When certain South African income is paid to a foreign person, the payer holds back tax and sends it to SARS. The foreign person is the one liable for it.
+ZA,withholding-tax-for-non-residents,What tax is withheld from payments to non-residents?,"The withholding taxes on royalties and interest paid from South Africa to foreign persons, and the charge on visiting entertainers.","Non-Resident Withholding Tax South Africa","Royalties paid to a foreign person carry {fact:za_wt_royalty} withholding tax. See the charges on interest and entertainers, exemptions and when SARS is paid.","When certain South African income is paid to a foreign person, the payer holds back tax and sends it to SARS. The foreign person is the one liable for it.
 
 ## What are the rates?
 

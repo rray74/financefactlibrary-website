@@ -16,4 +16,4 @@ Employees in SIMPLE retirement accounts can generally contribute {fact:us_simple
 ## Where the figures come from
 
 Most retirement limits are adjusted each year for inflation, and the IRS announces them in a notice that covers all the cost-of-living adjustments for pension plans and other retirement items. IRA limits are on their own page. The 401(k) topic page the IRS maintains states only the earlier year's limit, so check the date before relying on it.
-",401(k) Limit {tax_year}: {fact:us_401k_limit},"Employees can defer up to {fact:us_401k_limit} into a 401(k) in {tax_year}, plus catch-up amounts. See the matching limits for 403(b), 457, TSP, and SIMPLE plans.",,
+","US 401(k) Limit {tax_year}: {fact:us_401k_limit}","Employees can defer up to {fact:us_401k_limit} into a 401(k) in {tax_year}, plus catch-up amounts. See the matching limits for 403(b), 457, TSP, and SIMPLE plans.",,

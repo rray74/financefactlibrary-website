@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-SG,what-is-the-retirement-age-in-singapore,What is the retirement age in Singapore?,"The minimum retirement age by birth date, the duty to offer re-employment, who is eligible and the payment if there is no job to offer.",Retirement and Re-employment Age,"The minimum retirement age is {fact:sg_ret_age} and re-employment runs to {fact:sg_reemp_age}, with lower retirement ages for some. See who is eligible for re-employment.","The minimum retirement age is {fact:sg_ret_age}, and employers must offer eligible employees re-employment up to {fact:sg_reemp_age} of age. An employer can't dismiss someone because of their age.
+SG,what-is-the-retirement-age-in-singapore,"What is the retirement age?","The minimum retirement age by birth date, the duty to offer re-employment, who is eligible and the payment if there is no job to offer.","Retirement Age in Singapore","The minimum retirement age is {fact:sg_ret_age} and re-employment runs to {fact:sg_reemp_age}, with lower retirement ages for some. See who is eligible for re-employment.","The minimum retirement age is {fact:sg_ret_age}, and employers must offer eligible employees re-employment up to {fact:sg_reemp_age} of age. An employer can't dismiss someone because of their age.
 
 ## Does your birth date matter?
 

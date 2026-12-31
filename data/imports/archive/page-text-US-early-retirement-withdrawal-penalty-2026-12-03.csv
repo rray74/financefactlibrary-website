@@ -31,4 +31,4 @@ IRAs also allow a first-home purchase of up to {fact:us_ew_home}, qualified high
 ## Reporting the tax
 
 Put the tax on Schedule 2 of Form 1040. Form 5329 is also required unless Form 1099-R already shows code 1 in its distribution code box. The extra tax can leave your withholding short, so estimated tax payments may be needed.
-",Early Retirement Withdrawal Penalty: {fact:us_ew_pct},Taking money from an IRA or workplace plan before age {fact:us_ew_age} generally triggers a {fact:us_ew_pct} additional tax. See the main exceptions and how it is reported.,,
+","US Early Retirement Withdrawal Penalty",Taking money from an IRA or workplace plan before age {fact:us_ew_age} generally triggers a {fact:us_ew_pct} additional tax. See the main exceptions and how it is reported.,,

@@ -18,4 +18,4 @@ To contribute, you need to be covered by a high deductible health plan. For {tax
 ## Other items in the same procedure
 
 The revenue procedure also sets a maximum monthly fee limit for direct primary care service arrangements and the maximum amount that can be newly made available for excepted benefit health reimbursement arrangements. Neither is covered here.
-",HSA Contribution Limits {tax_year},HSA contribution limits for {tax_year} are {fact:us_hsa_self} for self-only coverage and {fact:us_hsa_family} for family coverage. See the HDHP deductible and out-of-pocket rules.,,
+","US HSA Contribution Limits {tax_year}",HSA contribution limits for {tax_year} are {fact:us_hsa_self} for self-only coverage and {fact:us_hsa_family} for family coverage. See the HDHP deductible and out-of-pocket rules.,,

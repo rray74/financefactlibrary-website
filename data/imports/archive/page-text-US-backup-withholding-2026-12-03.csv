@@ -27,4 +27,4 @@ To stop backup withholding, you need to fix whatever caused it. That can mean gi
 ## Claiming the amount withheld
 
 Backup withholding shown on your Form 1099 counts as federal income tax withheld, and you claim it on the return for the year the income was received. A partnership or S corporation cannot claim it: the partners and shareholders report their shares on their own returns, and the amounts are not refundable to the entity.
-",Backup Withholding: {fact:us_bw_rate} Flat Rate,Backup withholding takes a flat {fact:us_bw_rate} from certain payments if you give no correct taxpayer ID or underreport interest. See the triggers and how to stop it.,,
+","US Backup Withholding: {fact:us_bw_rate} Flat Rate",Backup withholding takes a flat {fact:us_bw_rate} from certain payments if you give no correct taxpayer ID or underreport interest. See the triggers and how to stop it.,,

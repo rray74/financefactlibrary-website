@@ -26,4 +26,4 @@ To count as joint, an account needs living people as co-owners, equal rights to 
 Each trust owner is insured for {fact:us_fdic_trust_per_beneficiary} per eligible beneficiary, up to {fact:us_fdic_trust_max} once five or more are named. Since April 1, 2024, this has applied to every trust account, whenever it was opened. It covers payable-on-death accounts, formal revocable trusts, and irrevocable trusts held at the same bank.
 
 A living person, a charity, or a nonprofit that qualifies under IRS rules can be an eligible beneficiary. If you name the same beneficiary on several of your trust accounts, that person counts once. You can name more than five, but coverage never goes above the maximum.
-",FDIC Deposit Insurance: {fact:us_fdic_standard} Limit,"FDIC deposit insurance covers {fact:us_fdic_standard} per depositor, per bank, per ownership category. See what is covered, how categories work, and trust limits.",,
+","US FDIC Insurance: {fact:us_fdic_standard} Limit","FDIC deposit insurance covers {fact:us_fdic_standard} per depositor, per bank, per ownership category. See what is covered, how categories work, and trust limits.",,

@@ -24,4 +24,4 @@ If there is an estate, the application comes from its executor (named in the wil
 3. The next of kin.
 
 Payment typically arrives 6 to 12 weeks after Service Canada has a completed application. The survivor's pension and benefits for children under 25 may be available as well.
-",CPP Death Benefit: Up to {fact:ca_cppdb_max},The CPP death benefit is a one-time payment of up to {fact:ca_cppdb_max}: a basic {fact:ca_cppdb_basic} plus a possible {fact:ca_cppdb_topup} top-up. See who qualifies and who applies.,,
+","Canada CPP Death Benefit: {fact:ca_cppdb_max}",The CPP death benefit is a one-time payment of up to {fact:ca_cppdb_max}: a basic {fact:ca_cppdb_basic} plus a possible {fact:ca_cppdb_topup} top-up. See who qualifies and who applies.,,

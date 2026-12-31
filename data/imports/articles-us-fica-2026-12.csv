@@ -1,5 +1,5 @@
 country,slug,title,summary,meta_title,meta_description,body,source_list,related_pages,status
-US,what-is-fica-tax,"What is FICA tax, and how much comes out of your pay?","The Social Security and Medicare taxes taken from wages, what your employer pays, the wage base, the extra Medicare tax, and self-employment.",What Is FICA Tax on Your Paycheck?,"FICA takes {fact:us_fica_ss_rate} for Social Security and {fact:us_fica_medicare} for Medicare from wages. See the wage base, the employer's share and the extra Medicare tax rate.","FICA stands for the Federal Insurance Contributions Act. It is the tax that funds Social Security and Medicare, taken from wages alongside federal income tax.
+US,what-is-fica-tax,"What is FICA tax, and how much comes out of your pay?","The Social Security and Medicare taxes taken from wages, what your employer pays, the wage base, the extra Medicare tax, and self-employment.","What Is FICA Tax on a US Paycheck?","FICA takes {fact:us_fica_ss_rate} for Social Security and {fact:us_fica_medicare} for Medicare from wages. See the wage base, the employer's share and the extra Medicare tax rate.","FICA stands for the Federal Insurance Contributions Act. It is the tax that funds Social Security and Medicare, taken from wages alongside federal income tax.
 
 ## What are the rates?
 

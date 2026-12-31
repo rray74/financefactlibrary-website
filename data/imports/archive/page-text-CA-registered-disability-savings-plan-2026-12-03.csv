@@ -24,4 +24,4 @@ If the plan is closed, stops being an RDSP or the beneficiary dies, the grants a
 ## If the beneficiary loses Disability Tax Credit approval
 
 The plan holder can close the plan or keep it open. If it stays open, money can still be withdrawn, but no further contributions, grants or bonds can be paid in. Grants and bonds are not repaid just because the approval was lost.
-",RDSP: {fact:ca_rdsp_contrib_life} Lifetime Contribution Limit,You can contribute up to {fact:ca_rdsp_contrib_life} to an RDSP over a lifetime and get up to {fact:ca_rdsp_grant_life} in government grants. See who qualifies and the repayment rules.,,
+","Canada RDSP Contribution Limit",You can contribute up to {fact:ca_rdsp_contrib_life} to an RDSP over a lifetime and get up to {fact:ca_rdsp_grant_life} in government grants. See who qualifies and the repayment rules.,,

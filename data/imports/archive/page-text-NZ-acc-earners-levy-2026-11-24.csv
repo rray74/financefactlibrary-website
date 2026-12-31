@@ -10,4 +10,4 @@ The levy is a set percentage of what you earn, and the percentage is fixed for e
 ## It sits on top of income tax
 
 Because the levy is deducted with PAYE, it adds to the income tax taken from your pay. IRD's PAYE table shows the combined deduction for each band, and the levy stops being added once earnings pass the ceiling. The levy is separate from the tax rates themselves.
-",ACC Earners' Levy {tax_year}: {fact:nz_acc_rate},"The ACC earners' levy is {fact:nz_acc_rate} of earnings, up to {fact:nz_acc_max_earn} a year. See who pays it, how it is collected through PAYE and the maximum payable.",,
+","NZ ACC Earners' Levy {tax_year}","The ACC earners' levy is {fact:nz_acc_rate} of earnings, up to {fact:nz_acc_max_earn} a year. See who pays it, how it is collected through PAYE and the maximum payable.",,

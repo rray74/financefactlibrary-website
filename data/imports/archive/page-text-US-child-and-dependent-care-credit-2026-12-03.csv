@@ -27,4 +27,4 @@ The provider is identified on Form 2441 (Child and Dependent Care Expenses), wit
 ## Employer benefits reduce the expenses you can use
 
 Employees can exclude up to {fact:us_cdcc_exclusion} of dependent care benefits from their income. The same expenses cannot count toward both the credit and the exclusion, and excluded benefits generally lower the expenses available for the credit.
-",Child and Dependent Care Credit: Up to {fact:us_cdcc_rate_max},"The Child and Dependent Care Credit covers up to {fact:us_cdcc_rate_max} of care costs, on up to {fact:us_cdcc_expenses_one} for one person. See who qualifies and which care providers count.",,
+","US Child and Dependent Care Credit","The Child and Dependent Care Credit covers up to {fact:us_cdcc_rate_max} of care costs, on up to {fact:us_cdcc_expenses_one} for one person. See who qualifies and which care providers count.",,
