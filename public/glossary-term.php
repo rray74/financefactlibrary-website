@@ -26,8 +26,12 @@ $adjective = countryAdjective($country);
 $pages = getGlossaryTermPages((int) $term['id']);
 $relatedTerms = getGlossaryRelatedTerms($term);
 
-// "Personal Allowance: UK finance glossary" is the title; very long terms drop the suffix to stay under the limit.
+// "Personal Allowance: UK finance glossary" is the title. A long term drops "finance" first, so the title still names
+// the country; only a very long one drops the country too, to stay under the limit.
 $pageTitle = $term['term'] . ': ' . $adjective . ' finance glossary';
+if (mb_strlen($pageTitle) > 60) {
+    $pageTitle = $term['term'] . ': ' . $adjective . ' glossary';
+}
 if (mb_strlen($pageTitle) > 60) {
     $pageTitle = $term['term'] . ': glossary';
 }
