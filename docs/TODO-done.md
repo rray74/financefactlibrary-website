@@ -25,6 +25,8 @@
 - **Findings read against IRAS and fixed:** GST Registration (property traders' sales count, executive and non-executive directors, partnership businesses registered separately, heading; `b50407a`) and Late or Non-Filing (jail applies to the unpaid penalty or fine, return due immediately, heading; `8afcfa3`). 2-Year Fixed and Age Pension had style findings only (Age Pension near-copy check on the server: no findings).
 - **Super Guarantee Rate (AU):** published by the drip, never reviewed; claims read against the ATO page, all match, triage clean. Waiting for Richard's read.
 - **Lists:** Waiting for new figures 105 (30 Dec: 100; +5 South African grant figures on the Treasury PDF now counted). Needs reviewing 3. Held for review 19. Needs a look 3. Due for review 0. Couldn't be checked 0. The tax-year-ended sources (CRA, IRAS, IRS) show nothing new.
+- **Server steps:** pushed, both Singapore pages imported and recorded as handled (dry run first, both `fixed`; hidden drafts, no live check). Needs reviewing is now 1 (Super Guarantee Rate).
+- **Cost:** Console balance $2.33 (31 Dec), about three nights; top-up needed now.
 
 ### Done in Claude Code, 30 Dec 2026: four pages fixed, 20 Canadian figures to approve on 1 Jan, balance $2.95
 - **Morning state (read only):** `check-page-text` checked 5 pages (530 still to check). `check-sources` ended `error` with 62 failures: 21 held Canadian proposals (OAS, GIS, Allowances, CPP), the same five blocked sources as 29 Dec (saflii.org HTTP 403 twice, revenue.scot HTTP 429 three times) and one South African Treasury PDF that cannot be read. `send-alerts` emailed 48 new items at 08:00 (49 waiting in all; `alert_emails` row accepted). Nothing in the email was missed.
