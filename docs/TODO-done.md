@@ -26,6 +26,7 @@
 - **Super Guarantee Rate (AU):** published by the drip, never reviewed; claims read against the ATO page, all match, triage clean. Waiting for Richard's read.
 - **Lists:** Waiting for new figures 105 (30 Dec: 100; +5 South African grant figures on the Treasury PDF now counted). Needs reviewing 3. Held for review 19. Needs a look 3. Due for review 0. Couldn't be checked 0. The tax-year-ended sources (CRA, IRAS, IRS) show nothing new.
 - **Server steps:** pushed, both Singapore pages imported and recorded as handled (dry run first, both `fixed`; hidden drafts, no live check). Needs reviewing is now 1 (Super Guarantee Rate).
+- **Super Guarantee Rate (AU):** Richard read and approved, asking for the stamp; stamped 31 Dec ("was: never"). Needs reviewing 0.
 - **Cost:** Console balance $2.33 (31 Dec), about three nights; top-up needed now.
 
 ### Done in Claude Code, 30 Dec 2026: four pages fixed, 20 Canadian figures to approve on 1 Jan, balance $2.95
