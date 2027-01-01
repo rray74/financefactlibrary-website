@@ -6,7 +6,7 @@
 
 ## 3. What has been completed
 
-### 1 January 2027 (morning)
+### 1 January 2027
 
 - **Morning state:** all cron runs OK; `check-sources` 07:30 to 07:45, 20 proposals held, none unavailable (gov.ie 405 and legislation.gov.uk 503 counted as blocked). Alert email (60 new, 79 in all) matched the dashboard. Console balance $1.69.
 - **Lists:** Held for review 39 (31 Dec: 19; 20 Australian, 19 Canadian, all verified on the official pages today). Needs a look 40 (31 Dec: 3; the same 39 plus CareShield). Waiting for new figures 342 (31 Dec: 105; 256 are 2026 tax-year figures that expired overnight). Needs reviewing 5 (31 Dec: 0). Couldn't be checked 9. Due for review 0.
@@ -32,6 +32,9 @@
 - **Waiting rule changed and deployed:** a finished tax year's figure waits only until 30 days after the next year started, and the source check sends it to Needs a look sooner if the old figure leaves its page. Needs a look 17 (Canadian tax credit figures still showing 2025), Waiting 113, Held 0, Needs reviewing 0.
 - **Canadian credits:** seven figures updated to 2027 from CRA's indexation page, ten parked to 1 February (their pages still show 2025); Disability Tax Credit and capital gains exemption wording updated, plus the property capital gains guide. Imported on the server and the released income tax guide live-checked: Held 0, Needs a look 0, Waiting 113 (about 126 after the next check, when 3 Saver's and 10 Canadian dated figures return), Needs reviewing 4 (changed Canadian draft pages), Couldn't be checked 9.
 - **Canadian credit reviews:** Richard read and approved the four pages and the property capital gains guide and asked for the stamp; stamped 1 January (pages replacing 3 December dates; the guide had none after the change). Held 0, Needs a look 0, Needs reviewing 0, Waiting 113, Couldn't be checked 9.
+- **End of day:** dashboard went from Held 39, Needs a look 40, Waiting 342, Needs reviewing 5, Couldn't be checked 9 to Held 0, Needs a look 0, Waiting 113, Needs reviewing 0, Couldn't be checked 9. Anthropic balance $1.69 at 09:17 (about two nights): top-up due.
+- **Still open:** the Singapore pass salaries and childcare leave sentence (overdue, see `docs/TODO.md`); the unreleased Irish first-home guide to read (its review date was cleared); 8 January Irish welfare and New Zealand tenancy figures; 20 January Canadian rates; 1 February ten Canadian credit figures.
+- **Tomorrow:** about 126 Waiting expected after 07:30; first source check under the new finished-tax-year rule.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
 - **What:** `data/imports/glossary-ca-2026-12-batch4.csv`, committed `fa6ceaa`, pushed, dry run then imported on the server with `--reviewed` (50 new, 0 errors). Canada now has 101 terms, all reviewed. All 50 qualify for their own page and wait for `drip_glossary`.
