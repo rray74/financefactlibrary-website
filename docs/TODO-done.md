@@ -6,6 +6,14 @@
 
 ## 3. What has been completed
 
+### 1 January 2027 (morning)
+
+- **Morning state:** all cron runs OK; `check-sources` 07:30 to 07:45, 20 proposals held, none unavailable (gov.ie 405 and legislation.gov.uk 503 counted as blocked). Alert email (60 new, 79 in all) matched the dashboard. Console balance $1.69.
+- **Lists:** Held for review 39 (31 Dec: 19; 20 Australian, 19 Canadian, all verified on the official pages today). Needs a look 40 (31 Dec: 3; the same 39 plus CareShield). Waiting for new figures 342 (31 Dec: 105; 256 are 2026 tax-year figures that expired overnight). Needs reviewing 5 (31 Dec: 0). Couldn't be checked 9. Due for review 0.
+- **Fixed locally, awaiting push approval:** CPF retirement sums (payouts now split men and women) and CareShield 2027 figures; Premium Bonds, NS&I, Making Tax Digital and CPF LIFE findings.
+- **CPF payout note of 31 Dec:** committed and pushed, never imported on the server; no longer needed.
+- **Found:** an expired tax-year figure is not read by the AI step of `check-sources.php`, and `factWaitingUntil()` parks it until 31 January of the year after next. See `docs/TODO.md`.
+
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
 - **What:** `data/imports/glossary-ca-2026-12-batch4.csv`, committed `fa6ceaa`, pushed, dry run then imported on the server with `--reviewed` (50 new, 0 errors). Canada now has 101 terms, all reviewed. All 50 qualify for their own page and wait for `drip_glossary`.
 - **Terms:** capital gains (capital gain, capital loss, capital property, adjusted cost base, proceeds of disposition, outlays and expenses, taxable capital gain, allowable capital loss, net capital loss, disposition, fair market value, personal-use property, listed personal property, allowable business investment loss, depreciable property, common-law partner); registered accounts (TFSA contribution room, Canada Disability Savings Grant and Bond, RDSP holder, qualifying family member, qualified investment, prohibited investment); Employment Insurance (maternity, adoption, standard and extended parental, family supplement, compassionate care, family caregiver, end-of-life care, critically ill or injured person, sickness); mortgages (mortgage, principal, down payment, loan insurance premium, term, amortization period, fixed, variable, hybrid, open, closed, prepayment privilege, portable, assumable, collateral charge, standard charge, payment frequency).
