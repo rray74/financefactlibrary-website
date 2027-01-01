@@ -30,6 +30,7 @@
 - **US reviews:** Richard read and approved the four changed pages and two guides and asked for the stamp; stamped 1 January (pages replacing dates from 27 November to 3 December; guides had none after the change). Needs reviewing 1 (Supported Living Payment).
 - **Supported Living Payment search listing:** new meta title and description (flag: 103 impressions, 0 clicks, position 12); imported, live-checked and stamped (replacing 3 December). Held 0, Needs a look 0, Waiting 130, Needs reviewing 0, Couldn't be checked 9.
 - **Waiting rule changed and deployed:** a finished tax year's figure waits only until 30 days after the next year started, and the source check sends it to Needs a look sooner if the old figure leaves its page. Needs a look 17 (Canadian tax credit figures still showing 2025), Waiting 113, Held 0, Needs reviewing 0.
+- **Canadian credits:** seven figures updated to 2027 from CRA's indexation page, ten parked to 1 February (their pages still show 2025); Disability Tax Credit and capital gains exemption wording updated, plus the property capital gains guide. Imported on MAMP; server waiting on Richard.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
 - **What:** `data/imports/glossary-ca-2026-12-batch4.csv`, committed `fa6ceaa`, pushed, dry run then imported on the server with `--reviewed` (50 new, 0 errors). Canada now has 101 terms, all reviewed. All 50 qualify for their own page and wait for `drip_glossary`.
