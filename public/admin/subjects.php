@@ -184,7 +184,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
                 <?php foreach ($groupSubjects as $subject): ?>
                 <?php $introLength = textLength($subject['intro']); ?>
                 <tr class="align-top">
-                    <td>
+                    <td class="min-w-48">
                         <?php // The groups mix countries (UK and Canada Buying a Home sit together), so each page shows its own flag. ?>
                         <?= flag((string) $subject['country_code'], 'size-4 inline-block align-[-0.2em] mr-1.5') ?><a href="/admin/subject.php?id=<?= (int) $subject['id'] ?>" class="font-semibold link link-hover">
                             <?= e($subject['name']) ?>
@@ -192,8 +192,8 @@ include __DIR__ . '/../../includes/admin-nav.php';
                         <span class="block font-mono text-xs opacity-70"><?= e($subject['slug']) ?></span>
                     </td>
                     <td>
-                        <?php // Draft pages 404 publicly and retired ones 410, so make those stand out. ?>
-                        <span class="font-mono badge badge-sm whitespace-nowrap <?= $subject['status'] === 'published' ? 'badge-outline' : 'badge-error' ?>">
+                        <?php // Draft pages 404 publicly (waiting, so amber, as on Checks); retired ones answer 410 (red). ?>
+                        <span class="font-mono badge badge-sm whitespace-nowrap <?= $subject['status'] === 'published' ? 'badge-outline' : ($subject['status'] === 'draft' ? 'badge-warning' : 'badge-error') ?>">
                             <?= icon($subject['status'] === 'published' ? 'circle-check' : 'circle-dashed', 'size-3') ?><?= e($subject['status']) ?>
                         </span>
                     </td>

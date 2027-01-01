@@ -234,13 +234,33 @@ foreach ($categories as $category) {
         $topics[] = [$category, $groups, $pageCount];
     }
 }
+
+// Page address => rank in Google search (0 is best), used to pick the few links shown under each closed topic.
+$searchRank = array_flip(getSearchedPaths($country['url_prefix']));
 ?>
 <?php if ($topics): ?>
 <section class="mb-14">
     <h2 class="font-display text-2xl font-semibold border-b border-base-300 pb-2 mb-4">Browse by topic</h2>
     <div class="space-y-2">
         <?php foreach ($topics as [$category, $groups, $pageCount]): ?>
-        <details class="collapse collapse-arrow border border-base-300 bg-base-100">
+        <?php
+        // Up to three of this topic's pages that people find through Google, so they are one click away with the box
+        // closed. Nothing is shown for a topic with no search data yet.
+        $searched = [];
+        foreach ($groups as [$subcategory, $subjects]) {
+            foreach ($subjects as $subject) {
+                $url = subjectUrl($country['url_prefix'], $category['slug'], $subcategory['slug'], $subject['slug']);
+                if (isset($searchRank[$url])) {
+                    $searched[$searchRank[$url]] = [$url, $subject['name']];
+                }
+            }
+        }
+        ksort($searched);
+        $searched = array_slice($searched, 0, 3);
+        ?>
+        <?php // The border is on the wrapper, so the links below the closed box belong to it visually. ?>
+        <div class="rounded-box border border-base-300 bg-base-100">
+        <details class="collapse collapse-arrow">
             <summary class="collapse-title">
                 <?php // Name and page count share a line, which keeps each closed box short. ?>
                 <div class="flex flex-wrap items-baseline gap-x-3">
@@ -278,6 +298,17 @@ foreach ($categories as $category) {
                 </p>
             </div>
         </details>
+        <?php if ($searched): ?>
+        <div class="flex flex-wrap items-baseline gap-x-5 border-t border-base-300 px-4 py-1">
+            <p class="font-mono text-xs uppercase tracking-wide opacity-70 py-1">Often searched</p>
+            <ul class="flex flex-wrap gap-x-5">
+                <?php foreach ($searched as [$url, $name]): ?>
+                <li><a href="<?= e($url) ?>" class="link inline-block text-sm py-2.5 sm:pointer-fine:py-1"><?= e($name) ?></a></li>
+                <?php endforeach; ?>
+            </ul>
+        </div>
+        <?php endif; ?>
+        </div>
         <?php endforeach; ?>
     </div>
 </section>

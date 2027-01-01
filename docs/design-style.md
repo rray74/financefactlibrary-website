@@ -287,7 +287,8 @@ so nothing shows without JavaScript or when there is no match. It never redirect
 "Latest guides", up to three `card card-border` links in `grid md:grid-cols-3` with "All ... guides" (left out until
 there is a released article); "Browse by topic", one closed `details.collapse.collapse-arrow` per category (h3 name with
 the page count on the same line, then the description), holding each subcategory's mono label and `link link-hover inline-block py-2` page links in
-`grid sm:grid-cols-2`, then a link to the category page; and last the recent changes and glossary links, side by side where they fit. Categories
+`grid sm:grid-cols-2`, then a link to the category page. Under the closed box (1 Jan 2027), inside the same bordered wrapper, an "Often searched" label and
+up to three `link text-sm` pages, ranked by Search Console clicks then impressions (`getSearchedPaths()`); a topic with no data has none; and last the recent changes and glossary links, side by side where they fit. Categories
 with no published page are not listed. Section h2s are `font-display text-2xl font-semibold` over a
 `border-b border-base-300` rule.
 
@@ -333,8 +334,10 @@ job and AI flows are unchanged: classes and markup only.
 - **Tables:** daisyUI `table table-sm`, inside `overflow-x-auto rounded-box border border-base-300 bg-base-100`. Cells take
   their padding from the table, so don't add `py-*` or `pr-*` to `td` and `th`. Header cells keep the small mono label style.
   Wide tables scroll inside their box on a phone; the page itself never widens.
-- **Status badges:** daisyUI `badge badge-sm whitespace-nowrap`: `badge-outline` for normal and live states, solid `badge-error`
-  for a problem. Soft badges and plain red text are too faint on the page surface, so use the solid badge.
+- **Status badges:** daisyUI `badge badge-sm whitespace-nowrap`: `badge-outline` for normal and live states, solid `badge-warning`
+  for a draft (waiting), solid `badge-error` for a problem. Soft badges and plain red text are too faint on the page surface, so use the solid badge.
+- **Review, due table (1 Jan 2027):** four columns (Figure, with its key, page and source in one cell; Current value; Last
+  checked with the overdue badge; Action), so the Action buttons fit without sideways scrolling.
 - **Review note (admin Review page, 5 December 2026):** under the problem text on a "Needs a look" row, a box `mt-2 rounded-box border p-2 border-base-content/20 bg-base-200` holding the note (`facts.review_note`) and, if set, a bold "Check again from <date>" line. Once the date has passed the box changes to `border-warning bg-warning/10` and the line reads "Check due since <date>". While its date is in the future the figure is not in this list at all: it moves to the "Waiting for new figures" box (below) with the note, and returns on that day. Set in the importer (`review_note`, `review_note_date` columns) or the figure form's "Review note" section.
 - **Waiting for new figures (admin Review page, 6 December 2026):** a `collapse collapse-arrow border border-base-300 bg-base-100` `details` before the Due list, closed by default, title "Waiting for new figures (N)" in `font-display text-xl font-semibold`. Inside: one short line of explanation and a `table table-sm` (fact with flag and key, current value, why it waits in `text-xs max-w-sm`, "Look again from" date, and the same New value / date / Update form as Needs a look, no Still correct). A figure is listed here, and left out of the Needs a look count, the dashboard count and the alert email, when a note date is in the future, or when its tax year has ended and the following tax year started less than 30 days ago (`factWaitingUntil()` in `includes/functions.php`, `ADMIN_WAITING_LAG_DAYS`). The dashboard card says how many more are waiting. The explanation is written by the code unless the figure has its own note.
 - **Couldn't be checked (admin Review page, 8 December 2026):** the same closed `collapse collapse-arrow` box as Waiting for new figures, placed before it, titled "Couldn't be checked (N)". It lists figures whose source site has blocked the automatic source check (its firewall, such as Incapsula on tenancy.govt.nz) or is down (HTTP 502, 503 or 504, such as ird.govt.nz on 11 Dec 2026) for fewer than 14 days (`ADMIN_BLOCKED_DAYS` in `includes/functions.php`): fact with flag, key and source link, current value, days blocked, and a Still correct button. They are left out of the Needs a look count, the dashboard count and the alert email until the block has lasted 14 days, when they move to Needs a look with the wording "The source site's firewall has blocked our automatic check for N days. Read it by hand". The dashboard card says how many could not be checked.
@@ -351,7 +354,7 @@ job and AI flows are unchanged: classes and markup only.
   page is `badge-outline` with `circle-check`. A paused check shows a `alert alert-warning`. The page has a `Checks` tab (`clock`
   icon) in `includes/admin-nav.php`.
 - **Forms:** daisyUI `input`, `textarea`, `select`, `radio`, `checkbox` and `btn` with their default borders (daisyUI 5 has no
-  `-bordered` modifiers). Sizes `input-sm`, `btn-sm` and `btn-xs` are allowed in the admin's dense tables and rows, because
+  `-bordered` modifiers). A Save button beside a default-size box is default size too (1 Jan 2027). Sizes `input-sm`, `btn-sm` and `btn-xs` are allowed in the admin's dense tables and rows, because
   the editor is a desktop tool; use default sizes for anything that stands alone.
 - **Confirmation dialog** (`ask()` in `subject.php`): a daisyUI `modal` built in JavaScript (`modal`, `modal-box`,
   `modal-action`, a solid `alert alert-warning` for the warning line), so it follows the theme. No inline colours.

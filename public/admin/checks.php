@@ -182,7 +182,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <span class="block text-sm mb-1">Number of pages (0 to <?= NIGHTLY_CHECK_MAX_PER_RUN ?>; 0 pauses the check)</span>
             <input type="number" name="per_run" min="0" max="<?= NIGHTLY_CHECK_MAX_PER_RUN ?>" step="1" value="<?= $limit ?>" class="input w-32" required>
         </label>
-        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+        <button type="submit" class="btn btn-primary"><?= icon('save', 'size-4') ?>Save</button>
     </form>
     <p class="text-sm opacity-80 mt-2 max-w-2xl">
         <?php if ($limitInfo['source'] === 'setting'): ?>
@@ -378,7 +378,7 @@ $stateLabels = [
             <span class="block text-sm mb-1">Articles checked each night (0 to <?= ARTICLE_CHECKS_PER_NIGHT_MAX ?>; 0 leaves them out)</span>
             <input type="number" name="per_night" min="0" max="<?= ARTICLE_CHECKS_PER_NIGHT_MAX ?>" step="1" value="<?= $articlesPerNight ?>" class="input w-32" required>
         </label>
-        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+        <button type="submit" class="btn btn-primary"><?= icon('save', 'size-4') ?>Save</button>
     </form>
     <?php if (!$articleQueue['due'] && !$articleQueue['waiting']): ?>
     <p class="opacity-80 text-sm">Every reviewed article has a current check with nothing waiting.</p>

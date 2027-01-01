@@ -420,51 +420,42 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
     <table class="table table-sm">
         <thead>
             <tr class="text-left font-mono text-xs uppercase tracking-wide">
-                <th>Subject</th>
-                <th>Fact</th>
+                <th>Figure</th>
                 <th>Current value</th>
                 <th>Last checked</th>
-                <th>Overdue by</th>
-                <th>Source</th>
                 <th>Action</th>
             </tr>
         </thead>
         <tbody>
             <?php foreach ($dueFacts as $fact): ?>
             <tr class="align-top">
-                <td>
-                    <?= $subjectFlag($fact['primary_subject_id']) ?><a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link link-hover" target="_blank">
-                        <?= e($fact['subject_name']) ?>
-                    </a>
-                </td>
-                <td>
-                    <?= e($fact['label']) ?>
-                    <span class="block font-mono text-xs opacity-70"><?= e($fact['fact_key']) ?></span>
+                <td class="min-w-56">
+                    <?php // The figure, then the page it belongs to and where to check it. ?>
+                    <span class="font-semibold"><?= e($fact['label']) ?></span>
+                    <span class="block font-mono text-xs opacity-70 break-all"><?= e($fact['fact_key']) ?></span>
+                    <span class="block mt-1">
+                        <?= $subjectFlag($fact['primary_subject_id']) ?><a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link link-hover" target="_blank"><?= e($fact['subject_name']) ?></a>
+                    </span>
+                    <span class="block text-xs mt-1">
+                        <?php if ($fact['source_url']): ?>
+                        <a href="<?= e($fact['source_url']) ?>" target="_blank" rel="noopener" class="link"><?= e($fact['source_name'] ?? 'Check source') ?> &#8599;</a>
+                        <?php // Non-allowlisted sources will always need a human check once the pipeline runs. ?>
+                        <?php if (!$fact['source_allowlisted']): ?>
+                        <span class="font-mono opacity-70">not allowlisted</span>
+                        <?php endif; ?>
+                        <?php else: ?>
+                        <span class="opacity-70">No source</span>
+                        <?php endif; ?>
+                    </span>
                 </td>
                 <td class="tabular-nums font-semibold">
                     <?= e(formatFactValue($fact)) ?>
                 </td>
-                <td class="opacity-70">
-                    <?= date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated'])) ?>
-                </td>
-                <td>
+                <td class="whitespace-nowrap">
+                    <span class="block opacity-70 mb-1"><?= date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated'])) ?></span>
                     <span class="font-mono badge badge-sm badge-error whitespace-nowrap">
-                        <?= icon('clock', 'size-3') ?><?= (int) $fact['days_overdue'] ?> days
+                        <?= icon('clock', 'size-3') ?><?= (int) $fact['days_overdue'] ?> days overdue
                     </span>
-                </td>
-                <td>
-                    <?php if ($fact['source_url']): ?>
-                    <a href="<?= e($fact['source_url']) ?>" target="_blank" rel="noopener"
-                        class="link">
-                        <?= e($fact['source_name'] ?? 'Check source') ?> &#8599;
-                    </a>
-                    <?php // Non-allowlisted sources will always need a human check once the pipeline runs. ?>
-                    <?php if (!$fact['source_allowlisted']): ?>
-                    <span class="block font-mono text-xs opacity-70">not allowlisted</span>
-                    <?php endif; ?>
-                    <?php else: ?>
-                    <span class="opacity-70">No source</span>
-                    <?php endif; ?>
                 </td>
                 <td>
                     <?php // Figure is unchanged: one click resets its review window. ?>
@@ -482,7 +473,7 @@ include __DIR__ . '/../../includes/admin-nav.php'; // shared admin links, log ou
                         <input type="text" name="new_value" placeholder="New value" required
                             class="input input-xs w-24">
                         <input type="date" name="effective_from" title="Effective from (optional)"
-                            class="input input-xs">
+                            class="input input-xs w-32">
                         <button type="submit" class="btn btn-xs btn-primary"><?= icon('refresh-cw', 'size-3.5') ?>Update</button>
                     </form>
                 </td>

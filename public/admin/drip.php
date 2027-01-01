@@ -279,7 +279,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <span class="block text-sm mb-1">Number of pages (0 to <?= DRIP_MAX_PER_DAY ?>; 0 pauses the drip)</span>
             <input type="number" name="per_day" min="0" max="<?= DRIP_MAX_PER_DAY ?>" step="1" value="<?= $perDay ?>" class="input w-32" required>
         </label>
-        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+        <button type="submit" class="btn btn-primary"><?= icon('save', 'size-4') ?>Save</button>
     </form>
     <p class="text-sm opacity-80 mt-2 max-w-2xl">Every day, weekends included, spread evenly (a page every 24 hours divided by this number). It takes effect at the next slot.</p>
 </section>
@@ -287,7 +287,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
 <?php // ---------- Countries ---------- ?>
 <section class="mb-10">
     <h2 class="font-display text-2xl font-semibold mb-3">By country</h2>
-    <div class="space-y-3 max-w-3xl">
+    <div class="grid md:grid-cols-2 gap-x-8 gap-y-4">
         <?php
         // Glossary terms and articles per country (14 Dec 2026), from the same function as the dashboard's "Content by
         // country" table, so this list shows all three kinds of content and not only fact pages.
@@ -423,7 +423,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <span class="block text-sm mb-1">Term pages a day (0 to <?= GLOSSARY_MAX_PER_DAY ?>; 0 pauses)</span>
             <input type="number" name="per_day" min="0" max="<?= GLOSSARY_MAX_PER_DAY ?>" step="1" value="<?= $glossaryPerDay ?>" class="input w-32" required>
         </label>
-        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+        <button type="submit" class="btn btn-primary"><?= icon('save', 'size-4') ?>Save</button>
     </form>
     <?php if (!$glossaryQueue): ?>
     <p class="opacity-80 text-sm">No term page is waiting.</p>
@@ -495,7 +495,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <span class="block text-sm mb-1">Articles a day (0 to <?= ARTICLES_MAX_PER_DAY ?>; 0 pauses)</span>
             <input type="number" name="per_day" min="0" max="<?= ARTICLES_MAX_PER_DAY ?>" step="1" value="<?= $articlesPerDay ?>" class="input w-32" required>
         </label>
-        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+        <button type="submit" class="btn btn-primary"><?= icon('save', 'size-4') ?>Save</button>
     </form>
     <?php if (!$articleQueue): ?>
     <p class="opacity-80 text-sm">No article is ready and waiting.</p>

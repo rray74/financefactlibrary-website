@@ -164,7 +164,7 @@ include __DIR__ . '/../../includes/admin-nav.php';
             <span class="block text-sm mb-1">Note (optional)</span>
             <input type="text" name="note" maxlength="255" class="input w-full" placeholder="after top-up">
         </label>
-        <button type="submit" class="btn btn-sm btn-primary"><?= icon('save', 'size-4') ?>Save</button>
+        <button type="submit" class="btn btn-primary"><?= icon('save', 'size-4') ?>Save</button>
     </form>
     <p class="text-sm opacity-80 mt-2 max-w-2xl">
         The estimated balance is the latest reading minus the spend logged since it. Enter a new reading after a top-up and every week or so

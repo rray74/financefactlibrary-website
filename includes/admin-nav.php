@@ -33,7 +33,7 @@ $adminLinks = [
 // Log out sits on its own line above the tabs, right-aligned (2 Dec 2026 change, at Richard's suggestion). Inside the tab row it
 // wrapped onto a line of its own on tablets and phones; here it is in the same place at every width. min-h-11 = a 44px touch target.
 ?>
-<div class="flex justify-end mt-2 -mb-2">
+<div class="flex justify-end -mt-4 -mb-2">
     <a href="/admin/logout.php" class="link link-hover inline-flex items-center gap-2 min-h-11 text-sm sm:text-base"><?= icon('log-out', 'size-4') ?>Log out</a>
 </div>
 <nav class="tabs tabs-border mb-8 items-center" aria-label="Admin">

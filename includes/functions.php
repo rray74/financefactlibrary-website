@@ -435,6 +435,22 @@ function getSubjectsBySubcategoryId(int $subcategoryId): array
 }
 
 /**
+ * How each of a country's pages did in Google search over the latest 28 days, keyed by site path, from the table that
+ * scripts/fetch-search-console.php refreshes daily. Only pages Google has shown are listed, best first: most clicks,
+ * then most impressions (how often the page appeared in results), because a young site has few clicks to go on.
+ */
+function getSearchedPaths(string $countryPrefix): array
+{
+    $stmt = getDbConnection()->prepare(
+        'SELECT page_path FROM search_console_pages
+         WHERE page_path LIKE :prefix AND impressions > 0
+         ORDER BY clicks DESC, impressions DESC, page_path'
+    );
+    $stmt->execute(['prefix' => '/' . $countryPrefix . '/%']);
+    return $stmt->fetchAll(PDO::FETCH_COLUMN);
+}
+
+/**
  * Subject slugs are globally unique (see schema), so the slug alone
  * finds the subject, whatever category and subcategory the URL named.
  * The fact page then redirects to the subject's real address, which is
