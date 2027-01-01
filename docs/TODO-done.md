@@ -41,6 +41,7 @@
 - **Still open:** the unreleased Irish first-home guide to read (its review date was cleared); 8 January Irish welfare and New Zealand tenancy figures; 20 January Canadian education and disability savings figures; 1 February ten Canadian credit figures.
 - **Tomorrow:** about 116 Waiting expected after 07:30 (the Saver's, Canadian credit and Parent's Benefit rate notes return); the Parent's Benefit figures may reappear under Couldn't be checked; first source check under the new finished-tax-year rule.
 - **New Zealand FBT:** prescribed interest rate 6.32% from 1 January (IRD); the "next quarter" card retired and one sentence reworded on the draft page. Imported on the server: Needs reviewing 1 (this page), Held 0, Needs a look 0, Waiting 102, Couldn't be checked 2.
+- **New Zealand FBT review:** Richard read and approved the page and asked for the stamp; stamped 1 January (replacing 25 November). Held 0, Needs a look 0, Needs reviewing 0, Waiting 102, Couldn't be checked 2.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
 - **What:** `data/imports/glossary-ca-2026-12-batch4.csv`, committed `fa6ceaa`, pushed, dry run then imported on the server with `--reviewed` (50 new, 0 errors). Canada now has 101 terms, all reviewed. All 50 qualify for their own page and wait for `drip_glossary`.
