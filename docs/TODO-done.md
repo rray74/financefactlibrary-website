@@ -13,7 +13,8 @@
 - **Fixed:** CPF retirement sums (payouts now split men and women) and CareShield 2027 figures; Premium Bonds, NS&I, Making Tax Digital and CPF LIFE findings.
 - **CPF payout note of 31 Dec:** committed and pushed, never imported on the server; no longer needed.
 - **Done after approval:** pushed; figures and six page texts imported; four flagged pages recorded as handled (GB pages live-checked); the 39 held amounts approved on the server with effective date 1 January 2027 (seven Canadian ones moved to tax year 2027).
-- **Lists after:** Held for review 0. Needs a look 1 (CareShield, until the next source check). Waiting 342 (the six CPF figures should leave after the next check). Needs reviewing 13: 12 pages with changed figures (wording checked, no edits; need a stamp) and Supported Living Payment (search listing). Couldn't be checked 9.
+- **Lists after:** Held for review 0. Needs a look 1 (CareShield, until the next source check). Waiting 342 (the six CPF figures should leave after the next check). Needs reviewing 12: 11 pages with changed figures and Supported Living Payment (search listing). Couldn't be checked 9.
+- **Reviews:** Richard read and approved the 11 changed-figure pages and asked for the stamp; stamped 1 January (replacing dates from 25 November to 30 December). Needs reviewing 1.
 - **Found:** an expired tax-year figure is not read by the AI step of `check-sources.php`, and `factWaitingUntil()` parks it until 31 January of the year after next. See `docs/TODO.md`.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
