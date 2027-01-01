@@ -721,7 +721,7 @@ function getFactsDueForReview(): array
 }
 
 /**
- * How long after a country's next tax year starts a source is given to publish the new year's
+ * How long after a country's new tax year starts a source is given to publish the new year's
  * figures before a figure waiting for them goes back on the "Needs a look" count (see factWaitingUntil()).
  */
 const ADMIN_WAITING_LAG_DAYS = 30;
@@ -740,10 +740,12 @@ const ADMIN_BLOCKED_DAYS = 14;
  *   1. A note date set on the figure (migration 053, review_note_date). A future date means a person has
  *      read the source and decided when to look again; the note's own text is shown. A date that has
  *      passed means the check is due, so the figure is NOT waiting, whatever else is true.
- *   2. No note date, and the check said the figure's tax year has ended. If that year is the one
- *      before the current one, the source can't have published the new figure yet, so it waits until
- *      the next tax year starts (from COUNTRY_TAX_YEARS) plus ADMIN_WAITING_LAG_DAYS. Once that day
- *      has passed, or for an older year, it is not waiting, so a figure can never wait for ever.
+ *   2. No note date, and the check said the figure's tax year has ended. It waits until the year after
+ *      it has started (from COUNTRY_TAX_YEARS) plus ADMIN_WAITING_LAG_DAYS, the time a source is given
+ *      to publish the new figure. After that it is not waiting: someone should look for the new figure,
+ *      which is often on a different page. (Until 1 Jan 2027 it waited a whole year longer, which kept
+ *      out-of-date figures hidden.) scripts/check-sources.php also stops marking a figure this way as
+ *      soon as the old figure leaves its source page.
  *
  * A source that could not be opened is never waiting on its own: only a dated note (case 1) parks it.
  *
@@ -766,16 +768,16 @@ function factWaitingUntil(array $fact, ?string $today = null): ?array
         return null;
     }
     $rule = COUNTRY_TAX_YEARS[$fact['country_code'] ?? ''] ?? ['month' => 1, 'day' => 1];
-    // The start of the tax year after the one running now (tax year T is over, T+1 is running, T+2 is next).
-    $nextStart = date('Y-m-d', mktime(0, 0, 0, $rule['month'], $rule['day'], (int) $m[1] + 2));
-    $until = date('Y-m-d', strtotime($nextStart . ' +' . ADMIN_WAITING_LAG_DAYS . ' days'));
+    // The day tax year T+1 started (tax year T is over), plus the time the source is given to catch up.
+    $newStart = date('Y-m-d', mktime(0, 0, 0, $rule['month'], $rule['day'], (int) $m[1] + 1));
+    $until = date('Y-m-d', strtotime($newStart . ' +' . ADMIN_WAITING_LAG_DAYS . ' days'));
     if ($today >= $until) {
         return null; // the source has had its grace period (or the year is older still): a person should look
     }
     return [
         'until' => $until,
         'text'  => 'Tax year ' . trim((string) $fact['tax_year']) . ' has ended and the source has not published its new figures yet. '
-            . 'Nothing to do until the new tax year starts; look again from ' . date('j M Y', strtotime($until)) . '.',
+            . 'It has until ' . date('j M Y', strtotime($until)) . ' to do so; after that, look for the new figure.',
     ];
 }
 

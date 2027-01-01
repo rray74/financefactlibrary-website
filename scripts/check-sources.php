@@ -36,7 +36,8 @@
  * Figures for a tax year that has ended (e.g. 2026/27 after 5 April 2027
  * in the UK, or after 30 June 2027 in Australia) are flagged too, even if
  * their page still shows them, because pages for a specific year never
- * change.
+ * change. Their page is still read: if the old figure has gone from it, the
+ * figure is recorded as not found, so it needs a look straight away.
  *
  * Exception: facts listed in CURRENT_VALUE_PATTERNS (Bank Rate) are
  * compared with the page's CURRENT figure, because their page also lists
@@ -302,10 +303,23 @@ try {
             // (Which country's tax year? The figure's own: Australia's ends
             // on 30 June, the UK's on 5 April.)
             if (taxYearHasEnded($fact['tax_year'] ?? null, aiCountryCodeForJurisdictionId($pdo, (int) $fact['jurisdiction_id']))) {
-                echo "  !  {$fact['fact_key']}: tax year {$fact['tax_year']} has ended\n";
-                $counts['tax_year_ended']++;
+                // The page is still read (added 1 Jan 2027). While the old figure is on it there is
+                // nothing newer to see here, so the figure can wait (factWaitingUntil()). Once the old
+                // figure has gone, the page has been updated: record a plain "not found" so that it
+                // goes to "Needs a look" the next morning. The AI is not asked (no extra cost).
+                $hasText = trim((string) ($fact['source_match_text'] ?? '')) !== '';
+                $gone = $hasText
+                    ? !pageContainsText($text, $fact['source_match_text'])
+                    : valueCandidates($fact) && findValueOnPage($text, $fact) === null;
+                if ($gone) {
+                    echo "  ✗  {$fact['fact_key']}: tax year {$fact['tax_year']} has ended and the old figure has left the page\n";
+                    $counts['not_found']++;
+                } else {
+                    echo "  !  {$fact['fact_key']}: tax year {$fact['tax_year']} has ended\n";
+                    $counts['tax_year_ended']++;
+                }
                 if (!$dryRun) {
-                    recordCheck($pdo, $fact, 'not_found', 'tax_year_ended');
+                    recordCheck($pdo, $fact, 'not_found', $gone ? null : 'tax_year_ended');
                 }
                 continue;
             }
@@ -364,23 +378,7 @@ try {
                 continue;
             }
 
-            $found = null;
-            foreach ($candidates as $candidate) {
-                if (preg_match('/(?<![\d.])' . preg_quote($candidate, '/') . '(?!\d|\.\d)/', $text)) {
-                    $found = $candidate;
-                    break;
-                }
-            }
-
-            // A small whole number of weeks, months, years or days is often written in words on Irish and
-            // other government pages ("six months", "within five working days"): 6 Irish figures went to
-            // "Needs a look" on 8 Dec 2026 for that. Look for the words next to the unit too.
-            if ($found === null) {
-                $wordPattern = numberWordPattern($fact);
-                if ($wordPattern !== null && preg_match($wordPattern, $text, $wordMatch)) {
-                    $found = $wordMatch[0];
-                }
-            }
+            $found = findValueOnPage($text, $fact);
 
             if ($found !== null) {
                 echo "  ✓  {$fact['fact_key']}: found $found\n";
@@ -660,6 +658,26 @@ function taxYearHasEnded(?string $taxYear, ?string $countryCode = null, ?string 
 function currentValueOnPage(string $pageText, string $pattern): ?float
 {
     return preg_match($pattern, $pageText, $m) ? (float) $m[1] : null;
+}
+
+/**
+ * The text on the page that matches a figure's number, or null if it isn't there. A small whole number
+ * of weeks, months, years or days is often written in words on Irish and other government pages ("six
+ * months", "within five working days"): 6 Irish figures went to "Needs a look" on 8 Dec 2026 for that,
+ * so the words next to the unit are looked for too.
+ */
+function findValueOnPage(string $text, array $fact): ?string
+{
+    foreach (valueCandidates($fact) as $candidate) {
+        if (preg_match('/(?<![\d.])' . preg_quote($candidate, '/') . '(?!\d|\.\d)/', $text)) {
+            return (string) $candidate;
+        }
+    }
+    $wordPattern = numberWordPattern($fact);
+    if ($wordPattern !== null && preg_match($wordPattern, $text, $wordMatch)) {
+        return $wordMatch[0];
+    }
+    return null;
 }
 
 /** Record the outcome of a check for a fact. */
