@@ -1,0 +1,3 @@
+category_slug,subcategory_slug,subject_slug,fact_key,jurisdiction_code,value,label,context,effective_from,status
+tax,employer-tax,fringe-benefit-tax,nz_fbt_loan,NZ,6.32,Prescribed interest rate for low-interest loans,The rate used to work out the fringe benefit value of low-interest loans to employees. It has applied since 1 January 2027. Inland Revenue reviews it quarterly.,2027-01-01,
+tax,employer-tax,fringe-benefit-tax,nz_fbt_loan_next,NZ,,,,,retired
