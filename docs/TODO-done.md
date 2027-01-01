@@ -40,7 +40,7 @@
 - **End of day:** dashboard went from Held 39, Needs a look 40, Waiting 342, Needs reviewing 5, Couldn't be checked 9 to Held 0, Needs a look 0, Waiting 102, Needs reviewing 0, Couldn't be checked 2 (State Pension age; legislation.gov.uk unavailable). Anthropic balance $1.69 at 09:17 (about two nights): top-up due.
 - **Still open:** the unreleased Irish first-home guide to read (its review date was cleared); 8 January Irish welfare and New Zealand tenancy figures; 20 January Canadian education and disability savings figures; 1 February ten Canadian credit figures.
 - **Tomorrow:** about 116 Waiting expected after 07:30 (the Saver's, Canadian credit and Parent's Benefit rate notes return); the Parent's Benefit figures may reappear under Couldn't be checked; first source check under the new finished-tax-year rule.
-- **New Zealand FBT:** prescribed interest rate 6.32% from 1 January (IRD); the "next quarter" card retired and one sentence reworded on the draft page. Committed; server waiting on Richard.
+- **New Zealand FBT:** prescribed interest rate 6.32% from 1 January (IRD); the "next quarter" card retired and one sentence reworded on the draft page. Imported on the server: Needs reviewing 1 (this page), Held 0, Needs a look 0, Waiting 102, Couldn't be checked 2.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
 - **What:** `data/imports/glossary-ca-2026-12-batch4.csv`, committed `fa6ceaa`, pushed, dry run then imported on the server with `--reviewed` (50 new, 0 errors). Canada now has 101 terms, all reviewed. All 50 qualify for their own page and wait for `drip_glossary`.
