@@ -265,20 +265,20 @@ use it for anything a visitor sees.
   <div class="card-body p-5 gap-1"> <h3 class="card-title font-display text-xl">...</h3> <p class="text-sm opacity-80">...</p> </div>
 </a>
 ```
-In a `grid sm:grid-cols-2 gap-4 sm:gap-5`. The country picker on the main home page uses the same card with
-`card-title font-display text-2xl`.
+In a `grid sm:grid-cols-2 gap-4 sm:gap-5`. The country picker on the main home page (1 Jan 2027) is a
+`grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4` of the same card, `card-body p-4` with the flag above the name, and `card-title font-display text-lg`.
 
-Above the picker, `/` can show one suggested country (29 Dec 2026): a `card card-border border-primary bg-base-100 max-w-xl`
-with one sentence ("Looks like you're in ..." from the time zone, or "Last time you chose ..." from the browser's storage)
+Above the picker, `/` can show one suggested country (29 Dec 2026): a full-width `card card-border border-primary bg-base-100`
+(one row from `sm`, stacked on a phone) with one sentence ("Looks like you're in ..." from the time zone, or "Last time you chose ..." from the browser's storage)
 and a `btn btn-primary h-auto min-h-12 py-2` (so a wrapped label has room) holding the flag (`size-5`), the link text and an arrow. Sent hidden and shown by an inline script,
 so nothing shows without JavaScript or when there is no match. It never redirects.
 
 ### Country home page
 *Rebuilt 29 Dec 2026.* In order: flag kicker, h1 and intro; below `md` a search form (`input` and `btn btn-primary`);
 "Latest guides", up to three `card card-border` links in `grid md:grid-cols-3` with "All ... guides" (left out until
-there is a released article); "Browse by topic", one closed `details.collapse.collapse-arrow` per category (h3 name,
-description, page count), holding each subcategory's mono label and `link link-hover inline-block py-2` page links in
-`grid sm:grid-cols-2`, then a link to the category page; and last the recent changes and glossary links. Categories
+there is a released article); "Browse by topic", one closed `details.collapse.collapse-arrow` per category (h3 name with
+the page count on the same line, then the description), holding each subcategory's mono label and `link link-hover inline-block py-2` page links in
+`grid sm:grid-cols-2`, then a link to the category page; and last the recent changes and glossary links, side by side where they fit. Categories
 with no published page are not listed. Section h2s are `font-display text-2xl font-semibold` over a
 `border-b border-base-300` rule.
 

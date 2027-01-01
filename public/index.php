@@ -39,7 +39,7 @@ if (($_GET['country'] ?? '') === '') {
     ]);
     ?>
 
-    <section class="mb-14">
+    <section class="mb-10">
         <h1 class="font-display text-4xl sm:text-5xl font-semibold leading-tight mb-4 max-w-2xl">
             Finance facts, kept current.
         </h1>
@@ -59,8 +59,9 @@ if (($_GET['country'] ?? '') === '') {
         <?php // data-missing lists details not yet typed in for this country; scripts/check-site.php fails on it. ?>
         <?php $missing = countryMissingDetails($liveCountry); ?>
         <div data-country-suggest="<?= e($liveCountry['url_prefix']) ?>"<?= $missing ? ' data-missing="' . e(implode(' ', $missing)) . '"' : '' ?> hidden>
-            <div class="card card-border border-primary bg-base-100 max-w-xl mb-6">
-                <div class="card-body p-5 gap-3 items-start">
+            <?php // One row from sm up (sentence left, button right), stacked on a phone. ?>
+            <div class="card card-border border-primary bg-base-100 mb-8">
+                <div class="card-body p-4 sm:px-5 gap-3 items-start sm:flex-row sm:items-center sm:justify-between">
                     <p data-reason="guess" hidden>Looks like you're in <?= e(countryShortName($liveCountry)) ?>.</p>
                     <p data-reason="chosen" hidden>Last time you chose <?= e(countryShortName($liveCountry)) ?>.</p>
                     <a href="<?= e(countryUrl($liveCountry['url_prefix'])) ?>" data-country-choice="<?= e($liveCountry['url_prefix']) ?>" class="btn btn-primary h-auto min-h-12 py-2">
@@ -85,20 +86,22 @@ if (($_GET['country'] ?? '') === '') {
         <h2 class="font-mono text-xs uppercase tracking-wide opacity-70 mb-4">
             Choose your country
         </h2>
-        <ul class="grid sm:grid-cols-2 gap-4 max-w-xl">
+        <?php // Two across on a phone and four from md, so every country is in view without much scrolling. ?>
+        <ul class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
             <?php // One card per live country. A country appears here as soon
                   // as it's marked is_active in the jurisdictions table, so
                   // nothing needs editing on this page when the US, Canada,
                   // Australia or New Zealand go live. ?>
             <?php foreach (getActiveCountries() as $liveCountry): ?>
-            <li>
+            <li class="flex">
                 <?php // daisyUI card as a link (restyle Step 5): the whole card is the tap target. ?>
                 <a href="<?= e(countryUrl($liveCountry['url_prefix'])) ?>" data-country-choice="<?= e($liveCountry['url_prefix']) ?>"
-                    class="card card-border border-base-content/20 bg-base-100 transition-colors">
-                    <span class="card-body p-5 flex-row items-center gap-3">
+                    class="card card-border border-base-content/20 bg-base-100 transition-colors w-full">
+                    <?php // Flag above the name, so long names ("United Kingdom") get the full width of the card. ?>
+                    <span class="card-body p-4 items-start gap-2">
                         <?php // Decorative flag: the country's name sits right beside it. ?>
                         <?= flag($liveCountry['code'], 'size-8') ?>
-                        <span class="card-title font-display text-2xl"><?= e($liveCountry['name']) ?></span>
+                        <span class="card-title font-display text-lg"><?= e($liveCountry['name']) ?></span>
                     </span>
                 </a>
             </li>
@@ -161,7 +164,7 @@ echo jsonLdTag([
 ]);
 ?>
 
-<section class="mb-14">
+<section class="mb-10">
     <?php // Flag and country name above the heading, so the country is obvious at a glance. ?>
     <p class="flex items-center gap-2 font-mono text-xs uppercase tracking-wide opacity-70 mb-3">
         <?= flag($country['code'], 'size-5') ?><?= e($country['name']) ?>
@@ -239,11 +242,14 @@ foreach ($categories as $category) {
         <?php foreach ($topics as [$category, $groups, $pageCount]): ?>
         <details class="collapse collapse-arrow border border-base-300 bg-base-100">
             <summary class="collapse-title">
-                <h3 class="font-display text-xl font-semibold"><?= e($category['name']) ?></h3>
+                <?php // Name and page count share a line, which keeps each closed box short. ?>
+                <div class="flex flex-wrap items-baseline gap-x-3">
+                    <h3 class="font-display text-xl font-semibold"><?= e($category['name']) ?></h3>
+                    <p class="font-mono text-xs uppercase tracking-wide opacity-70"><?= $pageCount ?> <?= $pageCount === 1 ? 'page' : 'pages' ?></p>
+                </div>
                 <?php if (!empty($category['description'])): ?>
                 <p class="text-sm opacity-80 mt-1"><?= e($category['description']) ?></p>
                 <?php endif; ?>
-                <p class="font-mono text-xs uppercase tracking-wide opacity-70 mt-2"><?= $pageCount ?> <?= $pageCount === 1 ? 'page' : 'pages' ?></p>
             </summary>
             <div class="collapse-content">
                 <div class="grid sm:grid-cols-2 gap-x-8 gap-y-4">
@@ -277,7 +283,8 @@ foreach ($categories as $category) {
 </section>
 <?php endif; ?>
 
-<section class="print:hidden">
+<?php // The two closing links share a row where there is room. ?>
+<section class="flex flex-wrap gap-x-8 print:hidden">
     <?php // Recent changes (page and feed): every recorded change to a figure, newest first. ?>
     <p>
         <a href="<?= e(changesUrl($country['url_prefix'])) ?>" class="link inline-flex items-center gap-1 min-h-11 print:hidden">
