@@ -19,6 +19,7 @@
 - **Irish batch live:** pushed, imported, four published pages live-checked (200, no placeholders). Waiting 326; Needs reviewing 6 (four Irish published pages and the Rent Tax Credit draft with changed figures, plus Supported Living Payment).
 - **Irish reviews:** Richard read and approved the five changed pages and asked for the stamp; stamped 1 January (all replacing 3 December dates). Needs reviewing 1 (Supported Living Payment).
 - **Ireland, second batch:** 51 Revenue, PRSI and auto-enrolment figures read and unchanged (marked 2027); First Home Scheme ceilings regrouped (375,000 tier retired, Waterford houses 425,000), page and unreleased guide updated; 37 welfare figures still show 2026 on gov.ie, noted to 8 January (Back to School to 1 June).
+- **Second Irish batch imported:** figures, First Home Scheme page text and guide on the server; the page is a hidden draft (cards checked on the server). Waiting 268; Needs reviewing 1; Needs a look 1.
 - **Found:** an expired tax-year figure is not read by the AI step of `check-sources.php`, and `factWaitingUntil()` parks it until 31 January of the year after next. See `docs/TODO.md`.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
