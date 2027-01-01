@@ -1,0 +1,16 @@
+jurisdiction_code,category_slug,subcategory_slug,subject_slug,subject_name,intro,explanation,meta_title,meta_description
+SG,work-and-benefits,work-passes,employment-pass-singapore,Employment Pass Qualifying Salary,"The minimum qualifying salary for an Employment Pass in Singapore, how it rises with age and how the two-stage eligibility check works.","## An Employment Pass has two eligibility stages
+
+A foreigner who applies for an Employment Pass (EP) in Singapore must pass a two-stage framework, according to the Ministry of Manpower (MOM). Stage 1 is the EP qualifying salary: the candidate must earn at least that. Unless exempt, the candidate then has to score enough points under a second test, COMPASS (the Complementarity Assessment Framework). A candidate who fails Stage 1 is not eligible, whatever their COMPASS points.
+
+## The qualifying salary
+
+The qualifying salary is pegged to the top third of local PMET salaries (professionals, managers, executives and technicians) at each age. The minimum a month is {fact:sg_ep_min} for all sectors except financial services, and {fact:sg_ep_fin} for financial services. It rises progressively with age from 23, reaching {fact:sg_ep_min_45} at age 45 and above in most sectors and {fact:sg_ep_fin_45} in financial services. Both first applications and renewals face the salary requirements.
+
+These minimums apply to applications from 1 January 2027 and to renewals of passes that expire from 1 January 2028. A pass expiring during 2027 is renewed against the earlier, lower minimums, which MOM lists beside them.
+
+## COMPASS and the exemptions
+
+COMPASS awards points for criteria such as the candidate's salary compared with local salaries, qualifications, the diversity of the employer's workforce and support for local employment. Three groups skip COMPASS: candidates on a fixed monthly salary of at least {fact:sg_ep_exempt}, overseas intra-corporate transferees, and those filling a role for a month or less.
+
+An employer must also have advertised the job as the Fair Consideration Framework requires before sending an application.",Singapore Employment Pass Minimum Salary,"An Employment Pass in Singapore needs a salary of at least {fact:sg_ep_min} a month, or {fact:sg_ep_fin} in financial services. See the two stages and the COMPASS exemption."
