@@ -24,6 +24,7 @@
 - **Canada imported:** published pages live-checked (200, no placeholders). Waiting 262; Needs reviewing 8 (six published Canadian pages and one draft with changed figures, plus Supported Living Payment).
 - **Canadian reviews:** Richard read and approved the seven changed pages and asked for the stamp; stamped 1 January (replacing dates from 25 November to 3 December). Needs reviewing 1.
 - **Singapore:** CPF contribution rates updated for 2027 (ages 56 to 65; now cited to the CPF Board announcement page), 42 property tax, income tax and CPF LIFE figures confirmed, ten 2026 holiday dates retired and that section removed from the draft page.
+- **Singapore imported, and today's changed figures re-imported to mark them checked:** Held 0, Needs a look 0, Waiting 154 (342 this morning), Needs reviewing 1 (Supported Living Payment), Couldn't be checked 9. Waiting is now: NZ tenancy 35 (8 Jan), Irish welfare 37 (8 Jan), Canada 2027 rates and limits 18 (20 Jan), Bank of Canada 2 (15 and 28 Jan), tax year 2025 and South Africa (31 Jan), US 2026 tax-year figures, Canada inflation 3 (1 Jun).
 - **Found:** an expired tax-year figure is not read by the AI step of `check-sources.php`, and `factWaitingUntil()` parks it until 31 January of the year after next. See `docs/TODO.md`.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
