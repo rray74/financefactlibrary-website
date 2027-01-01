@@ -3,16 +3,17 @@
     <?php
     // Restyle Step 3: daisyUI footer. Stacks on a phone and sits in columns from sm up. The trust pages
     // are linked from every page, which is where readers and search engines look for them.
+    // Links are 44px tall on phones and touch screens (py-3) and close together with a mouse (sm:pointer-fine:py-0).
     ?>
     <footer class="bg-base-200 border-t border-base-300 mt-8">
         <div class="footer sm:footer-horizontal max-w-4xl mx-auto px-4 sm:px-6 py-8 text-sm gap-y-6">
             <nav aria-label="About this site" class="print:hidden">
                 <h2 class="footer-title">About this site</h2>
-                <a href="/about/" class="link link-hover py-3">About</a>
-                <a href="/how-we-check-our-figures/" class="link link-hover py-3">How we check our figures</a>
-                <a href="/disclaimer/" class="link link-hover py-3">Disclaimer</a>
-                <a href="/privacy/" class="link link-hover py-3">Privacy</a>
-                <a href="/contact/" class="link link-hover py-3">Contact</a>
+                <a href="/about/" class="link link-hover py-3 sm:pointer-fine:py-0">About</a>
+                <a href="/how-we-check-our-figures/" class="link link-hover py-3 sm:pointer-fine:py-0">How we check our figures</a>
+                <a href="/disclaimer/" class="link link-hover py-3 sm:pointer-fine:py-0">Disclaimer</a>
+                <a href="/privacy/" class="link link-hover py-3 sm:pointer-fine:py-0">Privacy</a>
+                <a href="/contact/" class="link link-hover py-3 sm:pointer-fine:py-0">Contact</a>
             </nav>
             <?php
             // The country's glossary, linked from every page of that country once it has published terms. $country is the
@@ -21,7 +22,7 @@
             ?>
             <nav aria-label="Glossary" class="print:hidden">
                 <h2 class="footer-title">Glossary</h2>
-                <a href="<?= e(glossaryUrl($country['url_prefix'])) ?>" class="link link-hover py-3"><?= e(countryAdjective($country)) ?> finance glossary</a>
+                <a href="<?= e(glossaryUrl($country['url_prefix'])) ?>" class="link link-hover py-3 sm:pointer-fine:py-0"><?= e(countryAdjective($country)) ?> finance glossary</a>
             </nav>
             <?php endif; ?>
             <?php // A <div>, not an <aside>: the copyright and disclaimer note is core footer content, not tangential. ?>

@@ -193,7 +193,7 @@ include __DIR__ . '/../includes/header.php';
 <ul class="grid sm:grid-cols-2 gap-4 sm:gap-5">
     <?php foreach ($facts as $fact): ?>
     <li class="card card-border border-base-content/20 bg-base-100">
-        <article class="card-body p-5 gap-1">
+        <article class="card-body p-4 sm:p-5 gap-1">
             <h3 class="text-sm opacity-80">
                 <?= e($fact['label']) ?>
                 <?php if (isRegionalFact($fact)): ?>
@@ -201,18 +201,20 @@ include __DIR__ . '/../includes/header.php';
                 <span class="badge badge-outline badge-sm ml-1"><?= e($fact['jurisdiction_name']) ?></span>
                 <?php endif; ?>
             </h3>
-            <p class="font-display text-3xl font-semibold tabular-nums break-words">
+            <p class="grow-0 font-display text-3xl font-semibold tabular-nums break-words">
                 <?= e(formatFactValue($fact)) ?>
             </p>
             <?php if ($fact['context']): ?>
-            <p class="text-sm opacity-80"><?= e($fact['context']) ?></p>
+            <p class="grow-0 text-sm opacity-80"><?= e($fact['context']) ?></p>
             <?php endif; ?>
-            <p class="text-xs opacity-70 mt-1">
+            <?php // mt-auto pins the source line (and any "More on" link) to the foot of the card, so the cards in a row line up. ?>
+            <?php // grow-0 on the paragraphs: daisyUI stretches every <p> in a card body, which left the source lines at different heights. ?>
+            <div class="mt-auto pt-2">
+            <p class="text-xs opacity-70">
                 <?php if ($fact['source_url']): ?>
                 <?php // Linking the source lets readers check the figure themselves, which builds trust. ?>
                 <a href="<?= e($fact['source_url']) ?>" target="_blank" rel="noopener" class="link">
-                    <?= e($fact['source_name'] ?? 'Source') ?><?= icon('external-link', 'size-3.5 inline ml-1 align-[-0.1em]') ?><span class="sr-only"> (opens in a new tab)</span>
-                </a>
+                    <?= e($fact['source_name'] ?? 'Source') ?><?= icon('external-link', 'size-3.5 inline ml-1 align-[-0.1em]') ?><span class="sr-only"> (opens in a new tab)</span></a>
                 <?php elseif ($fact['source_name']): ?>
                 <?= e($fact['source_name']) ?>
                 <?php endif; ?>
@@ -226,11 +228,12 @@ include __DIR__ . '/../includes/header.php';
             <?php // Shared fact: link to the page that owns it, for readers and for internal linking. ?>
             <?php // py-3.5 makes the link 44px tall to tap; -mb-3 takes the extra space out of the card's own padding. ?>
             <p class="text-xs -mb-3">
-                <a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link inline-block py-3.5">
+                <a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link link-hover inline-block py-3.5">
                     More on <?= e($fact['owner_name']) ?><?= icon('arrow-right', 'size-3.5 inline ml-1 align-[-0.1em]') ?>
                 </a>
             </p>
             <?php endif; ?>
+            </div>
         </article>
     </li>
     <?php endforeach; ?>

@@ -139,8 +139,9 @@ echo jsonLdTag([$webPage, $articleNode, $breadcrumbs, schemaWebSite(), schemaOrg
         <div class="card card-border border-base-content/20 bg-base-100">
             <div class="card-body p-4 gap-1">
                 <p class="text-sm opacity-80"><?= e($fact['label']) ?></p>
-                <p class="font-display text-2xl font-semibold tabular-nums break-words"><?= e(formatFactValue($fact)) ?></p>
-                <p class="text-xs opacity-70">
+                <p class="grow-0 font-display text-2xl font-semibold tabular-nums break-words"><?= e(formatFactValue($fact)) ?></p>
+                <?php // mt-auto and grow-0: the source line sits at the foot of the card, as on fact pages. ?>
+                <p class="grow-0 mt-auto pt-2 text-xs opacity-70">
                     <?= e($fact['source_name'] ?? '') ?> &middot;
                     <span class="whitespace-nowrap">checked <?= e(date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated']))) ?></span>
                 </p>

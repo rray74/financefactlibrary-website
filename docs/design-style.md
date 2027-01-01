@@ -169,8 +169,9 @@ Rules:
 - Logo (1 Jan 2027): the brand mark, `favicon.svg`, sits left of the wordmark inside the same home link (`flex items-center gap-2`),
   `size-7` from 340px to 359px, `size-8` from 360px and `size-9` from `sm`, with `alt=""` because the name is beside it. It keeps its own colours in both themes. It is
   hidden below 340px (`hidden min-[340px]:block`), where it made the header look cluttered.
-- Search (2 Dec 2026), in `navbar-end` first. From `md` up, a `form[role=search][aria-label="Site search"]` with an
-  `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
+- Search (2 Dec 2026), in `navbar-end` first. From `md` up, a `form[role=search][aria-label="Site search"]` holding one box
+  (1 Jan 2027): a `div.input w-56 lg:w-64 pr-0 gap-0` wrapping the field (`grow min-w-0`, visible placeholder, `sr-only` label) and a
+  `btn btn-ghost btn-square` search icon button inside the border; below `md`, only an
   icon `btn btn-ghost btn-square` linking to the search page (a field would crowd the wordmark at 320px); on country pages below
   `sm` it is in the menu instead. Inside a country it searches
   that country; on pages with no country it searches all.
@@ -192,7 +193,8 @@ Lucide `arrow-left` and the word "Back", which goes to the previous page. It is 
 ### Footer
 *Restyled in Step 3.* `includes/footer.php`, a daisyUI `footer` on `bg-base-200` with `border-t border-base-300`. It stacks on a
 phone and sits in two columns from `sm` (`footer sm:footer-horizontal`). Column one is an "About this site" `footer-title`
-and `link link-hover` links (About, How we check our figures, Disclaimer, Privacy); column two is the copyright line and the
+and `link link-hover py-3 sm:pointer-fine:py-0` links (About, How we check our figures, Disclaimer, Privacy, Contact; 44px tall
+on phones and touch screens, close together with a mouse, 1 Jan 2027); column two is the copyright line and the
 independent-information statement. Both are on every page, and the disclaimer link must stay.
 
 ### Breadcrumb
@@ -205,14 +207,17 @@ component scrolls sideways inside itself if the trail is too wide for a phone. D
 
 ```
 <div class="card card-border border-base-content/20 bg-base-100">
-  <div class="card-body p-5 gap-1"> ... </div>
+  <div class="card-body p-4 sm:p-5 gap-1"> ... </div>
 </div>
 ```
+
+The source line and "More on" link sit together in a `mt-auto pt-2` block at the foot of the card, so cards in a row line up
+(1 Jan 2027). daisyUI stretches every `<p>` in a `card-body`, so the value and context paragraphs carry `grow-0`.
 
 Contents, in this order: label (`text-sm opacity-80`) with an optional region badge, the value
 (`font-display text-3xl font-semibold tabular-nums break-words`), an optional context line (`text-sm opacity-80`), the source
 line (`text-xs opacity-70`: linked source name, "since" date, "checked" date, separated by `&middot;`), then an optional
-"More on ... &rarr;" link (`link text-xs`). The border is `base-content` at 20% so it shows in both themes.
+"More on ... &rarr;" link (`link link-hover text-xs`, underlined on hover only). The border is `base-content` at 20% so it shows in both themes.
 Use `tabular-nums` on every figure that should line up. The old `.fact-card` class has been deleted from the CSS.
 
 ### Region badge

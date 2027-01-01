@@ -279,11 +279,14 @@ if (!empty($metaDescription)) {
                 $headerSearchUrl = !empty($country['url_prefix']) ? searchUrl($country['url_prefix']) : searchUrl();
                 ?>
                 <?php // toolname, tooldescription and toolparamdescription: declarative WebMCP, which lets an AI agent in the browser use this form as a tool (see also assets/js/webmcp.js). Ignored by other browsers. ?>
-                <form role="search" aria-label="Site search" action="<?= e($headerSearchUrl) ?>" method="get" class="hidden md:flex items-center gap-1"
+                <form role="search" aria-label="Site search" action="<?= e($headerSearchUrl) ?>" method="get" class="hidden md:block mr-1"
                     toolname="search_finance_facts" tooldescription="Search Finance Fact Library for a personal finance figure, rate, threshold, guide or glossary term, for example 'state pension age' or 'ISA allowance'.">
                     <label class="sr-only" for="site-search-q">Search the site</label>
-                    <input id="site-search-q" type="search" name="q" maxlength="80" toolparamdescription="What to look for, in plain words" placeholder="Search the site" autocomplete="off" class="input w-48 lg:w-60">
-                    <button type="submit" class="btn btn-ghost btn-square" aria-label="Search"><?= icon('search', 'size-6') ?></button>
+                    <?php // One box: the button sits inside the field's border (daisyUI's .input as a wrapper), not beside it. ?>
+                    <div class="input w-56 lg:w-64 pr-0 gap-0">
+                        <input id="site-search-q" type="search" name="q" maxlength="80" toolparamdescription="What to look for, in plain words" placeholder="Search the site" autocomplete="off" class="grow min-w-0">
+                        <button type="submit" class="btn btn-ghost btn-square" aria-label="Search"><?= icon('search', 'size-5') ?></button>
+                    </div>
                 </form>
                 <a href="<?= e($headerSearchUrl) ?>" class="btn btn-ghost btn-square md:hidden<?= $navCategories ? ' max-sm:hidden' : '' ?>" aria-label="Search"><?= icon('search', 'size-6') ?></a>
                 <button type="button" class="btn btn-ghost btn-square<?= $navCategories ? ' max-sm:hidden' : '' ?>" data-theme-toggle aria-label="Switch to dark mode">
