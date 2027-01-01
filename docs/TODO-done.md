@@ -15,6 +15,7 @@
 - **Done after approval:** pushed; figures and six page texts imported; four flagged pages recorded as handled (GB pages live-checked); the 39 held amounts approved on the server with effective date 1 January 2027 (seven Canadian ones moved to tax year 2027).
 - **Lists after:** Held for review 0. Needs a look 1 (CareShield, until the next source check). Waiting 342 (the six CPF figures should leave after the next check). Needs reviewing 12: 11 pages with changed figures and Supported Living Payment (search listing). Couldn't be checked 9.
 - **Reviews:** Richard read and approved the 11 changed-figure pages and asked for the stamp; stamped 1 January (replacing dates from 25 November to 30 December). Needs reviewing 1.
+- **Ireland, first 2027 batch (35 figures):** minimum wage, income tax bands and credits, USC, Rent Tax Credit, read on revenue.ie and workplacerelations.ie; wording fixed on the credits, bands and Rent Tax Credit pages. 96 Irish figures still to do (LPT, CGT, pension relief, PRSI, welfare rates, auto-enrolment, First Home, Help to Buy and others).
 - **Found:** an expired tax-year figure is not read by the AI step of `check-sources.php`, and `factWaitingUntil()` parks it until 31 January of the year after next. See `docs/TODO.md`.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
