@@ -21,6 +21,7 @@
 - **Ireland, second batch:** 51 Revenue, PRSI and auto-enrolment figures read and unchanged (marked 2027); First Home Scheme ceilings regrouped (375,000 tier retired, Waterford houses 425,000), page and unreleased guide updated; 37 welfare figures still show 2026 on gov.ie, noted to 8 January (Back to School to 1 June).
 - **Second Irish batch imported:** figures, First Home Scheme page text and guide on the server; the page is a hidden draft (cards checked on the server). Waiting 268; Needs reviewing 1; Needs a look 1.
 - **Canada:** 27 figures updated or confirmed for 2027 (CPP, CPP2, EI premiums and benefits, basic personal amount, CPP averages, federal minimum wage); no page wording needed changing; 18 still show 2026 on canada.ca (brackets, RRSP, TFSA, RDSP, CESG), noted to 20 January.
+- **Canada imported:** published pages live-checked (200, no placeholders). Waiting 262; Needs reviewing 8 (six published Canadian pages and one draft with changed figures, plus Supported Living Payment).
 - **Found:** an expired tax-year figure is not read by the AI step of `check-sources.php`, and `factWaitingUntil()` parks it until 31 January of the year after next. See `docs/TODO.md`.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
