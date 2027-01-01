@@ -65,31 +65,42 @@ echo jsonLdTag([$collection, schemaWebSite(), schemaOrganization()]);
 <p class="opacity-70">No changes have been recorded yet.</p>
 <?php else: ?>
 <?php
-// Grouped by month, newest first. The query already orders them, so a new heading starts whenever the month changes.
-$month = null;
-foreach ($changes as $change):
-    $thisMonth = date('Y-m', strtotime($change['changed_on']));
-    if ($thisMonth !== $month):
-        if ($month !== null) {
-            echo "</ul>\n</section>\n";
-        }
-        $month = $thisMonth;
+// Grouped by month, then by page and day, newest first, so a page with several changes is named once. The query is
+// already in date order, and PHP arrays keep the order things were added in.
+$months = [];
+foreach ($changes as $change) {
+    $day = date('Y-m-d', strtotime($change['changed_on']));
+    $months[substr($day, 0, 7)][$day . '|' . $change['subject_slug']][] = $change;
+}
 ?>
+<?php foreach ($months as $entries): ?>
 <section class="mb-10">
-    <h2 class="font-display text-2xl font-semibold mb-3"><?= e(date('F Y', strtotime($change['changed_on']))) ?></h2>
+    <h2 class="font-display text-2xl font-semibold mb-3"><?= e(date('F Y', strtotime(reset($entries)[0]['changed_on']))) ?></h2>
     <ul class="max-w-2xl">
-<?php endif; ?>
-        <li id="change-<?= (int) $change['history_id'] ?>" class="py-3 border-b border-base-300">
-            <time class="text-xs opacity-70 block" datetime="<?= e(date('Y-m-d', strtotime($change['changed_on']))) ?>"><?= date('j F Y', strtotime($change['changed_on'])) ?></time>
-            <a href="<?= e(subjectUrl($change['country_prefix'], $change['category_slug'], $change['subcategory_slug'], $change['subject_slug'])) ?>" class="link inline-block py-2.5"><?= e($change['subject_name']) ?></a>:
-            <?= e($change['label']) ?> <?= e(changeVerb($change)) ?> from
-            <span class="font-semibold tabular-nums"><?= e(formatHistoryValue($change, 'old')) ?></span>
-            to
-            <span class="font-semibold tabular-nums"><?= e(formatHistoryValue($change, 'new')) ?></span>.
+        <?php foreach ($entries as $rows): ?>
+        <?php $first = $rows[0]; ?>
+        <li class="py-3 border-b border-base-300">
+            <time class="text-xs opacity-70 block" datetime="<?= e(date('Y-m-d', strtotime($first['changed_on']))) ?>"><?= date('j F Y', strtotime($first['changed_on'])) ?></time>
+            <h3><a href="<?= e(subjectUrl($first['country_prefix'], $first['category_slug'], $first['subcategory_slug'], $first['subject_slug'])) ?>" class="link inline-flex items-center min-h-11 font-semibold"><?= e($first['subject_name']) ?></a></h3>
+            <ul class="text-sm">
+                <?php foreach ($rows as $change): ?>
+                <?php // The id is what the Atom feed links to. The old and new values sit at the right where there is room. ?>
+                <li id="change-<?= (int) $change['history_id'] ?>" class="flex flex-wrap justify-between gap-x-6 py-1">
+                    <span><?= e($change['label']) ?></span>
+                    <span class="whitespace-nowrap">
+                        <?= e(changeVerb($change)) ?> from
+                        <span class="font-semibold tabular-nums"><?= e(formatHistoryValue($change, 'old')) ?></span>
+                        to
+                        <span class="font-semibold tabular-nums"><?= e(formatHistoryValue($change, 'new')) ?></span>
+                    </span>
+                </li>
+                <?php endforeach; ?>
+            </ul>
         </li>
-<?php endforeach; ?>
+        <?php endforeach; ?>
     </ul>
 </section>
+<?php endforeach; ?>
 <?php endif; ?>
 
 <?php include __DIR__ . '/../includes/footer.php'; ?>

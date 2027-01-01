@@ -109,19 +109,15 @@ $formAction = $canonicalPath;
     <?php if (count($group['results']) >= $group['limit']): ?>
     <p class="text-sm opacity-70 mb-3">Showing the best <?= (int) $group['limit'] ?>.</p>
     <?php endif; ?>
-    <?php // grid-cols-1 (minmax(0, 1fr)) lets a card shrink to the screen; without it a long word makes the column 1px too wide at 320px. ?>
-    <ul class="grid grid-cols-1 gap-4">
+    <?php // A divided list, so many results stay quick to scan. break-words stops a long word widening a phone screen. ?>
+    <ul class="max-w-2xl divide-y divide-base-300 break-words">
         <?php foreach ($group['results'] as $result): ?>
-        <li>
-            <a href="<?= e($result['url']) ?>" class="card card-border border-base-content/20 bg-base-100 transition-colors">
-                <div class="card-body p-5 gap-1">
-                    <h3 class="card-title font-display text-xl"><?= e($result['name']) ?></h3>
-                    <p class="text-xs opacity-70 flex items-center gap-1.5"><?= $allCountries ? flag($result['country_code'], 'size-4') . e($result['country_adjective']) . ' · ' : '' ?><?= e($result['trail']) ?></p>
-                    <?php if ($result['description'] !== ''): ?>
-                    <p class="text-sm opacity-80"><?= e($result['description']) ?></p>
-                    <?php endif; ?>
-                </div>
-            </a>
+        <li class="py-3">
+            <h3><a href="<?= e($result['url']) ?>" class="link inline-flex items-center min-h-11 font-display text-lg font-semibold leading-snug"><?= e($result['name']) ?></a></h3>
+            <p class="text-xs opacity-70 flex items-center gap-1.5"><?= $allCountries ? flag($result['country_code'], 'size-4') . e($result['country_adjective']) . ' · ' : '' ?><?= e($result['trail']) ?></p>
+            <?php if ($result['description'] !== ''): ?>
+            <p class="text-sm opacity-80 mt-1"><?= e($result['description']) ?></p>
+            <?php endif; ?>
         </li>
         <?php endforeach; ?>
     </ul>

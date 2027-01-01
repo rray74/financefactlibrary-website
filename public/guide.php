@@ -138,7 +138,13 @@ echo jsonLdTag([$webPage, $articleNode, $breadcrumbs, schemaWebSite(), schemaOrg
         <?php foreach ($sourceFacts as $fact): ?>
         <div class="card card-border border-base-content/20 bg-base-100">
             <div class="card-body p-4 gap-1">
-                <p class="text-sm opacity-80"><?= e($fact['label']) ?></p>
+                <p class="grow-0 text-sm opacity-80">
+                    <?= e($fact['label']) ?>
+                    <?php // A guide can compare regions, so a regional figure is labelled, as on fact pages. ?>
+                    <?php if (isRegionalFact($fact)): ?>
+                    <span class="badge badge-outline badge-sm ml-1"><?= e($fact['jurisdiction_name']) ?></span>
+                    <?php endif; ?>
+                </p>
                 <p class="grow-0 font-display text-2xl font-semibold tabular-nums break-words"><?= e(formatFactValue($fact)) ?></p>
                 <?php // mt-auto and grow-0: the source line sits at the foot of the card, as on fact pages. ?>
                 <p class="grow-0 mt-auto pt-2 text-xs opacity-70">

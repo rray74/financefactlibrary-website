@@ -66,21 +66,26 @@ echo jsonLdTag([$termSet, $breadcrumbs, schemaWebSite(), schemaOrganization()]);
 <p class="opacity-70">No terms have been published yet.</p>
 <?php else: ?>
 
-<?php // Jump bar: one link per letter that has terms. A scrolling row on a phone, so 26 letters never widen the page. ?>
-<nav class="mb-10 print:hidden" aria-label="Jump to a letter">
-    <ul class="flex flex-wrap gap-1">
+<?php
+// Jump bar: one link per letter that has terms, in one row that stays at the top of the window while reading. The row
+// scrolls sideways where the letters do not fit, so it never widens the page. Letters are narrower with a mouse, so the
+// whole alphabet fits on a desktop. z-5 keeps it under the header's dropdown menus.
+?>
+<nav class="sticky top-0 z-5 bg-base-100 border-b border-base-300 py-1 mb-8 print:hidden" aria-label="Jump to a letter">
+    <ul class="flex overflow-x-auto">
         <?php foreach (array_keys($byLetter) as $letter): ?>
-        <li><a href="#letter-<?= e($letter === '#' ? 'other' : $letter) ?>" class="btn btn-ghost btn-square font-mono"><?= e($letter) ?></a></li>
+        <li class="shrink-0"><a href="#letter-<?= e($letter === '#' ? 'other' : $letter) ?>" class="btn btn-ghost w-11 px-0 md:pointer-fine:w-8 font-mono"><?= e($letter) ?></a></li>
         <?php endforeach; ?>
     </ul>
 </nav>
 
 <?php foreach ($byLetter as $letter => $letterTerms): ?>
-<section class="mb-10 scroll-mt-6" id="letter-<?= e($letter === '#' ? 'other' : $letter) ?>">
+<section class="mb-10 scroll-mt-16" id="letter-<?= e($letter === '#' ? 'other' : $letter) ?>">
     <h2 class="font-display text-2xl font-semibold mb-3 border-b border-base-300 pb-2"><?= e($letter) ?></h2>
-    <dl class="max-w-2xl space-y-5">
+    <?php // Two columns from md, read down the first and then the second; a term is never split between them. ?>
+    <dl class="max-w-2xl md:max-w-none md:columns-2 md:gap-10">
         <?php foreach ($letterTerms as $term): ?>
-        <div id="<?= e($term['slug']) ?>" class="scroll-mt-6">
+        <div id="<?= e($term['slug']) ?>" class="scroll-mt-16 mb-5 break-inside-avoid">
             <dt class="font-semibold">
                 <?php if ($term['has_page']): ?>
                 <a href="<?= e(glossaryTermUrl($country['url_prefix'], $term['slug'])) ?>" class="link inline-block py-2.5 -my-2.5"><?= e($term['term']) ?></a>

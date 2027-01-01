@@ -251,7 +251,7 @@ mb-2`, lists `list-disc` or `list-decimal pl-6 mb-4 space-y-1`, links `link`. Wr
 leading-relaxed`. No images or callouts inside explanations. Tables are allowed in guides only (added 7 Dec 2026): rows written `| a | b |` become the Tables component below, built by `renderExplanationTable()`, with no glossary links in cells.
 
 ### Guides (articles, added 7 Dec 2026)
-`public/guide.php` (one article) and `public/guides.php` (the index), at `/uk/guides/`. The article page is the glossary term page's layout: breadcrumb, `font-display text-4xl` h1 and a `text-lg opacity-80 max-w-xl` summary, the body in the explanation text style (`max-w-2xl leading-relaxed`), then a `Related pages` divided list, a `Figures used in this guide` grid of the same figure cards as fact pages (`card card-border`), a `Sources` list with external-link icons, and a `Reviewed` line. On a fact page, a "Further reading" section sits under the explanation when the page has released guides (`mt-14 max-w-2xl`, `font-display text-2xl` heading, a `divide-y divide-base-300` list of `link font-semibold` titles with `text-sm opacity-80` summaries); it is not drawn when there are none. The index is a `max-w-2xl divide-y divide-base-300` list of linked titles with summaries. A country with no released guide is `noindex` and out of the sitemap.
+`public/guide.php` (one article) and `public/guides.php` (the index), at `/uk/guides/`. The article page is the glossary term page's layout: breadcrumb, `font-display text-4xl` h1 and a `text-lg opacity-80 max-w-xl` summary, the body in the explanation text style (`max-w-2xl leading-relaxed`), then a `Related pages` divided list, a `Figures used in this guide` grid of the same figure cards as fact pages (`card card-border`, with the region badge on a regional figure), a `Sources` list with external-link icons, and a `Reviewed` line. On a fact page, a "Further reading" section sits under the explanation when the page has released guides (`mt-14 max-w-2xl`, `font-display text-2xl` heading, a `divide-y divide-base-300` list of `link font-semibold` titles with `text-sm opacity-80` summaries); it is not drawn when there are none. The index is a `max-w-2xl divide-y divide-base-300` list of linked titles with summaries. A country with no released guide is `noindex` and out of the sitemap.
 
 ### Preview banner (admin and previews only)
 *Restyled in Step 4.* A daisyUI `alert alert-warning` with `role="alert"`, because the view is not public. Don't
@@ -390,9 +390,10 @@ job and AI flows are unchanged: classes and markup only.
 *Added 2 Dec 2026.* Public pages `public/glossary.php` (A-Z page) and `public/glossary-term.php` (one term); helpers in
 `includes/glossary.php`. Both follow the long-text page patterns: `header.mb-10` with a `font-display text-4xl` h1 and a
 `text-lg opacity-80 max-w-xl` lead.
-- **A-Z page:** a jump bar (`nav` with `flex flex-wrap gap-1`; each letter a `btn btn-ghost btn-square font-mono`), then a
-  `section` per letter (`scroll-mt-6`, `font-display text-2xl` h2 with `border-b border-base-300`). Terms are a `dl max-w-2xl
-  space-y-5`: `dt font-semibold` (a `link` when the term has its own page), optional `dd text-sm opacity-70` aliases, and the
+- **A-Z page:** a jump bar (1 Jan 2027: `nav sticky top-0 z-5 bg-base-100 border-b`, one row, `overflow-x-auto`; each letter a
+  `btn btn-ghost w-11 px-0 md:pointer-fine:w-8 font-mono`), then a
+  `section` per letter (`scroll-mt-16`, `font-display text-2xl` h2 with `border-b border-base-300`). Terms are a `dl max-w-2xl
+  md:max-w-none md:columns-2 md:gap-10`, each term `mb-5 break-inside-avoid`: `dt font-semibold` (a `link` when the term has its own page), optional `dd text-sm opacity-70` aliases, and the
   short definition in a `dd`. Each term's wrapper has `id=<slug>` so text can link to `/uk/glossary/#slug`.
 - **Term page:** daisyUI `breadcrumbs` (as subject pages), h1, aliases line, lead definition, the body in the same
   `max-w-2xl leading-relaxed` section as a page explanation, then "Where X is used" (`divide-y` list of links with the
@@ -472,15 +473,15 @@ and again after any palette override.*
   count line (`opacity-80`), then one `<section class="mb-10">` per kind that has results (**Pages**, **Guides**, **Terms**; added 29 Dec
   2026. A query that is exactly a glossary term lifts that term into a **Definition** group at the top, and the rest become
   **Other terms**), with an h2 (`font-display text-2xl font-semibold mb-3`), a `text-sm opacity-70` "Showing the best N" line when the group is full,
-  and a `ul.grid.grid-cols-1.gap-4` of link cards in the same style as subcategory cards (h3 `card-title font-display text-xl`, a
-  `text-xs opacity-70` trail, a `text-sm opacity-80` description).
-  `grid-cols-1` is needed or a long word makes the column 1px too wide at 320px. No results (or no country chosen) shows buttons to
+  and a `ul.max-w-2xl.divide-y` list (1 Jan 2027; cards before): the title as a `link font-display text-lg font-semibold`,
+  then a `text-xs opacity-70` trail and a `text-sm opacity-80` description. `break-words` keeps a long word inside 320px.
   browse instead of a dead end. Matching and ranking: `includes/search.php`.
 - Recent changes (1 Dec 2026), `public/changes.php` at `/uk/changes/` (one per country) and an Atom feed at `/uk/changes/feed.xml`: a `<header>`
   (h1, intro `text-lg opacity-80 max-w-xl`, and a "Subscribe with an Atom feed" `link` with the `rss` icon and `min-h-11`), then one
-  `<section class="mb-10">` per month with an h2 (`font-display text-2xl font-semibold mb-3`) and a `ul.max-w-2xl` whose items are
-  `py-3 border-b border-base-300`: a `<time class="text-xs opacity-70 block">`, the page as a `link inline-block py-1`, then "figure rose
-  from **old** to **new**" (`font-semibold tabular-nums`). The country home links to it under the intro (`link`, `arrow-right` icon, `min-h-11`).
+  `<section class="mb-10">` per month with an h2 (`font-display text-2xl font-semibold mb-3`) and a `ul.max-w-2xl` with one item per
+  page per day (1 Jan 2027), `py-3 border-b border-base-300`: a `<time class="text-xs opacity-70 block">`, the page as an h3 `link
+  font-semibold`, then a `text-sm` list of its figures, each "label" left and "rose from **old** to **new**" right
+  (`flex flex-wrap justify-between`). The country home links to it under the intro (`link`, `arrow-right` icon, `min-h-11`).
   The wording comes from `changeVerb()` in `includes/functions.php`, shared with each page's "What's changed" timeline.
 - Page dates (1 Dec 2026): under a subject page's intro, `text-xs opacity-70 mt-3`: "Last updated <date> · Text reviewed <date>", each in a
   `<time datetime>`. They match `dateModified` and `lastReviewed` in the structured data; the review date appears only once a person has reviewed the text.
