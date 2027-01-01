@@ -22,6 +22,8 @@
 @plugin "daisyui/theme" {
   name: "light";
   default: true;
+  /* Control height unit: buttons and inputs are 10 of these, so 44px, the smallest comfortable tap target. */
+  --size-field: 0.275rem;
   --color-base-100: var(--color-white);
   --color-base-200: var(--color-slate-50);
   --color-base-300: var(--color-slate-200);
@@ -47,6 +49,8 @@
 @plugin "daisyui/theme" {
   name: "dark";
   prefersdark: true;
+  /* Control height unit: buttons and inputs are 10 of these, so 44px, the smallest comfortable tap target. */
+  --size-field: 0.275rem;
   --color-base-100: var(--color-slate-800);
   --color-base-200: var(--color-slate-900);
   --color-base-300: var(--color-slate-950);
@@ -148,6 +152,53 @@ summary:not(.link):focus-visible,
 @media (hover: hover) {
   .link:not(.link-hover):hover {
     text-decoration-thickness: 2px;
+  }
+}
+
+/* PHONES AND TOUCH (1 Jan 2027). Outside any @layer, like the states above, so they beat daisyUI's own styles. */
+
+/* Menu links are 44px tall where they are tapped: the phone dropdowns, and touch screens of any width. */
+@media (width < 48rem), (pointer: coarse) {
+  .menu li > :is(a, button) {
+    min-height: 2.75rem;
+    align-content: center;
+  }
+}
+
+/* A long dropdown (the country list) scrolls inside itself on a short screen, such as a phone held sideways. */
+.menu.dropdown-content {
+  max-height: calc(100dvh - 5rem);
+  overflow-y: auto;
+  flex-wrap: nowrap;
+}
+
+/* iOS Safari zooms the page when a field with text under 16px is focused. The small admin sizes are left alone. */
+.input:not(.input-sm, .input-xs) {
+  font-size: 1rem;
+}
+
+/* Headings share their words between lines, so one word is not left alone on the last. */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+/* Wide tables (worked examples and guide tables). The first column stays put while the rest scrolls sideways, and
+   cells are tighter on a phone. The "scroll sideways" hint is added by src/main.js only when a table overflows. */
+.scroll-table :is(th, td):first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background-color: var(--color-base-100);
+  box-shadow: 1px 0 0 var(--color-base-300);
+}
+@media (width < 40rem) {
+  .scroll-table .table :where(th, td) {
+    padding-inline: 0.5rem;
+  }
+  /* daisyUI keeps header cells on one line; on a phone they wrap, so the columns (and the pinned first one) stay narrow. */
+  .scroll-table .table :where(thead) {
+    white-space: normal;
+    vertical-align: bottom;
   }
 }
 

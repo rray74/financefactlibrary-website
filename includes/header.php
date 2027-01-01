@@ -224,7 +224,8 @@ if (!empty($metaDescription)) {
     // Restyle Step 3: daisyUI navbar. Below the md breakpoint the category links collapse into a dropdown
     // menu; from md up they sit on a second row (no JavaScript needed: daisyUI's dropdown opens on focus), because five or more links don't fit
     // on a phone. The wordmark and links come from SITE_NAME and the country's categories, not typed here.
-    // Buttons are the default size (3rem tall) so they are comfortable touch targets.
+    // Buttons are the default size (44px tall, set by --size-field in src/input.css) so they are comfortable to tap.
+    // Below sm, a country page moves search and the light and dark toggle into the menu, so the site name fits on one line.
     ?>
     <header class="bg-base-100 border-b border-base-300">
         <div class="navbar max-w-4xl mx-auto px-4 sm:px-6 min-h-16 gap-0 sm:gap-1">
@@ -241,16 +242,27 @@ if (!empty($metaDescription)) {
                         <?php if ($navGuidesUrl !== ''): ?>
                         <li><a href="<?= e($navGuidesUrl) ?>"<?= $navGuidesCurrent ?>>Guides</a></li>
                         <?php endif; ?>
+                        <?php // Phones only: search and the theme toggle, which the bar has no room for. The empty <li> is a divider. ?>
+                        <li class="sm:hidden"></li>
+                        <li class="sm:hidden"><a href="<?= e(!empty($country['url_prefix']) ? searchUrl($country['url_prefix']) : searchUrl()) ?>"><?= icon('search', 'size-5') ?>Search</a></li>
+                        <li class="sm:hidden">
+                            <?php // The same attributes as the bar's button: the script in <head> shows the one for the action, and the words name it. ?>
+                            <button type="button" data-theme-toggle aria-label="Switch to dark mode">
+                                <span data-theme-icon="dark" class="flex items-center gap-2"><?= icon('moon', 'size-5') ?>Dark mode</span>
+                                <span data-theme-icon="light" class="hidden flex items-center gap-2"><?= icon('sun', 'size-5') ?>Light mode</span>
+                            </button>
+                        </li>
                     </ul>
                 </div>
                 <?php endif; ?>
                 <?php
                 // Logo: the brand mark (the same SVG as the tab icon) beside the wordmark, which uses SITE_NAME so it always
                 // matches the <title>. The image's alt is empty because the name next to it already says what it is.
-                // Hidden below 360px, where it would push the name onto three lines beside the header buttons.
+                // Hidden below 340px, where the mark beside the name looked cluttered: the name alone shows there. From 340px to
+                // 359px the mark and the name are a size smaller, so both fit on one line.
                 ?>
-                <a href="<?= e($homeUrl) ?>" class="flex items-center gap-2 min-w-0 font-display text-lg sm:text-2xl font-semibold tracking-tight leading-tight py-3">
-                    <img src="<?= e(assetUrl('/assets/img/favicon.svg')) ?>" alt="" width="36" height="36" class="hidden min-[360px]:block size-8 sm:size-9 shrink-0">
+                <a href="<?= e($homeUrl) ?>" class="flex items-center gap-1.5 min-[360px]:gap-2 min-w-0 font-display text-lg min-[340px]:text-base min-[360px]:text-lg sm:text-2xl font-semibold tracking-tight leading-tight py-3">
+                    <img src="<?= e(assetUrl('/assets/img/favicon.svg')) ?>" alt="" width="36" height="36" class="hidden min-[340px]:block size-7 min-[360px]:size-8 sm:size-9 shrink-0">
                     <span><?= e(SITE_NAME) ?></span>
                 </a>
             </div>
@@ -269,8 +281,8 @@ if (!empty($metaDescription)) {
                     <input id="site-search-q" type="search" name="q" maxlength="80" toolparamdescription="What to look for, in plain words" placeholder="Search the site" autocomplete="off" class="input w-48 lg:w-60">
                     <button type="submit" class="btn btn-ghost btn-square" aria-label="Search"><?= icon('search', 'size-6') ?></button>
                 </form>
-                <a href="<?= e($headerSearchUrl) ?>" class="btn btn-ghost btn-square md:hidden" aria-label="Search"><?= icon('search', 'size-6') ?></a>
-                <button type="button" class="btn btn-ghost btn-square" data-theme-toggle aria-label="Switch to dark mode">
+                <a href="<?= e($headerSearchUrl) ?>" class="btn btn-ghost btn-square md:hidden<?= $navCategories ? ' max-sm:hidden' : '' ?>" aria-label="Search"><?= icon('search', 'size-6') ?></a>
+                <button type="button" class="btn btn-ghost btn-square<?= $navCategories ? ' max-sm:hidden' : '' ?>" data-theme-toggle aria-label="Switch to dark mode">
                     <?php // Both icons are drawn; the script in <head> shows the one for the action (moon to go dark, sun to go light). ?>
                     <span data-theme-icon="dark"><?= icon('moon', 'size-6') ?></span>
                     <span data-theme-icon="light" class="hidden"><?= icon('sun', 'size-6') ?></span>

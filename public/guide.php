@@ -142,7 +142,7 @@ echo jsonLdTag([$webPage, $articleNode, $breadcrumbs, schemaWebSite(), schemaOrg
                 <p class="font-display text-2xl font-semibold tabular-nums break-words"><?= e(formatFactValue($fact)) ?></p>
                 <p class="text-xs opacity-70">
                     <?= e($fact['source_name'] ?? '') ?> &middot;
-                    checked <?= e(date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated']))) ?>
+                    <span class="whitespace-nowrap">checked <?= e(date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated']))) ?></span>
                 </p>
             </div>
         </div>

@@ -256,7 +256,7 @@ foreach ($categories as $category) {
                             <?php foreach ($subjects as $subject): ?>
                             <li>
                                 <a href="<?= e(subjectUrl($country['url_prefix'], $category['slug'], $subcategory['slug'], $subject['slug'])) ?>"
-                                    class="link link-hover inline-block py-2">
+                                    class="link link-hover inline-block py-2.5">
                                     <?= e($subject['name']) ?>
                                 </a>
                             </li>

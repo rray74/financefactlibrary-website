@@ -105,7 +105,7 @@ with the new weight range and a file that contains it:
 
 | Element | Classes |
 |---|---|
-| Wordmark | `font-display text-lg sm:text-2xl font-semibold tracking-tight` |
+| Wordmark | `font-display text-lg min-[340px]:text-base min-[360px]:text-lg sm:text-2xl font-semibold tracking-tight` |
 | Page title (h1) | `font-display text-4xl font-semibold mb-3` (hero variant: `text-4xl sm:text-5xl leading-tight`) |
 | Section heading (h2) | `font-display text-2xl font-semibold mb-3` |
 | Sub-heading (h3, in explanations) | `font-display text-xl font-semibold mt-6 mb-2` |
@@ -131,7 +131,13 @@ Rules:
 - Breakpoints used: `sm` (640px) for two-column grids and the wider footer; `md` (768px) for the header's desktop links.
 - Check every page at 320, 375, 768, 1024 and 1440px. No horizontal page scroll at any width. Wide tables sit in
   `overflow-x-auto`.
-- Touch targets are at least 44px: use daisyUI's default button size (3rem), not `btn-sm`, for anything tapped on a phone.
+- Touch targets are at least 44px: use the default button and input size, not `btn-sm`, for anything tapped on a phone.
+  The default is 44px because both themes set `--size-field: 0.275rem` (daisyUI's own default gives 40px). For a text link
+  on its own line use `inline-block` with `py-2.5` (body text) or `py-3.5` (`text-xs`). Links inside a sentence are exempt.
+- Phone and touch rules in `src/input.css` (1 Jan 2027), so templates need no classes for them: menu links are 44px tall below
+  `md` and on touch screens; dropdown menus scroll inside themselves on a short screen; inputs (not `input-sm` or `input-xs`)
+  use 16px text, so iOS does not zoom on focus; h1 to h3 use `text-wrap: balance`.
+- Dates never split over two lines: keep "since <date>" and "checked <date>" each in `whitespace-nowrap`.
 
 - Reading width: prose and lists are capped, `max-w-2xl` for the explanation, `max-w-xl` for intros and short paragraphs.
   Never let body text run the full 4xl width. 
@@ -151,19 +157,22 @@ Rules:
   with a Lucide moon (shown in light mode) or sun (shown in dark mode) icon, swapped by the script in `<head>`; it is icon only at every width, and the accessible name
   ("Switch to dark mode") is always set. It is wired by the script in `<head>` through the `data-theme-toggle` attribute.
 - Below `md`: a hamburger `btn btn-square` opens a daisyUI `dropdown` with a `menu` of the country's categories. It needs no
-  JavaScript. From `md` up the same links sit on a second row (`menu menu-horizontal`), so any number of categories fits at
+  JavaScript. Below `sm` that menu also holds Search and the "Dark mode" / "Light mode" item, and their two buttons leave the
+  bar (country pages only), so the site name fits on one line at 320px (1 Jan 2027). From `md` up the same links sit on a second row (`menu menu-horizontal`), so any number of categories fits at
   any width. Links come from the country's categories, never typed into a page.
   Pages with no country (`/`, About, Privacy, search across all countries, errors, admin) have no menu and no hamburger,
   and the wordmark links to `/`.
   A country with a released article has a "Guides" link after the category links, in both menus.
 - Hover and other states follow the site-wide rules under Motion and states.
-- The wordmark is `text-lg` on a phone and `text-2xl` from `sm`, so it fits beside the hamburger and toggle at 320px.
+- The wordmark is `text-lg` on a phone (`text-base` from 340px to 359px, where the logo joins it) and `text-2xl` from `sm`, so it fits on one line beside the
+  hamburger and country switcher at 320px.
 - Logo (1 Jan 2027): the brand mark, `favicon.svg`, sits left of the wordmark inside the same home link (`flex items-center gap-2`),
-  `size-8`, or `size-9` from `sm`, with `alt=""` because the name is beside it. It keeps its own colours in both themes. It is
-  hidden below 360px (`hidden min-[360px]:block`), where it pushed the name onto three lines on country pages.
+  `size-7` from 340px to 359px, `size-8` from 360px and `size-9` from `sm`, with `alt=""` because the name is beside it. It keeps its own colours in both themes. It is
+  hidden below 340px (`hidden min-[340px]:block`), where it made the header look cluttered.
 - Search (2 Dec 2026), in `navbar-end` first. From `md` up, a `form[role=search][aria-label="Site search"]` with an
   `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
-  icon `btn btn-ghost btn-square` linking to the search page (a field would crowd the wordmark at 320px). Inside a country it searches
+  icon `btn btn-ghost btn-square` linking to the search page (a field would crowd the wordmark at 320px); on country pages below
+  `sm` it is in the menu instead. Inside a country it searches
   that country; on pages with no country it searches all.
 - Country switcher (2 Dec 2026), last in `navbar-end`, after search and the toggle, built by `countrySwitcher()` in
   `includes/country-switcher.php`. A `dropdown dropdown-end` (opens on focus, no JavaScript, like the mobile menu) whose button is
@@ -218,7 +227,10 @@ External source links open in a new tab with `target="_blank" rel="noopener"`.
 
 ### Tables (worked examples)
 *Restyled in Step 4.* A daisyUI `table` inside `overflow-x-auto rounded-box border border-base-300 bg-base-100`. The wrapper
-scrolls sideways on a phone, so a wide table never widens the page. Header cells are `whitespace-nowrap`; the first column is
+scrolls sideways on a phone, so a wide table never widens the page. The wrapper also has `scroll-table` (1 Jan 2027): the first
+column stays in place while the rest scrolls, cells are tighter below `sm`, and when the table is wider than its box
+`src/main.js` adds "Scroll the table sideways to see more." above it and makes the box keyboard-focusable. Header cells are
+`sm:whitespace-nowrap`, so they wrap on a phone; the first column is
 `font-semibold`, number columns `tabular-nums`. A `text-xs opacity-70` note sits under the table. No zebra striping.
 
 ### Change list ("What's changed")

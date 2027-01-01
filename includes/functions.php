@@ -1099,9 +1099,9 @@ function renderExplanationTable(array $rows): string
         }
     }
 
-    $out = '<div class="overflow-x-auto rounded-box border border-base-300 bg-base-100 mb-4"><table class="table"><thead><tr>';
+    $out = '<div class="scroll-table overflow-x-auto rounded-box border border-base-300 bg-base-100 mb-4"><table class="table"><thead><tr>';
     foreach ($header as $cell) {
-        $out .= '<th class="whitespace-nowrap">' . renderExplanationInline($cell, false) . '</th>';
+        $out .= '<th class="sm:whitespace-nowrap">' . renderExplanationInline($cell, false) . '</th>';
     }
     $out .= '</tr></thead><tbody>';
     foreach ($body as $row) {

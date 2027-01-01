@@ -114,7 +114,7 @@ echo jsonLdTag([$webPage, $definedTerm, $termSet, $breadcrumbs, schemaWebSite(),
     <ul class="max-w-2xl space-y-3">
         <?php foreach ($relatedTerms as $related): ?>
         <li>
-            <a href="<?= e(glossaryLinkTarget($related, $country['url_prefix'])) ?>" class="link font-semibold"><?= e($related['term']) ?></a>
+            <a href="<?= e(glossaryLinkTarget($related, $country['url_prefix'])) ?>" class="link font-semibold inline-block py-2.5"><?= e($related['term']) ?></a>
             <span class="block text-sm opacity-80"><?= e($related['short_definition']) ?></span>
         </li>
         <?php endforeach; ?>

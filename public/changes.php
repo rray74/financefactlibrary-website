@@ -81,7 +81,7 @@ foreach ($changes as $change):
 <?php endif; ?>
         <li id="change-<?= (int) $change['history_id'] ?>" class="py-3 border-b border-base-300">
             <time class="text-xs opacity-70 block" datetime="<?= e(date('Y-m-d', strtotime($change['changed_on']))) ?>"><?= date('j F Y', strtotime($change['changed_on'])) ?></time>
-            <a href="<?= e(subjectUrl($change['country_prefix'], $change['category_slug'], $change['subcategory_slug'], $change['subject_slug'])) ?>" class="link inline-block py-1"><?= e($change['subject_name']) ?></a>:
+            <a href="<?= e(subjectUrl($change['country_prefix'], $change['category_slug'], $change['subcategory_slug'], $change['subject_slug'])) ?>" class="link inline-block py-2.5"><?= e($change['subject_name']) ?></a>:
             <?= e($change['label']) ?> <?= e(changeVerb($change)) ?> from
             <span class="font-semibold tabular-nums"><?= e(formatHistoryValue($change, 'old')) ?></span>
             to

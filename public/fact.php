@@ -217,15 +217,16 @@ include __DIR__ . '/../includes/header.php';
                 <?= e($fact['source_name']) ?>
                 <?php endif; ?>
                 <?php if ($fact['effective_from']): ?>
-                &middot; since <time datetime="<?= e(date('Y-m-d', strtotime($fact['effective_from']))) ?>"><?= date('j M Y', strtotime($fact['effective_from'])) ?></time>
+                <span class="whitespace-nowrap">&middot; since <time datetime="<?= e(date('Y-m-d', strtotime($fact['effective_from']))) ?>"><?= date('j M Y', strtotime($fact['effective_from'])) ?></time></span>
                 <?php endif; ?>
                 <?php // "Checked" is the last verification, which can be newer than the last change. ?>
-                &middot; checked <time datetime="<?= e(date('Y-m-d', strtotime($fact['last_verified_at'] ?? $fact['last_updated']))) ?>"><?= date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated'])) ?></time>
+                <span class="whitespace-nowrap">&middot; checked <time datetime="<?= e(date('Y-m-d', strtotime($fact['last_verified_at'] ?? $fact['last_updated']))) ?>"><?= date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated'])) ?></time></span>
             </p>
             <?php if (!$fact['is_primary'] && $fact['owner_status'] === 'published'): ?>
             <?php // Shared fact: link to the page that owns it, for readers and for internal linking. ?>
-            <p class="text-xs mt-1">
-                <a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link">
+            <?php // py-3.5 makes the link 44px tall to tap; -mb-3 takes the extra space out of the card's own padding. ?>
+            <p class="text-xs -mb-3">
+                <a href="<?= e(subjectUrlById((int) $fact['primary_subject_id'])) ?>" class="link inline-block py-3.5">
                     More on <?= e($fact['owner_name']) ?><?= icon('arrow-right', 'size-3.5 inline ml-1 align-[-0.1em]') ?>
                 </a>
             </p>
@@ -267,14 +268,14 @@ include __DIR__ . '/../includes/header.php';
     <h2 class="font-display text-2xl font-semibold mb-2"><?= e($example['title']) ?></h2>
     <p class="opacity-80 max-w-xl mb-4"><?= e($example['intro']) ?></p>
     <?php // daisyUI table (restyle Step 4). It scrolls sideways inside its own box on a phone, so wide tables never widen the page. ?>
-    <div class="overflow-x-auto rounded-box border border-base-300 bg-base-100">
+    <div class="scroll-table overflow-x-auto rounded-box border border-base-300 bg-base-100">
         <table class="table">
             <?php // Caption names the table for screen readers; the heading above already shows it, so it is visually hidden. ?>
             <caption class="sr-only"><?= e($example['title']) ?></caption>
             <thead>
                 <tr>
                     <?php foreach ($example['columns'] as $column): ?>
-                    <th class="whitespace-nowrap"><?= e($column) ?></th>
+                    <th class="sm:whitespace-nowrap"><?= e($column) ?></th>
                     <?php endforeach; ?>
                 </tr>
             </thead>

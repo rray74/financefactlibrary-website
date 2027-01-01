@@ -83,7 +83,7 @@ echo jsonLdTag([$termSet, $breadcrumbs, schemaWebSite(), schemaOrganization()]);
         <div id="<?= e($term['slug']) ?>" class="scroll-mt-6">
             <dt class="font-semibold">
                 <?php if ($term['has_page']): ?>
-                <a href="<?= e(glossaryTermUrl($country['url_prefix'], $term['slug'])) ?>" class="link"><?= e($term['term']) ?></a>
+                <a href="<?= e(glossaryTermUrl($country['url_prefix'], $term['slug'])) ?>" class="link inline-block py-2.5 -my-2.5"><?= e($term['term']) ?></a>
                 <?php else: ?>
                 <?= e($term['term']) ?>
                 <?php endif; ?>
