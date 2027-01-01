@@ -39,6 +39,7 @@
 - **Tomorrow:** about 126 Waiting expected after 07:30; first source check under the new finished-tax-year rule.
 - **Canadian brackets, TFSA and RRSP (afternoon):** 2027 amounts were already on CRA's payroll guide and limits page, ahead of the 20 January note. Eleven figures updated or confirmed, imported on the server and live-checked on four published pages and two guides: Waiting 102, Needs reviewing 4 (those pages), Held 0, Needs a look 0. The four CESG and three RDSP figures stay parked: their pages show 2026.
 - **Canadian bracket reviews:** Richard read and approved the four published pages and asked for the stamp; stamped 1 January (replacing 25 November dates, and this morning's on Basic Personal Amount). Held 0, Needs a look 0, Needs reviewing 0, Waiting 102, Couldn't be checked 9.
+- **Irish Parent's Benefit:** the seven figures listed under Couldn't be checked match gov.ie (read from the Mac); the qualifying-year note on one card no longer names 2026; the weekly rate noted to 8 January. Committed; server waiting on Richard.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
 - **What:** `data/imports/glossary-ca-2026-12-batch4.csv`, committed `fa6ceaa`, pushed, dry run then imported on the server with `--reviewed` (50 new, 0 errors). Canada now has 101 terms, all reviewed. All 50 qualify for their own page and wait for `drip_glossary`.
