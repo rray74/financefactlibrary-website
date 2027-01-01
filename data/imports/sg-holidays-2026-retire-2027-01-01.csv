@@ -1,0 +1,11 @@
+category_slug,subcategory_slug,subject_slug,fact_key,jurisdiction_code,status
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_cny,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_christmas,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_deepavali,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_goodfri,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_haji,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_puasa,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_labour,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_national,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_newyear,SG,retired
+work-and-benefits,public-holidays,public-holidays-singapore,sg_ph26_vesak,SG,retired
