@@ -1,0 +1,28 @@
+category_slug,subcategory_slug,subject_slug,fact_key,jurisdiction_code,value,effective_from,tax_year,last_updated,context
+tax,payroll-deductions,cpp-contributions,ca_cpp2_ceiling,CA,87400,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,cpp-contributions,ca_cpp2_rate,CA,4,,2027,2027-01-01,
+tax,payroll-deductions,cpp-contributions,ca_cpp2_max,CA,428,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,cpp-contributions,ca_cpp2_selfmax,CA,856,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,cpp-contributions,ca_cpp_exempt,CA,3500,,2027,2027-01-01,
+tax,payroll-deductions,cpp-contributions,ca_cpp_rate,CA,5.75,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,cpp-contributions,ca_cpp_ympe,CA,76700,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,cpp-contributions,ca_cpp_max,CA,4209.00,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,cpp-contributions,ca_cpp_selfmax,CA,8418.00,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,ei-premiums,ca_ei_rate,CA,1.64,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,ei-premiums,ca_ei_qc_rate,CA,1.29,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,ei-premiums,ca_ei_max_earn,CA,70800,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,ei-premiums,ca_ei_emp_max,CA,1161.12,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,ei-premiums,ca_ei_qc_emp_max,CA,913.32,2027-01-01,2027,2027-01-01,
+tax,payroll-deductions,ei-premiums,ca_ei_er_max,CA,1625.57,2027-01-01,2027,2027-01-01,
+tax,income-tax,basic-personal-amount-canada,ca_bpa_max,CA,16879,2027-01-01,2027,2027-01-01,
+tax,income-tax,basic-personal-amount-canada,ca_bpa_min,CA,15214,2027-01-01,2027,2027-01-01,
+work-and-benefits,benefits,ei-sickness-benefits,ca_eis_max,CA,749,2027-01-01,2027,2027-01-01,
+work-and-benefits,benefits,ei-sickness-benefits,ca_eis_family,CA,25921,,2027,2027-01-01,
+work-and-benefits,benefits,ei-regular-benefits,ca_eir_max_week,CA,749,2027-01-01,2027,2027-01-01,
+work-and-benefits,benefits,ei-maternity-and-parental-benefits,ca_eimp_max,CA,749,2027-01-01,2027,2027-01-01,
+work-and-benefits,benefits,ei-maternity-and-parental-benefits,ca_eimp_ext_max,CA,449,2027-01-01,2027,2027-01-01,
+work-and-benefits,benefits,ei-caregiving-benefits,ca_eic_max,CA,749,2027-01-01,2027,2027-01-01,Stated by Service Canada for 2027.
+work-and-benefits,benefits,ei-caregiving-benefits,ca_eic_self,CA,9515,2027-01-01,2027,2027-01-01,"For self-employed people claiming between January 1, 2027 and December 31, 2027, based on earnings in 2026."
+retirement-and-pensions,canada-pension-plan,cpp-retirement-pension,ca_cppr_avg,CA,871.84,,2027,2027-01-01,"An average across pensioners, not an amount anyone is guaranteed. The source dates this figure to October 2026."
+retirement-and-pensions,canada-pension-plan,cpp-disability-benefit,ca_cppd_avg,CA,1246.37,,2027,2027-01-01,As reported for October 2026.
+work-and-benefits,pay-and-leave,minimum-wage-canada,ca_mw_federal,CA,18.15,,2027,2027-01-01,
