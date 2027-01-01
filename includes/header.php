@@ -44,6 +44,10 @@ if (!function_exists('assetUrl')) {
 // Fall back to the site name on pages that don't set their own title.
 $pageTitle = $pageTitle ?? SITE_NAME;
 
+// Admin and error pages set no canonical path. Default it to empty, because the menu code below captures the variable
+// and PHP warns about an undefined one.
+$canonicalPath = $canonicalPath ?? '';
+
 // Pages that aren't tied to a country (the main home page, About, Privacy, search across all countries, error and
 // admin pages) get no country navigation: no category menu, and the site name links to "/". They used to borrow the
 // first country's, which showed every visitor to "/" a UK menu before they had chosen anything.
