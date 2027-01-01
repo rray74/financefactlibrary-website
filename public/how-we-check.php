@@ -68,7 +68,8 @@ echo jsonLdTag([
             <div class="collapse-content">
                 <ul class="list">
                     <?php foreach ($publishers as $publisher): ?>
-                    <li class="list-row items-center px-0">
+                    <?php // py-2: these rows are not tapped, so they sit closer than daisyUI's default and a long list stays short. ?>
+                    <li class="list-row items-center px-0 py-2">
                         <span class="list-col-grow"><?= e($publisher['publisher']) ?></span>
                         <span class="text-xs opacity-70 tabular-nums"><?= (int) $publisher['facts'] ?> <?= (int) $publisher['facts'] === 1 ? 'figure' : 'figures' ?></span>
                     </li>

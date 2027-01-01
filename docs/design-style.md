@@ -300,7 +300,7 @@ It's neutral text, not a brand colour, so it keeps its contrast whatever the pal
 `font-display text-2xl font-semibold mb-3`, paragraphs `mb-4` or `mb-8` before the next heading, lists `list-disc pl-6
 space-y-1`, links `link`, and a `text-sm opacity-70` "Last updated" line. The live totals on How we check are a
 daisyUI `stats stats-vertical sm:stats-horizontal` (stacked on a phone), and the publishers are one closed
-`details.collapse.collapse-arrow` per country (flag and name as the title), each holding a `list` with `list-row` and
+`details.collapse.collapse-arrow` per country (flag and name as the title), each holding a `list` with `list-row py-2` and
 `list-col-grow`. Sections are alphabetical, except that the reader's own country (last chosen, else from the time zone)
 is moved to the top and opened.
 
@@ -311,7 +311,7 @@ the subject page, smaller (`card-body p-4`). The old `.article-body` CSS is dele
 
 ### Error pages
 *Restyled in Step 5.* `showErrorPage()` in `includes/functions.php`: an h1 (`font-display text-4xl`), the message in
-`opacity-80`, and a `btn btn-primary` back to the home page. Still `noindex` and sent with the real 404 or 410 status.
+`opacity-80`, then (1 Jan 2027) a `btn btn-primary` to the home page and a `btn btn-outline` to search all countries. Still `noindex` and sent with the real 404 or 410 status.
 
 ## Admin editor
 

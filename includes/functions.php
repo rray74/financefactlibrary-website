@@ -1175,7 +1175,11 @@ function showErrorPage(int $status, string $message): void
     echo '<section class="max-w-xl py-6">'
         . '<h1 class="font-display text-4xl font-semibold mb-3">' . e($pageTitle) . '</h1>'
         . '<p class="opacity-80 mb-6">' . e($message) . '</p>'
-        . '<a href="/" class="btn btn-primary print:hidden">Go to the home page</a>'
+        // Two ways on: home, or a search of every country (the address that failed does not reliably name one).
+        . '<div class="flex flex-wrap gap-2 print:hidden">'
+        . '<a href="/" class="btn btn-primary">Go to the home page</a>'
+        . '<a href="' . e(searchUrl()) . '" class="btn btn-outline">' . icon('search', 'size-5') . ' Search the site</a>'
+        . '</div>'
         . '</section>';
     include __DIR__ . '/footer.php';
     exit;
