@@ -35,6 +35,7 @@
 - **End of day:** dashboard went from Held 39, Needs a look 40, Waiting 342, Needs reviewing 5, Couldn't be checked 9 to Held 0, Needs a look 0, Waiting 113, Needs reviewing 0, Couldn't be checked 9. Anthropic balance $1.69 at 09:17 (about two nights): top-up due.
 - **Still open:** the Singapore pass salaries and childcare leave sentence (overdue, see `docs/TODO.md`); the unreleased Irish first-home guide to read (its review date was cleared); 8 January Irish welfare and New Zealand tenancy figures; 20 January Canadian rates; 1 February ten Canadian credit figures.
 - **Tomorrow:** about 126 Waiting expected after 07:30; first source check under the new finished-tax-year rule.
+- **Singapore work passes and childcare leave:** Employment Pass and S Pass minimums for applications from 2027 (MOM), childcare leave repayment from 2027 (National Population and Talent Division, 11 December); three draft pages and two released guides updated. Imported on MAMP; server waiting on Richard.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
 - **What:** `data/imports/glossary-ca-2026-12-batch4.csv`, committed `fa6ceaa`, pushed, dry run then imported on the server with `--reviewed` (50 new, 0 errors). Canada now has 101 terms, all reviewed. All 50 qualify for their own page and wait for `drip_glossary`.
