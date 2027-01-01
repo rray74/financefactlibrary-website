@@ -244,9 +244,14 @@ if (!empty($metaDescription)) {
                     </ul>
                 </div>
                 <?php endif; ?>
-                <?php // Wordmark uses SITE_NAME so it always matches the <title>. ?>
-                <a href="<?= e($homeUrl) ?>" class="font-display text-lg sm:text-2xl font-semibold tracking-tight leading-tight py-3">
-                    <?= e(SITE_NAME) ?>
+                <?php
+                // Logo: the brand mark (the same SVG as the tab icon) beside the wordmark, which uses SITE_NAME so it always
+                // matches the <title>. The image's alt is empty because the name next to it already says what it is.
+                // Hidden below 360px, where it would push the name onto three lines beside the header buttons.
+                ?>
+                <a href="<?= e($homeUrl) ?>" class="flex items-center gap-2 min-w-0 font-display text-lg sm:text-2xl font-semibold tracking-tight leading-tight py-3">
+                    <img src="<?= e(assetUrl('/assets/img/favicon.svg')) ?>" alt="" width="36" height="36" class="hidden min-[360px]:block size-8 sm:size-9 shrink-0">
+                    <span><?= e(SITE_NAME) ?></span>
                 </a>
             </div>
             <?php // Search, the light and dark toggle (icon only, wired by the script in <head>), then the country switcher. ?>
