@@ -64,7 +64,8 @@ echo jsonLdTag([
 <?php if (empty($subjects)): ?>
 <p class="opacity-70">No subjects here yet.</p>
 <?php else: ?>
-<div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
+<?php // One column: each card is wide enough to hold a row of figures, and a lone page no longer fills only half a row. ?>
+<div class="grid gap-4 sm:gap-5">
     <?php foreach ($subjects as $subject): ?>
     <?php // daisyUI card as a link (restyle Step 5): the whole card is the tap target. ?>
     <a href="<?= e(subjectUrl($country['url_prefix'], $subcategory['category_slug'], $subcategory['slug'], $subject['slug'])) ?>"
@@ -74,8 +75,38 @@ echo jsonLdTag([
             <?php // Intros can contain placeholders, filled in the same way as on the subject page. ?>
             <?php $cardIntro = fillSubjectPlaceholders($subject['intro'], (int) $subject['id'], $country['code']); ?>
             <?php if ($cardIntro): ?>
-            <p class="text-sm opacity-80"><?= e($cardIntro) ?></p>
+            <p class="text-sm opacity-80 max-w-xl"><?= e($cardIntro) ?></p>
             <?php endif; ?>
+            <?php
+            // The first three figures in the page's own order, each with its region, source and checked date, as on the
+            // page itself. The source is plain text here because the whole card is already a link to the page.
+            $cardFacts = array_slice(getFactsForSubject((int) $subject['id']), 0, 3);
+            ?>
+            <?php if ($cardFacts): ?>
+            <dl class="grid sm:grid-cols-3 gap-x-6 gap-y-3 mt-3 pt-3 border-t border-base-300">
+                <?php foreach ($cardFacts as $fact): ?>
+                <?php // flex-col with mt-auto lines up the values and sources when labels run to different lengths. ?>
+                <div class="flex flex-col">
+                    <dt class="text-sm opacity-80">
+                        <?= e($fact['label']) ?>
+                        <?php if (isRegionalFact($fact)): ?>
+                        <span class="badge badge-outline badge-sm ml-1"><?= e($fact['jurisdiction_name']) ?></span>
+                        <?php endif; ?>
+                    </dt>
+                    <dd class="mt-auto font-display text-2xl font-semibold tabular-nums break-words"><?= e(formatFactValue($fact)) ?></dd>
+                    <dd class="text-xs opacity-70">
+                        <?php if ($fact['source_name']): ?><?= e($fact['source_name']) ?> &middot; <?php endif; ?>
+                        <span class="whitespace-nowrap">checked <?= e(date('j M Y', strtotime($fact['last_verified_at'] ?? $fact['last_updated']))) ?></span>
+                    </dd>
+                </div>
+                <?php endforeach; ?>
+            </dl>
+            <?php endif; ?>
+            <?php
+            // Says the card opens the page: the hover tint alone does not, and phones have no hover. It is a span styled
+            // as a link, not a second link, because the whole card is already the <a>.
+            ?>
+            <span class="link self-start inline-flex items-center gap-1 mt-3 text-sm font-semibold">See the full page<?= icon('arrow-right', 'size-4') ?></span>
         </div>
     </a>
     <?php endforeach; ?>

@@ -265,7 +265,16 @@ use it for anything a visitor sees.
   <div class="card-body p-5 gap-1"> <h3 class="card-title font-display text-xl">...</h3> <p class="text-sm opacity-80">...</p> </div>
 </a>
 ```
-In a `grid sm:grid-cols-2 gap-4 sm:gap-5`. The country picker on the main home page (1 Jan 2027) is a
+In a `grid sm:grid-cols-2 gap-4 sm:gap-5`.
+
+Category and subcategory pages (1 Jan 2027) add to this:
+- **Category page:** the card is a plain `card`, not a link. Its h2 links to the subcategory, and under a
+  `border-t border-base-300` rule it lists the published pages as `link inline-block py-2.5 sm:pointer-fine:py-1`.
+- **Subcategory page:** one column of full-width link cards. Under the intro, a rule and a `dl grid sm:grid-cols-3` of the
+  page's first three figures: label (with region badge), value `font-display text-2xl`, then source name and checked date in
+  `text-xs opacity-70` (plain text, as the card is already a link). Last, "See the full page" and an `arrow-right` icon
+  (a `span.link text-sm font-semibold`, not a second link), so it is clear the card opens the page, including on touch screens.
+ The country picker on the main home page (1 Jan 2027) is a
 `grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4` of the same card, `card-body p-4` with the flag above the name, and `card-title font-display text-lg`.
 
 Above the picker, `/` can show one suggested country (29 Dec 2026): a full-width `card card-border border-primary bg-base-100`

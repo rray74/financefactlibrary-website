@@ -61,16 +61,31 @@ echo jsonLdTag([
 <?php else: ?>
 <div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
     <?php foreach ($subcategories as $subcategory): ?>
-    <?php // daisyUI card as a link (restyle Step 5): the whole card is the tap target. ?>
-    <a href="<?= e(subcategoryUrl($country['url_prefix'], $category['slug'], $subcategory['slug'])) ?>"
-        class="card card-border border-base-content/20 bg-base-100 transition-colors">
+    <?php
+    // Each card names the subcategory and lists its published pages, so a page is one click from here. The card holds
+    // several links, so it is not itself a link: the heading goes to the subcategory and each line to its page.
+    $pages = getSubjectsBySubcategoryId((int) $subcategory['id']);
+    ?>
+    <div class="card card-border border-base-content/20 bg-base-100">
         <div class="card-body p-5 gap-1">
-            <h2 class="card-title font-display text-xl"><?= e($subcategory['name']) ?></h2>
+            <h2 class="card-title font-display text-xl">
+                <a href="<?= e(subcategoryUrl($country['url_prefix'], $category['slug'], $subcategory['slug'])) ?>" class="link link-hover inline-block py-1"><?= e($subcategory['name']) ?></a>
+            </h2>
             <?php if ($subcategory['description']): ?>
-            <p class="text-sm opacity-80"><?= e($subcategory['description']) ?></p>
+            <?php // grow-0: daisyUI stretches paragraphs in a card body, which would push the list to the foot. ?>
+            <p class="grow-0 text-sm opacity-80"><?= e($subcategory['description']) ?></p>
+            <?php endif; ?>
+            <?php if ($pages): ?>
+            <ul class="mt-3 pt-2 border-t border-base-300">
+                <?php foreach ($pages as $page): ?>
+                <li>
+                    <a href="<?= e(subjectUrl($country['url_prefix'], $category['slug'], $subcategory['slug'], $page['slug'])) ?>" class="link inline-block py-2.5 sm:pointer-fine:py-1"><?= e($page['name']) ?></a>
+                </li>
+                <?php endforeach; ?>
+            </ul>
             <?php endif; ?>
         </div>
-    </a>
+    </div>
     <?php endforeach; ?>
 </div>
 <?php endif; ?>
