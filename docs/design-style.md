@@ -158,6 +158,9 @@ Rules:
   A country with a released article has a "Guides" link after the category links, in both menus.
 - Hover and other states follow the site-wide rules under Motion and states.
 - The wordmark is `text-lg` on a phone and `text-2xl` from `sm`, so it fits beside the hamburger and toggle at 320px.
+- Logo (1 Jan 2027): the brand mark, `favicon.svg`, sits left of the wordmark inside the same home link (`flex items-center gap-2`),
+  `size-8`, or `size-9` from `sm`, with `alt=""` because the name is beside it. It keeps its own colours in both themes. It is
+  hidden below 360px (`hidden min-[360px]:block`), where it pushed the name onto three lines on country pages.
 - Search (2 Dec 2026), in `navbar-end` first. From `md` up, a `form[role=search][aria-label="Site search"]` with an
   `input w-48 lg:w-60` (visible placeholder, `sr-only` label) and a `btn btn-ghost btn-square` search icon button; below `md`, only an
   icon `btn btn-ghost btn-square` linking to the search page (a field would crowd the wordmark at 320px). Inside a country it searches
@@ -472,7 +475,7 @@ change the indigo here too, rebuild the images and re-check.
 
 | File | Size | Used for |
 |---|---|---|
-| `public/assets/img/favicon.svg` | any | Browser tab icon (modern browsers). The source for the PNGs |
+| `public/assets/img/favicon.svg` | any | Browser tab icon (modern browsers) and the header logo. The source for the PNGs |
 | `public/assets/img/favicon-32.png` | 32x32 | Tab icon where SVG isn't supported |
 | `public/favicon.ico` | 48x48 (PNG inside) | Browsers that ask for `/favicon.ico` by default, so it lives in the web root |
 | `public/assets/img/apple-touch-icon.png` | 180x180, opaque | iPhone and iPad "Add to Home Screen" (iOS rounds the corners itself) |
