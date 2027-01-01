@@ -22,6 +22,7 @@
 - **Second Irish batch imported:** figures, First Home Scheme page text and guide on the server; the page is a hidden draft (cards checked on the server). Waiting 268; Needs reviewing 1; Needs a look 1.
 - **Canada:** 27 figures updated or confirmed for 2027 (CPP, CPP2, EI premiums and benefits, basic personal amount, CPP averages, federal minimum wage); no page wording needed changing; 18 still show 2026 on canada.ca (brackets, RRSP, TFSA, RDSP, CESG), noted to 20 January.
 - **Canada imported:** published pages live-checked (200, no placeholders). Waiting 262; Needs reviewing 8 (six published Canadian pages and one draft with changed figures, plus Supported Living Payment).
+- **Canadian reviews:** Richard read and approved the seven changed pages and asked for the stamp; stamped 1 January (replacing dates from 25 November to 3 December). Needs reviewing 1.
 - **Found:** an expired tax-year figure is not read by the AI step of `check-sources.php`, and `factWaitingUntil()` parks it until 31 January of the year after next. See `docs/TODO.md`.
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
