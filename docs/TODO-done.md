@@ -6,6 +6,14 @@
 
 ## 3. What has been completed
 
+### 2 January 2027
+
+- **Runs:** every cron job green. Source check 07:30 to 07:45: 2151 found, 19 not found, 56 past their tax year, 0 held, 0 pages failed (first run under the finished-tax-year rule). No alert email (nothing new).
+- **Counts:** Held 0, Needs a look 0, Waiting 110 (102 at the end of 1 January), Needs reviewing 1 (Student Loan Repayment Thresholds), Couldn't be checked 2 (State Pension age; legislation.gov.uk still returning 503).
+- **Nightly check:** 5 pages checked, 550 still to check. Three had style findings only. Student loans: GOV.UK now limits the part-time repayment start rule to courses longer than 4 years that started before 1 January 2027; fixed on MAMP, with the overpayment exception, two headings and HMRC spelled out (`3b0d828`). Waiting for approval to push and import.
+- **Waiting re-read (from the Mac):** no new figures. Bank of Canada refused us (403) and one South African budget PDF cannot be read; both are noted to later dates. Next: 8 January Irish welfare and New Zealand tenancy.
+- **Balance:** $1.09, about one and a half nights.
+
 ### 1 January 2027
 
 - **Morning state:** all cron runs OK; `check-sources` 07:30 to 07:45, 20 proposals held, none unavailable (gov.ie 405 and legislation.gov.uk 503 counted as blocked). Alert email (60 new, 79 in all) matched the dashboard. Console balance $1.69.
