@@ -42,6 +42,10 @@
 - **End of day:** dashboard went from Held 39, Needs a look 40, Waiting 342, Needs reviewing 5, Couldn't be checked 9 to Held 0, Needs a look 0, Waiting 102, Needs reviewing 0, Couldn't be checked 2 (State Pension age; legislation.gov.uk unavailable). Anthropic balance $1.69 at 09:17 (about two nights): top-up due.
 - **Still open:** the unreleased Irish first-home guide to read (its review date was cleared); 8 January Irish welfare and New Zealand tenancy figures; 20 January Canadian education and disability savings figures; 1 February ten Canadian credit figures.
 - **Tomorrow:** about 116 Waiting expected after 07:30 (the Saver's, Canadian credit and Parent's Benefit rate notes return); the Parent's Benefit figures may reappear under Couldn't be checked; first source check under the new finished-tax-year rule.
+- **Evening: responsive design and styling polish (17:08 to 20:01, done outside this chat; recorded 2 January from the commits):** eight code commits, `04e808a` to `838511c`, all pushed, deployed and on the server; `docs/design-style.md` updated with them.
+  - Phones: tap targets at least 44px, 16px inputs so iOS does not zoom, first column pinned on wide tables, one-line header with search and theme switch in the menu below 640px.
+  - Public pages: figure card footers lined up, one-box header search, shorter footer, compact country grid on the home page, often-searched pages and shorter topic boxes on country homes, category cards listing their pages, subcategory cards showing figures, clearer search results, sticky glossary letters, grouped recent changes, region labels on guide figures, tighter source lists, search button on the error page.
+  - Admin: table, badge and form fixes. Also ended a PHP warning on admin pages (`2b88acc`).
 
 ### Done in Claude Code, 24 Dec 2026: Canada glossary batch 4 (50 terms)
 - **What:** `data/imports/glossary-ca-2026-12-batch4.csv`, committed `fa6ceaa`, pushed, dry run then imported on the server with `--reviewed` (50 new, 0 errors). Canada now has 101 terms, all reviewed. All 50 qualify for their own page and wait for `drip_glossary`.
