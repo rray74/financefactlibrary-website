@@ -10,7 +10,7 @@
 
 - **Runs:** every cron job green. Source check 07:30 to 07:45: 2151 found, 19 not found, 56 past their tax year, 0 held, 0 pages failed (first run under the finished-tax-year rule). No alert email (nothing new).
 - **Counts:** Held 0, Needs a look 0, Waiting 110 (102 at the end of 1 January), Needs reviewing 1 (Student Loan Repayment Thresholds), Couldn't be checked 2 (State Pension age; legislation.gov.uk still returning 503).
-- **Nightly check:** 5 pages checked, 550 still to check. Three had style findings only. Student loans: GOV.UK now limits the part-time repayment start rule to courses longer than 4 years that started before 1 January 2027; fixed on MAMP, with the overpayment exception, two headings and HMRC spelled out (`3b0d828`). Waiting for approval to push and import.
+- **Nightly check:** 5 pages checked, 550 still to check. Three had style findings only. Student loans: GOV.UK now limits the part-time repayment start rule to courses longer than 4 years that started before 1 January 2027; fixed on MAMP, with the overpayment exception, two headings and HMRC spelled out (`3b0d828`). Pushed, imported on the server, check marked handled and the live page checked: Needs reviewing 0. The page is still to be read for its first review stamp.
 - **Waiting re-read (from the Mac):** no new figures. Bank of Canada refused us (403) and one South African budget PDF cannot be read; both are noted to later dates. Next: 8 January Irish welfare and New Zealand tenancy.
 - **Balance:** $1.09, about one and a half nights.
 
